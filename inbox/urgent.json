@@ -1,32 +1,38 @@
 {
- "detected_at": "2026-11-28T19:19+09:00",
+ "detected_at": "2026-11-29T09:01+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "환자가 쓴 줄 알았던 성형 후기에 이 대통령 “국민 기만해 돈 버는 범죄 엄정 대응”",
-   "url": "https://n.news.naver.com/article/009/0005770263",
-   "press": "매일경제",
+   "title": "강금실 “中특별고문, 박근혜 정부 당시 친선 무보수 명예직”…‘친중’ 공세에 첫 반박",
+   "url": "https://n.news.naver.com/article/020/0003765919",
+   "press": "동아일보",
    "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "조선일보",
-     "title": "李대통령 “성형후기 조작 기막혀... 국민 기만 범죄 엄정 대응”",
-     "url": "https://n.news.naver.com/article/023/0004012267"
+     "press": "연합뉴스TV",
+     "title": "강금실 \"中 특별고문, 박근혜 정부 때 친선 차원 무보수 명예직\"",
+     "url": "https://n.news.naver.com/article/422/0000930884"
     },
     {
-     "press": "동아일보",
-     "title": "李, 성형 후기 조작에 “국민 기만해 돈 벌어…엄정 대응”",
-     "url": "https://n.news.naver.com/article/020/0003765900"
+     "press": "부산일보",
+     "title": "강금실 \"중국 특별고문, 박근혜 정부 당시 친선차원 무보수 명예직\"",
+     "url": "https://n.news.naver.com/article/082/0001409377"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 집 찾아온 설치 기사에 10kg 에어컨 집어 던진 40대…법원 판결은?",
-   "url": "https://n.news.naver.com/article/082/0001409370",
-   "press": "부산일보",
-   "why": "[속보] 기사",
-   "related": []
+   "title": "[속보] ‘증시 폭락’에 투자자들 촛불 들었다…“정상화 대책 마련해야”",
+   "url": "https://n.news.naver.com/article/029/0003061620",
+   "press": "디지털타임스",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "중앙일보",
+     "title": "‘폭락장’에 투자자들 촛불 들었다…“공매도 한시 금지하라”",
+     "url": "https://n.news.naver.com/article/025/0003568607"
+    }
+   ]
   }
  ]
 }
