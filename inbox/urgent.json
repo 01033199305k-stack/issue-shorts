@@ -1,43 +1,77 @@
 {
- "detected_at": "2026-11-29T15:12+09:00",
+ "detected_at": "2026-11-29T16:13+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 한동훈 \"제명 결의 효력정지 가처분 신청… 정치적 해법 기대 어려워\"",
-   "url": "https://n.news.naver.com/article/469/0000968372",
-   "press": "한국일보",
-   "why": "[속보] 기사 + 언론사 4곳이 댓글 많은 기사 1위로",
+   "title": "[속보] 이 대통령, 이용철 법무부 장관 임명안 재가",
+   "url": "https://n.news.naver.com/article/654/0000213978",
+   "press": "강원도민일보",
+   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
+    {
+     "press": "MBN",
+     "title": "이 대통령, 이용철 법무부 장관 임명안 재가…공백 3개월여만 해소",
+     "url": "https://n.news.naver.com/article/057/0001980340"
+    },
+    {
+     "press": "노컷뉴스",
+     "title": "[속보] 李대통령, 이용철 법무장관 임명안 재가",
+     "url": "https://n.news.naver.com/article/079/0004214937"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "한동훈 “국힘 반드시 복귀… 제명 무효확인 소송 내겠다”",
+   "url": "https://n.news.naver.com/article/025/0003568675",
+   "press": "중앙일보",
+   "why": "언론사 7곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "JTBC",
+     "title": "한동훈, 국힘 제명 처분에 법적 대응…\"무효 소송·가처분 신청할 것\"",
+     "url": "https://n.news.naver.com/article/437/0000522982"
+    },
     {
      "press": "경향신문",
      "title": "[속보] 한동훈, 국힘 제명 징계에 “무효 소송·가처분 신청할 것”",
      "url": "https://n.news.naver.com/article/032/0003485683"
     },
     {
-     "press": "연합뉴스TV",
-     "title": "[속보] 한동훈 \"'제명 결의' 법원에 가처분 신청\"",
-     "url": "https://n.news.naver.com/article/422/0000931041"
+     "press": "국민일보",
+     "title": "[속보] 한동훈 “제명 무효 소송 제기…국힘으로 반드시 돌아올 것”",
+     "url": "https://n.news.naver.com/article/005/0001888044"
     },
     {
-     "press": "헤럴드경제",
-     "title": "한동훈 “조작 제명, 원천 무효”…소송·효력정지 가처분 낸다",
-     "url": "https://n.news.naver.com/article/016/0002729966"
+     "press": "한국경제TV",
+     "title": "한동훈 \"국힘에 반드시 돌아오겠다\"…제명 무효 소송 제기",
+     "url": "https://n.news.naver.com/article/215/0001274345"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 李대통령, 30일 ‘마약범죄 전면전’ 회의 주재…정부 출범 이후 처음",
-   "url": "https://n.news.naver.com/article/024/0000109973",
-   "press": "매경이코노미",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "전자신문",
-     "title": "李대통령, '마약범죄' 때려잡기 나섰다…30일 회의 직접 주재",
-     "url": "https://n.news.naver.com/article/030/0003490914"
-    }
-   ]
+   "title": "[속보]한동훈 \"국힘 당원게시판 가입한 적도 없고 글 쓴 적도 없다\"",
+   "url": "https://n.news.naver.com/article/008/0005447897",
+   "press": "머니투데이",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 장동혁, 미래대응기금 맹비난…\"이재명 쌈짓돈·총선 현금 살포용\"",
+   "url": "https://n.news.naver.com/article/002/0002468052",
+   "press": "프레시안",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 문재인 “민주개혁 진영 하나 돼 정권 재창출 힘 모아야…퇴행세력 강고”",
+   "url": "https://n.news.naver.com/article/029/0003061732",
+   "press": "디지털타임스",
+   "why": "[속보] 기사",
+   "related": []
   }
  ]
 }
