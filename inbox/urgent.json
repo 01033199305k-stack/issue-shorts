@@ -1,36 +1,41 @@
 {
- "detected_at": "2026-11-29T09:01+09:00",
+ "detected_at": "2026-11-29T15:12+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "강금실 “中특별고문, 박근혜 정부 당시 친선 무보수 명예직”…‘친중’ 공세에 첫 반박",
-   "url": "https://n.news.naver.com/article/020/0003765919",
-   "press": "동아일보",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "title": "[속보] 한동훈 \"제명 결의 효력정지 가처분 신청… 정치적 해법 기대 어려워\"",
+   "url": "https://n.news.naver.com/article/469/0000968372",
+   "press": "한국일보",
+   "why": "[속보] 기사 + 언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "연합뉴스TV",
-     "title": "강금실 \"中 특별고문, 박근혜 정부 때 친선 차원 무보수 명예직\"",
-     "url": "https://n.news.naver.com/article/422/0000930884"
+     "press": "경향신문",
+     "title": "[속보] 한동훈, 국힘 제명 징계에 “무효 소송·가처분 신청할 것”",
+     "url": "https://n.news.naver.com/article/032/0003485683"
     },
     {
-     "press": "부산일보",
-     "title": "강금실 \"중국 특별고문, 박근혜 정부 당시 친선차원 무보수 명예직\"",
-     "url": "https://n.news.naver.com/article/082/0001409377"
+     "press": "연합뉴스TV",
+     "title": "[속보] 한동훈 \"'제명 결의' 법원에 가처분 신청\"",
+     "url": "https://n.news.naver.com/article/422/0000931041"
+    },
+    {
+     "press": "헤럴드경제",
+     "title": "한동훈 “조작 제명, 원천 무효”…소송·효력정지 가처분 낸다",
+     "url": "https://n.news.naver.com/article/016/0002729966"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] ‘증시 폭락’에 투자자들 촛불 들었다…“정상화 대책 마련해야”",
-   "url": "https://n.news.naver.com/article/029/0003061620",
-   "press": "디지털타임스",
+   "title": "[속보] 李대통령, 30일 ‘마약범죄 전면전’ 회의 주재…정부 출범 이후 처음",
+   "url": "https://n.news.naver.com/article/024/0000109973",
+   "press": "매경이코노미",
    "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "중앙일보",
-     "title": "‘폭락장’에 투자자들 촛불 들었다…“공매도 한시 금지하라”",
-     "url": "https://n.news.naver.com/article/025/0003568607"
+     "press": "전자신문",
+     "title": "李대통령, '마약범죄' 때려잡기 나섰다…30일 회의 직접 주재",
+     "url": "https://n.news.naver.com/article/030/0003490914"
     }
    ]
   }
