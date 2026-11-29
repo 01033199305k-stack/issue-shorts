@@ -10679,5 +10679,84 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-11-29_1200_wife-smashed-husband-game-console/video.mp4"
   },
   "seconds": 1985
+ },
+ {
+  "key": "2026-11-29-1800",
+  "slot": "1800",
+  "publish_at": "2026-11-29T18:00:00+09:00",
+  "started": "2026-11-29T15:19:47.114121+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-11-29_1800_five-day-week-doom-warning/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-11-29_1800_five-day-week-doom-warning/video.mp4', '--detai"
+  },
+  "open_bg": false,
+  "quote_voices": 5,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-214888/",
+   "https://pixabay.com/videos/id-135851/",
+   "https://pixabay.com/videos/id-736/",
+   "https://pixabay.com/photos/office-wall-armchair-desk-calendar-4827467/",
+   "https://pixabay.com/videos/id-72544/",
+   "https://pixabay.com/photos/parcels-packages-delivery-box-2484036/",
+   "https://pixabay.com/videos/id-336755/",
+   "https://pixabay.com/videos/id-24136/"
+  ],
+  "cc_clips": [],
+  "duration": 39.68,
+  "matches": [
+   0.94,
+   0.92,
+   1.0,
+   1.0,
+   0.99,
+   0.99,
+   0.94,
+   0.94,
+   1.0,
+   0.93,
+   1.0,
+   0.98,
+   1.0,
+   1.0,
+   1.0,
+   0.95,
+   1.0,
+   1.0
+  ],
+  "sfx": 17,
+  "illustrations": 8,
+  "cuts": 18,
+  "layout_issues": [
+   {
+    "t": 10.23,
+    "kind": "covered",
+    "msg": "under the caption box",
+    "text": "주5일 근무제",
+    "seen": 1
+   }
+  ],
+  "layout_notes": [],
+  "caption_breaks": [
+   "세대 / 얘기부터 (55)"
+  ],
+  "title": "주5일제 하면 망한다던 재계 경고의 결과 #shorts",
+  "source_post": "https://www.bobaedream.co.kr/view?code=best&No=1050812",
+  "facts_used": [
+   "보배드림 베스트 '주 5일제 하면 나라 망한다고 호들갑 떨던 시절' (2026-11-29 05:30, 조회 27,339·추천 358·댓글 58, curl 원문 확인) — 댓글 '1940-59년생 아버지뻘 되는 분들은 휴일은 명절날만 있었고', '5일해도 경제가 괜찮으니 4일해도 괜찮을거다', '일반 중소는 주6일이다', '중소기업이나 규모작은 소규모제조업들은 주5일근무에 납기,단가 맞추기 힘들어', '진심 주4일제 가야한다 이제는 월~금 5일 출근하는게 말이 안되는거긴함' — https://www.bobaedream.co.kr/view?code=best&No=1050812",
+   "비즈니스워치 2019-12-12 — 2004년 7월 1일 공공기관부터 도입, 전경련 '노동비용 증가로 인해 기업 경쟁력이 약화하고 중소기업은 인력난을 겪을 것' — https://news.bizwatch.co.kr/article/policy/2019/12/12/0010",
+   "뉴스토마토 (Re-News) '주5일제 하면 다 죽는다더니..' — 2003년 8월 29일 국회 본회의 통과 찬성 141·반대 57·기권 32, 전경련·경총 '심각한 우려', 2011년부터 민간 전면 적용, 1인당 국민소득 3만 달러 돌파 — https://newstomato.com/ReadNews.aspx?no=992872",
+   "서울신문 2003-08-30 · 노컷뉴스 — 2003년 8월 29일 통과, 1000인 이상 2004년 7월 1일~20인 이상 2008년, 20인 미만은 2011년까지(시행에 8년) — https://www.seoul.co.kr/news/2003/08/30/20030830001005 , https://nocutnews.co.kr/news/5578894",
+   "머니투데이 2026-01-05 '주 4.5일제? 대기업·공공기관 직장인들만 좋겠죠' — 2024년 한국 연평균 노동시간 1865시간(OECD 38개국 중 7번째), OECD 평균 1736시간(129시간 차이), 워라밸+4.5 프로젝트 예산 276억원 — https://www.mt.co.kr/economy/2026/01/05/2026010516231270750"
+  ],
+  "slug": "2026-11-29_1800_five-day-week-doom-warning",
+  "held_for_layout": true,
+  "late": true,
+  "video_id": "L3RqEg0Fhyo",
+  "url": "https://youtube.com/shorts/L3RqEg0Fhyo",
+  "privacy": "private",
+  "scheduled_for": null,
+  "tiktok": {
+   "skipped": "화면 검수에 걸림 - 틱톡은 올리지 않음"
+  },
+  "seconds": 2939
  }
 ]
