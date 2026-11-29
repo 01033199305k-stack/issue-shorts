@@ -1,0 +1,541 @@
+{
+ "skip": false,
+ "skip_reason": "",
+ "slug": "wife-smashed-husband-game-console",
+ "title_lines": [
+  "남편 게임기 부쉈다는",
+  "아내가 꺼낸 성과급 5억"
+ ],
+ "credit": "",
+ "segments": [
+  {
+   "text": "주말 내내 게임한 남편 게임기 부순 아내",
+   "say": "주말 내내 게임한 남편 게임기 부순 아내",
+   "sfx": "exclaim",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "주말 내내 게임한 남편\n게임기 부순 아내",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "새 게임 하던 35살 남편 게임기를 아내가 부숴 버림.",
+   "say": "새 게임 하던 서른다섯 살 남편 게임기를 아내가 부숴 버림.",
+   "sfx": "punch",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서",
+   "visual": {
+    "bg": "living",
+    "cam": "punch",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ゲーム 男性",
+       "テレビゲーム",
+       "ゲーム"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "game controller",
+     "video game playing",
+     "gaming console"
+    ],
+    "grok": {
+     "prompt": "Medium shot of a Korean man in his thirties with short black hair and a gray hoodie holding a game controller on a living room sofa, his wife in a beige sweater snatches the controller from his hands, warm evening living room light, slow push-in camera"
+    }
+   }
+  },
+  {
+   "text": "남편이 유일한 취미까지 막냐고 하자,",
+   "say": "남편이 유일한 취미까지 막냐고 하자,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "落ち込む 男性",
+       "悲しむ 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💦",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "living room sofa",
+     "living room tv",
+     "sofa living room"
+    ]
+   }
+  },
+  {
+   "text": "아내가 직접 올린 글에 이런 말이 나옴.",
+   "say": "아내가 직접 올린 글에 이런 말이 나옴.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "하소연 글",
+      "lines": [
+       "남편 나이 35세",
+       "주말 내내 게임",
+       "남들은 성과급 5억"
+      ],
+      "mark": 2,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“남들은 성과급만 5억원이니”",
+   "say": "남들은 성과급만 오억 원이니",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "tone": "못마땅하다는 듯 쏘아붙이며",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "怒る 女性",
+       "主婦 怒る"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“넌 나이가 35세인데 뭐 하느냐”",
+   "say": "넌 나이가 서른다섯 살인데 뭐 하느냐",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "red",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "指差す 女性",
+       "怒る 主婦"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👉",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "이 하소연이 기사까지 났는데,",
+   "say": "이 하소연이 기사까지 났는데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "white",
+    "tr": "whoosh",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "新聞 読む 男性",
+       "ニュース"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📰",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "newspaper reading",
+     "news paper",
+     "printing press"
+    ]
+   }
+  },
+  {
+   "text": "댓글은 오히려 아내한테 쏟아졌다고.",
+   "say": "댓글은 오히려 아내한테 쏟아졌다고.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "bedroom",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "スマートフォン 男性",
+       "スマートフォン"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🔥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone typing",
+     "phone typing",
+     "mobile phone hands"
+    ]
+   }
+  },
+  {
+   "text": "“글쓴이는 얼마 버느냐”",
+   "say": "글쓴이는 얼마 버느냐",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "tone": "어이없다는 듯 또박또박 힘주어",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "会社員 男性",
+       "サラリーマン"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🤨",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“본인도 성과급을 받는 대기업 직원이냐”",
+   "say": "“본인도 성과급을 받는 대기업 직원이냐”",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "🏢",
+      "pos": "center",
+      "size": "l",
+      "at": 0.2,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "office building",
+     "office tower",
+     "glass building"
+    ]
+   }
+  },
+  {
+   "text": "심지어 이런 댓글까지 붙음.",
+   "say": "심지어 이런 댓글까지 붙음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "呆れる 男性",
+       "驚く 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😮",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“서로를 위해 이혼하고 행복하게 살아라”",
+   "say": "“서로를 위해 이혼하고 행복하게 살아라”",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "tone": "담담하게 툭 던지듯, 말끝은 분명하게",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "離婚",
+       "離婚届"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💔",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "근데 말리는 댓글도 있었음.",
+   "say": "근데 말리는 댓글도 있었음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "cafe",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "仲直り 夫婦",
+       "夫婦"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🤝",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“냉전 풀고 얘기부터 잘 됐으면”",
+   "say": "냉전 풀고 얘기부터 잘 됐으면",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "tone": "다정하게 달래듯",
+   "visual": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "話し合い 夫婦",
+       "夫婦 会話"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "☕",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "coffee cups",
+     "two coffee",
+     "coffee table"
+    ]
+   }
+  },
+  {
+   "text": "알고 보니 역대급이라던 올해 하이닉스 성과급도",
+   "say": "알고 보니 역대급이라던 올해 하이닉스 성과급도",
+   "sfx": "whoosh",
+   "join": true,
+   "tone": "비밀 털어놓듯 낮게, 발음은 또박또박",
+   "visual": {
+    "bg": "white",
+    "tr": "whoosh",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "半導体",
+       "工場 作業員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💰",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "semiconductor wafer",
+     "computer chip",
+     "circuit board"
+    ]
+   }
+  },
+  {
+   "text": "연봉 1억이면 1억 4800만 원이었다고.",
+   "say": "연봉 일억이면 일억 사천팔백만 원이었다고.",
+   "sfx": "whoosh",
+   "cap": "hit",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "성과급",
+      "lines": [
+       "2026년 2월 5일 지급",
+       "연봉 1억 원이면",
+       "1억 4820만 원"
+      ],
+      "mark": 2,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "부서진 건 게임기만이 아니었음.",
+   "say": "부서진 건 게임기만이 아니었음.",
+   "sfx": "none",
+   "cap": "react",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "壊れた ゲーム機",
+       "ゲーム機",
+       "テレビゲーム"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💔",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "sparkle"
+     }
+    ]
+   }
+  }
+ ],
+ "youtube": {
+  "title": "남편 게임기 부쉈다는 아내가 꺼낸 성과급 5억 #shorts",
+  "description": "주말 내내 새 게임을 하던 35살 남편의 게임기를 부순 아내가 '남들은 성과급만 5억원'이라며 하소연 글을 올렸다.\n그런데 댓글은 '글쓴이는 얼마 버느냐', '서로를 위해 이혼하라'처럼 오히려 아내를 향했고, 글의 진위를 의심하는 반응도 있었다.\n역대급이라던 올해 2월 하이닉스 성과급도 연봉 1억 원 기준 1억 4820만 원이었다.\n\n※ AI 음성으로 제작했습니다.\n#게임기 #부부싸움 #성과급 #주말 #shorts",
+  "tags": [
+   "게임기",
+   "부부싸움",
+   "성과급",
+   "주말 게임",
+   "플레이스테이션",
+   "남편 취미",
+   "하이닉스 성과급",
+   "쇼츠"
+  ]
+ },
+ "source_post": "https://pann.nate.com/talk/375741132",
+ "facts_used": [
+  "네이트판 '남편의 게임기를 박살냈어요' (2026-11-28 12:55, WebFetch) — 35세 남편, 주말마다 플레이스테이션, 새 게임, 게임기 부숨, 유일한 취미 항의, 냉전 상태, 조회 8,092·댓글 30·반대 38, 댓글 '냉전 풀고 얘기부터 잘 됬으면' — https://pann.nate.com/talk/375741132",
+  "머니투데이 2026-11-29 06:20 '\"남들은 성과급 5억 받는데\"…남편 게임기 부순 아내 하소연 역풍' (네이버 댓글 많은 기사, 서플 전재본 WebFetch) — '남편 나이가 무려 35세', '남들은 성과급만 5억원이니…넌 도대체 나이가 35세인데 뭐 하느냐고 했다', 누리꾼 '글쓴이는 얼마 버느냐'·'본인도 성과급을 받는 대기업 직원이냐'·'서로를 위해 이혼하고 행복하게 살아라', 일부 진위 의문 — https://n.news.naver.com/article/008/0005447774 , https://supple.kr/news/cmx0wywbyvvpfkwp8yecy5pqe , https://m.news.nate.com/view/20261129n01616",
+  "SK하이닉스 2026년 2월 5일 PS 2964% — 연봉 1억 원이면 1억 4820만 원 (SBS Biz '2964%…SK하이닉스, 1억 연봉 직원에 1억5천 성과급', 스마트투데이 'SK하이닉스 연봉 1억 직원, 성과급만 1억4820만원', 다음/연합 'SK하이닉스, 성과급 2천964% 쏜다') — https://biz.sbs.co.kr/amp/article/20000289652 , https://www.smarttoday.co.kr/ko-kr/articles/102798 , https://v.daum.net/v/20260204170041827"
+ ],
+ "brief": "점수(우리얘기 30): 내 얘기 5+5(시청자 70% 남성·78% 25~54세 — 주말에 게임하는 30~40대 남편, 그걸 보는 배우자 둘 다 당사자) / 갈림 4('얼마 버느냐'·'대기업 직원이냐' 반박 vs '냉전 풀고 얘기부터' 화해, '이혼하라'까지) / 몰랐던 이유 3(실제 역대급 성과급도 연봉 1억에 1억4820만 원 — 2026-02 SK하이닉스 PS 2964%) / 한 장면 5(새 게임 하던 35살 남편, 부서진 게임기, '남들은 성과급 5억') / 누구나 아는 대상 5 + 화제 +5 = 32\n지금 가장 뜨거운 5개 (inbox 2026-11-29 09:14, gather 수동 실행 success): ①남편 게임기 부순 아내(네이트판 점수 0.92 '남편의 게임기를 박살냈어요' 조회 8,092·댓글 30·반대 38 + news_hot 머니투데이 '남들은 성과급 5억 받는데…역풍' — 채택) ②휴지 뭉치로 초토화된 놀이터 화장실(news_hot 파이낸셜 '어떻게 생각하세요' — 누리꾼 문장을 못 구함, 아이 장난 탓하는 각도) ③한국식 팁문화(더쿠 HOT 470 — 원글 내용·기사 확인 못 함) ④순찰 시간 족구 경찰관 정직 소송 패소(구글 급상승 '순찰' 200+ — 공무원 징계 판결 요약이라 댓글·답이 약함) ⑤토익 부정행위 사후 통보 없음(구글 급상승 '토익' — 제도 설명 위주). 그 밖에 DL 심야 400명 호출은 어제 18시에 씀, 한블리 사망사고 재판(디시 1위)은 사망 중심이라 제외, 정치·주가 기사 다수 제외.\n화제: 남편 게임기 부순 아내 하소연 역풍 (inbox 네이트판 점수 0.92 + 네이버 댓글 많은 기사 머니투데이 언론사 1위, 2026-11-29 06:20 보도)\n레인: 우리얘기 — 12시 우리 얘기 자리. 주말 게임 취미와 부부 다툼은 시청자가 자기 사례를 다는 소재. 남녀 대결 구도('요즘 여자/남자') 없이 한 부부의 글과 댓글만 다룸\n유행: 없음 (구글 급상승 PBA 당구·레알 마드리드·1박 2일·어벤져스 둠스데이·토익·순찰 — 썰 각도 없음/스포츠 결과뿐. 커뮤니티 동시 단어 아이돌·영국 예비군·성폭행 등은 이 회차와 안 겹침. 다만 '성과급' 은 SK하이닉스 성과급 화제와 이어짐)\n구조: 발단=새 게임 하던 35살 남편 게임기를 아내가 부숨, 남편이 '유일한 취미'라 항의 / 반응='남들은 성과급만 5억원이니'·'넌 35세인데 뭐 하느냐'(글쓴이)→'글쓴이는 얼마 버느냐'→'본인도 성과급을 받는 대기업 직원이냐'→'서로를 위해 이혼하고 행복하게 살아라' / 이유=역대급이라던 SK하이닉스 2026년 2월 5일 성과급도 연봉 1억 기준 1억4820만 원(PS 2964%) / 갈림='냉전 풀고 얘기부터 잘 됐으면' / 한 방=부서진 건 게임기만이 아니었음\n댓글거리: 나도 주말엔 게임한다는 고백, 배우자가 게임기 숨기거나 판 경험, 우리 집 게임 규칙(애들 자면 1시간), 성과급 비교당해 본 얘기\n댓글: 4개 (누리꾼 '글쓴이는 얼마 버느냐'·'본인도 성과급을 받는 대기업 직원이냐'·'서로를 위해 이혼하고 행복하게 살아라' — 머니투데이 2026-11-29 기사(서플 전재 WebFetch); '냉전 풀고 얘기부터 잘 됬으면' — 네이트판 원글 댓글 WebFetch, 맞춤법만 '됐으면'으로 고침) + 글쓴이 문장 2개(같은 기사)\n첫장면: 손해 (부서진 게임기)\n훅 3안: ①'새 게임 하던 35살 남편 게임기를 아내가 부숴 버림'(채택 — 제목보다 한 발 더: 나이·새 게임·누가) ②'유일한 취미까지 막냐는 남편에게 아내가 꺼낸 말' ③'성과급 5억 얘기로 남편을 몰아세운 하소연 글'. 글 카드 3안: '주말 내내 게임한 남편 / 게임기 부순 아내'(채택) · '남편 게임기 박살 내고 / 하소연한 아내' · '성과급 5억 들먹인 / 게임기 부순 아내'. 제목 3안: '남편 게임기 부쉈다는 아내가 꺼낸 성과급 5억'(채택 — 사람이 아니라 물건으로 끝남) · '게임기 부순 아내 글에 달린 댓글' · '35살 남편 게임기 박살 낸 진짜 이유'\n이해검사: 주말 내내 새 게임 하던 35살 남편의 게임기를 부순 아내가 '남들은 성과급 5억'이라며 하소연 글을 올렸는데, 댓글은 오히려 아내를 비판했고, 실제 역대급 성과급도 연봉 1억에 1억4800만 원 수준이었다.\n그림대조: 완료 (거실 게임 남편·우는 남편·화난 주부·신문·폰·회사원·사무실 빌딩 사진·이혼·화해 부부·커피·반도체 영상·성과급 문서·부서진 게임기 — 사람 검색어는 illust 에만, video/pic 은 사물·장소)\n주의: 글 내용은 글쓴이 주장으로만 전함('~라는 글', '~했다고'). 일부 누리꾼이 진위를 의심했다는 점은 설명란에 적음. 회사·개인 실명 없음. '5억'은 글쓴이 말일 뿐 실제 지급액이 아님을 하이닉스 실제 수치로 대조. 남녀 일반화 표현 없음."
+}
