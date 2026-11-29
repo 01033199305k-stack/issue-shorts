@@ -1,0 +1,398 @@
+{
+ "skip": false,
+ "skip_reason": "",
+ "slug": "gyakchul-gakchul-typo-truth",
+ "title_lines": [
+  "각출로 고쳤다가",
+  "욕먹었다는 갹출의 진실"
+ ],
+ "credit": "",
+ "segments": [
+  {
+   "text": "갹출을 각출로 고쳤다가 생긴 일",
+   "say": "갹출을 각출로 고쳤다가 생긴 일",
+   "sfx": "absurd",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "갹출을 각출로\n고쳤다가 생긴 일",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "회사 문서 오타를 고쳐 줬는데,",
+   "say": "회사 문서 오타를 고쳐 줬는데,",
+   "sfx": "punch",
+   "join": true,
+   "tone": "억울한 일 털어놓듯 목소리를 확 높여서",
+   "visual": {
+    "bg": "office",
+    "cam": "punch",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "パソコン 会社員",
+       "パソコン 男性",
+       "会社員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "✏️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "office desk computer",
+     "office laptop typing",
+     "computer keyboard typing"
+    ],
+    "grok": {
+     "prompt": "Medium shot of a Korean office worker in his late twenties with short black hair and a navy cardigan, confidently retyping one word in a document on his monitor and nodding to himself, bright open-plan office in the afternoon, slow push-in camera"
+    }
+   }
+  },
+  {
+   "text": "오히려 욕을 한 바가지 먹었다고.",
+   "say": "오히려 욕을 한 바가지 먹었다고.",
+   "sfx": "whoosh",
+   "cap": "hit",
+   "tone": "기가 막혀 피식 헛웃음 섞인 어이없는 말투로",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "怒る 上司",
+       "怒る 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "이 글에 댓글이 949개 달림.",
+   "say": "이 글에 댓글이 구백사십구 개 달림.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "인기글",
+      "lines": [
+       "갹출 → 각출 수정",
+       "욕 먹음",
+       "댓글 949개"
+      ],
+      "mark": 2,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "국어사전을 펴 보면 얘기가 다름.",
+   "say": "국어사전을 펴 보면 얘기가 다름.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "📖",
+      "pos": "center",
+      "size": "l",
+      "at": 0.2,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "dictionary book",
+     "open dictionary",
+     "open book"
+    ]
+   }
+  },
+  {
+   "text": "각출은 그냥 각각 나온다는 뜻이고,",
+   "say": "각출은 그냥 각각 나온다는 뜻이고,",
+   "sfx": "whoosh",
+   "join": true,
+   "tone": "비밀 털어놓듯 낮게, 발음은 또박또박",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "국어사전",
+      "lines": [
+       "각출: 각각 나옴",
+       "갹출: 같은 목적을",
+       "위하여 여러 사람이",
+       "돈을 나누어 냄"
+      ],
+      "mark": 0,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "돈을 나눠 내는 건 갹출이었음.",
+   "say": "돈을 나눠 내는 건 갹출이었음.",
+   "sfx": "whoosh",
+   "cap": "hit",
+   "visual": {
+    "bg": "white",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "募金箱",
+       "募金"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💸",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "coins jar",
+     "money jar",
+     "coins counting"
+    ]
+   }
+  },
+  {
+   "text": "회비 걷을 땐 갹출이 맞는 거임.",
+   "say": "회비 걷을 땐 갹출이 맞는 거임.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "restaurant",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "飲み会 サラリーマン",
+       "飲み会"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💰",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "restaurant table food",
+     "korean restaurant table",
+     "restaurant dinner table"
+    ],
+    "cc": [
+     "korean bbq restaurant",
+     "seoul restaurant street"
+    ]
+   }
+  },
+  {
+   "text": "와, 근데 왜 이렇게 어려운 글자냐면",
+   "say": "와, 근데 왜 이렇게 어려운 글자냐면",
+   "sfx": "whoosh",
+   "join": true,
+   "tone": "긴장감 있게 낮은 목소리로",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "驚く 男性",
+       "驚く 会社員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👀",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "fade"
+     }
+    ]
+   }
+  },
+  {
+   "text": "갹 자 안에 술을 뜻하는 글자가 들어 있음.",
+   "say": "갹 자 안에 술을 뜻하는 글자가 들어 있음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "paper",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "乾杯 ビール",
+       "乾杯"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍶",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "soju glass",
+     "soju bottle",
+     "liquor pouring glass"
+    ]
+   }
+  },
+  {
+   "text": "원래 술자리 하려고 돈 모은다는 뜻이었다고.",
+   "say": "원래 술자리 하려고 돈 모은다는 뜻이었다고.",
+   "sfx": "whoosh",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게",
+   "visual": {
+    "bg": "restaurant",
+    "cam": "pull",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "乾杯 サラリーマン",
+       "宴会"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍻",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "grok": {
+     "prompt": "Wide shot of four Korean office coworkers in their thirties in casual business clothes dropping folded bills into a small bowl on a pub table, then raising their glasses together, warm evening lights in a cozy restaurant, slow pull-back camera"
+    }
+   }
+  },
+  {
+   "text": "회식비 걷기 딱 맞는 단어였음.",
+   "say": "회식비 걷기 딱 맞는 단어였음.",
+   "sfx": "none",
+   "cap": "react",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "笑う 男性",
+       "笑う 会社員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍺",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "sparkle"
+     }
+    ],
+    "pic": [
+     "beer glasses",
+     "beer toast"
+    ]
+   }
+  }
+ ],
+ "youtube": {
+  "title": "각출로 고쳤다가 욕먹었다는 갹출의 진실 #shorts",
+  "description": "회사 문서의 '갹출'을 오타인 줄 알고 '각출'로 고쳤다가 오히려 욕을 먹었다는 글에 댓글이 949개 달렸다.\n표준국어대사전에서 각출은 '각각 나옴', 갹출은 '같은 목적을 위하여 여러 사람이 돈을 나누어 냄'이다.\n갹 자에는 술을 뜻하는 글자가 들어 있어, 원래 술자리를 위해 돈을 모은다는 뜻이었다.\n\n※ AI 음성으로 제작했습니다.\n#갹출 #각출 #맞춤법 #직장인 #회식 #shorts",
+  "tags": [
+   "갹출",
+   "각출",
+   "맞춤법",
+   "헷갈리는 맞춤법",
+   "직장인",
+   "회비",
+   "회식비",
+   "쇼츠"
+  ]
+ },
+ "source_post": "https://theqoo.net/hot/4421569177",
+ "facts_used": [
+  "inbox 2026-11-30 04:12 — 더쿠 HOT '문서 다루는데 '갹출'이란 단어가 있길래 오타내셨나보다 하고 각출로 고쳤다가 욕 애지게 먹음' 댓글 949개 (원글 WebFetch 403) — https://theqoo.net/hot/4421569177",
+  "표준국어대사전 '갹출(醵出)': 같은 목적을 위하여 여러 사람이 돈을 나누어 냄. ≒거출 — https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=갹출",
+  "표준국어대사전 '각출(各出)': 각각 나옴 — https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=각출",
+  "뉴닉 [비즈니스 어휘] 각출과 갹출 — 각출은 각자 따로 냄, 갹출은 공통 목적을 위해 여러 사람이 돈을 나눠 냄, 크게 구분하지 않고 쓰는 경우도 많다 — https://newneek.co/@booklenz/article/30874 ; 잡플래닛 용어 정리 — https://www.jobplanet.co.kr/contents/news-5187",
+  "醵(갹/거): 술 유(酉) 부수, 원뜻 '잔치(술자리)를 위해 돈을 모으다' — 위키낱말사전 https://en.wiktionary.com/wiki/%E9%86%B5 , Dong Chinese https://www.dong-chinese.com/wiki/䣰 ('to pool money (for a feast)'), 나무위키 '추렴할 갹/거' https://namu.moe/w/%E9%86%B5"
+ ],
+ "brief": "점수(우리얘기 30): 내 얘기 5+5(시청자 70% 남성·78% 25~54세 직장인 — 회비·경조사비·회식비 걷는 공지, 보고서 맞춤법 고치기는 누구나 겪음) / 갈림 4(각출로 쓰는 사람 vs 갹출이 맞다는 사람, 원글 제목이 '욕 애지게 먹음') / 몰랐던 이유 5(표준국어대사전 갹출=같은 목적을 위하여 여러 사람이 돈을 나누어 냄, 각출=각각 나옴; 醵 자는 술 유 부수, 원뜻이 잔치·술자리 위해 돈 모으기) / 한 장면 4(문서 오타 고쳤다 욕먹는 장면) / 누구나 아는 대상 5 + 화제 +5 = 33\n지금 가장 뜨거운 5개 (inbox 2026-11-30 04:12 — gather 수동 실행 완료): ①갹출을 오타인 줄 알고 각출로 고쳤다 욕먹은 글(더쿠 HOT 댓글 949, 점수 1.0 — 채택) ②만나이 쓰는 사람 이상하지 않냐(네이트판, 베스트 댓글 4개가 전부 한쪽 입장·하나는 '무식한냄새' 비하라 갈림 인용 불가, 만나이 통일은 2023년에 이미 많이 다뤄짐) ③난임시술 때 남편부터 혼낸다는 의사(디시 실베 456 — 원글 열람 불가·기사 없음, 의료 조언 위험) ④영포티 후드티 조롱(news_hot 이데일리·매경·연합TV — 11/27 18시에 씀, 같은 사실 반복) ⑤이 대통령 '핵심지 부동산 하락'(news_hot 다수 — 정치인 발언이라 제외). 그 밖에 최민희·한동훈 등 정치, SK하닉·코스피 주가 기사 제외.\n화제: 갹출 vs 각출 (더쿠 HOT 댓글 949개, inbox posts 3위 점수 1.0)\n레인: 우리얘기 — 07시는 원래 사건 레인이지만 2026-11-21 절대로 화제에 맞는 레인을 씀. 회사에서 돈 걷기·맞춤법은 직장인 시청자가 자기 사례를 다는 소재\n유행: 없음 (구글 급상승 아스날·바르셀로나·라리가·F1·김재윤 — 경기 결과뿐, 커뮤니티 동시 단어 '100일의 거짓말'(드라마 결말, 방송 화면 못 씀)·서인영(연예 사생활)·AI(동남아 AI 전쟁 — 썰거리 약함))\n구조: 발단=회사 문서의 '갹출'을 오타로 보고 '각출'로 고쳤다가 욕먹었다는 글, 댓글 949개 / 반응=고친 사람이 오히려 욕먹음(원글 제목)→댓글 949개 / 이유=표준국어대사전 각출(各出)=각각 나옴, 갹출(醵出)=같은 목적을 위하여 여러 사람이 돈을 나누어 냄; 醵는 술(酉)이 든 글자로 원래 잔치·술자리 위해 돈 모으기 / 갈림=각출 쓰는 다수 vs 사전 / 한 방=회식비 걷는 데 딱 맞는 단어\n댓글거리: 회사 공지에 '각출'이라고 썼다가 지적받은 경험, 갹출 처음 보고 오타인 줄 알았던 기억, 비슷하게 헷갈리는 회사 단어(결재/결제 등)\n댓글: 0개 (더쿠 원글 WebFetch 403, 이 글을 받아 쓴 기사 없음 — 원글 제목과 사전 뜻풀이만 씀, 인용 화면 없음)\n첫장면: 손해 (오타 고쳐 줬다가 욕먹음)\n훅 3안: ①'회사 문서 오타를 고쳐 줬는데, 오히려 욕을 한 바가지 먹었다고'(채택 — 제목의 '생긴 일'을 한 발 더, 직장인 장면) ②'댓글 949개 터진 단어 하나'(숫자만, 장면 없음) ③'사전 찾아보면 고친 쪽이 틀렸음'(결말 노출). 글 카드 3안: '갹출을 각출로 / 고쳤다가 생긴 일'(채택, 원글 제목 결·24자 제한) · '회비 공지에 각출 / 쓰면 안 되는 이유' · '갹출 vs 각출 / 949개 댓글 싸움'. 제목 3안: '각출로 고쳤다가 욕먹었다는 갹출의 진실'(채택 — 궁금한 대상 '갹출의 진실'로 끝남) · '회비 걷을 때 각출 쓰면 안 되는 이유'(이유형) · '댓글 949개 터진 갹출 각출 논쟁'(뉴스 단어)\n이해검사: 회사 문서 오타를 고쳐 준다며 갹출을 각출로 고친 사람이 오히려 욕을 먹었는데, 사전에선 각출은 '각각 나옴'이고 돈을 나눠 내는 건 갹출이며, 갹 자는 원래 술자리 하려고 돈 모은다는 뜻이었다.\n그림대조: 완료 (사무실 회사원+컴퓨터 영상·화난 상사·인기글 문서·사전 사진·국어사전 문서·모금함+동전 영상·식당 회식+식당 영상·놀란 남성·건배+소주 영상·식당 건배·웃는 남성+맥주 사진 — 한국 이야기, 일본 지도·엔화 없음, video/pic/cc 는 사물·장소만)\n주의: 커뮤니티 이름·작성자 쓰지 않음. 원글 본문을 못 읽어 누가 왜 욕했는지 세부는 쓰지 않고 원글 제목 범위(고쳤다가 욕 먹음)만 씀. 각출도 표준어(뜻이 다름)라 '각출은 틀린 말'이라고 단정하지 않고 '각각 나온다는 뜻'으로 씀. 한자는 화면·대본에 쓰지 않고 '술을 뜻하는 글자'로 풂. 거출(≒갹출)은 줄 수 때문에 뺌."
+}
