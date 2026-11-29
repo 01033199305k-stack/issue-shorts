@@ -10758,5 +10758,69 @@
    "skipped": "화면 검수에 걸림 - 틱톡은 올리지 않음"
   },
   "seconds": 2939
+ },
+ {
+  "key": "2026-11-30-0700",
+  "slot": "0700",
+  "publish_at": "2026-11-30T07:00:00+09:00",
+  "started": "2026-11-30T04:19:47.102822+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-11-30_0700_gyakchul-gakchul-typo-truth/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-11-30_0700_gyakchul-gakchul-typo-truth/video.mp4', '--det"
+  },
+  "open_bg": true,
+  "quote_voices": 0,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-19454/",
+   "https://pixabay.com/photos/hallelujah-dictionary-page-light-6516410/",
+   "https://pixabay.com/videos/id-98141/",
+   "https://pixabay.com/videos/id-6410/",
+   "https://pixabay.com/videos/id-7263/",
+   "https://pixabay.com/photos/beers-glasses-of-beer-drink-alcohol-1283566/"
+  ],
+  "cc_clips": [],
+  "duration": 26.49,
+  "matches": [
+   0.97,
+   0.98,
+   0.98,
+   0.96,
+   1.0,
+   0.98,
+   0.98,
+   0.93,
+   0.94,
+   0.94,
+   1.0,
+   1.0
+  ],
+  "sfx": 11,
+  "illustrations": 7,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "각출로 고쳤다가 욕먹었다는 갹출의 진실 #shorts",
+  "source_post": "https://theqoo.net/hot/4421569177",
+  "facts_used": [
+   "inbox 2026-11-30 04:12 — 더쿠 HOT '문서 다루는데 '갹출'이란 단어가 있길래 오타내셨나보다 하고 각출로 고쳤다가 욕 애지게 먹음' 댓글 949개 (원글 WebFetch 403) — https://theqoo.net/hot/4421569177",
+   "표준국어대사전 '갹출(醵出)': 같은 목적을 위하여 여러 사람이 돈을 나누어 냄. ≒거출 — https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=갹출",
+   "표준국어대사전 '각출(各出)': 각각 나옴 — https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=각출",
+   "뉴닉 [비즈니스 어휘] 각출과 갹출 — 각출은 각자 따로 냄, 갹출은 공통 목적을 위해 여러 사람이 돈을 나눠 냄, 크게 구분하지 않고 쓰는 경우도 많다 — https://newneek.co/@booklenz/article/30874 ; 잡플래닛 용어 정리 — https://www.jobplanet.co.kr/contents/news-5187",
+   "醵(갹/거): 술 유(酉) 부수, 원뜻 '잔치(술자리)를 위해 돈을 모으다' — 위키낱말사전 https://en.wiktionary.com/wiki/%E9%86%B5 , Dong Chinese https://www.dong-chinese.com/wiki/䣰 ('to pool money (for a feast)'), 나무위키 '추렴할 갹/거' https://namu.moe/w/%E9%86%B5"
+  ],
+  "slug": "2026-11-30_0700_gyakchul-gakchul-typo-truth",
+  "late": false,
+  "video_id": "_epeLai5N24",
+  "url": "https://youtube.com/shorts/_epeLai5N24",
+  "privacy": "private",
+  "scheduled_for": "2026-11-29T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b0c82907409e3e862a87f43",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-11-29T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-11-30_0700_gyakchul-gakchul-typo-truth/video.mp4"
+  },
+  "seconds": 1985
  }
 ]
