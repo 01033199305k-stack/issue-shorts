@@ -1,0 +1,572 @@
+{
+ "skip": false,
+ "skip_reason": "",
+ "slug": "five-day-week-doom-warning",
+ "title_lines": [
+  "주5일제 하면 망한다던",
+  "재계 경고의 결과"
+ ],
+ "credit": "",
+ "segments": [
+  {
+   "text": "주5일제 하면 나라 망한다던 시절",
+   "say": "주오일제 하면 나라 망한다던 시절",
+   "sfx": "dudung",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "주5일제 하면\n나라 망한다던 시절",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "토요일까지 쉬면 기업 무너진다고 재계가 경고했음.",
+   "say": "토요일까지 쉬면 기업 무너진다고 재계가 경고했음.",
+   "sfx": "punch",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서",
+   "visual": {
+    "bg": "office",
+    "cam": "punch",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "会社員 男性",
+       "サラリーマン"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "⚡",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "office building",
+     "office tower",
+     "business district"
+    ],
+    "grok": {
+     "prompt": "Medium shot of a Korean office worker in his thirties with short black hair, white shirt and loose tie, sighing as he walks into an empty office on a Saturday morning carrying a briefcase, soft morning light through blinds, slow push-in camera"
+    }
+   }
+  },
+  {
+   "text": "중소기업은 사람 못 구해 난리 날 거라며 반대했는데,",
+   "say": "중소기업은 사람 못 구해 난리 날 거라며 반대했는데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "construction",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "工場 作業員",
+       "工場"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💦",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "factory machine",
+     "factory production line",
+     "metal workshop"
+    ]
+   }
+  },
+  {
+   "text": "결국 2003년 8월 29일에 법이 통과됨.",
+   "say": "결국 이천삼 년 팔 월 이십구 일에 법이 통과됨.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "근로기준법",
+      "lines": [
+       "2003년 8월 29일",
+       "찬성 141 반대 57",
+       "주5일 근무제"
+      ],
+      "mark": 0,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "근데 동네 작은 회사까지 오는 데는",
+   "say": "근데 동네 작은 회사까지 오는 데는",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "町工場",
+       "工場 作業員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🏭",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "무려 8년이 걸렸다고.",
+   "say": "무려 팔 년이 걸렸다고.",
+   "sfx": "whoosh",
+   "cap": "hit",
+   "tone": "어이없다는 듯 또박또박 힘주어",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "カレンダー",
+       "カレンダー めくる"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "⏳",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "이 얘기가 오늘 다시 올라와 조회 2만 7천 찍었는데,",
+   "say": "이 얘기가 오늘 다시 올라와 조회 이만 칠천 찍었는데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "bedroom",
+    "tr": "whoosh",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "スマートフォン 男性",
+       "スマートフォン"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🔥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone scrolling",
+     "phone screen scrolling",
+     "mobile phone hands"
+    ]
+   }
+  },
+  {
+   "text": "댓글엔 아버지 세대 얘기부터 나옴.",
+   "say": "댓글엔 아버지 세대 얘기부터 나옴.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "お父さん",
+       "父親"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👴",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“휴일은 명절날만 있었고”",
+   "say": "휴일은 명절날만 있었고",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "tone": "옛날 생각하듯 아련하게, 말끝은 분명하게",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "📅",
+      "pos": "center",
+      "size": "l",
+      "at": 0.2,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "wall calendar",
+     "calendar page",
+     "desk calendar"
+    ]
+   }
+  },
+  {
+   "text": "“5일해도 경제가 괜찮으니 4일해도 괜찮을거다”",
+   "say": "오일 해도 경제가 괜찮으니 사일 해도 괜찮을거다",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "cafe",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ガッツポーズ 男性",
+       "喜ぶ 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👍",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "그러자 반박이 바로 붙음.",
+   "say": "그러자 반박이 바로 붙음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "怒る 男性",
+       "反論 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“일반 중소는 주6일이다”",
+   "say": "일반 중소는 주육일이다",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "tone": "답답하다는 듯 힘주어",
+   "visual": {
+    "bg": "construction",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "作業員 男性",
+       "工場 作業員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🔧",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "welding sparks",
+     "metal grinding",
+     "factory workshop"
+    ]
+   }
+  },
+  {
+   "text": "“납기, 단가 맞추기 힘들어”",
+   "say": "납기, 단가 맞추기 힘들어",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "📦",
+      "pos": "center",
+      "size": "l",
+      "at": 0.2,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "cardboard boxes",
+     "shipping boxes",
+     "warehouse boxes"
+    ]
+   }
+  },
+  {
+   "text": "알고 보니 망한다던 나라는 그 뒤 국민소득 3만 달러를 넘겼는데,",
+   "say": "알고 보니 망한다던 나라는 그 뒤 국민소득 삼만 달러를 넘겼는데,",
+   "sfx": "whoosh",
+   "join": true,
+   "tone": "비밀 털어놓듯 낮게, 발음은 또박또박",
+   "visual": {
+    "bg": "nightcity",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ビル街",
+       "高層ビル"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📈",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "seoul skyline night",
+     "city skyline night",
+     "city lights night"
+    ],
+    "cc": [
+     "seoul skyline night",
+     "han river bridge night"
+    ]
+   }
+  },
+  {
+   "text": "지금도 OECD 평균보다 1년에 129시간 더 일한다고.",
+   "say": "지금도 오이시디 평균보다 일 년에 백이십구 시간 더 일한다고.",
+   "sfx": "whoosh",
+   "cap": "hit",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "연간 노동시간",
+      "lines": [
+       "2024년 기준",
+       "한국 1865시간",
+       "OECD 1736시간"
+      ],
+      "mark": 1,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "그래서 이런 말까지 나옴.",
+   "say": "그래서 이런 말까지 나옴.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "残業 男性",
+       "疲れた 会社員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😮‍💨",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "office night",
+     "office lights night",
+     "empty office night"
+    ]
+   }
+  },
+  {
+   "text": "“진심 주4일제 가야한다”",
+   "say": "진심 주사일제 가야한다",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "tone": "진심으로 간절하게 힘주어",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "退社 会社員",
+       "帰宅 会社員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🙏",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "grok": {
+     "prompt": "Wide shot of the same Korean office worker in his thirties with short black hair, white shirt and loose tie, happily switching off his desk lamp and grabbing his coat on a Friday afternoon, warm golden office light, slow pull-back camera"
+    }
+   }
+  },
+  {
+   "text": "다음 전쟁터는 금요일임.",
+   "say": "다음 전쟁터는 금요일임.",
+   "sfx": "none",
+   "cap": "react",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "カレンダー 金曜日",
+       "カレンダー"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "🔥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  }
+ ],
+ "youtube": {
+  "title": "주5일제 하면 망한다던 재계 경고의 결과 #shorts",
+  "description": "2003년, 토요일까지 쉬면 기업 경쟁력이 무너지고 중소기업은 인력난을 겪을 거라는 경고 속에 주5일제 법이 국회를 통과했다.\n작은 회사까지 퍼지는 데만 8년이 걸렸고, 그 시절 이야기가 다시 올라오자 '4일도 괜찮다'와 '중소는 아직 주6일'로 댓글이 갈렸다.\n한국은 2024년에도 OECD 평균보다 1년에 129시간 더 일했다.\n\n※ AI 음성으로 제작했습니다.\n#주5일제 #주4일제 #직장인 #노동시간 #중소기업 #shorts",
+  "tags": [
+   "주5일제",
+   "주4일제",
+   "주4.5일제",
+   "직장인",
+   "토요일 출근",
+   "노동시간",
+   "중소기업",
+   "쇼츠"
+  ]
+ },
+ "source_post": "https://www.bobaedream.co.kr/view?code=best&No=1050812",
+ "facts_used": [
+  "보배드림 베스트 '주 5일제 하면 나라 망한다고 호들갑 떨던 시절' (2026-11-29 05:30, 조회 27,339·추천 358·댓글 58, curl 원문 확인) — 댓글 '1940-59년생 아버지뻘 되는 분들은 휴일은 명절날만 있었고', '5일해도 경제가 괜찮으니 4일해도 괜찮을거다', '일반 중소는 주6일이다', '중소기업이나 규모작은 소규모제조업들은 주5일근무에 납기,단가 맞추기 힘들어', '진심 주4일제 가야한다 이제는 월~금 5일 출근하는게 말이 안되는거긴함' — https://www.bobaedream.co.kr/view?code=best&No=1050812",
+  "비즈니스워치 2019-12-12 — 2004년 7월 1일 공공기관부터 도입, 전경련 '노동비용 증가로 인해 기업 경쟁력이 약화하고 중소기업은 인력난을 겪을 것' — https://news.bizwatch.co.kr/article/policy/2019/12/12/0010",
+  "뉴스토마토 (Re-News) '주5일제 하면 다 죽는다더니..' — 2003년 8월 29일 국회 본회의 통과 찬성 141·반대 57·기권 32, 전경련·경총 '심각한 우려', 2011년부터 민간 전면 적용, 1인당 국민소득 3만 달러 돌파 — https://newstomato.com/ReadNews.aspx?no=992872",
+  "서울신문 2003-08-30 · 노컷뉴스 — 2003년 8월 29일 통과, 1000인 이상 2004년 7월 1일~20인 이상 2008년, 20인 미만은 2011년까지(시행에 8년) — https://www.seoul.co.kr/news/2003/08/30/20030830001005 , https://nocutnews.co.kr/news/5578894",
+  "머니투데이 2026-01-05 '주 4.5일제? 대기업·공공기관 직장인들만 좋겠죠' — 2024년 한국 연평균 노동시간 1865시간(OECD 38개국 중 7번째), OECD 평균 1736시간(129시간 차이), 워라밸+4.5 프로젝트 예산 276억원 — https://www.mt.co.kr/economy/2026/01/05/2026010516231270750"
+ ],
+ "brief": "점수(우리얘기 30): 내 얘기 5+5(시청자 70% 남성·78% 25~54세 — 2004~2011년 토요일 출근을 직접 겪었거나 지금도 중소기업에서 주6일 하는 직장인이 당사자) / 갈림 5(원글 댓글이 '4일해도 괜찮을거다'·'주4일제 가야한다' vs '일반 중소는 주6일이다'·'납기,단가 맞추기 힘들어'로 정면으로 갈림) / 몰랐던 이유 5(2003-08-29 국회 통과 찬성 141·반대 57, 2004-07-01 1000인 이상부터, 2011년 20인 미만까지 8년, 2024 연 1865시간·OECD 평균 1736시간) / 한 장면 4(토요일 출근, 명절만 쉬던 아버지 세대) / 누구나 아는 대상 5 + 화제 +5 = 34\n지금 가장 뜨거운 5개 (inbox 2026-11-29 15:12 — gather 수동 실행은 failure 로 끝났지만 15:12 inbox 커밋이 올라옴): ①회사 선배 여친이 내 인스타에 댓글(더쿠 HOT 871 — 원글 WebFetch 403, 기사·댓글 문장을 못 구해 '이런 제목의 글'밖에 못 씀) ②산타 카리나(네이트판 점수 1.0 + buzz '카리나' — 베스트 댓글 4개가 전부 외모 비교·여초/남초 대결이라 인용 불가) ③주 5일제 하면 나라 망한다고 호들갑 떨던 시절(보배드림 베스트 점수 1.0, 조회 27,339·추천 358·댓글 58 + news_hot 중앙 '정년 65세' 등 노동시간 논의 — 채택) ④영포티 후드티 조롱(news_hot 매경·문화 — 11/27 18시에 씀, 같은 사실 반복) ⑤대치동 아파트 화재(구글 10000+ — 70대 부부 사망 중심). 그 밖에 서빙로봇 갈비탕 화상은 아이 부상 중심이라 이번에도 제외, 정치·주가 기사 다수 제외.\n화제: 주5일제 하면 나라 망한다던 시절 (보배드림 베스트 1위 점수 1.0, 2026-11-29 05:30 게시 조회 27,339·추천 358·댓글 58; 2026년 주4.5일제 시범사업 '워라밸+4.5 프로젝트' 진행 중)\n레인: 우리얘기 — 18시 우리 얘기 자리. 토요일 출근·주6일 중소기업·주4일제 바람은 직장인 시청자가 자기 사례를 다는 소재\n유행: 없음 (구글 급상승 수원FC·울산 대 전북·박치국·키움 — 경기 결과/FA뿐, 오윤아·박성웅 — 연예 근황, 대치동 아파트 화재 — 사망, 노로바이러스 — 의료 조언 위험. 커뮤니티 동시 단어 카리나·인스타·ai·게임 — 위 ②·①로 검토)\n구조: 발단=재계가 '토요일 쉬면 기업 경쟁력 약화·중소기업 인력난'이라며 반대, 그래도 2003-08-29 통과 / 반응='휴일은 명절날만 있었고'→'5일해도 경제가 괜찮으니 4일해도 괜찮을거다'→'일반 중소는 주6일이다'→'납기, 단가 맞추기 힘들어' / 이유=작은 회사까지 8년(2004→2011), 국민소득 3만 달러 넘김, 지금도 OECD 평균보다 연 129시간 더 일함(2024 1865 vs 1736) / 갈림=대기업·공공 vs 중소 '주6일' / 한 방=“진심 주4일제 가야한다” → 다음 전쟁터는 금요일임(주4.5일제 = 금요일 반차)\n댓글거리: 토요일 오전 출근하던 시절 기억, 지금도 주6일인 회사 고백, 주4.5일제 시범 회사 다니는 사람 후기, 아버지가 명절만 쉬던 얘기\n댓글: 5개 (보배드림 원글 '주 5일제 하면 나라 망한다고 호들갑 떨던 시절' 댓글을 curl 로 원문 확인 — '1940-59년생 아버지뻘 되는 분들은 휴일은 명절날만 있었고'(앞부분 생략), '5일해도 경제가 괜찮으니 4일해도 괜찮을거다', '일반 중소는 주6일이다', '주5일근무에 납기,단가 맞추기 힘들어'(앞뒤 생략·쉼표 뒤 띄어쓰기만), '진심 주4일제 가야한다'(뒷부분 생략). 종교·정치 비하 댓글은 고르지 않음)\n첫장면: 의외 (토요일까지 쉬면 기업이 무너진다는 경고)\n훅 3안: ①'토요일까지 쉬면 기업 무너진다고 재계가 경고했음'(채택 — 제목의 '망한다'를 누가 왜 말했는지로 한 발 더) ②'토요일 출근이 당연하던 시절 법 하나에 재계가 들고일어남' ③'국회 통과까지 찬성 141 반대 57 — 아슬아슬했던 주5일제'. 글 카드 3안: '주5일제 하면 / 나라 망한다던 시절'(채택, 원글 제목 결) · '토요일 쉬면 / 회사 망한다던 시절' · '주6일이 당연했던 / 우리 아버지 시절'. 제목 3안: '주5일제 하면 망한다던 재계 경고의 결과'(채택 — 결과=3만 달러·지금도 129시간·다음은 금요일) · '토요일 쉬면 망한다던 그 시절의 진실' · '아직도 주6일이라는 중소기업 댓글의 진실'\n이해검사: 2003년 재계가 토요일까지 쉬면 기업이 무너진다며 반대한 주5일제가 통과돼 작은 회사까지 8년 걸려 퍼졌는데, 오늘 그 얘기가 다시 올라오자 '4일도 괜찮다'와 '중소는 아직 주6일'로 댓글이 갈렸고, 나라는 소득 3만 달러를 넘겼지만 여전히 OECD 평균보다 연 129시간 더 일한다.\n그림대조: 완료 (사무실 회사원·공장 작업원·근로기준법 문서·동네 공장·달력·스마트폰·아버지·달력 사진·기뻐하는 남성·화난 남성·작업원+용접 영상·상자 사진·밤 도시 영상·노동시간 문서·야근 회사원·퇴근 회사원·금요일 달력 — video/pic/cc 는 사물·장소만)\n주의: 정치인 발언(당시 국회의원의 '2만 달러' 발언)은 쓰지 않음. 재계는 '전경련 연구 자료'를 '~라며'로 풀어 씀. 댓글은 닉네임·커뮤니티 이름 없이. 종교 관련 댓글(추천 많은 1·2위)은 특정 집단 비하라 제외. 국민소득 3만 달러 돌파 연도는 뉴스토마토 기준 2018년이라 화면엔 연도 없이 '그 뒤'로만 씀."
+}
