@@ -1,77 +1,58 @@
 {
- "detected_at": "2026-11-29T16:13+09:00",
+ "detected_at": "2026-11-30T07:55+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 이 대통령, 이용철 법무부 장관 임명안 재가",
-   "url": "https://n.news.naver.com/article/654/0000213978",
-   "press": "강원도민일보",
-   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "MBN",
-     "title": "이 대통령, 이용철 법무부 장관 임명안 재가…공백 3개월여만 해소",
-     "url": "https://n.news.naver.com/article/057/0001980340"
-    },
-    {
-     "press": "노컷뉴스",
-     "title": "[속보] 李대통령, 이용철 법무장관 임명안 재가",
-     "url": "https://n.news.naver.com/article/079/0004214937"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "한동훈 “국힘 반드시 복귀… 제명 무효확인 소송 내겠다”",
-   "url": "https://n.news.naver.com/article/025/0003568675",
-   "press": "중앙일보",
+   "title": "李대통령 “핵심 지역 집값 놀라울 정도로 하락…급락 시 공공매입 검토”",
+   "url": "https://n.news.naver.com/article/119/0003160674",
+   "press": "데일리안",
    "why": "언론사 7곳이 댓글 많은 기사 1위로",
    "related": [
     {
      "press": "JTBC",
-     "title": "한동훈, 국힘 제명 처분에 법적 대응…\"무효 소송·가처분 신청할 것\"",
-     "url": "https://n.news.naver.com/article/437/0000522982"
+     "title": "이 대통령 \"부동산 폭탄 돌리기\"…급락 대비 공공매입 검토",
+     "url": "https://n.news.naver.com/article/437/0000523001"
     },
     {
-     "press": "경향신문",
-     "title": "[속보] 한동훈, 국힘 제명 징계에 “무효 소송·가처분 신청할 것”",
-     "url": "https://n.news.naver.com/article/032/0003485683"
+     "press": "세계일보",
+     "title": "李 “핵심지 집값 황당할 정도로 하락… 폭락 땐 공공 매입 검토” [李, 기자단과 산행 후 간담회]",
+     "url": "https://n.news.naver.com/article/022/0004179096"
     },
     {
-     "press": "국민일보",
-     "title": "[속보] 한동훈 “제명 무효 소송 제기…국힘으로 반드시 돌아올 것”",
-     "url": "https://n.news.naver.com/article/005/0001888044"
+     "press": "SBS",
+     "title": "\"핵심지, 놀라울 정도로 하락…위험한 폭탄 돌리기\"",
+     "url": "https://n.news.naver.com/article/055/0001406714"
     },
     {
-     "press": "한국경제TV",
-     "title": "한동훈 \"국힘에 반드시 돌아오겠다\"…제명 무효 소송 제기",
-     "url": "https://n.news.naver.com/article/215/0001274345"
+     "press": "KBS",
+     "title": "이 대통령 “집값 하락에 매물 늘어…충격 대비해야”",
+     "url": "https://n.news.naver.com/article/056/0012303366"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보]한동훈 \"국힘 당원게시판 가입한 적도 없고 글 쓴 적도 없다\"",
-   "url": "https://n.news.naver.com/article/008/0005447897",
-   "press": "머니투데이",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 장동혁, 미래대응기금 맹비난…\"이재명 쌈짓돈·총선 현금 살포용\"",
-   "url": "https://n.news.naver.com/article/002/0002468052",
-   "press": "프레시안",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 문재인 “민주개혁 진영 하나 돼 정권 재창출 힘 모아야…퇴행세력 강고”",
-   "url": "https://n.news.naver.com/article/029/0003061732",
-   "press": "디지털타임스",
-   "why": "[속보] 기사",
-   "related": []
+   "title": "이 대통령 “핵심지 부동산 황당할 정도로 떨어져”",
+   "url": "https://n.news.naver.com/article/449/0000369076",
+   "press": "채널A",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "세계일보",
+     "title": "李 “핵심지 집값 황당할 정도로 하락… 폭락 땐 공공 매입 검토” [李, 기자단과 산행 후 간담회]",
+     "url": "https://n.news.naver.com/article/022/0004179096"
+    },
+    {
+     "press": "연합뉴스TV",
+     "title": "이 대통령 \"부동산 고평가…핵심지 놀라울 정도로 떨어져\"",
+     "url": "https://n.news.naver.com/article/422/0000931122"
+    },
+    {
+     "press": "연합뉴스",
+     "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 대책 준비중\"(종합)",
+     "url": "https://n.news.naver.com/article/001/0016469922"
+    }
+   ]
   }
  ]
 }
