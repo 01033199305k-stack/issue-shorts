@@ -1,122 +1,64 @@
 {
- "detected_at": "2026-11-30T09:12+09:00",
+ "detected_at": "2026-11-30T13:10+09:00",
  "candidates": [
   {
-   "kind": "news",
-   "title": "[속보] 민주 31.8% 4년10개월만 최저치, 국힘 42.6%…李지지율 36.3%로 3주만 하락",
-   "url": "https://n.news.naver.com/article/029/0003061804",
-   "press": "디지털타임스",
-   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
+   "kind": "community",
+   "title": "[속보] 경찰 \"세종시 중학교서 흉기에 찔린 교사 1명 심정지\"",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77565036",
+   "board": "루리웹 베스트",
+   "why": "커뮤니티 3곳 동시 화제 + 기사화(대전일보)",
+   "news": [
     {
-     "press": "아시아경제",
-     "title": "李대통령 국정수행 지지율 36.3%…3주만에 하락[아경-리얼미터 여론조사]",
-     "url": "https://n.news.naver.com/article/277/0005849290"
-    },
-    {
-     "press": "매일경제",
-     "title": "[속보] 민주당 지지율 31.8%…4년 10개월 만에 최저치 [리얼미터]",
-     "url": "https://n.news.naver.com/article/009/0005770655"
+     "url": "https://n.news.naver.com/article/656/0000193933",
+     "headline": "[속보] 경찰 \"세종 중학교서 흉기 난동 피의자 검거… 1명 심정지\""
     }
    ]
   },
   {
    "kind": "news",
-   "title": "민주당, 5년 만에 ‘최저 지지율’ 31.8% 찍었다…이 대통령 36.3%",
-   "url": "https://n.news.naver.com/article/005/0001888191",
-   "press": "국민일보",
+   "title": "[속보] 장동혁 “‘이재명 탈옥’ 막는 길은 결국 재판 재개뿐⋯탈옥범 방관하면 더 큰 강력 범죄 터진다”",
+   "url": "https://n.news.naver.com/article/087/0001234323",
+   "press": "강원일보",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 전국법관대표회의 개의...111명 참석해 정족수 충족",
+   "url": "https://n.news.naver.com/article/052/0002439886",
+   "press": "YTN",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보]세종 흉기 난동 피의자 40대 추정…보건교사 심정지 이송",
+   "url": "https://n.news.naver.com/article/277/0005849606",
+   "press": "아시아경제",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "안철수 \"한동훈, 당게 명의 도용자 고소해야…왜 당과 싸우나\"",
+   "url": "https://n.news.naver.com/article/018/0006417293",
+   "press": "이데일리",
    "why": "언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "아시아경제",
-     "title": "李대통령 국정수행 지지율 36.3%…3주만에 하락[아경-리얼미터 여론조사]",
-     "url": "https://n.news.naver.com/article/277/0005849290"
+     "press": "뉴스1",
+     "title": "안철수 \"한동훈, 당게 작성 범인 놔두고 왜 피해자와 싸우려 하나\"",
+     "url": "https://n.news.naver.com/article/421/0009316657"
     },
     {
-     "press": "조선비즈",
-     "title": "李 지지율 소폭 하락한 36.3%…민주당은 4년 10개월 만에 최저",
-     "url": "https://n.news.naver.com/article/366/0001208081"
-    },
-    {
-     "press": "매일경제",
-     "title": "[속보] 민주당 지지율 31.8%…4년 10개월 만에 최저치 [리얼미터]",
-     "url": "https://n.news.naver.com/article/009/0005770655"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "민주당 지지율, 국힘에 10%포인트 뒤져…4년 10개월 만에 최저치",
-   "url": "https://n.news.naver.com/article/032/0003485825",
-   "press": "경향신문",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "조선비즈",
-     "title": "李 지지율 소폭 하락한 36.3%…민주당은 4년 10개월 만에 최저",
-     "url": "https://n.news.naver.com/article/366/0001208081"
-    },
-    {
-     "press": "매일경제",
-     "title": "[속보] 민주당 지지율 31.8%…4년 10개월 만에 최저치 [리얼미터]",
-     "url": "https://n.news.naver.com/article/009/0005770655"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "‘조희대 탄핵’에 모이는 법관들…오늘 법관대표회의",
-   "url": "https://n.news.naver.com/article/056/0012303454",
-   "press": "KBS",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "조선일보",
-     "title": "李 “지지율 하락, 두렵긴 하다”... 조희대 탄핵 묻자 “노 코멘트”",
-     "url": "https://n.news.naver.com/article/023/0004012363"
+     "press": "헤럴드경제",
+     "title": "안철수 “한동훈, ‘당게 명의 도용자’ 먼저 고소하라”",
+     "url": "https://n.news.naver.com/article/016/0002730083"
     },
     {
      "press": "문화일보",
-     "title": "李대통령, ‘조희대 탄핵’에 “노코멘트”…조작기소특검 30일까지 임명",
-     "url": "https://n.news.naver.com/article/021/0002836306"
-    },
-    {
-     "press": "연합뉴스",
-     "title": "'조희대 탄핵추진'에 공동 입장 나오나…오늘 전국법관대표회의",
-     "url": "https://n.news.naver.com/article/001/0016470022"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "李대통령 “아직 3년 6개월 남아…결국은 역사적으로 인정 받을 것”",
-   "url": "https://n.news.naver.com/article/016/0002730028",
-   "press": "헤럴드경제",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "부산일보",
-     "title": "이 대통령 \"지지율? 우리에겐 3년 6개월이 남아…솔직히 두렵다\"",
-     "url": "https://n.news.naver.com/article/082/0001409515"
-    },
-    {
-     "press": "오마이뉴스",
-     "title": "이 대통령 \"멕시코 대통령 보고 반성... 지지율? 3년 6개월 남았다\"",
-     "url": "https://n.news.naver.com/article/047/0002537627"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 10월 생산 2.1%↓·소비 4.2%↓·투자 0.9%↓…트리플 감소",
-   "url": "https://n.news.naver.com/article/057/0001980408",
-   "press": "MBN",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "SBS Biz",
-     "title": "10월 생산 2.1%·소비 4.2%·투자 0.9% '트리플 감소'",
-     "url": "https://n.news.naver.com/article/374/0000546559"
+     "title": "안철수 “당은 피해자 …한동훈, 당게 명의 도용자 고소하길”",
+     "url": "https://n.news.naver.com/article/021/0002836389"
     }
    ]
   }
