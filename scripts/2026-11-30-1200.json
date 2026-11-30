@@ -1,0 +1,513 @@
+{
+ "skip": false,
+ "skip_reason": "",
+ "slug": "korean-age-three-ways-comments",
+ "title_lines": [
+  "만 나이 이상하다는 글에",
+  "달린 반박 댓글"
+ ],
+ "credit": "",
+ "segments": [
+  {
+   "text": "만 나이 쓰는 사람 이상하지 않냐는 글",
+   "say": "만 나이 쓰는 사람 이상하지 않냐는 글",
+   "sfx": "exclaim",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "만 나이 쓰는 사람\n이상하지 않냐는 글",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "추천은 7개인데 반대가 132개 달림.",
+   "say": "추천은 일곱 개인데 반대가 백삼십이 개 달림.",
+   "sfx": "whoosh",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "price",
+      "label": "반대",
+      "old": "추천 7",
+      "new": "132개",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "驚く 男性",
+       "驚く 会社員"
+      ],
+      "pos": "bottom-right",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "회사에서 만 나이 고집하는 동료들이 이상하다는 글이었음.",
+   "say": "회사에서 만 나이 고집하는 동료들이 이상하다는 글이었음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "会社員 同僚",
+       "会社員 女性",
+       "会社員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "❓",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "office coworkers desk",
+     "office meeting table",
+     "office workspace"
+    ]
+   }
+  },
+  {
+   "text": "“일상생활에서는 한국나이로 말해야지”",
+   "say": "일상생활에서는 한국나이로 말해야지",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "腕組み 男性",
+       "考える 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💬",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "그러자 반박 댓글이 쏟아짐.",
+   "say": "그러자 반박 댓글이 쏟아짐.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "スマートフォン 女性",
+       "スマートフォン 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "smartphone screen",
+     "phone hand"
+    ]
+   }
+  },
+  {
+   "text": "“공식 나이가 만나이 기준인데 왜 그게 이상함?”",
+   "say": "공식 나이가 만나이 기준인데 왜 그게 이상함?",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "怒る 女性",
+       "怒る 人"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“만나이가 사실 자기 나이인거지”",
+   "say": "만나이가 사실 자기 나이인거지",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ポイント 女性",
+       "説明 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "☝️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "근데 원글 편을 드는 댓글도 붙었음.",
+   "say": "근데 원글 편을 드는 댓글도 붙었음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "うなずく 男性",
+       "納得 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🤔",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“옛날에 쓰던 나이가 편하긴 함”",
+   "say": "옛날에 쓰던 나이가 편하긴 함",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "paper",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "カレンダー",
+       "カレンダー 新年"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📅",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "calendar pages",
+     "calendar flipping",
+     "new year fireworks"
+    ]
+   }
+  },
+  {
+   "text": "실제로 만 나이 통일은 2023년 6월 28일부터인데,",
+   "say": "실제로 만 나이 통일은 이천이십삼 년 유월 이십팔 일부터인데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "만 나이 통일",
+      "lines": [
+       "2023년 6월 28일",
+       "시행"
+      ],
+      "mark": 0,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "알고 보니 지금도 만 나이를 안 쓰는 데가 있음.",
+   "say": "알고 보니 지금도 만 나이를 안 쓰는 데가 있음.",
+   "sfx": "whoosh",
+   "tone": "소곤소곤 비밀 털어놓듯 낮게, 발음은 또박또박",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "秘密 男性",
+       "ひそひそ話"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👀",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "편의점에서 술이랑 담배 살 때는",
+   "say": "편의점에서 술이랑 담배 살 때는",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "コンビニ 店員",
+       "コンビニ"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍺",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "convenience store shelf",
+     "convenience store night",
+     "store shelf drinks"
+    ],
+    "cc": [
+     "korean convenience store",
+     "seoul convenience store"
+    ]
+   }
+  },
+  {
+   "text": "생일 상관없이 태어난 해로 따지는 연 나이였음.",
+   "say": "생일 상관없이 태어난 해로 따지는 연 나이였음.",
+   "sfx": "whoosh",
+   "cap": "hit",
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "誕生日 ケーキ",
+       "誕生日"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎂",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "grok": {
+     "prompt": "Medium shot of a Korean convenience store clerk in his twenties with short black hair and a green store vest, looking at a customer's ID card at the counter and then nodding with a smile, bright convenience store at night, slow push-in camera"
+    },
+    "tr": "flash"
+   }
+  },
+  {
+   "text": "그래서 올해는 2007년생이면 생일 전이어도 술을 살 수 있다고.",
+   "say": "그래서 올해는 이천칠 년생이면 생일 전이어도 술을 살 수 있다고.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "🍻",
+      "pos": "center",
+      "size": "l",
+      "at": 0.2,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "soju bottles",
+     "beer bottles",
+     "liquor shelf"
+    ]
+   }
+  },
+  {
+   "text": "심지어 초등학교 입학이랑 병역도 연 나이임.",
+   "say": "심지어 초등학교 입학이랑 병역도 연 나이임.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "classroom",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ランドセル 男の子",
+       "入学式"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎒",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "school classroom desks",
+     "empty classroom",
+     "school hallway"
+    ]
+   }
+  },
+  {
+   "text": "나이 세는 법만 세 개인 셈임.",
+   "say": "나이 세는 법만 세 개인 셈임.",
+   "sfx": "none",
+   "cap": "react",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "笑う 男性",
+       "苦笑い 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🤯",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "sparkle"
+     }
+    ],
+    "video": [
+     "birthday cake candles",
+     "birthday candles",
+     "cake candles"
+    ]
+   }
+  }
+ ],
+ "youtube": {
+  "title": "만 나이 이상하다는 글에 달린 반박 댓글 #shorts",
+  "description": "회사에서 만 나이를 고집하는 동료가 이상하다는 글에 추천 7개, 반대 132개가 달렸다.\n'공식 나이가 만나이 기준인데 왜 그게 이상함?' 같은 반박과 '옛날 나이가 편하긴 함'이라는 댓글이 엇갈렸다.\n만 나이 통일은 2023년 6월 28일 시행됐지만 술·담배 구매, 초등학교 입학, 병역은 지금도 태어난 해로 따지는 연 나이를 쓴다.\n\n※ AI 음성으로 제작했습니다.\n#만나이 #한국나이 #연나이 #직장인 #공감 #shorts",
+  "tags": [
+   "만 나이",
+   "한국 나이",
+   "연 나이",
+   "만 나이 통일법",
+   "나이 계산",
+   "직장인",
+   "술 담배 나이",
+   "쇼츠"
+  ]
+ },
+ "source_post": "https://pann.nate.com/talk/375743062",
+ "facts_used": [
+  "inbox 2026-11-30 09:12 — 네이트판 '“만나이”쓰는 사람 이상하지 않냐?' 댓글 76, 베스트 댓글 '공식 나이가 만나이 기준인데 왜 그게 이상함?'(72)·'만나이가 사실 자기 나이인거지.한국나이는 엉터리임..'(59) — https://pann.nate.com/talk/375743062",
+  "원글 WebFetch (2026-11-30): 2026.11.29 작성, 조회 13,624·추천 7·반대 132·댓글 76, 직장 동료 몇 명이 만 나이를 고집하는 게 이상하다는 내용, 원글 문장 '일상생활에서는 한국나이로 말해야지', 댓글 '물론 나도 옛날에 쓰던 나이가 편하긴 함' — https://pann.nate.com/talk/375743062",
+  "정책브리핑 2023-07-04: 6월 28일부터 만 나이 도입, 취학 연령·술·담배 구매·병역의무·공무원 시험 응시기준은 기존대로 연 나이 — https://www.korea.kr/news/policyNewsView.do?newsId=148917110",
+  "여성가족부(보도): 만 나이 통일법 시행돼도 청소년보호법상 청소년 연령은 연 나이 기준, 술·담배 구매 가능 연령 변함없음 — https://www.nocutnews.co.kr/news/5958805",
+  "복지로 '2026년 청소년 보호법 상 청소년 연령은?': 2026년 기준 2007년생까지 술·담배 구입 가능, 2008년생부터 불가 — https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/promotion/1309177_1118.html"
+ ],
+ "brief": "점수(우리얘기 30): 내 얘기 5+5(시청자 78% 25~54세 — 회사·모임에서 나이 말할 때 한국 나이/만 나이 헷갈리는 일은 누구나 겪음) / 갈림 5(원글 '일상에선 한국 나이' vs 반박 댓글 다수, 원글 편 '옛날 나이가 편하긴 함'도 있음) / 몰랐던 이유 5(2023년 6월 28일 만 나이 통일 시행, 술·담배·취학·병역·공무원 시험은 지금도 연 나이, 2026년 기준 2007년생까지 술·담배 구매 가능) / 한 장면 4(회사 동료가 만 나이로 자기소개하는 장면·편의점 신분증 확인) / 누구나 아는 대상 5 + 화제 +5 = 34\n지금 가장 뜨거운 5개 (inbox 2026-11-30 09:12 — gather 수동 실행은 실패, 직전 수집본 사용): ①남편이 각자 벌어서 살자네요(더쿠 562+보배 동시, 점수 1.45 — 원글 403, 본문·댓글 없음, 어제 12시도 부부 다툼 글이라 연속 회피) ②러시아 워홀 간 필리핀인 30명(보배·루리웹 동시 — 해외, 기사 확인 불가) ③만나이 쓰는 사람 이상하지 않냐(네이트판 댓글 76, 베스트 댓글 4개 + 원글 WebFetch 성공 — 채택) ④28억 아파트 월수입 120만 노부부(더쿠 261+주간경향 기사화 — 기사 본문 WebFetch 막힘·검색에도 원문 없음, 사실 확인 불가) ⑤회사 비품 당근에 팔았다 징계(구글 급상승 '회사' — 판결문 사건형, 10/26 당근 소재와 겹침). 정치(지지율·조희대·내란)·대치동 화재(사망 사고) 제외.\n화제: 만 나이 쓰는 사람 이상하지 않냐는 글 (inbox 네이트판 점수 0.98·댓글 76, 원글 조회 13,624·추천 7·반대 132)\n레인: 우리얘기 — 12시 우리 얘기 자리. 나이 세는 법은 한국 사람 전체가 겪는 습관\n유행: 없음 (구글 급상승 대치동은마아파트=화재 사망 사고, 최불암·임지호=추모, 갓세븐 마크 결혼=연예 발표뿐, 미스 베트남 왕관 박탈=해외; 커뮤니티 동시 단어 러시아·필리핀인=해외 확인 불가, 카리나=사진글)\n구조: 발단=회사에서 만 나이 고집하는 동료가 이상하다는 글, 추천 7·반대 132 / 반응=원글 '일상생활에서는 한국나이로'→'공식 나이가 만나이 기준인데 왜 그게 이상함?'→'만나이가 사실 자기 나이인거지' / 이유=2023년 6월 28일 만 나이 통일, 술·담배·취학·병역은 연 나이, 2026년 2007년생까지 술 구매 가능 / 갈림=원글 편 '옛날에 쓰던 나이가 편하긴 함' / 한 방=나이 세는 법만 세 개(세는 나이·만 나이·연 나이)\n댓글거리: 회사에서 만 나이로 소개했다가 들은 말, 빠른년생 호칭 정리, 편의점에서 연 나이 때문에 생긴 일\n댓글: 4개 (네이트판 원글 https://pann.nate.com/talk/375743062 — inbox best_comments 2개 '공식 나이가 만나이 기준인데 왜 그게 이상함?'(추천 72)·'만나이가 사실 자기 나이인거지'(추천 59, 원문 '만나이가 사실 자기 나이인거지.한국나이는 엉터리임..' 앞부분), 원글 WebFetch 로 원글 문장 '일상생활에서는 한국나이로 말해야지'와 댓글 '물론 나도 옛날에 쓰던 나이가 편하긴 함' 앞부분 확인)\n첫장면: 의외 (반대 132 대 추천 7)\n훅 3안: ①'추천은 7개인데 반대가 132개 달림'(채택 — 글 카드보다 한 발 나간 숫자, 결말은 안 드러냄) ②'회사에서 만 나이 고집하는 동료들이 이상하다는 글'(제목 반복) ③'근데 술 살 땐 아직 만 나이가 아님'(결말 노출). 글 카드 3안: '만 나이 쓰는 사람 / 이상하지 않냐는 글'(채택, 원글 제목 그대로) · '만 나이 고집하는 / 회사 동료' · '반대 132개 받은 / 나이 계산법'. 제목 3안: '만 나이 이상하다는 글에 달린 반박 댓글'(채택 — 앞머리 결국·현재 연속 피함, 대상 '반박 댓글'로 끝) · '결국 술 살 땐 안 통한다는 만 나이의 진실'(앞 3편이 '진실' 꼬리 2번) · '현재 나이 세는 법만 세 개인 한국'\n이해검사: 회사에서 만 나이 쓰는 동료가 이상하다는 글에 반대 132개와 반박 댓글이 쏟아졌는데, 만 나이는 2023년 6월부터 공식이지만 술·담배·입학·병역은 지금도 태어난 해로 따지는 연 나이라 결국 나이 세는 법이 세 개다.\n그림대조: 완료 (반대 가격표+놀란 남성·사무실 동료+사무실 영상·팔짱 낀 남성·스마트폰 여성+폰 사진·화난 여성·설명하는 여성(거실)·끄덕이는 남성·달력+달력 영상·시행일 문서·비밀 얘기·편의점 점원+편의점 영상·생일 케이크+재연·술병 사진만·책가방 아이+교실 영상·웃는 남성+생일 초 영상 — 한국 이야기, 일본 지도·엔화 없음, video/pic/cc 사물·장소만)\n주의: 커뮤니티 이름·닉네임 쓰지 않음. '무식한냄새' 비하 댓글·정치 공격 댓글은 고르지 않음. 원글 본문은 글쓴이 주장이라 '~라는 글'로만 전함. 공무원 시험 응시 연령도 연 나이지만 화면 수 때문에 뺌. 한국 나이(세는 나이)는 법적 나이가 아니라 일상 관습이라 '나이 세는 법'으로만 표현."
+}
