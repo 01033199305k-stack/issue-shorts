@@ -10890,5 +10890,81 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-11-30_1200_korean-age-three-ways-comments/video.mp4"
   },
   "seconds": 3001
+ },
+ {
+  "key": "2026-11-30-1800",
+  "slot": "1800",
+  "publish_at": "2026-11-30T18:00:00+09:00",
+  "started": "2026-11-30T15:24:14.212978+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-11-30_1800_tsushima-mounjaro-parcel-line/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-11-30_1800_tsushima-mounjaro-parcel-line/video.mp4', '-"
+  },
+  "open_bg": true,
+  "quote_voices": 4,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-34508/",
+   "https://pixabay.com/photos/cardboard-boxes-cardboard-packaging-3110034/",
+   "https://pixabay.com/videos/id-5448/",
+   "https://pixabay.com/photos/hands-phone-smartphone-electronics-1851218/",
+   "https://pixabay.com/videos/id-243201/",
+   "https://pixabay.com/photos/garbage-container-trash-waste-933108/",
+   "https://pixabay.com/videos/id-1191/"
+  ],
+  "cc_clips": [],
+  "duration": 41.32,
+  "matches": [
+   1.0,
+   0.98,
+   1.0,
+   0.91,
+   0.91,
+   1.0,
+   0.97,
+   1.0,
+   1.0,
+   0.96,
+   1.0,
+   0.95,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.97,
+   0.97,
+   0.93
+  ],
+  "sfx": 19,
+  "illustrations": 18,
+  "cuts": 20,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "처방약 / 반입이 (55)"
+  ],
+  "title": "결국 일본 정부까지 나섰다는 대마도 택배 줄 #shorts",
+  "source_post": "https://theqoo.net/hot/4422174431",
+  "facts_used": [
+   "inbox 2026-11-30 15:13 — 더쿠 HOT '스시자로(마운자로) 이제 한국인들 처방 안될듯' 댓글 562, 점수 1.0 (원글 WebFetch 403) — https://theqoo.net/hot/4422174431",
+   "헤럴드경제 2026-11-26: 11월 12일 해외 처방 비만약 반입 허용, 국내 2.5mg 4주분 30만 원 넘고 일본은 절반 이하, 부산항 대마도행 승객 전주보다 약 40% 늘어 24일 2,000명, 당일치기 표 다음 달 23일까지 한 달 치 매진, 대마도엔 외국인 처방 병원이 없어 본토 병원 비대면 진료 후 택배 영업소에서 수령 — https://biz.heraldcorp.com/article/10950308",
+   "중앙일보(미주중앙 게재) 2026-11-24: '1시간은 기다려야 약을 받을 수 있을 것 같다', '4시간 가까이 줄을 섰다는 사람도 있다', 후기 '…너무 느려서 결국 돌아가는 배편을 놓쳐서 짜증났다', 누리꾼 '누가 시킨 것도 아니고 약을 저렴하게 사기 위해 가 놓고 당연한 절차에 왜 불만을 가지냐' — https://www.koreadaily.com/article/20261124234801285",
+   "파이낸셜뉴스 2026-11-28: 주민 '마운자로 포장지가 (길에) 떨어져 있는 걸 자주 본다', 누리꾼 '저렴하니까 저렇게 오는 거다, 비싸게 팔면 된다', 부산–대마도 고속선 약 1시간 반 — https://www.fnnews.com/news/202611271026454752",
+   "경향신문 2026-11-29: 홋카이도신문 보도 — 홋카이도 의료기관에서 당뇨병 환자에게 마운자로를 신규 처방하지 못하는 사례, 우에노 겐이치로 후생노동상 27일 '귀국 후 사용할 목적으로 의사가 외국인 여행객에게 과도한 기간분의 의약품을 처방하는 것은 환자의 의료 안전 측면에서도 적절하지 않다' — https://www.khan.co.kr/article/202611291700001/",
+   "약사공론: 일본 정부 '장기 처방 부적절', 체류 중 필요한 양만 처방 취지 — https://www.kpanews.co.kr/news/articleView.html?idxno=550248"
+  ],
+  "slug": "2026-11-30_1800_tsushima-mounjaro-parcel-line",
+  "late": false,
+  "video_id": "JQpHQg39Wbk",
+  "url": "https://youtube.com/shorts/JQpHQg39Wbk",
+  "privacy": "private",
+  "scheduled_for": "2026-11-30T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b0d1edc29c771e720178825",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-11-30T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-11-30_1800_tsushima-mounjaro-parcel-line/video.mp4"
+  },
+  "seconds": 2127
  }
 ]
