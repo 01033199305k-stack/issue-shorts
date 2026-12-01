@@ -1,19 +1,110 @@
 {
- "detected_at": "2026-12-01T09:12+09:00",
+ "detected_at": "2026-12-01T15:12+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 종부세 여파? 60대·수도권 급락에 李지지율 31.3%·민주 28.3% 동반 최저",
-   "url": "https://n.news.naver.com/article/029/0003062030",
+   "title": "李 \"20년 된 등산화\" 논란에 靑 라벨 공개…\"2018년 출시 제품 사실 아냐\"",
+   "url": "https://n.news.naver.com/article/277/0005850224",
+   "press": "아시아경제",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "머니투데이",
+     "title": "밑창이 '뚝'...李 '20년 등산화' 논란에 靑 \"2007년 제품 맞다\" 품번 공개",
+     "url": "https://n.news.naver.com/article/008/0005448877"
+    },
+    {
+     "press": "조선일보",
+     "title": "靑, 李 ‘밑창 떨어진 등산화’ 거짓말 논란에 라벨 공개 반박",
+     "url": "https://n.news.naver.com/article/023/0004012735"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "유준상, '제자 성폭행' 남경주 선처 탄원서 제출 비난에…\"피해자에 사죄\"",
+   "url": "https://n.news.naver.com/article/437/0000523297",
+   "press": "JTBC",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "파이낸셜뉴스",
+     "title": "\"아들만 있어서 그런가\" 유준상, '남경주 탄원서' 비판에 공식 사과",
+     "url": "https://n.news.naver.com/article/014/0005612291"
+    },
+    {
+     "press": "YTN",
+     "title": "유준상, 남경주 선처 탄원 논란에 \"피해자에 사죄\"",
+     "url": "https://n.news.naver.com/article/052/0002440461"
+    },
+    {
+     "press": "연합뉴스TV",
+     "title": "'남경주 선처 탄원서' 유준상, 결국 사과…\"피해자께 사죄\"",
+     "url": "https://n.news.naver.com/article/422/0000931629"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "靑 “밑창 떨어진 李대통령 등산화, 2007년 제품”",
+   "url": "https://n.news.naver.com/article/366/0001208494",
+   "press": "조선비즈",
+   "why": "언론사 6곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "머니투데이",
+     "title": "밑창이 '뚝'...李 '20년 등산화' 논란에 靑 \"2007년 제품 맞다\" 품번 공개",
+     "url": "https://n.news.naver.com/article/008/0005448877"
+    },
+    {
+     "press": "조선일보",
+     "title": "靑, 李 ‘밑창 떨어진 등산화’ 거짓말 논란에 라벨 공개 반박",
+     "url": "https://n.news.naver.com/article/023/0004012735"
+    },
+    {
+     "press": "SBS",
+     "title": "\"20년 된 듯\" 밑창 떨어진 등산화…논란 일자 꺼낸 사진",
+     "url": "https://n.news.naver.com/article/055/0001407163"
+    },
+    {
+     "press": "한겨레",
+     "title": "밑창 떨어진 이 대통령 등산화는 8년 전 제품?…청와대 “2007년 모델” 반박",
+     "url": "https://n.news.naver.com/article/028/0002834771"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "이 대통령 \"흉악범 영구 격리… '가석방 없는 무기형' 신속 추진\"",
+   "url": "https://n.news.naver.com/article/469/0000968776",
+   "press": "한국일보",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "KBS",
+     "title": "이 대통령 “흉악범 영구 격리, 가석방 없는 무기형 신속 추진”",
+     "url": "https://n.news.naver.com/article/056/0012304543"
+    },
+    {
+     "press": "경향신문",
+     "title": "이 대통령 “가석방 없는 무기형 도입, 신속 추진”…모두의 AI “데이터 배당 어떤가”",
+     "url": "https://n.news.naver.com/article/032/0003486132"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 보건교사, 숨진 교직원 비명 듣고 흉기 난동범 막아섰다가 흉기 찔렸다",
+   "url": "https://n.news.naver.com/article/029/0003062128",
    "press": "디지털타임스",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "[속보] 동해고속도로 강릉IC 진입·진출 통제…국도 35호선 일부 차단",
-   "url": "https://n.news.naver.com/article/654/0000214388",
-   "press": "강원도민일보",
+   "title": "[속보] 20대 지적장애 여성 성폭행해 출산하게 한 장애인표준사업장 前임원 징역 9년 1심 선고 불복 항소",
+   "url": "https://n.news.naver.com/article/087/0001234684",
+   "press": "강원일보",
    "why": "[속보] 기사",
    "related": []
   }
