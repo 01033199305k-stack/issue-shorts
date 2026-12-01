@@ -11039,5 +11039,72 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-01_1200_debt-friend-wedding-envelope/video.mp4"
   },
   "seconds": 2255
+ },
+ {
+  "key": "2026-12-01-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-01T18:00:00+09:00",
+  "started": "2026-12-01T15:20:23.707030+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-01_1800_husband-calls-wife-ajumma-comments/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-01_1800_husband-calls-wife-ajumma-comments/vide"
+  },
+  "open_bg": true,
+  "quote_voices": 5,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-3176/",
+   "https://pixabay.com/videos/id-192724/",
+   "https://pixabay.com/videos/id-59785/",
+   "https://pixabay.com/videos/id-21118/",
+   "https://pixabay.com/photos/hallelujah-dictionary-page-light-6516410/",
+   "https://pixabay.com/photos/scale-justice-weight-health-2634795/",
+   "https://pixabay.com/videos/id-167688/"
+  ],
+  "cc_clips": [],
+  "duration": 36.74,
+  "matches": [
+   1.0,
+   0.95,
+   0.97,
+   0.97,
+   1.0,
+   0.92,
+   0.91,
+   1.0,
+   0.94,
+   0.98,
+   0.98,
+   0.96,
+   1.0,
+   1.0,
+   0.95
+  ],
+  "sfx": 14,
+  "illustrations": 11,
+  "cuts": 15,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "남편의 아줌마 소리에 달린 의외의 댓글 #shorts",
+  "source_post": "https://pann.nate.com/talk/375744702",
+  "facts_used": [
+   "inbox 2026-12-01 15:12 — 네이트판 '남편이 나보고 이제 아줌마라는데 웃고 넘김 vs 정색함?' 댓글 141, 베스트 댓글 '그럼 아가씨세요?'(98)·'아줌마란 말에 왜 그렇게 예민한지 모르겠음…'(68)·'아저씨와 살다보니 아줌마가 됐네... 하세요'(60)·'5년전부터 아줌마였는데 왜 정색을 함?'(37) — https://pann.nate.com/talk/375744702",
+   "원글 WebFetch (2026-12-01): 2026.11.30 작성, 결혼 5년차 36세, 조회 27,314·추천 6·반대 73·댓글 142, 댓글 '요새 30대 여성에게 아줌마 소리했다간 뺨 맞음' — https://pann.nate.com/talk/375744702",
+   "허프포스트코리아(2026-10): 국립국어원 표준국어대사전은 '아줌마'를 '아주머니를 친근하게 또는 낮추어 이르거나 부르는 말'로 정의 — https://www.huffingtonpost.kr/article/261527",
+   "더위키 '아줌마' 문서: 표준국어대사전 풀이 같은 취지(친근하게 또는 낮추어) — https://thewiki.kr/w/줌마"
+  ],
+  "slug": "2026-12-01_1800_husband-calls-wife-ajumma-comments",
+  "late": false,
+  "video_id": "6fGIF0A6pyA",
+  "url": "https://youtube.com/shorts/6fGIF0A6pyA",
+  "privacy": "private",
+  "scheduled_for": "2026-12-01T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b0e714448bc0a8b6eebcfcc",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-01T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-01_1800_husband-calls-wife-ajumma-comments/video.mp4"
+  },
+  "seconds": 2591
  }
 ]
