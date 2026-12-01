@@ -11106,5 +11106,78 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-01_1800_husband-calls-wife-ajumma-comments/video.mp4"
   },
   "seconds": 2591
+ },
+ {
+  "key": "2026-12-02-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-02T07:00:00+09:00",
+  "started": "2026-12-02T04:21:27.191333+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-02_0700_baby-mango-order-requests/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-02_0700_baby-mango-order-requests/video.mp4', '--detail'"
+  },
+  "open_bg": false,
+  "quote_voices": 7,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-32893/",
+   "https://pixabay.com/photos/mango-tropical-fruit-juicy-sweet-1982330/",
+   "https://pixabay.com/videos/id-736/",
+   "https://pixabay.com/videos/id-5638/",
+   "https://pixabay.com/photos/box-transparent-container-carton-2484376/",
+   "https://pixabay.com/videos/id-137368/"
+  ],
+  "cc_clips": [],
+  "duration": 40.57,
+  "matches": [
+   0.97,
+   0.87,
+   0.98,
+   0.98,
+   0.98,
+   0.96,
+   1.0,
+   1.0,
+   0.92,
+   0.96,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sfx": 16,
+  "illustrations": 11,
+  "cuts": 17,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "1개 / 주문서에 (55)",
+   "원짜리 / 애플망고 (55)",
+   "맞춤 / 제작 (55)"
+  ],
+  "title": "아기 먹일 거라며 망고 1개에 붙인 요청사항 #shorts",
+  "source_post": "https://gall.dcinside.com/board/view/?id=dcbest&no=482813&_dcbest=1&page=1",
+  "facts_used": [
+   "헤럴드경제 2026-11-30 '아기 먹을 거니까 맛없으면 환불' — 28일 커뮤니티 게시, 애플망고 1개 1만 6천 원·배송비 4천 원, 요청 '당도는 무조건 20브릭스 이상'·'후숙도 완벽하게'·'맛없으면 아기가 안 먹으니까 먹어보고 환불 요청하겠다', 댓글 '나도 애가 둘…'·배달 기사 '아이가 먹어야 하니 식으면 안 된다' — https://biz.heraldcorp.com/article/10953729",
+   "위키트리 2026-12-01 — 1만 6000원+배송비 4000원 총 2만 원, '껍질에 검은 점이나 흠집 있는 건 절대 안 된다'·'서비스도 좀 넉넉하게 챙겨 달라', 댓글 '2000만 원짜리 주문도 저렇게는 안 하겠다. 요청 사항 글자 수를 20글자로 제한했으면 좋겠다'·'이건 무조건 안 파는 게 남는 거다'·'설마, 주작이겠지' — https://www.wikitree.co.kr/articles/1179370",
+   "인사이트 2026-11-30 — 같은 요청 문구, '크기도 최대한 큰 걸로 골라주시고 씨는 작은 걸로', 댓글 '2천만 원짜리 주문도 저렇게는 안 하겠다' — https://www.insight.co.kr/news/584105",
+   "한국경제TV 2026-12-01 — 1만 6천 원 애플망고 1개, 20브릭스 이상 — https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612010030",
+   "SBS 2026-12-01 '아기 먹을 건데…영수증 빼곡히 채운 황당 조건?' (inbox news_hot) — https://n.news.naver.com/article/055/0001407065"
+  ],
+  "slug": "2026-12-02_0700_baby-mango-order-requests",
+  "late": false,
+  "video_id": "_vQFoxzh-HE",
+  "url": "https://youtube.com/shorts/_vQFoxzh-HE",
+  "privacy": "private",
+  "scheduled_for": "2026-12-01T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b0f26c61c1a111543433268",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-01T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-02_0700_baby-mango-order-requests/video.mp4"
+  },
+  "seconds": 2193
  }
 ]
