@@ -1,0 +1,645 @@
+{
+ "skip": false,
+ "skip_reason": "",
+ "slug": "debt-friend-wedding-envelope",
+ "title_lines": [
+  "빚진 친구가 결혼식에",
+  "두고 간 축의금 봉투"
+ ],
+ "credit": "",
+ "segments": [
+  {
+   "text": "3천만 원 빚진 친구가 두고 간 축의금 봉투",
+   "say": "삼천만 원 빚진 친구가 두고 간 축의금 봉투",
+   "sfx": "punch",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "3천만 원 빚진 친구가\n두고 간 축의금 봉투",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "봉투엔 만 원짜리랑 천 원짜리가 섞여 있었음.",
+   "say": "봉투엔 만 원짜리랑 천 원짜리가 섞여 있었음.",
+   "sfx": "whoosh",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "price",
+      "label": "축의금",
+      "new": "7만 2천 원",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "封筒",
+       "封筒 手紙"
+      ],
+      "pos": "bottom-right",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "cam": "punch"
+   }
+  },
+  {
+   "text": "2년째 3천만 원을 못 받은 신랑이,",
+   "say": "이 년째 삼천만 원을 못 받은 신랑이,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "hotel",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "新郎",
+       "結婚式 新郎"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💸",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "wedding hall",
+     "wedding ceremony hall",
+     "wedding reception"
+    ],
+    "cc": [
+     "korean wedding hall",
+     "seoul wedding hall"
+    ]
+   }
+  },
+  {
+   "text": "추심 회사에 돈 받아 달라고 맡긴 상태였음.",
+   "say": "추심 회사에 돈 받아 달라고 맡긴 상태였음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "doc",
+      "title": "추심 의뢰",
+      "lines": [
+       "빌려준 돈 3천만 원",
+       "2년째 못 받음"
+      ],
+      "mark": 0,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "会社員 男性",
+       "スーツ 男性"
+      ],
+      "pos": "bottom-right",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "근데 봉투엔 편지 한 장도 들어 있었음.",
+   "say": "근데 봉투엔 편지 한 장도 들어 있었음.",
+   "sfx": "question",
+   "tone": "소곤소곤 비밀 털어놓듯 낮게, 발음은 또박또박",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "手紙",
+       "手紙 書く"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "✉️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "letter envelope",
+     "handwritten letter",
+     "envelope paper"
+    ]
+   }
+  },
+  {
+   "text": "“결혼 축하한다 친구야”",
+   "say": "결혼 축하한다 친구야",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "hotel",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "結婚式 カップル",
+       "結婚式"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💐",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "wedding flowers",
+     "wedding bouquet",
+     "wedding table"
+    ]
+   }
+  },
+  {
+   "text": "“정말 미안하다”",
+   "say": "정말 미안하다",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "hotel",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "謝る 男性",
+       "落ち込む 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💦",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“네 돈은 꼭 갚을게”",
+   "say": "네 돈은 꼭 갚을게",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "tone": "목이 메는 듯 꾹 눌러 담아서, 말끝은 분명하게",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "約束 男性",
+       "決意 男性",
+       "ガッツポーズ 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🤝",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“밥은 안 먹고 간다”",
+   "say": "밥은 안 먹고 간다",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "hotel",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "帰る 男性",
+       "後ろ姿 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍽️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "grok": {
+     "prompt": "Medium shot of a thin man in his thirties with short black hair and a worn gray suit quietly walking out of a bright wedding hall lobby past round banquet tables full of food, head slightly down, warm indoor lighting, slow tracking shot following him from behind"
+    }
+   }
+  },
+  {
+   "text": "며칠 뒤 추심 회사로 신랑 전화가 옴.",
+   "say": "며칠 뒤 추심 회사로 신랑 전화가 옴.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "電話 男性",
+       "スマートフォン 電話 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📞",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "office phone call",
+     "office desk phone",
+     "call center office"
+    ],
+    "tr": "whoosh"
+   }
+  },
+  {
+   "text": "“위약금이 들더라도 추심을 해지하고 싶다”",
+   "say": "위약금이 들더라도 추심을 해지하고 싶다",
+   "sfx": "exclaim",
+   "cap": "quote",
+   "tone": "단단하게 결심한 듯 또박또박 힘주어",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "新郎",
+       "結婚式 新郎"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "❗",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "직원은 직업병처럼 이렇게 물었다고.",
+   "say": "직원은 직업병처럼 이렇게 물었다고.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "考える 男性",
+       "疑う 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🤨",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“혹시 친구분 작전은 아니겠죠?”",
+   "say": "혹시 친구분 작전은 아니겠죠?",
+   "sfx": "question",
+   "cap": "quote",
+   "tone": "의심 가득 눈을 가늘게 뜨고 슬쩍 떠보듯",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "怪しい 男性",
+       "疑う 男性",
+       "考える 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🕵️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "근데 신랑은 오히려 직원을 나무랐는데,",
+   "say": "근데 신랑은 오히려 직원을 나무랐는데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "怒る 男性",
+       "注意する 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "자기 힘들 때 누구보다 먼저 달려와 준 친구라서.",
+   "say": "자기 힘들 때 누구보다 먼저 달려와 준 친구라서.",
+   "sfx": "whoosh",
+   "tone": "뭉클한 듯 목소리를 낮추고 따뜻하게",
+   "visual": {
+    "bg": "park",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "走る 男性",
+       "友達 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🏃",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "running city street",
+     "city sidewalk night",
+     "street night rain"
+    ]
+   }
+  },
+  {
+   "text": "돈 때문에 미워했던 자기가 오히려 미안해졌다고.",
+   "say": "돈 때문에 미워했던 자기가 오히려 미안해졌다고.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "反省 男性",
+       "落ち込む 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🥲",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "living room evening",
+     "sofa living room",
+     "window evening light"
+    ]
+   }
+  },
+  {
+   "text": "결국 추심은 위약금 없이 그대로 끝남.",
+   "say": "결국 추심은 위약금 없이 그대로 끝남.",
+   "sfx": "stamp",
+   "cap": "hit",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "추심 계약",
+      "lines": [
+       "해지 완료",
+       "위약금 0원"
+      ],
+      "mark": 0,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "会社員 男性",
+       "スーツ 男性"
+      ],
+      "pos": "bottom-right",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "누리꾼들은 이렇게 말함.",
+   "say": "누리꾼들은 이렇게 말함.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "📱",
+      "pos": "center",
+      "size": "l",
+      "at": 0.2,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "smartphone screen",
+     "phone hand",
+     "mobile phone"
+    ]
+   }
+  },
+  {
+   "text": "“마음이 천 냥 빚을 갚았다”",
+   "say": "마음이 천 냥 빚을 갚았다",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "sky",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "拍手 男性",
+       "拍手 人々"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👏",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "7만 2천 원이 추심을 멈춤.",
+   "say": "칠만 이천 원이 추심을 멈춤.",
+   "sfx": "none",
+   "cap": "react",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "封筒",
+       "封筒 手紙"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     }
+    ],
+    "pic": [
+     "money envelope",
+     "cash envelope",
+     "white envelope"
+    ],
+    "cam": "pull"
+   }
+  }
+ ],
+ "youtube": {
+  "title": "빚진 친구가 결혼식에 두고 간 축의금 봉투 #shorts",
+  "description": "친구에게 3천만 원을 빌려주고 2년째 돌려받지 못해 추심까지 맡긴 신랑.\n그 친구가 결혼식에 두고 간 봉투에는 만 원·천 원짜리 섞인 7만 2천 원과 '네 돈은 꼭 갚을게. 밥은 안 먹고 간다'는 편지가 들어 있었다.\n며칠 뒤 신랑은 위약금이 들더라도 추심을 해지하고 싶다고 연락했다고.\n\n※ AI 음성으로 제작했습니다.\n#축의금 #친구 #결혼식 #빚 #감동 #shorts",
+  "tags": [
+   "축의금",
+   "축의금 7만2천원",
+   "친구 빚",
+   "결혼식",
+   "채권추심",
+   "편지",
+   "감동 사연",
+   "쇼츠"
+  ]
+ },
+ "source_post": "https://n.news.naver.com/article/003/0014354531",
+ "facts_used": [
+  "뉴시스 2026-11-30 (정지연 인턴기자) '3천만원 빚진 친구가 남긴 축의금…7만2000원과 편지 한 장에 울컥': 11/29 스레드, 작성자 A씨는 채권 추심 업무 종사자, 2년째 빚을 못 갚아 추심 의뢰, 축의금 7만2000원·만 원권과 천 원권 섞임, 편지 '결혼 축하한다 친구야. 정말 미안하다. 네 돈은 꼭 갚을게. 밥은 안 먹고 간다. 돈 구해서 연락할게', 채권자 '위약금이 들더라도 추심을 해지하고 싶다', 위약금 없이 해지, '정말 좋은 친구였다. 자기가 힘들 때 누구보다 먼저 달려와 줬던 친구', '돈 때문에 잠시 미워했던 자신이 오히려 미안해졌다', 누리꾼 '진심 어린 말과 마음이 천 냥 빚을 갚았다' — https://n.news.naver.com/article/003/0014354531 (본문은 https://news.nate.com/view/20261130n36253)",
+  "뉴스1 2026-12-01 (신초롱 기자): 친구에게 3000만 원을 빌려줬다가 2년째 못 받은 남성이 자신의 결혼식에 친구가 남긴 축의금과 편지를 보고 추심 취소, 1만 원짜리와 1000원짜리 섞인 7만 2000원, A씨가 직업병 때문에 '혹시 친구분 작전은 아니겠죠?'라고 물음, 채권자가 A씨를 나무람, 위약금 없이 계약 해지 — https://www.news1.kr/society/general-society/6370328 (본문은 https://m.news.nate.com/view/20261201n01232)",
+  "위키트리 2026-11-30, 세계뉴스통신 2026-12-01 같은 사연 보도 — https://www.wikitree.co.kr/articles/1179092 , https://www.segyenewsagency.com/news/articleView.html?idxno=644250",
+  "inbox 2026-12-01 09:12 news_hot 뉴시스 1위"
+ ],
+ "brief": "점수(30): 이게됨 4(빚 3천만 원 진 친구가 결혼식에 7만 2천 원과 편지) / 궁금증 5(봉투 하나로 신랑이 어떻게 했는지 — 추심 해지, '작전 아니냐' 질문까지 숨김) / 감정 5×2=10(미안함·우정·용서, 돈 문제로 끊기는 관계를 아는 30~50대) / 대상 4(축의금·친구 돈 거래·결혼식) / 판정 4(빌려준 쪽이 맞나 vs 마음이 갚았다) + 화제 +5 = 32\n지금 가장 뜨거운 5개 (inbox 2026-12-01 09:12 — gather 수동 실행은 failure 로 끝났지만 09:12 inbox 가 올라옴): ①세종 중학교 흉기 피습 사망(더쿠 415·news_hot 2건 — 사망·폭력이라 제외) ②남경주 탄원서(더쿠 564·buzz '탄원서·남경주' — 성범죄 중심이라 제외) ③김우리 종부세(news_hot 아시아경제·헤럴드 2건 — 세금 정책이 여야 공방 한복판, 특정인 SNS) ④30대 중반 해외여행 안 가 봄(더쿠 HOT 830 — 원글 403, 보도·실제 댓글을 못 찾음) ⑤축의금 7만 2천 원 편지(news_hot 뉴시스 1위, 뉴스1·위키트리·세계뉴스통신 11/30~12/1 동시 보도 — 채택). 그 밖에 '월200 청년 기성세대 반응'(디시 705 — 세대 대결 각도, 기사 없음) 검토.\n화제: 3천만 원 빚진 친구의 축의금 7만 2천 원과 편지 (네이버 댓글 많은 기사 뉴시스 1위, 뉴스1·위키트리·세계뉴스통신 동시 보도, 원글 스레드 11/29)\n레인: 사건 — 12시는 원래 우리 얘기 자리지만 2026-11-21 절대로 화제에 맞는 레인을 씀(한 사람의 사연이라 사건 레인). 친구 사이 돈 거래·축의금은 30~50대 시청자가 자기 사례를 다는 소재\n유행: 없음 (구글 급상승 신유빈·히샬리송·new zealand vs india=경기 결과, 주간조선 영포티 금지 목록=11월 후드티 편과 같은 사실, 지역화폐 카드포인트=보도자료성, 지민=연예 사진; 커뮤니티 동시 단어 아내·AI·30대·성폭행·정읍시 — 정읍시 외국인 노동자는 인신매매 피해 중심)\n구조: 시작=봉투에 만 원·천 원짜리 섞인 7만 2천 원 / 커짐=2년째 3천만 원 못 받아 추심 맡긴 신랑→편지 '정말 미안하다, 꼭 갚을게, 밥은 안 먹고 간다'→며칠 뒤 '위약금 들더라도 추심 해지' / 뒤집힘=직원 '혹시 친구분 작전은 아니겠죠?'에 신랑이 오히려 나무람 / 정체=그 친구는 신랑이 힘들 때 누구보다 먼저 달려와 준 사람 / 그 뒤=위약금 없이 추심 해지, 누리꾼 '마음이 천 냥 빚을 갚았다'\n댓글: 6개 (뉴시스 2026-11-30 정지연 인턴기자 — 편지 '결혼 축하한다 친구야. 정말 미안하다. 네 돈은 꼭 갚을게. 밥은 안 먹고 간다. 돈 구해서 연락할게', 채권자 '위약금이 들더라도 추심을 해지하고 싶다. 저는 이 돈 없어도 살 수 있어서', 누리꾼 '진심 어린 말과 마음이 천 냥 빚을 갚았다'→앞부분 잘라 '마음이 천 냥 빚을 갚았다'; 뉴스1 2026-12-01 신초롱 기자 — A씨 '혹시 친구분 작전은 아니겠죠?'. 편지는 문장 단위로 나눠 세 화면 인용)\n첫장면: 의외 (봉투에 만 원·천 원짜리가 섞여 있었음 + 7만 2천 원 가격표)\n훅 3안: ①'봉투엔 만 원짜리랑 천 원짜리가 섞여 있었음'(채택 — 제목 봉투에서 한 발 더 나간 물건, 긁어모은 돈이라는 감정) ②'축의금이 7만 2천 원이었음'(숫자만, 왜 이상한지 늦게 옴) ③'신랑은 그 친구한테 추심을 걸어 둔 상태였음'(설정이 먼저 나와 2번으로). 글 카드 3안: '3천만 원 빚진 친구가 / 두고 간 축의금 봉투'(채택) · '추심 건 친구 결혼식에 / 온 축의금 7만 2천 원' · '빚진 친구가 결혼식에 / 남긴 편지 한 장'. 제목 3안: '빚진 친구가 결혼식에 두고 간 축의금 봉투'(채택 — 물건으로 끝, 앞 대본 '결국' 다음이라 앞머리 없이) · '결국 추심을 멈추게 했다는 축의금 7만 2천 원'(결국 연속) · '3천만 원 빚진 친구의 편지 한 장의 진실'(진실 꼬리 최근 많음)\n이해검사: 친구에게 3천만 원을 2년째 못 받아 추심을 맡긴 신랑이, 그 친구가 결혼식에 7만 2천 원과 '꼭 갚을게, 밥은 안 먹고 간다' 편지를 두고 가자 힘들 때 먼저 달려와 준 친구라며 위약금 없이 추심을 해지했다.\n그림대조: 완료 (7만 2천 원 가격표+봉투, 신랑+예식장 영상·CC, 추심 의뢰 문서+회사원, 편지+편지 사진, 결혼식 커플+부케 영상, 사과하는 남성, 다짐하는 남성, 돌아가는 남성+재연(웹툰풍 예식장 로비), 전화하는 남성+사무실 전화 영상, 신랑, 의심하는 직원, 화난 신랑, 뛰는 친구+거리 영상, 반성하는 남성+거실 영상, 추심 해지 문서, 휴대폰 사진만, 박수, 봉투+봉투 사진 — 한국 이야기라 일본 지도·국기·엔화 없음, 돈 그림 대신 price·doc 소품)\n증거: price(축의금 7만 2천 원), doc(추심 의뢰 3천만 원·2년째 / 추심 계약 해지·위약금 0원 — 뉴시스 '위약금 없이 추심을 해지', 뉴스1 '위약금 없이 계약을 해지해 줬다')\n주의: 당사자 신원 없음(A씨·채권자·채무자 모두 익명, 스레드 캡처 사진은 쓰지 않음). SNS 글을 언론이 받아 쓴 사연이라 '했다고'로 전함. 채무자를 조롱하지 않음. '신랑'은 뉴스1 '자신의 결혼식'(채권자가 남성)에서. '작전'은 A씨가 직업병 때문에 물었다고 기사에 있는 말. '7만 2천 원이 추심을 멈춤'은 추심 해지를 한 줄로 정리한 리액션(빚 자체는 갚겠다고 함).\nWebFetch: n.news.naver.com 막힘, 더쿠 403, news.nate.com 본문은 curl+cp949 로 읽음(뉴시스·뉴스1 원문)."
+}
