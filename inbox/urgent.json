@@ -1,43 +1,21 @@
 {
- "detected_at": "2026-11-30T15:13+09:00",
+ "detected_at": "2026-12-01T09:12+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 법관대표회의 오후 130명 중 90명 재석…안건 본격 논의",
-   "url": "https://n.news.naver.com/article/055/0001406893",
-   "press": "SBS",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "YTN",
-     "title": "전국법관대표회의 개의...현장 안건 발의 오후 전망",
-     "url": "https://n.news.naver.com/article/052/0002439961"
-    }
-   ]
+   "title": "[속보] 종부세 여파? 60대·수도권 급락에 李지지율 31.3%·민주 28.3% 동반 최저",
+   "url": "https://n.news.naver.com/article/029/0003062030",
+   "press": "디지털타임스",
+   "why": "[속보] 기사",
+   "related": []
   },
   {
    "kind": "news",
-   "title": "김민석 “반도체 초과세수, 국민배당·K-보너스로 활용 검토할 때”",
-   "url": "https://n.news.naver.com/article/028/0002834568",
-   "press": "한겨레",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "조선일보",
-     "title": "김민석 “초과세수, 국민배당으로 활용하는 방식 검토해볼 때”",
-     "url": "https://n.news.naver.com/article/023/0004012501"
-    },
-    {
-     "press": "한국경제TV",
-     "title": "[속보] 김민석 \"초과세수로 '국민배당·K-보너스' 검토해야\"",
-     "url": "https://n.news.naver.com/article/215/0001274444"
-    },
-    {
-     "press": "연합뉴스",
-     "title": "김민석 \"초과세수로 국민배당·K-보너스 활용 등 검토해야\"",
-     "url": "https://n.news.naver.com/article/001/0016471186"
-    }
-   ]
+   "title": "[속보] 동해고속도로 강릉IC 진입·진출 통제…국도 35호선 일부 차단",
+   "url": "https://n.news.naver.com/article/654/0000214388",
+   "press": "강원도민일보",
+   "why": "[속보] 기사",
+   "related": []
   }
  ]
 }
