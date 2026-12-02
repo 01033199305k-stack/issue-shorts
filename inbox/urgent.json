@@ -1,51 +1,109 @@
 {
- "detected_at": "2026-12-01T16:15+09:00",
+ "detected_at": "2026-12-02T09:14+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 李 대통령, '민생대전환위원회' 위원장에 우원식 지명",
-   "url": "https://n.news.naver.com/article/448/0000654513",
-   "press": "TV조선",
+   "title": "[속보]차기대선? 2001명에게 물었더니 ‘의외’ 결과-조원씨앤아이",
+   "url": "https://n.news.naver.com/article/021/0002836926",
+   "press": "문화일보",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "유시민 \"이 대통령 점점 윤석열 닮아가‥최민희 징계는 숙청\"",
+   "url": "https://n.news.naver.com/article/214/0001539315",
+   "press": "MBC",
+   "why": "언론사 7곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "시사저널",
+     "title": "유시민, 최민희 징계에 \"권력자의 이상주의자 숙청…민주당 망해가는 증상\"",
+     "url": "https://n.news.naver.com/article/586/0000143420"
+    },
+    {
+     "press": "중앙일보",
+     "title": "유시민 “李, 尹 닮아간다…최민희 징계, 민주당 망해가는 증상”",
+     "url": "https://n.news.naver.com/article/025/0003569333"
+    },
+    {
+     "press": "조선비즈",
+     "title": "유시민 ”李대통령, 尹 닮아가…최민희 징계, 당 망해가는 증상”",
+     "url": "https://n.news.naver.com/article/366/0001208665"
+    },
+    {
+     "press": "오마이뉴스",
+     "title": "유시민 \"이 대통령, 윤석열 닮아가... 민주당, 사냥개로 개혁파 물어죽여\"",
+     "url": "https://n.news.naver.com/article/047/0002537998"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "또 흉기 참극…대전서 30대 남성, 여성 살해",
+   "url": "https://n.news.naver.com/article/057/0001980745",
+   "press": "MBN",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "KBS",
+     "title": "“빚이 많아서”…대전서 여성 살해한 30대 검거",
+     "url": "https://n.news.naver.com/article/056/0012305101"
+    },
+    {
+     "press": "이데일리",
+     "title": "\"남자가 흉기 들고 있다\" 대전서 30대女 끝내 사망...30대男 긴급체포",
+     "url": "https://n.news.naver.com/article/018/0006418530"
+    },
+    {
+     "press": "부산일보",
+     "title": "대전서 '빚 갚으려' 모르는 여성 흉기 살해…맘카페 \"비명 집에서 들었다\"",
+     "url": "https://n.news.naver.com/article/082/0001409958"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보]‘오마하의 현자’ 워런 버핏 별세…망해가던 직물회사 버크셔 인수해 시총 1조달러 거대 기업으로 키워",
+   "url": "https://n.news.naver.com/article/087/0001234914",
+   "press": "강원일보",
    "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
    "related": [
     {
      "press": "파이낸셜뉴스",
-     "title": "[속보] 李대통령, 민생대전환위원장에 우원식 前 국회의장 지명",
-     "url": "https://n.news.naver.com/article/014/0005612405"
+     "title": "[속보] '오마하의 현인' 워렌 버핏, 96세로 별세",
+     "url": "https://n.news.naver.com/article/014/0005612803"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "이 대통령 ‘20년 된 등산화’, 8년 전 출시?…靑, 신발 라벨까지 찍어 반박",
-   "url": "https://n.news.naver.com/article/009/0005771446",
-   "press": "매일경제",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "title": "유시민, 민주당·청와대에 작심 비판…\"최민희 징계, 당 망해가는 증상\"",
+   "url": "https://n.news.naver.com/article/437/0000523444",
+   "press": "JTBC",
+   "why": "언론사 5곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "한겨레",
-     "title": "밑창 떨어진 이 대통령 등산화는 8년 전 제품?…청와대 “2007년 모델” 반박",
-     "url": "https://n.news.naver.com/article/028/0002834771"
+     "press": "시사저널",
+     "title": "유시민, 최민희 징계에 \"권력자의 이상주의자 숙청…민주당 망해가는 증상\"",
+     "url": "https://n.news.naver.com/article/586/0000143420"
     },
     {
-     "press": "한국경제",
-     "title": "李대통령 '20년 등산화' 거짓 의혹에…靑, 라벨 공개 반박 [영상]",
-     "url": "https://n.news.naver.com/article/015/0005360419"
+     "press": "중앙일보",
+     "title": "유시민 “李, 尹 닮아간다…최민희 징계, 민주당 망해가는 증상”",
+     "url": "https://n.news.naver.com/article/025/0003569333"
     },
     {
-     "press": "경향신문",
-     "title": "밑창 떨어진 이 대통령 20년 애착 등산화 ‘거짓말’ 논란에 ‘라벨 인증’까지···청와대 “2007년 출시된 모델” 반박",
-     "url": "https://n.news.naver.com/article/032/0003486180"
+     "press": "조선비즈",
+     "title": "유시민 ”李대통령, 尹 닮아가…최민희 징계, 당 망해가는 증상”",
+     "url": "https://n.news.naver.com/article/366/0001208665"
+    },
+    {
+     "press": "TV조선",
+     "title": "유시민 \"최민희 징계, 당 망해가는 증상…윤리심판원은 사냥개\"",
+     "url": "https://n.news.naver.com/article/448/0000654642"
     }
    ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 기저귀에 소변봤다고…3살 아들 돌침대에 내팽개쳐 숨지게 한 20대 아빠 ‘징역 30년’",
-   "url": "https://n.news.naver.com/article/081/0003704968",
-   "press": "서울신문",
-   "why": "[속보] 기사",
-   "related": []
   }
  ]
 }
