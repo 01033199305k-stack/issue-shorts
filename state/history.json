@@ -11312,5 +11312,68 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-02_1800_debtor-friend-wedding-gift-letter/video.mp4"
   },
   "seconds": 2057
+ },
+ {
+  "key": "2026-12-03-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-03T07:00:00+09:00",
+  "started": "2026-12-03T04:24:24.189592+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-03_0700_dam-village-pension-demand/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-03_0700_dam-village-pension-demand/video.mp4', '--detai"
+  },
+  "open_bg": true,
+  "quote_voices": 2,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-137929/",
+   "https://pixabay.com/photos/houses-cliff-sea-italy-4093227/",
+   "https://pixabay.com/videos/id-16224/",
+   "https://pixabay.com/videos/id-364917/"
+  ],
+  "cc_clips": [],
+  "duration": 24.57,
+  "matches": [
+   0.94,
+   0.95,
+   0.92,
+   0.92,
+   0.93,
+   1.0,
+   0.98,
+   0.98,
+   1.0,
+   0.97,
+   0.95
+  ],
+  "sfx": 10,
+  "illustrations": 7,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "최대 / 200만 (55)"
+  ],
+  "title": "평생 월 200 달라는 댐 마을의 진짜 사연 #shorts",
+  "source_post": "https://www.bobaedream.co.kr/view?code=best&No=1051800",
+  "facts_used": [
+   "뉴데일리 2026-12-02 '댐 증축에 월 200만원 평생 연금 달라는 주민들…\"선례되면 댐 사업은 영구 중단\"' — 동복댐 높이 44.7m를 15m 높여 반도체 팹 용수 하루 30만t, 15개 마을 280여 가구 수몰, 11월 11일 간담회에서 연합대책위가 가구원 수별 월 150만~200만 원 '상생연금'(사실상 종신) 요구, 김성환 장관 \"직접 연금 지원은 어렵다\"·햇빛연금 제시, 임지락 군수 '1982·1985년 증축 때 이주, 이번 대상 절반이 당시 이주민', 채수조 교수 '전국 댐 주변 주민에게도 적용해야 하는 논리' — https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250082.html",
+   "뉴스1 2026-08-28 르포 '40년 전 댐 만든다 떠났는데…반도체 용수 공급에 또' — 약 15m 증고, 300여 가구 수몰 전망, 주민 \"또 이사해야 한다는 말이 나오니 걱정스럽다\", '40년 전 댐 건설로 살던 마을이 수몰돼 이곳으로 옮겨왔는데' — https://v.daum.net/v/6pXTEKwa57",
+   "광주 지역 보도(간담회) — 1인 가구 150만·2인 170만·3인 190만·4인 200만 원 상생연금 건의, 장관 '연금 형식 직접 지원은 불가능', 햇빛연금 간접 지원 제시 — https://www.xn--kj-2t5iq6ac70a93hxxbw0rtjy.com/6069",
+   "비프로 경제시그널 2026-11-29 — 월 150만~200만 원 요구, 약 280가구(500명) — https://v.daum.net/v/zw8IH19UWq",
+   "CBS노컷뉴스 2026-10-26 — 약 280가구 이주, 반세기 전 수몰로 고향 떠난 주민들이 다시 이주 — https://nocutnews.co.kr/news/6597139"
+  ],
+  "slug": "2026-12-03_0700_dam-village-pension-demand",
+  "late": false,
+  "video_id": "bdQWnxXJhOw",
+  "url": "https://youtube.com/shorts/bdQWnxXJhOw",
+  "privacy": "private",
+  "scheduled_for": "2026-12-02T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b107662acc99cdd412ce642",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-02T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-03_0700_dam-village-pension-demand/video.mp4"
+  },
+  "seconds": 1533
  }
 ]
