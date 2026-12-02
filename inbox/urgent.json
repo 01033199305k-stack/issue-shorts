@@ -1,107 +1,121 @@
 {
- "detected_at": "2026-12-02T09:14+09:00",
+ "detected_at": "2026-12-02T13:59+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보]차기대선? 2001명에게 물었더니 ‘의외’ 결과-조원씨앤아이",
-   "url": "https://n.news.naver.com/article/021/0002836926",
-   "press": "문화일보",
+   "title": "李 “권력 얻거나 잃었을 때 극단적 광인 행태 보이는 사람들 있다”",
+   "url": "https://n.news.naver.com/article/023/0004012960",
+   "press": "조선일보",
+   "why": "언론사 11곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "동아일보",
+     "title": "李 “권력 얻거나 잃었을 때 광인 행태 보이는 사람 있어”",
+     "url": "https://n.news.naver.com/article/020/0003766799"
+    },
+    {
+     "press": "국민일보",
+     "title": "李 “권력 얻거나 잃으면서 해악 끼치는 사람 안타까워”",
+     "url": "https://n.news.naver.com/article/005/0001888736"
+    },
+    {
+     "press": "파이낸셜뉴스",
+     "title": "유시민 비판 이튿날…李 \"권력 얻거나 잃고 극단적 광인 행태\"",
+     "url": "https://n.news.naver.com/article/014/0005612906"
+    },
+    {
+     "press": "JTBC",
+     "title": "이 대통령 \"권력 얻거나 잃었을 때 광인 행태 보이는 사람 있다\"",
+     "url": "https://n.news.naver.com/article/437/0000523506"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "\"봉툿값 좀 빼줘\"⋯알바생 어깨 '툭' 친 70대 암 환자, 폭행 혐의로 법정행",
+   "url": "https://n.news.naver.com/article/031/0001080293",
+   "press": "아이뉴스24",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "부산일보",
+     "title": "봉툿값 100원 아끼려던 70대, 폭행 혐의로 재판… \"각박한 현실, 부끄러워\"",
+     "url": "https://n.news.naver.com/article/082/0001409982"
+    },
+    {
+     "press": "SBS",
+     "title": "봉툿값 깎으려 알바생 어깨 '찰싹'…70대 법정 눈물 호소",
+     "url": "https://n.news.naver.com/article/055/0001407462"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 서울중앙지법 부장판사회의 소집…탄핵 규탄 논의",
+   "url": "https://n.news.naver.com/article/422/0000932083",
+   "press": "연합뉴스TV",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "뉴시스",
+     "title": "[속보]서울중앙지법 부장판사회의 소집 결정…\"부당 탄핵 반대\" 안건",
+     "url": "https://n.news.naver.com/article/003/0014358522"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "李대통령 “권력은 사람을 추하고 간악하게 만들 수도…절대반지와 같은 것”",
+   "url": "https://n.news.naver.com/article/009/0005771998",
+   "press": "매일경제",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "JTBC",
+     "title": "이 대통령 \"권력 얻거나 잃었을 때 광인 행태 보이는 사람 있다\"",
+     "url": "https://n.news.naver.com/article/437/0000523506"
+    },
+    {
+     "press": "MBN",
+     "title": "이 대통령 \"권력 얻거나 잃으며 해악 끼치는 사람 안타까워\"",
+     "url": "https://n.news.naver.com/article/057/0001980804"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] ‘여야 대통령감’ 조국이 김민석 첫 추월…진보층 曺 25.5% 金 13.9% 정청래 13.6%",
+   "url": "https://n.news.naver.com/article/029/0003062388",
+   "press": "디지털타임스",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "유시민 \"이 대통령 점점 윤석열 닮아가‥최민희 징계는 숙청\"",
-   "url": "https://n.news.naver.com/article/214/0001539315",
-   "press": "MBC",
-   "why": "언론사 7곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "시사저널",
-     "title": "유시민, 최민희 징계에 \"권력자의 이상주의자 숙청…민주당 망해가는 증상\"",
-     "url": "https://n.news.naver.com/article/586/0000143420"
-    },
-    {
-     "press": "중앙일보",
-     "title": "유시민 “李, 尹 닮아간다…최민희 징계, 민주당 망해가는 증상”",
-     "url": "https://n.news.naver.com/article/025/0003569333"
-    },
-    {
-     "press": "조선비즈",
-     "title": "유시민 ”李대통령, 尹 닮아가…최민희 징계, 당 망해가는 증상”",
-     "url": "https://n.news.naver.com/article/366/0001208665"
-    },
-    {
-     "press": "오마이뉴스",
-     "title": "유시민 \"이 대통령, 윤석열 닮아가... 민주당, 사냥개로 개혁파 물어죽여\"",
-     "url": "https://n.news.naver.com/article/047/0002537998"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "또 흉기 참극…대전서 30대 남성, 여성 살해",
-   "url": "https://n.news.naver.com/article/057/0001980745",
-   "press": "MBN",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "KBS",
-     "title": "“빚이 많아서”…대전서 여성 살해한 30대 검거",
-     "url": "https://n.news.naver.com/article/056/0012305101"
-    },
-    {
-     "press": "이데일리",
-     "title": "\"남자가 흉기 들고 있다\" 대전서 30대女 끝내 사망...30대男 긴급체포",
-     "url": "https://n.news.naver.com/article/018/0006418530"
-    },
-    {
-     "press": "부산일보",
-     "title": "대전서 '빚 갚으려' 모르는 여성 흉기 살해…맘카페 \"비명 집에서 들었다\"",
-     "url": "https://n.news.naver.com/article/082/0001409958"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보]‘오마하의 현자’ 워런 버핏 별세…망해가던 직물회사 버크셔 인수해 시총 1조달러 거대 기업으로 키워",
-   "url": "https://n.news.naver.com/article/087/0001234914",
-   "press": "강원일보",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "파이낸셜뉴스",
-     "title": "[속보] '오마하의 현인' 워렌 버핏, 96세로 별세",
-     "url": "https://n.news.naver.com/article/014/0005612803"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "유시민, 민주당·청와대에 작심 비판…\"최민희 징계, 당 망해가는 증상\"",
-   "url": "https://n.news.naver.com/article/437/0000523444",
-   "press": "JTBC",
+   "title": "유시민 직격 이튿날…이 대통령 “권력 잃으며 자신까지 잃고 해악, 안타까워”",
+   "url": "https://n.news.naver.com/article/028/0002834953",
+   "press": "한겨레",
    "why": "언론사 5곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "시사저널",
-     "title": "유시민, 최민희 징계에 \"권력자의 이상주의자 숙청…민주당 망해가는 증상\"",
-     "url": "https://n.news.naver.com/article/586/0000143420"
+     "press": "국민일보",
+     "title": "李 “권력 얻거나 잃으면서 해악 끼치는 사람 안타까워”",
+     "url": "https://n.news.naver.com/article/005/0001888736"
     },
     {
-     "press": "중앙일보",
-     "title": "유시민 “李, 尹 닮아간다…최민희 징계, 민주당 망해가는 증상”",
-     "url": "https://n.news.naver.com/article/025/0003569333"
+     "press": "파이낸셜뉴스",
+     "title": "유시민 비판 이튿날…李 \"권력 얻거나 잃고 극단적 광인 행태\"",
+     "url": "https://n.news.naver.com/article/014/0005612906"
     },
     {
-     "press": "조선비즈",
-     "title": "유시민 ”李대통령, 尹 닮아가…최민희 징계, 당 망해가는 증상”",
-     "url": "https://n.news.naver.com/article/366/0001208665"
+     "press": "미디어오늘",
+     "title": "이 대통령 \"권력 잃고 극단적 광인 행태 보이는 사람들\" 유시민 겨냥?",
+     "url": "https://n.news.naver.com/article/006/0000139060"
     },
     {
-     "press": "TV조선",
-     "title": "유시민 \"최민희 징계, 당 망해가는 증상…윤리심판원은 사냥개\"",
-     "url": "https://n.news.naver.com/article/448/0000654642"
+     "press": "MBN",
+     "title": "이 대통령 \"권력 얻거나 잃으며 해악 끼치는 사람 안타까워\"",
+     "url": "https://n.news.naver.com/article/057/0001980804"
     }
    ]
   }
