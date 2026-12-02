@@ -11242,5 +11242,75 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-02_1200_unclaimed-retirement-pension-billions/video.mp4"
   },
   "seconds": 2284
+ },
+ {
+  "key": "2026-12-02-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-02T18:00:00+09:00",
+  "started": "2026-12-02T15:33:48.773000+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-02_1800_debtor-friend-wedding-gift-letter/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-02_1800_debtor-friend-wedding-gift-letter/video."
+  },
+  "open_bg": false,
+  "quote_voices": 6,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-189020/",
+   "https://pixabay.com/videos/id-19259/",
+   "https://pixabay.com/videos/id-274614/",
+   "https://pixabay.com/videos/id-26450/",
+   "https://pixabay.com/videos/id-35392/",
+   "https://pixabay.com/photos/hands-phone-smartphone-electronics-1851218/",
+   "https://pixabay.com/photos/wallet-coins-magnifying-glass-2292428/"
+  ],
+  "cc_clips": [],
+  "duration": 39.45,
+  "matches": [
+   0.97,
+   1.0,
+   0.92,
+   0.92,
+   0.94,
+   1.0,
+   0.97,
+   0.97,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.97,
+   0.97,
+   0.89,
+   0.99
+  ],
+  "sfx": 15,
+  "illustrations": 10,
+  "cuts": 16,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "결국 추심 멈추게 했다는 축의금 봉투 속 편지 #shorts",
+  "source_post": "https://n.news.naver.com/article/030/0003492077",
+  "facts_used": [
+   "파이낸셜뉴스 2026-12-01 (11/29 스레드, 신용정보회사 직원 글): 약 3000만 원 2년 미상환·추심 의뢰, 결혼식에 지폐 섞인 7만 2000원+손편지, 식사 안 하고 떠남, '위약금을 물더라도 채권추심 계약을 해지하고 싶다', '저는 이 돈이 없어도 살 수 있을 것 같다', 직원 '혹시 친구분이 꾸민 작전은 아니겠느냐', '내가 과거에 정말 힘들었을 때 누구보다 먼저 달려와 줬던 좋은 친구였다', 누리꾼 '…얼마나 탈탈 털어 모았을지 진심이 느껴진다' — https://www.fnnews.com/news/202612011118144241",
+   "인사이트 (편지 '결혼 축하한다 친구야'·'정말 미안하다'·'네 돈은 꼭 갚을게'·'밥은 안 먹고 간다', 누리꾼 '진심 어린 말과 마음이 천 냥 빚을 갚았다') — https://www.insight.co.kr/news/584227",
+   "세계뉴스통신 (같은 편지·누리꾼 반응, 위약금 없이 해지) — https://www.segyenewsagency.com/news/articleView.html?idxno=644250",
+   "세계일보 2026-12-01 (뉴시스 인용: 3000만 원 2년, 7만 2000원·손편지, '네 돈은 꼭 갚을게', 위약금 없이 계약 해지) — https://www.segye.com/newsView/20261201512118",
+   "위키트리 2026-11-30 (2년, 추심 직원이 '작전 아니냐' 물었다가 핀잔, 회수 가능성 낮은 채권으로 소명해 위약금 없이 해지) — https://www.wikitree.co.kr/articles/1179092",
+   "inbox 2026-12-02 15:14 news_hot 전자신문 '\"밥은 안먹고 간다\"…3000만원 빚진 친구가 남긴 축의금 7만2000원 \"꼭 갚을게\"' — https://n.news.naver.com/article/030/0003492077"
+  ],
+  "slug": "2026-12-02_1800_debtor-friend-wedding-gift-letter",
+  "late": false,
+  "video_id": "yt9FZ1tZr7U",
+  "url": "https://youtube.com/shorts/yt9FZ1tZr7U",
+  "privacy": "private",
+  "scheduled_for": "2026-12-02T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b0fc3d4587c7033f5a2f024",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-02T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-02_1800_debtor-friend-wedding-gift-letter/video.mp4"
+  },
+  "seconds": 2057
  }
 ]
