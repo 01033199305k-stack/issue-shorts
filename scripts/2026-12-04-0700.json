@@ -1,0 +1,563 @@
+{
+ "skip": false,
+ "skip_reason": "",
+ "slug": "koo-jawook-308-farewell-comments",
+ "title_lines": [
+  "작별 인사 아니라던",
+  "우승 주장의 계약서"
+ ],
+ "credit": "",
+ "segments": [
+  {
+   "text": "작별 인사 아니라던 우승 주장의 계약서",
+   "say": "작별 인사 아니라던 우승 주장의 계약서",
+   "sfx": "exclaim",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "작별 인사 아니라던\n우승 주장의 계약서",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "삼성 우승 주장 구자욱이 SSG로 떠났는데,",
+   "say": "삼성 우승 주장 구자욱이 에스에스지로 떠났는데,",
+   "sfx": "whoosh",
+   "join": true,
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서",
+   "visual": {
+    "bg": "field",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "野球 選手",
+       "野球 バッター",
+       "野球"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "⚾",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "baseball stadium night",
+     "baseball field",
+     "stadium lights"
+    ],
+    "cc": [
+     "incheon baseball stadium",
+     "korean baseball stadium"
+    ],
+    "cam": "punch"
+   }
+  },
+  {
+   "text": "8년 308억, 프로야구 역대 최고액임.",
+   "say": "팔 년 삼백팔억, 프로야구 역대 최고액임.",
+   "sfx": "punch",
+   "cap": "hit",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "FA 계약서",
+      "lines": [
+       "계약 기간 8년",
+       "총액 308억 원",
+       "프로야구 역대 최고액"
+      ],
+      "mark": 1,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "근데 팬들이 꺼낸 건 지난달 SNS 글이었음.",
+   "say": "근데 팬들이 꺼낸 건 지난달 에스엔에스 글이었음.",
+   "sfx": "whoosh",
+   "tone": "소곤소곤 비밀 털어놓듯 낮게, 발음은 또박또박",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "スマートフォン 男性",
+       "スマホ 見る 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📱",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "tr": "whoosh"
+   }
+  },
+  {
+   "text": "‘작별 인사 아닙니다!’라고 올렸는데,",
+   "say": "작별 인사 아닙니다라고 올렸는데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "sms",
+      "from": "구자욱 SNS",
+      "lines": [
+       "작별 인사",
+       "아닙니다!"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "다들 이걸 남는다는 신호로 받았다고.",
+   "say": "다들 이걸 남는다는 신호로 받았다고.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ファン 応援",
+       "応援 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💙",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "baseball stadium",
+     "stadium seats"
+    ]
+   }
+  },
+  {
+   "text": "그러자 인스타 댓글창이 쑥대밭이 됨.",
+   "say": "그러자 인스타 댓글창이 쑥대밭이 됨.",
+   "sfx": "whoosh",
+   "cap": "hit",
+   "tone": "기가 막혀 피식 헛웃음 섞인 어이없는 말투로",
+   "visual": {
+    "bg": "red",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "怒る 男性",
+       "怒る 会社員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "grok": {
+     "prompt": "Medium shot of a man in his thirties with short black hair and a navy hoodie sitting on a sofa at night, staring at his phone as dozens of speech bubbles burst out of the screen around him, dim living room lit by the phone glow, slow push-in camera"
+    }
+   }
+  },
+  {
+   "text": "“작별 인사 아니라며??”",
+   "say": "작별 인사 아니라며??",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ショック 男性",
+       "落ち込む 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "❓",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“내가 암흑기 야구를 왜 봤는데”",
+   "say": "내가 암흑기 야구를 왜 봤는데",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "テレビ 野球 観戦",
+       "テレビ 見る 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📺",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "baseball game tv",
+     "television screen night"
+    ]
+   }
+  },
+  {
+   "text": "좋아요 200개 넘게 받은 댓글은 이거였음.",
+   "say": "좋아요 이백 개 넘게 받은 댓글은 이거였음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "👍",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "baseball glove",
+     "baseball ball"
+    ]
+   }
+  },
+  {
+   "text": "“골글까진 삼성 이름으로 받고 이적했어야지”",
+   "say": "골글까진 삼성 이름으로 받고 이적했어야지",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "hotel",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "トロフィー",
+       "優勝 トロフィー"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🏆",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "근데 반대쪽 댓글도 꽤 달렸음.",
+   "say": "근데 반대쪽 댓글도 꽤 달렸음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "sky",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "拍手 男性",
+       "拍手"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👏",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "tr": "whoosh"
+   }
+  },
+  {
+   "text": "“덕분에 기억에 남는 우승시즌이 됐다”",
+   "say": "덕분에 기억에 남는 우승시즌이 됐다",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "field",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "優勝 胴上げ",
+       "胴上げ"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎉",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "fireworks night sky",
+     "confetti celebration"
+    ]
+   }
+  },
+  {
+   "text": "“SSG 가서 행복하세요”",
+   "say": "에스에스지 가서 행복하세요",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "手を振る 男性",
+       "見送る 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👋",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "구자욱은 감사하고 죄송한 마음이 크다고 함.",
+   "say": "구자욱은 감사하고 죄송한 마음이 크다고 함.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "hotel",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "お辞儀 男性",
+       "謝る 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🙇",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "당근엔 벌써 삼성 유니폼 매물이 줄줄이 올라옴.",
+   "say": "당근엔 벌써 삼성 유니폼 매물이 줄줄이 올라옴.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ユニフォーム",
+       "スポーツ ユニフォーム"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📦",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "baseball jersey",
+     "sports jersey"
+    ]
+   }
+  },
+  {
+   "text": "근데 SSG에서 받은 등번호도 그대로 5번이었다고.",
+   "say": "근데 에스에스지에서 받은 등번호도 그대로 오 번이었다고.",
+   "sfx": "stamp",
+   "cap": "hit",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게",
+   "visual": {
+    "bg": "field",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "5️⃣",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "stamp"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "野球 ユニフォーム",
+       "ユニフォーム 背番号"
+      ],
+      "pos": "center",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "baseball field night",
+     "stadium lights night"
+    ],
+    "tr": "flash"
+   }
+  },
+  {
+   "text": "번호는 그대로, 색만 바뀐 셈임.",
+   "say": "번호는 그대로, 색만 바뀐 셈임.",
+   "sfx": "none",
+   "cap": "react",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게",
+   "visual": {
+    "bg": "sky",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "驚く 男性",
+       "びっくり 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🔄",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  }
+ ],
+ "youtube": {
+  "title": "작별 인사 아니라던 우승 주장의 계약서 #shorts",
+  "description": "삼성 라이온즈를 우승으로 이끈 주장 구자욱이 SSG 랜더스와 8년 총액 308억 원, 프로야구 역대 최고액 계약을 맺었다.\n삼성 팬들은 지난달 '작별 인사 아닙니다!'라는 글을 꺼내 들었고, 댓글은 아쉬움과 응원으로 갈렸다.\n구자욱은 삼성 팬들에게 감사함과 죄송한 마음이 크다고 밝혔다.\n\n※ AI 음성으로 제작했습니다.\n#구자욱 #SSG랜더스 #삼성라이온즈 #FA #프로야구 #shorts",
+  "tags": [
+   "구자욱",
+   "구자욱 SSG",
+   "구자욱 308억",
+   "삼성 라이온즈",
+   "SSG 랜더스",
+   "프로야구 FA",
+   "역대 최고액",
+   "야구 쇼츠"
+  ]
+ },
+ "source_post": "https://www.hankyung.com/article/202612037926H",
+ "facts_used": [
+  "뉴시스 2026-12-03: SSG 랜더스, 구자욱과 8년 총액 308억 원(계약금 150억·연봉 129억·옵션 29억) — FA·비FA 통틀어 역대 최고, 종전 최고는 노시환 올해 2월 한화 11년 307억 원 비FA 다년 계약; 소감 '15년간 지금의 나를 만들어 준 삼성…' — https://www.newsis.com/view/NISX20261203_0003894486",
+  "한국경제 2026-12-03: '마곡 집 안 샀다던 구자욱…1시간 반 뒤 308억 초대형 계약' (news_hot), 계약 조건 동일 — https://www.hankyung.com/article/202612037926H",
+  "위키트리 2026-12-03: 11월 26일 밤 SNS '작별 인사 아닙니다!', 팬들은 잔류 신호로 받아들임; 인스타 댓글 '작별 인사 아니라며??'·'내가 암흑기 야구를 왜 봤는데'·'…골글(골든글러브 시상식)까진 삼성 이름으로 받고 이적했어야지'(좋아요 200개 이상)·'덕분에 기억에 남는 우승시즌이 됐다'·'SSG 가서 행복하세요'·'…5번째 영구결번 기대하면서 등번호 5번'; 구자욱 입장 '삼성 팬분들을 생각하면 감사함과 죄송한 마음이 크다'; 사진 설명 '입단식에서 등번호 5번이 새겨진 자신의 유니폼을 들고', '한국시리즈 우승을 이끈 캡틴 구자욱' — https://www.wikitree.co.kr/articles/1180134",
+  "일간스포츠 2026-12-03: 중고 거래 플랫폼 '당근'에 구자욱 마킹 삼성 유니폼 매물이 잇따라 올라옴 — https://isplus.com/article/view/isp202612030203",
+  "스포티비뉴스·서울신문 2026-12-03: 8년 308억 SSG 이적 동일 보도 — https://www.spotvnews.co.kr/news/articleView.html?idxno=1023239 , https://www.seoul.co.kr/news/sport/baseball/2026/12/03/20261203500185"
+ ],
+ "brief": "점수(사건 30): 이게됨 4(일주일 전 '작별 인사 아닙니다!' → 8년 308억 역대 최고액 이적) / 궁금증 4(팬들이 왜 그 글을 꺼냈나, 등번호는 어떻게 됐나를 끝까지 숨김) / 감정 4×2=8(15년 응원한 팬들의 배신감 vs 박수로 보내자) / 대상 5(프로야구·삼성·SSG, 30~50대 남성 시청자 핵심 관심사) / 판정 5(골든글러브까진 삼성 이름으로 받았어야 vs 프로는 계약, 갈림) + 화제 +5 = 31\n지금 가장 뜨거운 5개 (inbox 2026-12-04 04:12, gather 수동 실행 success, 에펨·개드립 수집 실패): ①계엄 2년·옥중 기도문(더쿠 958·디시 490·news_hot 다수 — 정치라 제외) ②구자욱 308억 SSG 이적(news_hot 한국경제 '마곡 집 안 샀다던 구자욱…308억', 커뮤니티 동시 단어 '구자욱'(디시·엠팍)·'1년', 구글 급상승 '페덱' 기사도 구자욱 이적 — 채택) ③68년생 재고용·73년생 정년 65세(news_hot 서울경제 — 정당 특위 법안·재계 공방이라 오늘은 보류, 다음 회차 후보) ④자녀 셋 데리고 축의금 10만 원(news_hot 서울신문 — 최근 2주 축의금 편 3개라 반복) ⑤팁 문화 들어오면 좋겠다는 글(네이트판, 베스트 댓글 4개 모두 반대 한쪽이라 갈림 약함). 그 밖에 인천 남학생 폭행·5호선 난투극(폭력)·포르쉐 사고(사고 중심)·비트코인(투자) 제외\n화제: 구자욱 8년 308억 SSG 이적과 삼성 팬 댓글 (news_hot 한국경제 12/3, 커뮤니티 동시 단어 '구자욱' 디시·엠팍, 구글 급상승 '페덱' 관련 기사 '308억 구자욱 떠난 지 하루 만에')\n레인: 사건 — 07시 사건 자리. 스포츠 화제를 팬 댓글 배틀로\n유행: 구자욱 (커뮤니티 동시 단어 디시·엠팍) / 페덱 (구글 급상승, 같은 이적 소식)\n구조: 시작=삼성 우승 주장 구자욱이 SSG와 8년 308억(역대 최고) / 커짐=팬들이 지난달 '작별 인사 아닙니다!' 글을 꺼냄→인스타 댓글창 쑥대밭→좋아요 200개 '골글까진 삼성 이름으로' / 뒤집힘=반대쪽 '덕분에 기억에 남는 우승시즌'·'SSG 가서 행복하세요' / 정체=구자욱 '감사함과 죄송한 마음이 크다'(대본은 '감사하고 죄송한 마음이 크다'로 줄임) / 그 뒤=당근에 삼성 유니폼 매물, SSG 등번호도 5번 그대로\n댓글: 5개 (위키트리 2026-12-03 '308억에 SSG 간 구자욱…댓글창 쑥대밭 됐다' 기사 본문 WebFetch: '작별 인사 아니라며??'·'내가 암흑기 야구를 왜 봤는데'·'15년 동안 응원한 사람들한테 최소한의 고마움이라도 있었으면 골글(골든글러브 시상식)까진 삼성 이름으로 받고 이적했어야지'(좋아요 200개 이상, 뒤 문장만 잘라 씀)·'덕분에 기억에 남는 우승시즌이 됐다'·'SSG 가서 행복하세요')\n첫장면: 사람 (우승 주장 + 308억)\n훅 3안: ①'삼성 우승 주장 구자욱이 SSG로 떠났는데, 8년 308억 역대 최고액'(채택 — 글 카드보다 한 발 나간 사람+숫자) ②'일주일 전 작별 인사 아니라던 선수가 308억에 도장'(제목과 겹침) ③'팬들이 당근에 유니폼을 내놓기 시작함'(결말을 너무 일찍 씀). 글 카드·제목 3안: '작별 인사 아니라던 우승 주장의 계약서'(채택 — 결국·현재 안 씀, 사람 아닌 '계약서'로 끝) · '308억에 떠난 우승 주장의 등번호'(답을 너무 드러냄) · '삼성 팬들이 당근에 내놓은 유니폼'(누구 얘기인지 늦게 나옴)\n이해검사: 삼성을 우승으로 이끈 주장 구자욱이 지난달 '작별 인사 아닙니다!'라고 올렸다가 SSG와 8년 308억 역대 최고액 계약을 하자, 팬들 댓글이 '작별 인사 아니라며', '골글까진 삼성 이름으로 받고 갔어야지'와 '덕분에 우승시즌', 'SSG 가서 행복하세요'로 갈렸고, 구자욱은 감사하고 죄송하다고 했으며, 당근엔 유니폼이 올라오는데 SSG 등번호도 5번 그대로였다.\n그림대조: 완료 (글 카드·야구 선수+야구장 영상·계약서 문서·폰 보는 남성(밤)·SNS 문자 소품·응원 팬+관중석 사진·화난 남성+재연·충격 남성·TV 야구 보는 남성+TV 영상·👍 사진만(야구 글러브)·트로피(시상식 호텔)·박수·헹가래+불꽃 영상·손 흔드는 남성(거리)·인사하는 남성·유니폼+저지 사진·5번+야구장 영상·놀란 남성 — 한국 이야기, 일본 지도·국기·엔화 없음, video/pic/cc 에 사람·구단 로고 검색어 없음)\n주의: 마곡 집 소문 부인('그런 적 없다')은 한국경제 한 곳에서만 확인돼 대본에서 뺌(거짓말로 읽힐 위험도 있음). 3억 기부설은 보도 확인 못 해 뺌. 구단 로고·선수 사진·인스타 캡처는 쓰지 않음, 'SSG 랜더스 제공' 사진은 기업 제공이라 photo 안 씀. 댓글 작성자 닉네임 없음. 욕설·조롱성 댓글('역대급 뒤통수', '돈 따라가네')은 고르지 않음."
+}
