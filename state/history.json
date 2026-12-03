@@ -11449,5 +11449,71 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-03_1200_toast-parttimer-two-hands-video/video.mp4"
   },
   "seconds": 2510
+ },
+ {
+  "key": "2026-12-03-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-03T18:00:00+09:00",
+  "started": "2026-12-03T15:21:27.722512+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-03_1800_ai-phone-agent-hung-up/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-03_1800_ai-phone-agent-hung-up/video.mp4', '--detail', 'low"
+  },
+  "open_bg": true,
+  "quote_voices": 1,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-148208/",
+   "https://pixabay.com/photos/hands-phone-smartphone-electronics-1851218/",
+   "https://pixabay.com/videos/id-26450/",
+   "https://pixabay.com/videos/id-11720/",
+   "https://pixabay.com/videos/id-198916/",
+   "https://pixabay.com/photos/smartphone-mobile-phone-cell-phone-564155/",
+   "https://pixabay.com/videos/id-299150/"
+  ],
+  "cc_clips": [],
+  "duration": 24.95,
+  "matches": [
+   0.97,
+   0.91,
+   0.92,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.98,
+   0.98,
+   0.98,
+   0.96
+  ],
+  "sfx": 10,
+  "illustrations": 8,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "비서 / 피클이 (55)",
+   "인사말 / 끝나자마자 (55)"
+  ],
+  "title": "고객센터들이 줄줄이 전화 막았다는 AI 비서 #shorts",
+  "source_post": "https://www.hankyung.com/article/2026112349581",
+  "facts_used": [
+   "중앙일보(미주중앙 게재) 2026-11-10 서지원 기자 '1위 돌풍 AI 피클…주문·약속 척척, 전화 상대는 끊었다': 10일 국내 애플 앱스토어 생산성 무료 앱 1위, 헬스장 회원권 문의 전화는 AI 음성을 스팸으로 여겨 여러 차례 끊겨 실패 — https://www.koreadaily.com/article/20261110014040989 , https://www.koreadaily.com/article/20261110070256365",
+   "한국경제 2026-11-23 이영애·유지희 기자 'AI 에이전트 피클 확산에 통신3사·네이버 전화 빗장': SKT는 AI가 전화하면 연락처를 받아 상담사가 가입자에게 직접 다시 전화, KT는 본인확인 필요 시 가입자가 직접 연락하도록 안내, LG유플러스는 AI와 직접 상담하지 않는 것이 원칙, 네이버는 응대하지 않기로, 위임 범위 확인·책임 소재 불분명이 이유, 음식점이 AI 예약 전화를 스팸으로 오인해 끊음, 출시 약 한 달 만에 MAU 20만 명 — https://www.hankyung.com/article/2026112349581",
+   "뉴데일리 2026-11-26 강필성 기자 체험기: 부서 선배는 AI 인사말이 끝나자마자 전화를 끊음, 후배는 '네?'라며 황당해했지만 결국 보고를 시작, 공연 장소를 묻자 딸이 힙합 페스티벌 이름을 대자 AI가 '그것은 행사 이름이죠. 장소를 말씀해주세요', SK텔레콤·KT·LG유플러스 고객센터가 피클 전화 상담 제한 — https://biz.newdaily.co.kr/site/data/html/2026/11/26/2026112650113.html",
+   "한국경제 2026-12-03 권용훈의 트렌드워치(구글 급상승 '피클' 5000+ 연결 기사) — https://www.hankyung.com/article/202612023674i"
+  ],
+  "slug": "2026-12-03_1800_ai-phone-agent-hung-up",
+  "late": false,
+  "video_id": "mdDLq6cQdYQ",
+  "url": "https://youtube.com/shorts/mdDLq6cQdYQ",
+  "privacy": "private",
+  "scheduled_for": "2026-12-03T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b111127f0f85dd52c632bf5",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-03T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-03_1800_ai-phone-agent-hung-up/video.mp4"
+  },
+  "seconds": 1730
  }
 ]
