@@ -11375,5 +11375,79 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-03_0700_dam-village-pension-demand/video.mp4"
   },
   "seconds": 1533
+ },
+ {
+  "key": "2026-12-03-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-03T12:00:00+09:00",
+  "started": "2026-12-03T09:21:44.423300+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-03_1200_toast-parttimer-two-hands-video/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-03_1200_toast-parttimer-two-hands-video/video.mp4'"
+  },
+  "open_bg": false,
+  "quote_voices": 5,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-186709/",
+   "https://pixabay.com/videos/id-237021/",
+   "https://pixabay.com/videos/id-363522/",
+   "https://pixabay.com/photos/clean-rag-cleaning-rags-household-571679/",
+   "https://pixabay.com/videos/id-267/",
+   "https://pixabay.com/videos/id-27999/",
+   "https://pixabay.com/videos/id-11323/",
+   "https://pixabay.com/photos/club-sandwich-fast-food-snack-fries-3538455/"
+  ],
+  "cc_clips": [],
+  "duration": 38.47,
+  "matches": [
+   0.97,
+   1.0,
+   1.0,
+   0.98,
+   0.85,
+   1.0,
+   1.0,
+   0.96,
+   0.96,
+   1.0,
+   0.94,
+   1.0,
+   0.93,
+   0.97,
+   0.98,
+   1.0
+  ],
+  "sfx": 16,
+  "illustrations": 11,
+  "cuts": 16,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "혼자 / 동시에 (55)",
+   "알바 / 영상이 (55)"
+  ],
+  "title": "653만 뷰 터진 토스트 알바생의 두 손 #shorts",
+  "source_post": "https://www.mt.co.kr/society/2026/12/01/2026120114102311246",
+  "facts_used": [
+   "AI경기방송 2026-12-02 명희진 기자: 11월 25일 유튜브 채널 '이순채'에 '이삭토스트 1인칭 알바생 시점' 업로드, 2일 오후 2시 기준 조회 653만 회·댓글 7천여 개, 4년간 일한 알바생이 달걀·옥수수·식빵·베이컨·감자튀김·수프를 동시에 조리, 댓글 '1인이 3인 몫을 거뜬히 해낸다' — https://www.kfm.co.kr/news/2026120273831",
+   "머니투데이 2026-12-01 이재윤 기자: 조회 501만 회·좋아요 4만·댓글 5,400여 개, 4년째 근무, 별도 설명·편집 없이 촬영, 식재료 만지는 손과 조리 도구 다루는 손을 구분, 댓글 '4년이면 오래했다. 이 정도면 알바 아니고 직원이다'·'장갑 낀 손과 안 낀 손의 역할 분담이 확실하다'·'이삭은 이 사람한테 가게 하나 줘라…'·'이거 보고 다음 날 바로 이삭토스트 시켰다' — https://www.mt.co.kr/society/2026/12/01/2026120114102311246",
+   "뉴시스 2026-12-01(네이트 뉴스): 조회 500만 회 넘김·댓글 5,900여 개 — https://m.news.nate.com/view/20261201n37374",
+   "중앙일보 2026-12-02 신혜연 기자: '사장님 전생에 나라 구했나' 토스트 알바생 600만 조회수 — https://m.news.nate.com/view/20261202n26660",
+   "서울신문 2026-07-20: 19일 '여름 설빙 알바 체감하기' 영상, 파란 위생 장갑을 낀 채 그릇·시럽통·걸레·과자·망고 등을 차례로 만짐, 논란 뒤 직원이 원본 삭제 — https://m.seoul.co.kr/news/2026/07/20/20260720500005",
+   "구글 급상승(inbox 2026-12-03 09:13): '이삭토스트' 200+"
+  ],
+  "slug": "2026-12-03_1200_toast-parttimer-two-hands-video",
+  "late": false,
+  "video_id": "bEc_gFtPD3g",
+  "url": "https://youtube.com/shorts/bEc_gFtPD3g",
+  "privacy": "private",
+  "scheduled_for": "2026-12-03T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b10bfe4ed0f95bcaf5e5bc8",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-03T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-03_1200_toast-parttimer-two-hands-video/video.mp4"
+  },
+  "seconds": 2510
  }
 ]
