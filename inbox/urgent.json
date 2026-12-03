@@ -1,128 +1,43 @@
 {
- "detected_at": "2026-12-03T13:52+09:00",
+ "detected_at": "2026-12-03T15:13+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "이 대통령 “2년 전 친위쿠데타 좌절시킨 위대한 국민…감사하고 존경·사랑”",
-   "url": "https://n.news.naver.com/article/449/0000369469",
-   "press": "채널A",
-   "why": "언론사 8곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "강원일보",
-     "title": "李대통령 “2년 전 오늘 밤 대다수 국민이 목숨 걸도 싸워 성공 확률 90%라는 친위 쿠데타 좌절시켜…위대한 국민 여러분 감사하고 존경”",
-     "url": "https://n.news.naver.com/article/087/0001235190"
-    },
-    {
-     "press": "연합뉴스",
-     "title": "李대통령 \"친위쿠데타 저지한 국민의 뜻 따라 분골쇄신할 것\"",
-     "url": "https://n.news.naver.com/article/001/0016477831"
-    },
-    {
-     "press": "한겨레",
-     "title": "이 대통령 “국민이 육탄으로 친위쿠데타 저지…분골쇄신하겠다”",
-     "url": "https://n.news.naver.com/article/028/0002835159"
-    },
-    {
-     "press": "MBN",
-     "title": "이 대통령 \"성공확률 90% 친위쿠데타, 국민이 막아…감사하고 존경\"",
-     "url": "https://n.news.naver.com/article/057/0001980966"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 인권위, '윤석열 방어권 보장 권고' 대국민 사과",
-   "url": "https://n.news.naver.com/article/052/0002441652",
-   "press": "YTN",
+   "title": "[속보]윤석열·김건희, 계엄 2년에 옥중기도문…\"대적 세력 다스려주시옵소서\"",
+   "url": "https://n.news.naver.com/article/277/0005851581",
+   "press": "아시아경제",
    "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "아시아경제",
-     "title": "[속보]인권위, '尹 방어권 보장 권고' 대국민 사과…반대 위원들 불참",
-     "url": "https://n.news.naver.com/article/277/0005851400"
+     "press": "한국경제",
+     "title": "[속보] 尹, 계엄 2년에 옥중기도문 공개…\"대적세력 다스려달라\"",
+     "url": "https://n.news.naver.com/article/015/0005361525"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 대법, 김건희 '매관매직' 징역 5년 확정",
-   "url": "https://n.news.naver.com/article/629/0000557996",
-   "press": "더팩트",
-   "why": "[속보] 기사 + 언론사 8곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "조선일보",
-     "title": "’12·3 비상계엄' 2년 되는 날… 김건희 매관매직 징역 5년 확정",
-     "url": "https://n.news.naver.com/article/023/0004013229"
-    },
-    {
-     "press": "KBS",
-     "title": "김건희 ‘매관매직’ 징역 5년 확정…‘바쉐론 시계’ 무죄 유지",
-     "url": "https://n.news.naver.com/article/056/0012306194"
-    },
-    {
-     "press": "한국일보",
-     "title": "[속보] 김건희 '매관매직' 징역 5년 확정… 대법, 바쉐론 시계는 무죄 인정",
-     "url": "https://n.news.naver.com/article/469/0000969261"
-    },
-    {
-     "press": "MBC",
-     "title": "김건희 '매관매직' 징역 5년 확정‥바쉐론 시계 수수 무죄",
-     "url": "https://n.news.naver.com/article/214/0001539722"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보]청와대 \"전작권 전환 거의 마지막…연합사 해체, 사실 아냐\"",
-   "url": "https://n.news.naver.com/article/014/0005613781",
-   "press": "파이낸셜뉴스",
+   "title": "[속보] \"중국, 북핵 인정 못할 것\" 일축한 청와대... \"중국의 침묵, 가볍게 보진 않아\"",
+   "url": "https://n.news.naver.com/article/469/0000969288",
+   "press": "한국일보",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "李대통령 \"성공확률 90% 친위쿠데타, 국민이 목숨 걸고 함께 싸워 좌절\"",
-   "url": "https://n.news.naver.com/article/421/0009324073",
-   "press": "뉴스1",
-   "why": "언론사 6곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "강원일보",
-     "title": "李대통령 “2년 전 오늘 밤 대다수 국민이 목숨 걸도 싸워 성공 확률 90%라는 친위 쿠데타 좌절시켜…위대한 국민 여러분 감사하고 존경”",
-     "url": "https://n.news.naver.com/article/087/0001235190"
-    },
-    {
-     "press": "연합뉴스",
-     "title": "李대통령 \"친위쿠데타 저지한 국민의 뜻 따라 분골쇄신할 것\"",
-     "url": "https://n.news.naver.com/article/001/0016477831"
-    },
-    {
-     "press": "한겨레",
-     "title": "이 대통령 “국민이 육탄으로 친위쿠데타 저지…분골쇄신하겠다”",
-     "url": "https://n.news.naver.com/article/028/0002835159"
-    },
-    {
-     "press": "MBN",
-     "title": "이 대통령 \"성공확률 90% 친위쿠데타, 국민이 막아…감사하고 존경\"",
-     "url": "https://n.news.naver.com/article/057/0001980966"
-    }
-   ]
+   "title": "[속보] 서울 아파트값 2년8개월 만에 하락전환…마포도 내림세 [부동산360]",
+   "url": "https://n.news.naver.com/article/016/0002732182",
+   "press": "헤럴드경제",
+   "why": "[속보] 기사",
+   "related": []
   },
   {
    "kind": "news",
-   "title": "[속보]국민 47.6% “한동훈 복당 반대”…국힘 지지층선 찬반 팽팽-미디어토마토",
-   "url": "https://n.news.naver.com/article/021/0002837263",
-   "press": "문화일보",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "국민일보",
-     "title": "한동훈 복당 ‘반대’ 47.6%…국힘 지지층선 찬반 팽팽",
-     "url": "https://n.news.naver.com/article/005/0001888994"
-    }
-   ]
+   "title": "[속보] 대전 강도살인 피의자 영장심사 출석 \"유가족에게 죄송\"",
+   "url": "https://n.news.naver.com/article/656/0000194386",
+   "press": "대전일보",
+   "why": "[속보] 기사",
+   "related": []
   }
  ]
 }
