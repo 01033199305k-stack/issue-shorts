@@ -11721,5 +11721,76 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-04_1800_jang-yoonjeong-cover-song-credit/video.mp4"
   },
   "seconds": 1488
+ },
+ {
+  "key": "2026-12-05-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-05T07:00:00+09:00",
+  "started": "2026-12-05T04:18:23.987084+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-05_0700_cleaner-grandeur-police-report/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-05_0700_cleaner-grandeur-police-report/video.mp4', "
+  },
+  "open_bg": true,
+  "quote_voices": 5,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-189019/",
+   "https://pixabay.com/videos/id-11018/",
+   "https://pixabay.com/photos/broom-bristle-handle-broomstick-3204876/",
+   "https://pixabay.com/photos/transport-truck-layer-of-the-sun-4932521/",
+   "https://pixabay.com/videos/id-47516/",
+   "https://pixabay.com/videos/id-23232/",
+   "https://pixabay.com/photos/aluminum-aluminum-recycling-7288140/",
+   "https://pixabay.com/videos/id-1137/"
+  ],
+  "cc_clips": [],
+  "duration": 43.44,
+  "matches": [
+   1.0,
+   0.96,
+   0.96,
+   0.97,
+   0.98,
+   0.98,
+   0.98,
+   1.0,
+   1.0,
+   0.93,
+   1.0,
+   1.0,
+   0.93,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.96
+  ],
+  "sfx": 19,
+  "illustrations": 12,
+  "cuts": 20,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "경찰에 신고당한 환경미화원의 그랜저 #shorts",
+  "source_post": "https://n.news.naver.com/article/008/0005450946",
+  "facts_used": [
+   "머니투데이 2026-12-04 '차가 그랜저라서?…환경미화원 신고한 시민 \"이거 타고 청소하냐\"' (news_hot): 12월 3일 SNS에 경기 평택 송탄동 도로변 그랜저 사진과 '요즘 환경미화는 그랜저 타고 하나 봐', 번호판 앞 '평택시 환경미화원 공무수행' 안내문이 번호 일부 가림; 송탄지구대 '공무 수행 중인 차량', '환경미화 작업차로 3시간 정도 주차한다고 한다'; 신고자 댓글 '화물차를 타야 작업 효율이 좋은 것 아니냐', '…이게 작업성이 나오냐'; 현직 환경미화원 '본인이 맡은 담당 구역으로 개인 승용차를 타고 이동한다', 누리꾼 '환경미화원이 청소만 하는 것은 아니다'·'타면 안 되는 이유라도 있느냐'; 일부는 번호판 가림 지적; 자동차관리법 제10조 제5항 — https://n.news.naver.com/article/008/0005450946 (재게재 https://supple.kr/news/cmx8n8z1yjjypsra1xu2w1gdz)",
+   "스페셜타임스 2026-12-04 '평택 환경미화원 공무용 그랜저 신고…번호판 가림은 별도 쟁점': 같은 사실 확인, 자동차관리법 제10조 제5항 번호판 가림 금지, 번호판 가림은 별도 쟁점 — https://www.specialtimes.co.kr/news/articleView.html?idxno=494206"
+  ],
+  "slug": "2026-12-05_0700_cleaner-grandeur-police-report",
+  "late": false,
+  "video_id": "31qQaRJSfgk",
+  "url": "https://youtube.com/shorts/31qQaRJSfgk",
+  "privacy": "private",
+  "scheduled_for": "2026-12-04T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b131c991925655da3be3d83",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-04T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-05_0700_cleaner-grandeur-police-report/video.mp4"
+  },
+  "seconds": 2716
  }
 ]
