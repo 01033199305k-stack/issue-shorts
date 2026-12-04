@@ -11588,5 +11588,71 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-04_0700_koo-jawook-308-farewell-comments/video.mp4"
   },
   "seconds": 2130
+ },
+ {
+  "key": "2026-12-04-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-04T12:00:00+09:00",
+  "started": "2026-12-04T09:22:16.196291+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-04_1200_asian-games-military-exemption-cut/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-04_1200_asian-games-military-exemption-cut/vide"
+  },
+  "open_bg": true,
+  "quote_voices": 2,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-208387/",
+   "https://pixabay.com/videos/id-23258/",
+   "https://pixabay.com/videos/id-9005/",
+   "https://pixabay.com/photos/stadium-rows-of-seats-grandstand-2921657/",
+   "https://pixabay.com/videos/id-34951/"
+  ],
+  "cc_clips": [],
+  "duration": 27.21,
+  "matches": [
+   0.97,
+   0.98,
+   1.0,
+   0.98,
+   0.98,
+   1.0,
+   1.0,
+   0.97,
+   0.97,
+   1.0,
+   1.0,
+   0.97
+  ],
+  "sfx": 11,
+  "illustrations": 8,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "동메달 / 이상은 (55)"
+  ],
+  "title": "군대 가라는 권고 받은 아시안게임 금메달 #shorts",
+  "source_post": "https://imnews.imbc.com/news/2026/politics/article/6870685_36911.html",
+  "facts_used": [
+   "MBC 2026-12-03 단독 '병역특례 아시안게임 제외, 올림픽 3위 이상 유지 개편 권고': 병무청 연구용역 '예술·체육요원 제도의 합리적 개선 방안 연구' 최종 보고서, 하계·동계 아시안게임 편입 인정대회 제외 권고, 올림픽 3위 이상 유지, 아시안게임은 지역 대회라 국제적 대표성 차이·병역 형평성, 2009년~2026년 4월 편입 295명 중 219명(74.2%) 아시안게임 입상자 — https://imnews.imbc.com/news/2026/politics/article/6870685_36911.html",
+   "데일리안 2026-12-03 김태훈 기자 'AG 금메달 따도 군대 가나…병무청 연구용역 결과 발표': 같은 권고, 상무 지원 시 가점 대안, 병무청 '연구진의 의견으로 공식 입장이나 확정된 정책 방안을 의미하지는 않는다' — https://www.dailian.co.kr/news/view/1723314/",
+   "서울경제 2026-12-03 '아시안게임 금메달 병역특례 사라지나…정부 연구용역서 폐지 권고' — https://m.sedaily.com/article/20122595",
+   "머니투데이 2026-10-04 '금메달보다 군면제? 자랑했다가 고개 숙였다': 주장 방송 인터뷰 '저 군대 안갑니다', 이후 SNS 사과 — https://www.mt.co.kr/article/2026100417181093688",
+   "뉴시스 2026-10-04: 누리꾼 '국가를 대표해 뛰는 자리가 개인의 군 면제 해결을 위한 창구로 전락했다' — https://www.newsis.com/view/NISX20261004_0003814064",
+   "위키트리 2026-10-15: 리얼미터·에너지경제신문 10/12~14 전국 18세 이상 1,515명, '이번 아시안게임부터 즉시 폐지' 찬성 52.4% 반대 37.9%, 18~29세 찬성 44.2% 반대 46.7%, 30대 찬성 44.0% 반대 45.3%, 50대 찬성 62.2% — https://www.wikitree.co.kr/articles/1166560"
+  ],
+  "slug": "2026-12-04_1200_asian-games-military-exemption-cut",
+  "late": false,
+  "video_id": "RjfFphxz0zs",
+  "url": "https://youtube.com/shorts/RjfFphxz0zs",
+  "privacy": "private",
+  "scheduled_for": "2026-12-04T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b120e252171fcbd6bf612e3",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-04T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-04_1200_asian-games-military-exemption-cut/video.mp4"
+  },
+  "seconds": 1648
  }
 ]
