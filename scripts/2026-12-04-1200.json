@@ -1,0 +1,404 @@
+{
+ "skip": false,
+ "skip_reason": "",
+ "slug": "asian-games-military-exemption-cut",
+ "title_lines": [
+  "군대 가라는 권고 받은",
+  "아시안게임 금메달"
+ ],
+ "credit": "",
+ "segments": [
+  {
+   "text": "금메달 따도 군대 가라는 병무청 보고서",
+   "say": "금메달 따도 군대 가라는 병무청 보고서",
+   "sfx": "dudung",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "금메달 따도 군대 가라는\n병무청 보고서",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "병역특례 선수 4명 중 3명이 아시안게임 출신임.",
+   "say": "병역특례 선수 네 명 중 세 명이 아시안게임 출신임.",
+   "sfx": "punch",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "체육요원 편입",
+      "lines": [
+       "2009년~2026년 4월",
+       "전체 295명",
+       "아시안게임 219명",
+       "비율 74.2%"
+      ],
+      "mark": 2,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "보고서가 아시안게임은 빼자고 권고함.",
+   "say": "보고서가 아시안게임은 빼자고 권고함.",
+   "sfx": "stamp",
+   "cap": "hit",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "書類 男性",
+       "会社員 書類",
+       "書類"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📄",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "발단은 금메달 딴 주장의 한마디였는데,",
+   "say": "발단은 금메달 딴 주장의 한마디였는데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "サッカー 優勝",
+       "サッカー選手",
+       "サッカー"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🥇",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "soccer stadium",
+     "football stadium night",
+     "soccer field"
+    ],
+    "grok": {
+     "prompt": "Medium shot of a young Korean soccer player with short black hair in a red jersey holding up a gold medal and laughing on a stadium pitch at night under bright floodlights, confetti falling, slow push-in camera"
+    }
+   }
+  },
+  {
+   "text": "“저 군대 안 갑니다”",
+   "say": "저 군대 안 갑니다",
+   "sfx": "exclaim",
+   "cap": "quote",
+   "tone": "신나서 들뜬 듯 크게 웃으며",
+   "visual": {
+    "bg": "sky",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ガッツポーズ 男性",
+       "喜ぶ 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎉",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "cam": "punch"
+   }
+  },
+  {
+   "text": "그러자 달린 댓글.",
+   "say": "그러자 달린 댓글.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "スマートフォン 男性",
+       "スマートフォン"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💬",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“군 면제 해결을 위한 창구로 전락했다”",
+   "say": "군 면제 해결을 위한 창구로 전락했다",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "tone": "어이없다는 듯 또박또박 힘주어",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "怒る 男性",
+       "怒る 会社員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "즉시 폐지 찬성이 52.4%였는데,",
+   "say": "즉시 폐지 찬성이 오십이 점 사 퍼센트였는데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "アンケート",
+       "投票"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📊",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "seoul street crowd",
+     "seoul crosswalk",
+     "city crosswalk people"
+    ],
+    "cc": [
+     "seoul gangnam crosswalk",
+     "seoul street"
+    ]
+   }
+  },
+  {
+   "text": "정작 20·30대는 반대가 조금 더 많았다고.",
+   "say": "정작 이삼십 대는 반대가 조금 더 많았다고.",
+   "sfx": "whoosh",
+   "cap": "hit",
+   "tone": "의외라는 듯 눈을 동그랗게 뜨며",
+   "visual": {
+    "bg": "subway",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "若者 男性",
+       "大学生 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🤔",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "subway station",
+     "subway train",
+     "korean subway"
+    ],
+    "cc": [
+     "seoul subway station",
+     "seoul subway train"
+    ]
+   }
+  },
+  {
+   "text": "이유는 아시안게임이 지역 대회라서.",
+   "say": "이유는 아시안게임이 지역 대회라서.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "🌏",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "stadium seats",
+     "sports stadium"
+    ]
+   }
+  },
+  {
+   "text": "근데 올림픽 동메달 이상은 그대로 둠.",
+   "say": "근데 올림픽 동메달 이상은 그대로 둠.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "メダル 銅",
+       "銅メダル",
+       "メダル"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🥉",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "medal ceremony podium",
+     "sports medal",
+     "trophy medal"
+    ],
+    "tr": "whoosh"
+   }
+  },
+  {
+   "text": "금메달보다 센 동메달 탄생.",
+   "say": "금메달보다 센 동메달 탄생.",
+   "sfx": "none",
+   "cap": "react",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "メダル 金",
+       "金メダル"
+      ],
+      "pos": "left",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "メダル 銅",
+       "銅メダル",
+       "メダル"
+      ],
+      "pos": "right",
+      "at": 0.3,
+      "fx": "sparkle"
+     }
+    ]
+   }
+  }
+ ],
+ "youtube": {
+  "title": "군대 가라는 권고 받은 아시안게임 금메달 #shorts",
+  "description": "병무청 연구용역 보고서가 병역특례(체육요원)에서 아시안게임 입상을 빼고 올림픽 3위 이상 기준만 남기자고 권고했다. 2009년부터 편입된 295명 중 219명이 아시안게임 입상자였다.\n지난 10월 '저 군대 안 갑니다' 발언 뒤 여론조사에선 즉시 폐지 찬성이 52.4%였지만 20·30대는 반대가 조금 더 많았다. 병무청은 확정된 정책이 아니라며 관계부처와 협의한다고 밝혔다.\n\n※ AI 음성으로 제작했습니다.\n#아시안게임 #병역특례 #군면제 #병무청 #군대 #shorts",
+  "tags": [
+   "아시안게임",
+   "병역특례",
+   "군 면제",
+   "병무청",
+   "체육요원",
+   "올림픽 동메달",
+   "군대",
+   "쇼츠"
+  ]
+ },
+ "source_post": "https://imnews.imbc.com/news/2026/politics/article/6870685_36911.html",
+ "facts_used": [
+  "MBC 2026-12-03 단독 '병역특례 아시안게임 제외, 올림픽 3위 이상 유지 개편 권고': 병무청 연구용역 '예술·체육요원 제도의 합리적 개선 방안 연구' 최종 보고서, 하계·동계 아시안게임 편입 인정대회 제외 권고, 올림픽 3위 이상 유지, 아시안게임은 지역 대회라 국제적 대표성 차이·병역 형평성, 2009년~2026년 4월 편입 295명 중 219명(74.2%) 아시안게임 입상자 — https://imnews.imbc.com/news/2026/politics/article/6870685_36911.html",
+  "데일리안 2026-12-03 김태훈 기자 'AG 금메달 따도 군대 가나…병무청 연구용역 결과 발표': 같은 권고, 상무 지원 시 가점 대안, 병무청 '연구진의 의견으로 공식 입장이나 확정된 정책 방안을 의미하지는 않는다' — https://www.dailian.co.kr/news/view/1723314/",
+  "서울경제 2026-12-03 '아시안게임 금메달 병역특례 사라지나…정부 연구용역서 폐지 권고' — https://m.sedaily.com/article/20122595",
+  "머니투데이 2026-10-04 '금메달보다 군면제? 자랑했다가 고개 숙였다': 주장 방송 인터뷰 '저 군대 안갑니다', 이후 SNS 사과 — https://www.mt.co.kr/article/2026100417181093688",
+  "뉴시스 2026-10-04: 누리꾼 '국가를 대표해 뛰는 자리가 개인의 군 면제 해결을 위한 창구로 전락했다' — https://www.newsis.com/view/NISX20261004_0003814064",
+  "위키트리 2026-10-15: 리얼미터·에너지경제신문 10/12~14 전국 18세 이상 1,515명, '이번 아시안게임부터 즉시 폐지' 찬성 52.4% 반대 37.9%, 18~29세 찬성 44.2% 반대 46.7%, 30대 찬성 44.0% 반대 45.3%, 50대 찬성 62.2% — https://www.wikitree.co.kr/articles/1166560"
+ ],
+ "brief": "점수표(우리얘기 30점): 아시안게임 병역특례 제외 권고 = 내 얘기 9 + 갈림 5 + 몰랐던 이유 5 + 한 장면 4 + 누구나 아는 대상 5 + 유행 3 + 화제 5 = 36 / 전원주택 경매 싸다고 사면 안 되는 이유 25(기사 확인 사실 부족) / 팁문화 들어오면 좋겠다는 글 24(베스트 댓글 4개 있으나 이유 사실 약함) / 올겨울 봄까지 따뜻 예보 22 / 전세사기 2030 근황 20\n화제: 아시안게임 병역특례 제외 권고 (구글 급상승 '아시안 게임' 500+ — 12/3 MBC 단독·데일리안·서울경제·네이트 뉴스 동시 보도)\n레인: 우리얘기 — 12시 우리 얘기 자리. 시청자 70%가 남성·25~54세라 군대를 다녀온 사람·보낼 부모가 자기 일로 댓글을 다는 소재\n유행: 아시안 게임 (구글 급상승 500+)\n구조: 발단=병역특례 선수 4명 중 3명(295명 중 219명, 74.2%)이 아시안게임 출신, 10월 주장의 '저 군대 안 갑니다' / 반응='군 면제 해결을 위한 창구로 전락했다'→즉시 폐지 찬성 52.4%→20·30대는 반대가 조금 더 많음 / 이유=지역 대회라 올림픽과 같은 자격은 형평에 안 맞음(12/3 보고서) / 갈림=50대 찬성 62.2% vs 18~29세 반대 46.7%·30대 반대 45.3% / 한 방=올림픽 동메달은 그대로라 금메달보다 센 동메달\n댓글거리: 군대 다녀온 사람의 생각, 아시안게임 금메달 면제 찬반, 상무 다녀온 사람·운동선수 지인 사례\n댓글: 2개뿐 (주장 방송 발언 '저 군대 안갑니다' — 머니투데이 10/4, 누리꾼 '국가를 대표해 뛰는 자리가 개인의 군 면제 해결을 위한 창구로 전락했다'→앞부분 잘라 씀 — 뉴시스 10/4. 찾아본 곳: MBC·데일리안 12/3 본문, 머니투데이·뉴시스 10/4, 경향 10/11, 위키트리 10/15·10/21, SBS Biz 본문 WebFetch + '누리꾼 반응' 검색 3회 — 특례 유지 쪽 누리꾼 실제 문장은 못 구함). 짧은 형식, 갈림은 여론조사 연령별 숫자로 채움\n첫장면: 의외\n훅 3안: ①병역특례 선수 4명 중 3명이 아시안게임 출신(숫자, 소품에 295·219·74.2%) ②'저 군대 안 갑니다' 한마디로 시작(대사) ③올림픽 동메달은 그대로(결말 노출) → ①: 제목보다 한 발 더 나간 새 숫자이고 결말(동메달)을 아낌\n주의: 선수 이름 쓰지 않음(사과문 낸 일반 선수). 정치인 발언 인용 안 함. 병무청은 '연구진 의견이며 공식 입장·확정 정책 아님'이라 밝힘 → '권고'로만 씀. 기초군사훈련 기간(3주/4주)은 매체마다 달라 쓰지 않음\n이해검사: 병무청 보고서가 병역특례를 받은 선수 대부분이 아시안게임 출신이라 아시안게임 금메달은 빼고 올림픽 동메달 이상만 남기자고 권고했고, 10월 '저 군대 안 갑니다' 발언 뒤 여론은 폐지 찬성이 많았지만 20·30대는 반대가 조금 더 많았다.\n그림대조: 완료"
+}
