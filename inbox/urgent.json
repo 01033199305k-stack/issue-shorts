@@ -1,64 +1,107 @@
 {
- "detected_at": "2026-12-04T14:54+09:00",
+ "detected_at": "2026-12-04T23:44+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 코스피, 장중 하락 전환…코스닥 3% 하락",
-   "url": "https://n.news.naver.com/article/079/0004217015",
-   "press": "노컷뉴스",
-   "why": "[속보] 기사 + 언론사 4곳이 댓글 많은 기사 1위로",
+   "title": "고위법관들까지 \"부당한 탄핵에 단호히 반대한다\"",
+   "url": "https://n.news.naver.com/article/437/0000524047",
+   "press": "JTBC",
+   "why": "언론사 11곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "서울경제",
-     "title": "[속보] 3% 오르던 코스피 돌연 급락…하락 전환 후 5400선 아래로",
-     "url": "https://n.news.naver.com/article/011/0004689436"
-    },
-    {
-     "press": "SBS",
-     "title": "7거래일째 오르던 코스피, 장중 하락전환…2%대 하락",
-     "url": "https://n.news.naver.com/article/055/0001408076"
-    },
-    {
-     "press": "디지털데일리",
-     "title": "“140만닉스 눈앞”…코스피 5600선 회복, 코스닥은 뒷걸음질",
-     "url": "https://n.news.naver.com/article/138/0002250953"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보]차기 대통령감, 한동훈 10%·오세훈 8%·조국 6%-한국갤럽",
-   "url": "https://n.news.naver.com/article/021/0002837618",
-   "press": "문화일보",
-   "why": "[속보] 기사 + 언론사 5곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "조선일보",
-     "title": "한동훈 10% 오세훈 8%, 조국 6%, 김민석·장동혁 4% [한국갤럽]",
-     "url": "https://n.news.naver.com/article/023/0004013459"
+     "press": "한겨레",
+     "title": "전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”",
+     "url": "https://n.news.naver.com/article/028/0002835466"
     },
     {
      "press": "중앙일보",
-     "title": "차기 대통령 선호도…한동훈 10% 오세훈 8% 조국 6% [한국갤럽]",
-     "url": "https://n.news.naver.com/article/025/0003570137"
+     "title": "전국 법원장 한목소리…“재판 독립 침해하는 탄핵, 단호히 반대”",
+     "url": "https://n.news.naver.com/article/025/0003570250"
     },
     {
-     "press": "경향신문",
-     "title": "이 대통령 지지율 40%…‘장래 지도자’ 한동훈 10%·오세훈 8%·조국 6%[한국갤럽]",
-     "url": "https://n.news.naver.com/article/032/0003487016"
+     "press": "YTN",
+     "title": "전국 법원장들 \"재판독립 침해하는 탄핵 단호히 반대\"",
+     "url": "https://n.news.naver.com/article/052/0002442323"
     },
     {
-     "press": "연합뉴스",
-     "title": "차기 정치지도자 선호도…한동훈 10%·오세훈 8%·조국 6%[한국갤럽]",
-     "url": "https://n.news.naver.com/article/001/0016480654"
+     "press": "국민일보",
+     "title": "전국 법원장들 “재판 독립 침해하는 탄핵에 단호히 반대”",
+     "url": "https://n.news.naver.com/article/005/0001889355"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 30대 중국인, 제주 무사증 입국 이어 난민신청 후 성매매 알선…집유",
-   "url": "https://n.news.naver.com/article/029/0003062795",
-   "press": "디지털타임스",
+   "title": "李, 내란 특수본 깜짝 방문 “감히 내란 꿈꿀 수 없게 수사하라”",
+   "url": "https://n.news.naver.com/article/023/0004013516",
+   "press": "조선일보",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "서울경제",
+     "title": "李대통령, 내란 특수본 방문…“다시는 감히 내란 꿈꿀 수 없도록 수사하라”",
+     "url": "https://n.news.naver.com/article/011/0004689608"
+    },
+    {
+     "press": "조선비즈",
+     "title": "李, 내란 특수본 방문… “누구도 다시 내란 꿈꾸지 못하도록 철저히 수사”",
+     "url": "https://n.news.naver.com/article/366/0001209554"
+    },
+    {
+     "press": "연합뉴스TV",
+     "title": "이 대통령, 내란 특수본 방문…\"철저히 수사\"",
+     "url": "https://n.news.naver.com/article/422/0000933140"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "전국 법원장 \"재판 이유로 사법독립 위협하는 행위 결코 용인 못해\"",
+   "url": "https://n.news.naver.com/article/079/0004217210",
+   "press": "노컷뉴스",
+   "why": "언론사 7곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "한겨레",
+     "title": "전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”",
+     "url": "https://n.news.naver.com/article/028/0002835466"
+    },
+    {
+     "press": "YTN",
+     "title": "전국 법원장들 \"재판독립 침해하는 탄핵 단호히 반대\"",
+     "url": "https://n.news.naver.com/article/052/0002442323"
+    },
+    {
+     "press": "국민일보",
+     "title": "전국 법원장들 “재판 독립 침해하는 탄핵에 단호히 반대”",
+     "url": "https://n.news.naver.com/article/005/0001889355"
+    },
+    {
+     "press": "연합뉴스",
+     "title": "전국 법원장도 \"재판독립 침해하는 부당한 탄핵에 단호히 반대\"(종합)",
+     "url": "https://n.news.naver.com/article/001/0016481725"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보]與전용기 “조희대 탄핵 기각 땐 헌법재판소 문닫아야”",
+   "url": "https://n.news.naver.com/article/021/0002837782",
+   "press": "문화일보",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "강원일보",
+     "title": "전용기 “조희대 탄핵 기각시키면 헌법재판소 문 닫아야\"",
+     "url": "https://n.news.naver.com/article/087/0001235539"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 조갑제, 또 장동혁 직격 \"ㅈ과 ㅆ 욕설 입에 달고 살아…아픈 인간이라 상종하면 피해\"",
+   "url": "https://n.news.naver.com/article/002/0002469017",
+   "press": "프레시안",
    "why": "[속보] 기사",
    "related": []
   }
