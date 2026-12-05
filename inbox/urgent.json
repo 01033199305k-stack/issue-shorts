@@ -1,41 +1,22 @@
 {
- "detected_at": "2026-12-05T09:13+09:00",
+ "detected_at": "2026-12-05T12:49+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "학력·IQ·멘사·노숙·법카... 한준호 의혹에 與도 “황당”",
-   "url": "https://n.news.naver.com/article/023/0004013606",
-   "press": "조선일보",
+   "title": "李대통령 \"사욕을 가치로 포장…극좌·극우선동 사익 연합 심각\"",
+   "url": "https://n.news.naver.com/article/001/0016482008",
+   "press": "연합뉴스",
    "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "동아일보",
-     "title": "한준호, 학력 이어 ‘IQ 163’ 멘사 이력 논란",
-     "url": "https://n.news.naver.com/article/020/0003767571"
+     "press": "조선비즈",
+     "title": "李 대통령 “극좌적 선동이 극우 선동과 만나 사익 연합” 저격",
+     "url": "https://n.news.naver.com/article/366/0001209600"
     },
     {
-     "press": "서울신문",
-     "title": "한준호, 학력·경력 의혹 사과…신문배달부터 멘사까지 해명",
-     "url": "https://n.news.naver.com/article/081/0003706087"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "“IQ가 154? 163? 여의도 전청조”…한준호 학력·이력·IQ 논란, 韓 측 “기재 미흡”",
-   "url": "https://n.news.naver.com/article/029/0003062840",
-   "press": "디지털타임스",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "한국일보",
-     "title": "'오락가락 IQ' 한준호에 \"여의도 전청조\"... 야권, \"스펙냥이, 사퇴하라\" 맹공",
-     "url": "https://n.news.naver.com/article/469/0000969649"
-    },
-    {
-     "press": "동아일보",
-     "title": "한준호, 학력 이어 ‘IQ 163’ 멘사 이력 논란",
-     "url": "https://n.news.naver.com/article/020/0003767571"
+     "press": "kbc광주방송",
+     "title": "李대통령 \"사욕을 가치로 포장, 극좌·극우선동 사익 연합 심각\"",
+     "url": "https://n.news.naver.com/article/660/0000122943"
     }
    ]
   }
