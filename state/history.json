@@ -11792,5 +11792,68 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-05_0700_cleaner-grandeur-police-report/video.mp4"
   },
   "seconds": 2716
+ },
+ {
+  "key": "2026-12-05-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-05T12:00:00+09:00",
+  "started": "2026-12-05T09:23:07.804496+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-05_1200_teen-billiards-champ-phone-game/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-05_1200_teen-billiards-champ-phone-game/video.mp4'"
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-122511/",
+   "https://pixabay.com/videos/id-1052/",
+   "https://pixabay.com/photos/billiards-pocket-ball-table-sports-5489526/",
+   "https://pixabay.com/videos/id-308588/",
+   "https://pixabay.com/videos/id-298380/"
+  ],
+  "cc_clips": [],
+  "duration": 26.03,
+  "matches": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.99,
+   0.99,
+   1.0,
+   0.99,
+   0.97,
+   0.97,
+   0.97,
+   0.97
+  ],
+  "sfx": 12,
+  "illustrations": 10,
+  "cuts": 13,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "세계 2위 꺾은 16살 당구 신동의 시작 #shorts",
+  "source_post": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877798",
+  "facts_used": [
+   "빌리어즈(빌리어즈앤스포츠) 2026-12-03 김민영 기자 ''16세 8개월 20일' 한국 당구 최연소 챔프 탄생…2010년생 김현우, KBF 한국오픈 우승': 제4회 한국오픈 3쿠션, 과천 아이티센타워, 상금 3,000만 원, 준결승 조명우 40:26(25이닝), 결승 이범열 40:22(21이닝), 16세 8개월 20일 전국대회 개인전 최연소(종전 18세 22일), 소감 '첫 우승을 해서 너무 기쁘고…' — https://www.thebilliards.kr/news/articleView.html?idxno=32676",
+   "마이데일리 2026-12-04 김건호 기자 '고등학생이 세계랭킹 2위 꺾었다!': 세계랭킹 2위 조명우 25이닝 40-26, 결승 40-22, 생애 첫 우승, 상금 3000만 원, 대한체육회 주최·대한당구연맹 주관 11/30~12/3 — https://www.mydaily.co.kr/page/view/2026120416101378845",
+   "SBS 2026-12-04 '고교생 김현우, 세계 2위 등 성인 강자들 꺾고 당구 한국오픈 캐롬 우승' — https://news.sbs.co.kr/news/endPage.do?news_id=N1008877798",
+   "매일경제 MK빌리어드 2025-02-22 황국성 기자 '[당구 대디] 중2 당구천재 김현우': 초6(2022년) 휴대폰 당구 게임 하다 아버지와 당구장, 아버지 김진철 씨 '현우하고 핸드폰으로 당구게임을 하다 당구장에 갔는데, 현우가 흥미를 느껴 당구를 가르치게 됐습니다', 아버지 개인택시, 좋아하는 선수 조명우 '훌륭한 실력을 본받고 싶었고…' — https://v.daum.net/v/20250222110600595"
+  ],
+  "slug": "2026-12-05_1200_teen-billiards-champ-phone-game",
+  "late": false,
+  "video_id": "Si7LodGniIk",
+  "url": "https://youtube.com/shorts/Si7LodGniIk",
+  "privacy": "private",
+  "scheduled_for": "2026-12-05T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b13619ceaa13026b626b43f",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-05T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-05_1200_teen-billiards-champ-phone-game/video.mp4"
+  },
+  "seconds": 2098
  }
 ]
