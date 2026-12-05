@@ -1,32 +1,41 @@
 {
- "detected_at": "2026-12-05T07:27+09:00",
+ "detected_at": "2026-12-05T09:13+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "장동혁 “당원게시판 셧다운, 한동훈 비서실이 지시 확인”",
-   "url": "https://n.news.naver.com/article/023/0004013514",
+   "title": "학력·IQ·멘사·노숙·법카... 한준호 의혹에 與도 “황당”",
+   "url": "https://n.news.naver.com/article/023/0004013606",
    "press": "조선일보",
-   "why": "언론사 5곳이 댓글 많은 기사 1위로",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "시사저널",
-     "title": "장동혁 \"당게 셧다운, 韓측 지시\" vs 한동훈 \"디도스 점검을 호도\"",
-     "url": "https://n.news.naver.com/article/586/0000143678"
+     "press": "동아일보",
+     "title": "한준호, 학력 이어 ‘IQ 163’ 멘사 이력 논란",
+     "url": "https://n.news.naver.com/article/020/0003767571"
     },
     {
-     "press": "국민일보",
-     "title": "장동혁 “韓 비서실이 당게 셧다운 지시” 한동훈 “디도스 대응”",
-     "url": "https://n.news.naver.com/article/005/0001889380"
+     "press": "서울신문",
+     "title": "한준호, 학력·경력 의혹 사과…신문배달부터 멘사까지 해명",
+     "url": "https://n.news.naver.com/article/081/0003706087"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "“IQ가 154? 163? 여의도 전청조”…한준호 학력·이력·IQ 논란, 韓 측 “기재 미흡”",
+   "url": "https://n.news.naver.com/article/029/0003062840",
+   "press": "디지털타임스",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "한국일보",
+     "title": "'오락가락 IQ' 한준호에 \"여의도 전청조\"... 야권, \"스펙냥이, 사퇴하라\" 맹공",
+     "url": "https://n.news.naver.com/article/469/0000969649"
     },
     {
-     "press": "뉴스1",
-     "title": "장동혁·한동훈 '당게 셧다운' 충돌…\"비서실 지시\" vs \"당연한 조치\"",
-     "url": "https://n.news.naver.com/article/421/0009328243"
-    },
-    {
-     "press": "이데일리",
-     "title": "장동혁 \"당게 셧다운, 당시 대표 비서실 지시\"…한동훈 관여 의혹 제기",
-     "url": "https://n.news.naver.com/article/018/0006420535"
+     "press": "동아일보",
+     "title": "한준호, 학력 이어 ‘IQ 163’ 멘사 이력 논란",
+     "url": "https://n.news.naver.com/article/020/0003767571"
     }
    ]
   }
