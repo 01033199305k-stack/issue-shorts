@@ -11913,5 +11913,67 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-05_1800_no-caddie-golf-cart-fee/video.mp4"
   },
   "seconds": 1455
+ },
+ {
+  "key": "2026-12-06-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-06T07:00:00+09:00",
+  "started": "2026-12-06T04:21:08.926344+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-06_0700_avante-dashboard-option-tesla/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-06_0700_avante-dashboard-option-tesla/video.mp4', '-"
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-4053/",
+   "https://pixabay.com/videos/id-200682/",
+   "https://pixabay.com/videos/id-2165/",
+   "https://pixabay.com/videos/id-336253/",
+   "https://pixabay.com/photos/car-keys-open-handle-unlock-5246178/"
+  ],
+  "cc_clips": [],
+  "duration": 26.25,
+  "matches": [
+   0.93,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.93,
+   0.96,
+   0.93,
+   0.93,
+   1.0,
+   1.0,
+   0.92
+  ],
+  "sfx": 11,
+  "illustrations": 9,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "계기판이 35만 원 옵션이 된 아반떼 #shorts",
+  "source_post": "https://n.news.naver.com/article/015/0005362256",
+  "facts_used": [
+   "YTN 2026-11-09 '계기판이 옵션? 현대차 위기설의 실체 [한방이슈]': 기본 트림 계기판 35만 원 옵션, 소비자 반응 '이 가격이면 차라리 테슬라를 사겠다', 현대차 직원 익명 글 '우리는 지금, 아이폰 앞에 선 노키아의 피처폰을 만들고 있다', 테슬라는 처음부터 계기판을 없앴고 소비자는 아반떼의 빈자리를 '상술'로 받아들임 — https://www.ytn.co.kr/_ln/0134_202611091611282195",
+   "뉴스와 2026-11-03 서혜지 기자 '아반떼 모던 트림의 계기판 구성 논란과 가격 인상 배경': 모던 트림 9.9인치 슬림 디스플레이 35만 원 선택 품목, 속도는 중앙 디스플레이 일부에 표시, 시작가 2398만 원(이전 2034만 원보다 364만 원↑), K-세일페스타 11/1~12/31 모던 트림 가솔린·하이브리드에 무상 장착 — https://www.news-wa.com/amp/automobiles/new-car/2026/11/03/20261103500099",
+   "다음 자동차 콘텐츠 '\"100년 동안 있던 걸 빼다니..\" 35만 원짜리 계기판 옵션 논란': 모던 2398만 원, 9.9인치 슬림 디스플레이 35만 원 선택 품목, 프리미엄은 단독 선택 불가 패키지 — https://v.daum.net/v/bWVTKtJ6LK",
+   "한국경제 2026-12 '\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일'(네이버 댓글 많은 기사, 본문 열람 막힘 — 화제 근거) — https://n.news.naver.com/article/015/0005362256"
+  ],
+  "slug": "2026-12-06_0700_avante-dashboard-option-tesla",
+  "late": false,
+  "video_id": "WSt89-u7G4o",
+  "url": "https://youtube.com/shorts/WSt89-u7G4o",
+  "privacy": "private",
+  "scheduled_for": "2026-12-05T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b146a446f7991d6c5d8716e",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-05T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-06_0700_avante-dashboard-option-tesla/video.mp4"
+  },
+  "seconds": 1569
  }
 ]
