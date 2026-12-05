@@ -1,32 +1,17 @@
 {
- "generated_at": "2026-12-05T12:49+09:00",
+ "generated_at": "2026-12-05T15:14+09:00",
  "warnings": [
   "에펨 포텐: HTTPError HTTP Error 430: Unknown",
-  "개드립: HTTPError HTTP Error 403: Forbidden"
+  "개드립: HTTPError HTTP Error 403: Forbidden",
+  "루리웹 베스트: URLError <urlopen error timed out>",
+  "엠팍 불펜: TimeoutError The read operation timed out"
  ],
  "posts": [
   {
-   "title": "요즘 환경 미화는 그랜저 타고 하나봐",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1052446",
-   "views": 0,
-   "comments": 55,
-   "board": "보배드림 베스트",
-   "heat": 0.96,
-   "also_on": [],
-   "score": 1.26,
-   "in_news": "파이낸셜뉴스",
-   "news": [
-    {
-     "url": "https://n.news.naver.com/article/014/0005614658",
-     "headline": "\"요즘 환경미화는 그랜저 타고 하나 봐\"…경찰에 신고한 시민 [어떻게 생각하세요]"
-    }
-   ]
-  },
-  {
    "title": "[잡갤] 키작남을 만나면 안 되는 이유..jpg",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483865&_dcbest=1&page=1",
-   "views": 13304,
-   "comments": 533,
+   "views": 20066,
+   "comments": 754,
    "board": "디시 실베",
    "heat": 1.0,
    "also_on": [],
@@ -36,7 +21,7 @@
   {
    "title": "그 시절, 우리가 사랑했던 디시인사이드...manhwa",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17806&page=1",
-   "views": 148132,
+   "views": 148147,
    "comments": 928,
    "board": "디시 HIT",
    "heat": 1.0,
@@ -47,20 +32,9 @@
   {
    "title": "자컨에서 또 코파다 걸린 라이즈 성찬",
    "url": "https://theqoo.net/hot/4427491942",
-   "views": 94114,
-   "comments": 1038,
+   "views": 101236,
+   "comments": 1089,
    "board": "더쿠 HOT",
-   "heat": 1.0,
-   "also_on": [],
-   "score": 1.0,
-   "news": []
-  },
-  {
-   "title": "유명 세계사 유튜버 영상 보는데 갑자기 500배드립 나오네;",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77627199",
-   "views": 15591,
-   "comments": 73,
-   "board": "루리웹 베스트",
    "heat": 1.0,
    "also_on": [],
    "score": 1.0,
@@ -69,8 +43,8 @@
   {
    "title": "성폭행 피해자인데 가해자는 무죄받고 역고소 당함......",
    "url": "https://pann.nate.com/talk/375752608",
-   "views": 15527,
-   "comments": 61,
+   "views": 20686,
+   "comments": 72,
    "board": "네이트판",
    "heat": 1.0,
    "also_on": [],
@@ -84,23 +58,27 @@
    "best_comments": [
     {
      "text": "근데 비동의가 기준이면 악용문제는 어떡하려고그래?",
-     "likes": 28
+     "likes": 31
     },
     {
      "text": "근데 말바꾼건지 동의한적 없는 ㄹㅇ 강간인지 어케 알음?",
-     "likes": 17
+     "likes": 21
     },
     {
      "text": "미친 거 같다 대한민국에 정의는 없는건가 청원 동의 했습니다",
-     "likes": 9
+     "likes": 14
+    },
+    {
+     "text": "진심 강간죄 성립 기준이 너무 이상함 당연히 피해자가 동의하지 않으면 강간 아님? 법이 여자들한테 너무 가혹함",
+     "likes": 10
     }
    ]
   },
   {
-   "title": "주행중 끼어드는 차량에의한 사고",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1052469",
+   "title": "디카프리오 형 또 여친 바뀜",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1052491",
    "views": 0,
-   "comments": 69,
+   "comments": 41,
    "board": "보배드림 베스트",
    "heat": 1.0,
    "also_on": [],
@@ -110,8 +88,8 @@
   {
    "title": "[싱갤] 싱글벙글 성관계 영상으로 돈 번 예비 부부",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483832&_dcbest=1&page=1",
-   "views": 22608,
-   "comments": 366,
+   "views": 27187,
+   "comments": 422,
    "board": "디시 실베",
    "heat": 0.9795918367346939,
    "also_on": [],
@@ -119,20 +97,38 @@
    "news": []
   },
   {
-   "title": "올해 마지막 역대급 올영세일 사야할 어워즈 1위템 총...",
-   "url": "https://pann.nate.com/talk/375751945",
-   "views": 5317,
-   "comments": 33,
+   "title": "카리나 한소희 무보정 기사짤",
+   "url": "https://pann.nate.com/talk/375751879",
+   "views": 23439,
+   "comments": 36,
    "board": "네이트판",
    "heat": 0.98,
    "also_on": [],
    "score": 0.98,
-   "news": []
+   "news": [],
+   "best_comments": [
+    {
+     "text": "무보정이 저 정도면 얼마나 예쁘단거임ㄷㄷ",
+     "likes": 50
+    },
+    {
+     "text": "둘다 예쁨 ㄹㅇ",
+     "likes": 48
+    },
+    {
+     "text": "몸매가 진짜 서구적이다 카리나 서양인 체형",
+     "likes": 41
+    },
+    {
+     "text": "둘 다 예쁜데 역시 배우는 못 이기는구나",
+     "likes": 37
+    }
+   ]
   },
   {
    "title": "메피스토펠레스 완성 + 제작 과정",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17809&page=1",
-   "views": 136508,
+   "views": 136522,
    "comments": 850,
    "board": "디시 HIT",
    "heat": 0.9787234042553191,
@@ -141,50 +137,21 @@
    "news": []
   },
   {
-   "title": "로다주가 18년쨰 일본에 방문하지않는이유",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77627271",
-   "views": 23196,
-   "comments": 72,
-   "board": "루리웹 베스트",
-   "heat": 0.9666666666666667,
-   "also_on": [],
-   "score": 0.967,
-   "news": []
-  },
-  {
-   "title": "카리나 한소희 무보정 기사짤",
-   "url": "https://pann.nate.com/talk/375751879",
-   "views": 18745,
-   "comments": 27,
+   "title": "올해 마지막 역대급 올영세일 사야할 어워즈 1위템 총...",
+   "url": "https://pann.nate.com/talk/375751945",
+   "views": 6818,
+   "comments": 35,
    "board": "네이트판",
    "heat": 0.96,
    "also_on": [],
    "score": 0.96,
-   "news": [],
-   "best_comments": [
-    {
-     "text": "무보정이 저 정도면 얼마나 예쁘단거임ㄷㄷ",
-     "likes": 40
-    },
-    {
-     "text": "둘 다 예쁜데 역시 배우는 못 이기는구나",
-     "likes": 34
-    },
-    {
-     "text": "둘다 예쁨 ㄹㅇ",
-     "likes": 33
-    },
-    {
-     "text": "한소희 올려치면서 카리나 내려치는 판녀들 특) 막상 외모 바꿔준다 하면 0.1초만에 카리나 고름 ㅋ",
-     "likes": 20
-    }
-   ]
+   "news": []
   },
   {
-   "title": "[잡갤] 김계란을 당황시킨 이근의 집 공개 컨텐츠..jpg",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483795&_dcbest=1&page=1",
-   "views": 12907,
-   "comments": 348,
+   "title": "[싱갤] 남편이 \"사\" 씨인데 이름 같이 고민해줘.jpg",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483824&_dcbest=1&page=1",
+   "views": 16569,
+   "comments": 355,
    "board": "디시 실베",
    "heat": 0.9591836734693877,
    "also_on": [],
@@ -194,7 +161,7 @@
   {
    "title": "전에 주워서 키웠던 응애참새",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17763&page=1",
-   "views": 100157,
+   "views": 100158,
    "comments": 759,
    "board": "디시 HIT",
    "heat": 0.9574468085106383,
@@ -203,10 +170,21 @@
    "news": []
   },
   {
-   "title": "사실 2026년 역대 최악의 액운의 해를 보낸 사람들…",
-   "url": "https://theqoo.net/hot/4427432698",
-   "views": 85000,
-   "comments": 826,
+   "title": "불길 속으로 걸어 들어간 소방관. gif",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1052487",
+   "views": 0,
+   "comments": 35,
+   "board": "보배드림 베스트",
+   "heat": 0.9565217391304348,
+   "also_on": [],
+   "score": 0.957,
+   "news": []
+  },
+  {
+   "title": "단체약속 며칠전 일기예보를 본 친구 한명이 그날 비가 오니 약속 취소를 하자고 한다. 이때 덬들의 반응과 mbti는?",
+   "url": "https://theqoo.net/hot/4427766145",
+   "views": 28853,
+   "comments": 802,
    "board": "더쿠 HOT",
    "heat": 0.95,
    "also_on": [],
@@ -214,10 +192,10 @@
    "news": []
   },
   {
-   "title": "그 여자",
-   "url": "https://pann.nate.com/talk/375752533",
-   "views": 6761,
-   "comments": 25,
+   "title": "6개월동안 스킨십 안 했다고 이별 통보 당했네요",
+   "url": "https://pann.nate.com/talk/375751865",
+   "views": 12830,
+   "comments": 30,
    "board": "네이트판",
    "heat": 0.94,
    "also_on": [],
@@ -225,24 +203,28 @@
    "news": [],
    "best_comments": [
     {
-     "text": "그여자 싸움잘하니깐 만만히 보지마셈",
-     "likes": 24
+     "text": "부부사이에서 일방적인 스킨쉽 거부는 이혼사유가 되는데 연인사이에서 이별사유가 안될 이유는 없죠. 정서적인 교류와 교감에 문제가…",
+     "likes": 22
     },
     {
-     "text": "그런 여자랑 사귀면 행복할듯",
-     "likes": 21
+     "text": "좋아하는 사람과 스킨쉽은 너무 자연스런 건데, 그러고 싶은 생각이 안든다는건 연인이 아니란 얘기임",
+     "likes": 20
     },
     {
-     "text": "여친 되면 업고 다녀야겠네",
-     "likes": 18
+     "text": "스킨십 안 좋아하는 남자 만나서 사귀시면 됩니다. 그 남자가 게이는 아닌지 확인은 해보시고요~",
+     "likes": 16
+    },
+    {
+     "text": "내가 20대 중반에 6개월 잠깐 만났던 동갑 여자애가 딱 이랬는데 스킨쉽 안하는건 걍 집가서 혼자 풀면되니까 그러려니 하는데…",
+     "likes": 12
     }
    ]
   },
   {
-   "title": "[잡갤] 타일러가 말하는 한국을 불편하다고 느끼는 이유..jpg",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483812&_dcbest=1&page=1",
-   "views": 12541,
-   "comments": 320,
+   "title": "[잡갤] 여자가 30대 이후로 남자를 잘 못만나는 이유..jpg",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483851&_dcbest=1&page=1",
+   "views": 18242,
+   "comments": 329,
    "board": "디시 실베",
    "heat": 0.9387755102040817,
    "also_on": [],
@@ -252,7 +234,7 @@
   {
    "title": "야쿠르트 아줌마의 비밀병기",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17808&page=1",
-   "views": 130309,
+   "views": 130324,
    "comments": 542,
    "board": "디시 HIT",
    "heat": 0.9361702127659575,
@@ -261,21 +243,10 @@
    "news": []
   },
   {
-   "title": "폐업했다는 종로 금은방 근황",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77627677",
-   "views": 11684,
-   "comments": 53,
-   "board": "루리웹 베스트",
-   "heat": 0.9333333333333333,
-   "also_on": [],
-   "score": 0.933,
-   "news": []
-  },
-  {
-   "title": "대형 중에는 현시점 아일릿이 1황같음",
-   "url": "https://pann.nate.com/talk/375752281",
-   "views": 2627,
-   "comments": 23,
+   "title": "그 여자",
+   "url": "https://pann.nate.com/talk/375752533",
+   "views": 7836,
+   "comments": 26,
    "board": "네이트판",
    "heat": 0.92,
    "also_on": [],
@@ -283,102 +254,99 @@
    "news": [],
    "best_comments": [
     {
-     "text": "여긴 니 희망사항 처짖는곳이 아님",
-     "likes": 32
+     "text": "그여자 싸움잘하니깐 만만히 보지마셈",
+     "likes": 25
     },
     {
-     "text": "1황인데 콘 반도 못채운다고???",
-     "likes": 29
+     "text": "그런 여자랑 사귀면 행복할듯",
+     "likes": 21
     },
     {
-     "text": "ㅁㄷ 합천지 에투라에 긁? ㅋㅋㅋㅋㅋ 4세대중에 나이 제일많은 여돌도 느그 사쿠라지 참? ㅋㅋㅋㅋㅋ",
-     "likes": 27
-    },
-    {
-     "text": "하붕이 자폭하노 ㅋㅋㅋㅋㅋㅋ",
-     "likes": 20
+     "text": "여친 되면 업고 다녀야겠네",
+     "likes": 19
     }
    ]
   },
   {
-   "title": "이건 반대하는 사람 없겠죠?",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1052478",
-   "views": 0,
-   "comments": 43,
-   "board": "보배드림 베스트",
-   "heat": 0.92,
-   "also_on": [],
-   "score": 0.92
-  },
-  {
-   "title": "[싱갤] 남편이 \"사\" 씨인데 이름 같이 고민해줘.jpg",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483824&_dcbest=1&page=1",
-   "views": 13804,
-   "comments": 292,
+   "title": "[미갤] 니들 진짜 트럼프 왜 믿음?",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483916&_dcbest=1&page=1",
+   "views": 8021,
+   "comments": 304,
    "board": "디시 실베",
    "heat": 0.9183673469387755,
    "also_on": [],
-   "score": 0.918
+   "score": 0.918,
+   "news": []
   },
   {
    "title": "하와이안 미트 피자",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17776&page=1",
-   "views": 76665,
+   "views": 76670,
    "comments": 458,
    "board": "디시 HIT",
    "heat": 0.9148936170212766,
    "also_on": [],
-   "score": 0.915
+   "score": 0.915,
+   "news": []
+  },
+  {
+   "title": "다리 세개 통제하는 마라톤대회 근황. jpg",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1052483",
+   "views": 0,
+   "comments": 32,
+   "board": "보배드림 베스트",
+   "heat": 0.9130434782608695,
+   "also_on": [],
+   "score": 0.913,
+   "news": []
+  },
+  {
+   "title": "현재 미국에서 엄청 불타는중인 지하철살인사건..jpg",
+   "url": "https://theqoo.net/hot/4427775961",
+   "views": 54962,
+   "comments": 336,
+   "board": "더쿠 HOT",
+   "heat": 0.4,
+   "also_on": [
+    "보배드림"
+   ],
+   "score": 0.9
   },
   {
    "title": "사업적관계(?)로 돌연 공개 취소된 구독자 92만 토스 컨텐츠",
    "url": "https://theqoo.net/hot/4427532678",
-   "views": 96761,
-   "comments": 702,
+   "views": 101480,
+   "comments": 730,
    "board": "더쿠 HOT",
    "heat": 0.9,
    "also_on": [],
    "score": 0.9
   },
   {
-   "title": "한국의 라면에는 맛을 우려내는 종이가 들어있습니다.",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77628576",
-   "views": 5224,
-   "comments": 38,
-   "board": "루리웹 베스트",
-   "heat": 0.9,
-   "also_on": [],
-   "score": 0.9
-  },
-  {
-   "title": "6개월동안 스킨십 안 했다고 이별 통보 당했네요",
-   "url": "https://pann.nate.com/talk/375751865",
-   "views": 9561,
-   "comments": 23,
+   "title": "현재 논란중인 베스티 다혜 인스타스토리",
+   "url": "https://pann.nate.com/talk/375752178",
+   "views": 17289,
+   "comments": 24,
    "board": "네이트판",
    "heat": 0.9,
    "also_on": [],
    "score": 0.9,
    "best_comments": [
     {
-     "text": "부부사이에서 일방적인 스킨쉽 거부는 이혼사유가 되는데 연인사이에서 이별사유가 안될 이유는 없죠. 정서적인 교류와 교감에 문제가…",
-     "likes": 18
+     "text": "근데 저 ai노래가 ai임에도 불구하고 너무 좋음.. 뻐킹지지이지~같은 유치한 노래도 아니고 노래가 좋잖아..",
+     "likes": 14
     },
     {
-     "text": "좋아하는 사람과 스킨쉽은 너무 자연스런 건데, 그러고 싶은 생각이 안든다는건 연인이 아니란 얘기임",
-     "likes": 15
-    },
-    {
-     "text": "스킨십 안 좋아하는 남자 만나서 사귀시면 됩니다. 그 남자가 게이는 아닌지 확인은 해보시고요~",
-     "likes": 10
+     "text": "아니 ai도 100프로 ai로 만든게 아니라 사람이 손본건 맞자나 걍 지 기쁘다고만 하면되지 왜 꼭 저런얘길 하지",
+     "likes": 9
     }
    ]
   },
   {
-   "title": "[잡갤] 여자가 30대 이후로 남자를 잘 못만나는 이유..jpg",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483851&_dcbest=1&page=1",
-   "views": 13410,
-   "comments": 287,
+   "title": "[대갤] 나는 갑자기 한일중 밀던게 이해 못하겠더라",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483848&_dcbest=1&page=1",
+   "views": 9533,
+   "comments": 278,
    "board": "디시 실베",
    "heat": 0.8979591836734694,
    "also_on": [],
@@ -395,30 +363,38 @@
    "score": 0.894
   },
   {
-   "title": "예비신랑 도박 vs 저 음주운전 누가 더 잘못인가요?",
-   "url": "https://pann.nate.com/talk/375751794",
-   "views": 1952,
-   "comments": 19,
+   "title": "대형 중에는 현시점 아일릿이 1황같음",
+   "url": "https://pann.nate.com/talk/375752281",
+   "views": 3484,
+   "comments": 23,
    "board": "네이트판",
    "heat": 0.88,
    "also_on": [],
-   "score": 0.88
+   "score": 0.88,
+   "best_comments": [
+    {
+     "text": "여긴 니 희망사항 처짖는곳이 아님",
+     "likes": 37
+    },
+    {
+     "text": "1황인데 콘 반도 못채운다고???",
+     "likes": 35
+    },
+    {
+     "text": "ㅁㄷ 합천지 에투라에 긁? ㅋㅋㅋㅋㅋ 4세대중에 나이 제일많은 여돌도 느그 사쿠라지 참? ㅋㅋㅋㅋㅋ",
+     "likes": 27
+    },
+    {
+     "text": "그거 다 봇이야 그 성적이 실체였으면 콘서트 텅텅도 아니였을거고 투표도 꼴지가 아니였겟지 ㅋㅋ",
+     "likes": 22
+    }
+   ]
   },
   {
-   "title": "장윤정, 트로트 후배들 향해 작심 발언…“선배 노래가 네 거야?”",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1052479",
-   "views": 0,
-   "comments": 36,
-   "board": "보배드림 베스트",
-   "heat": 0.88,
-   "also_on": [],
-   "score": 0.88
-  },
-  {
-   "title": "[대갤] 나는 갑자기 한일중 밀던게 이해 못하겠더라",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483848&_dcbest=1&page=1",
+   "title": "[싱갤] 흉기난동 2차 피해 막은 검도 유단자",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483881&_dcbest=1&page=1",
    "views": 7254,
-   "comments": 237,
+   "comments": 272,
    "board": "디시 실베",
    "heat": 0.8775510204081632,
    "also_on": [],
@@ -427,7 +403,7 @@
   {
    "title": "추석 .MANHWA",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17802&page=1",
-   "views": 160514,
+   "views": 160525,
    "comments": 442,
    "board": "디시 HIT",
    "heat": 0.8723404255319149,
@@ -435,20 +411,20 @@
    "score": 0.872
   },
   {
-   "title": "사실혼 초기에 헤어지는 커플이많은 이유",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77628604",
-   "views": 4291,
-   "comments": 31,
-   "board": "루리웹 베스트",
-   "heat": 0.8666666666666667,
+   "title": "셓프 주유소 4만원인데 5만원 넣었다는 여자",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1052514",
+   "views": 3875,
+   "comments": 23,
+   "board": "보배드림 베스트",
+   "heat": 0.8695652173913043,
    "also_on": [],
-   "score": 0.867
+   "score": 0.87
   },
   {
-   "title": "그녀는",
-   "url": "https://pann.nate.com/talk/375751643",
-   "views": 2469,
-   "comments": 19,
+   "title": "와 얘들아 카디비 딸 컬쳐 봐봐",
+   "url": "https://pann.nate.com/talk/375751880",
+   "views": 23527,
+   "comments": 20,
    "board": "네이트판",
    "heat": 0.86,
    "also_on": [],
@@ -457,8 +433,8 @@
   {
    "title": "[징갤] 세종시 중학교 칼부림 범인 1991년생 김건학 신상공개",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483855&_dcbest=1&page=1",
-   "views": 7055,
-   "comments": 232,
+   "views": 9650,
+   "comments": 264,
    "board": "디시 실베",
    "heat": 0.8571428571428571,
    "also_on": [],
@@ -467,7 +443,7 @@
   {
    "title": "세트병) 프리큐어 20년 즈언통의 굿즈모음",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17768&page=1",
-   "views": 51970,
+   "views": 51977,
    "comments": 403,
    "board": "디시 HIT",
    "heat": 0.851063829787234,
@@ -475,135 +451,109 @@
    "score": 0.851
   },
   {
-   "title": "핫게 웹툰 언니가 거의 뭐 부처 같은 이유...jpg",
-   "url": "https://theqoo.net/hot/4427348334",
-   "views": 90406,
-   "comments": 693,
+   "title": "요즘 경기 어려운거 어디서 느끼는지 말하는 달글",
+   "url": "https://theqoo.net/hot/4427622022",
+   "views": 67906,
+   "comments": 696,
    "board": "더쿠 HOT",
    "heat": 0.85,
    "also_on": [],
    "score": 0.85
   },
   {
-   "title": "나 무시하고 깔봤던 친구가 자폐아 낳음",
-   "url": "https://pann.nate.com/talk/375751890",
-   "views": 3343,
-   "comments": 18,
+   "title": "엄마 화법때문에 돌아버리겠는데 어케반응함",
+   "url": "https://pann.nate.com/talk/375753179",
+   "views": 2356,
+   "comments": 16,
    "board": "네이트판",
    "heat": 0.84,
    "also_on": [],
    "score": 0.84
   },
   {
-   "title": "대전 칼부림 막은 검도 유단자 ㄷㄷㄷ",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1052449",
-   "views": 0,
-   "comments": 29,
-   "board": "보배드림 베스트",
-   "heat": 0.84,
-   "also_on": [],
-   "score": 0.84
-  },
-  {
-   "title": "[국갤] 연말에 금요일인데 정말 술집에 사람 없더라",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483799&_dcbest=1&page=1",
-   "views": 11190,
-   "comments": 210,
+   "title": "[싱갤] 증류 막혀서 나락간 중국 AI들",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483828&_dcbest=1&page=1",
+   "views": 29266,
+   "comments": 254,
    "board": "디시 실베",
    "heat": 0.8367346938775511,
    "also_on": [],
    "score": 0.837
+  },
+  {
+   "title": "대보협 Mr.YMCA 대회 참가 후기",
+   "url": "https://gall.dcinside.com/board/view/?id=hit&no=17779&page=1",
+   "views": 68070,
+   "comments": 374,
+   "board": "디시 HIT",
+   "heat": 0.8297872340425532,
+   "also_on": [],
+   "score": 0.83
+  },
+  {
+   "title": "환경미화원이 그랜저 탄다고 민원 넣은 사람",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1052495",
+   "views": 4213,
+   "comments": 21,
+   "board": "보배드림 베스트",
+   "heat": 0.8260869565217391,
+   "also_on": [],
+   "score": 0.826
+  },
+  {
+   "title": "눈이 묘하게 예뻐",
+   "url": "https://pann.nate.com/talk/375752416",
+   "views": 11118,
+   "comments": 16,
+   "board": "네이트판",
+   "heat": 0.82,
+   "also_on": [],
+   "score": 0.82
+  },
+  {
+   "title": "[싱갤] 시대를 앞서간 애니 신비한 바다의 나디아.jpg",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483883&_dcbest=1&page=1",
+   "views": 10352,
+   "comments": 239,
+   "board": "디시 실베",
+   "heat": 0.8163265306122449,
+   "also_on": [],
+   "score": 0.816
+  },
+  {
+   "title": "싱글벙글 내 작은 정원",
+   "url": "https://gall.dcinside.com/board/view/?id=hit&no=17766&page=1",
+   "views": 59212,
+   "comments": 356,
+   "board": "디시 HIT",
+   "heat": 0.8085106382978723,
+   "also_on": [],
+   "score": 0.809
   }
  ],
  "news_hot": [
   {
-   "title": "'2년제 대학' 이력 숨기고 \"고졸\" 강조‥논란 커진 한준호",
-   "url": "https://n.news.naver.com/article/214/0001540110",
-   "press": "MBC",
+   "title": "‘원광보건대 학력 누락’ 한준호, 공무집행방해 등으로 고발당해",
+   "url": "https://n.news.naver.com/article/028/0002835507",
+   "press": "한겨레",
    "rank": 1
   },
   {
-   "title": "‘원광보건대 학력 누락’ 한준호…중수청에 고발당해",
-   "url": "https://n.news.naver.com/article/022/0004180663",
-   "press": "세계일보",
-   "rank": 1
-  },
-  {
-   "title": "‘원광보건대 졸업 누락’ 한준호 후보, 중수청에 고발당해",
-   "url": "https://n.news.naver.com/article/011/0004689698",
-   "press": "서울경제",
-   "rank": 1
-  },
-  {
-   "title": "정청래, 김민석과 화해 요구에 “시끄러우니 퉁치자? 그건 안돼”",
-   "url": "https://n.news.naver.com/article/025/0003570258",
-   "press": "중앙일보",
-   "rank": 1
-  },
-  {
-   "title": "조희대 \"사법부 전례 없는 변화와 도전에 직면···흔들림 없이 사명 다해야\"",
-   "url": "https://n.news.naver.com/article/657/0000058160",
-   "press": "대구MBC",
-   "rank": 1
-  },
-  {
-   "title": "李대통령 \"사욕을 가치로 포장…극좌·극우선동 사익 연합 심각\"",
-   "url": "https://n.news.naver.com/article/001/0016482008",
-   "press": "연합뉴스",
-   "rank": 1
-  },
-  {
-   "title": "\"코로나 때보다 어려워\"...소매판매 6년 만 4% 하락",
-   "url": "https://n.news.naver.com/article/052/0002442448",
-   "press": "YTN",
-   "rank": 1
-  },
-  {
-   "title": "박명수 \"커닝해서 대학 간 연예인들 알아, 얘기하면 끝난다\" 일침",
-   "url": "https://n.news.naver.com/article/277/0005852349",
-   "press": "아시아경제",
-   "rank": 1
-  },
-  {
-   "title": "“꼬박꼬박 떼갔는데 연금 한 푼도 못 받나”…국민연금 가입자들 ‘날벼락’ 왜?",
-   "url": "https://n.news.naver.com/article/009/0005773684",
-   "press": "매일경제",
-   "rank": 1
-  },
-  {
-   "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발",
-   "url": "https://n.news.naver.com/article/082/0001410471",
-   "press": "부산일보",
-   "rank": 1
-  },
-  {
-   "title": "李 대통령 “극좌적 선동이 극우 선동과 만나 사익 연합” 저격",
-   "url": "https://n.news.naver.com/article/366/0001209600",
-   "press": "조선비즈",
-   "rank": 1
-  },
-  {
-   "title": "고위법관들까지 \"부당한 탄핵에 단호히 반대한다\"",
-   "url": "https://n.news.naver.com/article/437/0000524047",
-   "press": "JTBC",
-   "rank": 1
-  },
-  {
-   "title": "전문대 이력 빠뜨리고…연세대 입학 연도 달랐다",
-   "url": "https://n.news.naver.com/article/055/0001408182",
-   "press": "SBS",
-   "rank": 1
-  },
-  {
-   "title": "'오락가락 IQ' 한준호에 \"여의도 전청조\"... 야권, \"스펙냥이, 사퇴하라\" 맹공",
-   "url": "https://n.news.naver.com/article/469/0000969649",
+   "title": "국민의힘 \"조희대 탄핵 기각 시 민주당 전원 의원직 사퇴·당해산 약속하라\"",
+   "url": "https://n.news.naver.com/article/469/0000969679",
    "press": "한국일보",
    "rank": 1
   },
   {
-   "title": "'원광보건대 누락' 한준호, 중수청 고발장 접수…\"중대한 범죄행위\"",
-   "url": "https://n.news.naver.com/article/448/0000655456",
-   "press": "TV조선",
+   "title": "‘원광보건대 학력 누락’ 한준호 행안부 장관 후보자, 중수청에 고발당해",
+   "url": "https://n.news.naver.com/article/009/0005773709",
+   "press": "매일경제",
+   "rank": 1
+  },
+  {
+   "title": "한준호 '싱가포르 비하 발언' 외신까지 번져…홍콩 SCMP도 보도",
+   "url": "https://n.news.naver.com/article/437/0000524095",
+   "press": "JTBC",
    "rank": 1
   },
   {
@@ -613,123 +563,21 @@
    "rank": 1
   },
   {
-   "title": "학력·IQ·멘사·노숙·법카... 한준호 의혹에 與도 “황당”",
-   "url": "https://n.news.naver.com/article/023/0004013606",
-   "press": "조선일보",
-   "rank": 1
-  },
-  {
-   "title": "장동혁 “韓 비서실이 당게 셧다운 지시” 한동훈 “디도스 대응”",
-   "url": "https://n.news.naver.com/article/005/0001889380",
-   "press": "국민일보",
-   "rank": 1
-  },
-  {
-   "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
-   "url": "https://n.news.naver.com/article/015/0005362256",
-   "press": "한국경제",
-   "rank": 1
-  },
-  {
-   "title": "계엄 2년, '계엄 반대 당대표' 죽이기 혈안이 된 국민의힘[박세열 칼럼]",
-   "url": "https://n.news.naver.com/article/002/0002469080",
-   "press": "프레시안",
-   "rank": 1
-  },
-  {
-   "title": "“유시민, 진보적 지성의 몰락···추미애, 재정위기 과장” 퇴임 앞둔 윤호중 장관 ‘작심 발언’",
-   "url": "https://n.news.naver.com/article/032/0003487000",
-   "press": "경향신문",
-   "rank": 1
-  },
-  {
-   "title": "한준호 '원광보건대 졸업 누락'…공무집행방해 고발돼",
-   "url": "https://n.news.naver.com/article/018/0006420632",
-   "press": "이데일리",
-   "rank": 1
-  },
-  {
-   "title": "캠핑장 어린이들 SUV 차량에 '쾅'...6세 어린이 '심정지'·2명 부상",
-   "url": "https://n.news.naver.com/article/215/0001275107",
-   "press": "한국경제TV",
-   "rank": 1
-  },
-  {
-   "title": "수능, 학력, IQ ‘한준호 의혹’ 눈덩이…국힘 “리플리 증후군 의심”",
-   "url": "https://n.news.naver.com/article/020/0003767571",
-   "press": "동아일보",
-   "rank": 1
-  },
-  {
-   "title": "[속보] '원광보건대 학력 누락' 한준호, 중수청에 고발당해",
-   "url": "https://n.news.naver.com/article/654/0000215226",
-   "press": "강원도민일보",
-   "rank": 1
-  },
-  {
-   "title": "실수였나, 고의였나…한준호 '학력 누락' 논란 일파만파",
-   "url": "https://n.news.naver.com/article/586/0000143679",
-   "press": "시사저널",
-   "rank": 1
-  },
-  {
-   "title": "6일 동안 꿈을 꾼건가, 깨고 보니 악몽…“아침에 팔 걸” 코스피 희망고문에 팔지도 못했다",
-   "url": "https://n.news.naver.com/article/030/0003493455",
-   "press": "전자신문",
-   "rank": 1
-  },
-  {
-   "title": "나경원 “한준호, 검증 대상 넘어 수사 대상…총체적 부적격”",
-   "url": "https://n.news.naver.com/article/666/0000135225",
-   "press": "경기일보",
-   "rank": 1
-  },
-  {
-   "title": "전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”",
-   "url": "https://n.news.naver.com/article/028/0002835466",
-   "press": "한겨레",
-   "rank": 1
-  },
-  {
-   "title": "“삼겹살에 소주 한잔하려다가”…네 명이면 고깃값만 8만5000원이라는데 [식탁 위의 돈]",
-   "url": "https://n.news.naver.com/article/016/0002732837",
+   "title": "李대통령 “사익을 극좌·극우로 포장하고 연합 시도하는 것이 가장 심각한 문제”",
+   "url": "https://n.news.naver.com/article/016/0002732941",
    "press": "헤럴드경제",
    "rank": 1
   },
   {
-   "title": "\"아빠 그러다 감옥 가\" 말리는 아들 앞...아내 폭행 살해한 미국 변호사[뉴스속오늘]",
-   "url": "https://n.news.naver.com/article/008/0005451077",
-   "press": "머니투데이",
-   "rank": 1
-  },
-  {
-   "title": "이명박 “분수 모르고 대선 생각하는 사람 있어” 당내 화합 주문",
-   "url": "https://n.news.naver.com/article/449/0000369717",
-   "press": "채널A",
-   "rank": 1
-  },
-  {
-   "title": "증시 회복 지원 ‘증안펀드’ 시동…실효성은?",
-   "url": "https://n.news.naver.com/article/662/0000110027",
+   "title": "첫째 낳으면 국민연금 12개월 추가 인정…‘출산크레딧’이란",
+   "url": "https://n.news.naver.com/article/662/0000110029",
    "press": "농민신문",
    "rank": 1
   },
   {
-   "title": "[단독] 후원금으로 산 아이패드·맥북…강유정, '200만원 셀프 매입'",
-   "url": "https://n.news.naver.com/article/079/0004217230",
-   "press": "노컷뉴스",
-   "rank": 1
-  },
-  {
-   "title": "전국법원장 “부당한 탄핵 단호히 반대”…조희대 “헌법 책무 다할 것”",
-   "url": "https://n.news.naver.com/article/056/0012307416",
-   "press": "KBS",
-   "rank": 1
-  },
-  {
-   "title": "“엄마한테 왜 그래” 부부싸움 말리던 10대 아들 폭행·흉기 휘두른 50대父",
-   "url": "https://n.news.naver.com/article/081/0003706238",
-   "press": "서울신문",
+   "title": "정청래, 김민석과 화해 요구 일축…\"밀실에서 해결될 문제 아니다\"",
+   "url": "https://n.news.naver.com/article/277/0005852375",
+   "press": "아시아경제",
    "rank": 1
   },
   {
@@ -739,205 +587,350 @@
    "rank": 1
   },
   {
-   "title": "법관 이어 법원장도 \"탄핵 시도에 단호히 반대\"",
-   "url": "https://n.news.naver.com/article/422/0000933177",
+   "title": "李 “극좌적 선동이 극우와 만나 사익 연합을 시도하는 것이 가장 심각한 문제”",
+   "url": "https://n.news.naver.com/article/011/0004689704",
+   "press": "서울경제",
+   "rank": 1
+  },
+  {
+   "title": "이 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\"",
+   "url": "https://n.news.naver.com/article/214/0001540196",
+   "press": "MBC",
+   "rank": 1
+  },
+  {
+   "title": "법원장회의 '조희대 탄핵 반대'에 여야 충돌",
+   "url": "https://n.news.naver.com/article/018/0006420668",
+   "press": "이데일리",
+   "rank": 1
+  },
+  {
+   "title": "[속보] ‘학력 누락’ 한준호 행안장관 후보자, 중수청 고발당해",
+   "url": "https://n.news.naver.com/article/029/0003062854",
+   "press": "디지털타임스",
+   "rank": 1
+  },
+  {
+   "title": "李대통령 “극과 극은 통한다”…좌우 극단주의에 경고",
+   "url": "https://n.news.naver.com/article/005/0001889414",
+   "press": "국민일보",
+   "rank": 1
+  },
+  {
+   "title": "\"난 내신냥이…머리카락 사이 카메라\" 인증글에 '발칵'",
+   "url": "https://n.news.naver.com/article/055/0001408277",
+   "press": "SBS",
+   "rank": 1
+  },
+  {
+   "title": "나경원 “한준호, 검증 대상 넘어 수사 대상…李 대통령 지명 철회해야”",
+   "url": "https://n.news.naver.com/article/087/0001235593",
+   "press": "강원일보",
+   "rank": 1
+  },
+  {
+   "title": "이 대통령 \"극좌·극우 선동 만나 사익연합 시도…심각한 문제\"",
+   "url": "https://n.news.naver.com/article/003/0014365194",
+   "press": "뉴시스",
+   "rank": 1
+  },
+  {
+   "title": "이 대통령 \"극좌·극우 선동 만난 사익 연합 심각\"",
+   "url": "https://n.news.naver.com/article/422/0000933270",
    "press": "연합뉴스TV",
    "rank": 1
   },
   {
-   "title": "“한준호는 여의도 전청조·스펙냥이”…이력 논란에 野 사퇴 공세",
-   "url": "https://n.news.naver.com/article/021/0002837796",
-   "press": "문화일보",
+   "title": "'극한 갈등' 장동혁·한동훈 같은 날 영주행…지지층 결집 주목",
+   "url": "https://n.news.naver.com/article/421/0009328397",
+   "press": "뉴스1",
    "rank": 1
   },
   {
-   "title": "이 대통령 \"극좌적 선동이 극우 선동과 만나\"",
-   "url": "https://n.news.naver.com/article/006/0000139122",
-   "press": "미디어오늘",
+   "title": "“태권도 공등 등재 놓쳐” 李 대통령 언급에…국힘 “또 전 정부 책임론”",
+   "url": "https://n.news.naver.com/article/022/0004180680",
+   "press": "세계일보",
+   "rank": 1
+  },
+  {
+   "title": "하닉에서 車로 20분 거리…가게 텅텅 “다들 월세 못내, 눈물 나”",
+   "url": "https://n.news.naver.com/article/025/0003570280",
+   "press": "중앙일보",
+   "rank": 1
+  },
+  {
+   "title": "李대통령 \"사욕을 가치로 포장…극좌·극우선동 사익 연합 심각\"",
+   "url": "https://n.news.naver.com/article/001/0016482008",
+   "press": "연합뉴스",
+   "rank": 1
+  },
+  {
+   "title": "학력·IQ·멘사·노숙·법카... 한준호 의혹에 與도 “황당”",
+   "url": "https://n.news.naver.com/article/023/0004013606",
+   "press": "조선일보",
+   "rank": 1
+  },
+  {
+   "title": "전국법원장 “부당한 탄핵 단호히 반대”…조희대 “헌법 책무 다할 것”",
+   "url": "https://n.news.naver.com/article/056/0012307416",
+   "press": "KBS",
+   "rank": 1
+  },
+  {
+   "title": "\"골프장 갈 때마다 15만원씩 냈는데\"…캐디피 시장 '술렁' [프라이스&]",
+   "url": "https://n.news.naver.com/article/015/0005362283",
+   "press": "한국경제",
+   "rank": 1
+  },
+  {
+   "title": "[단독] 후원금으로 산 아이패드·맥북…강유정, '200만원 셀프 매입'",
+   "url": "https://n.news.naver.com/article/079/0004217230",
+   "press": "노컷뉴스",
+   "rank": 1
+  },
+  {
+   "title": "'법 앞에 평등' 넥타이 매고...조희대 \"사법부 전례 없는 도전\" [앵커리포트]",
+   "url": "https://n.news.naver.com/article/052/0002442493",
+   "press": "YTN",
+   "rank": 1
+  },
+  {
+   "title": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”…한국도 콕 집어 거론",
+   "url": "https://n.news.naver.com/article/032/0003487151",
+   "press": "경향신문",
+   "rank": 1
+  },
+  {
+   "title": "아침에 3% 오르던 코스피, 오후엔 5% 폭락…어떤 기사 쏟아졌길래 맥 못췄나",
+   "url": "https://n.news.naver.com/article/030/0003493523",
+   "press": "전자신문",
+   "rank": 1
+  },
+  {
+   "title": "李대통령 “사욕을 가치로 포장…극좌·극우선동 사익 연합 심각”",
+   "url": "https://n.news.naver.com/article/081/0003706246",
+   "press": "서울신문",
+   "rank": 1
+  },
+  {
+   "title": "[속보] 거제 캠핑장서 SUV가 어린이들 '쾅'...여아 1명 사망",
+   "url": "https://n.news.naver.com/article/655/0000033831",
+   "press": "CJB청주방송",
+   "rank": 1
+  },
+  {
+   "title": "오경미 대법관 기조강연문에 나온 시 \"아, 입이 없는 것들...\"",
+   "url": "https://n.news.naver.com/article/047/0002538434",
+   "press": "오마이뉴스",
+   "rank": 1
+  },
+  {
+   "title": "\"카메라 숨기고 시험쳐 1등급\"...고교 '내신냥이' 고백글에 '발칵'",
+   "url": "https://n.news.naver.com/article/215/0001275106",
+   "press": "한국경제TV",
+   "rank": 1
+  },
+  {
+   "title": "[재초환 쇼크]③강남 재건축에 태풍…영향 어디까지",
+   "url": "https://n.news.naver.com/article/648/0000053289",
+   "press": "비즈워치",
+   "rank": 1
+  },
+  {
+   "title": "트럼프 “美 공장 안 지으면 300% 관세”… ‘힘 통한 평화·트럼프 혁명’ 역설",
+   "url": "https://n.news.naver.com/article/366/0001209605",
+   "press": "조선비즈",
+   "rank": 1
+  },
+  {
+   "title": "이 대통령 \"극좌적 선동이 극우 선동과 만나 연합…민주 공화정 지켜내야\"",
+   "url": "https://n.news.naver.com/article/057/0001981300",
+   "press": "MBN",
+   "rank": 1
+  },
+  {
+   "title": "한 번 충전에 나흘 거뜬…'괴물 배터리’ 스마트폰 온다",
+   "url": "https://n.news.naver.com/article/092/0002448387",
+   "press": "지디넷코리아",
+   "rank": 1
+  },
+  {
+   "title": "李대통령 “극좌·극우 선동 만나 사익연합 시도…가장 심각한 문제”",
+   "url": "https://n.news.naver.com/article/666/0000135239",
+   "press": "경기일보",
+   "rank": 1
+  },
+  {
+   "title": "피부 뚫고 혈관 찾기까지 30초…모기의 5단계 흡혈 작전",
+   "url": "https://n.news.naver.com/article/584/0000040468",
+   "press": "동아사이언스",
+   "rank": 1
+  },
+  {
+   "title": "‘원광보건대 졸업’ 누락 한준호, 공무집행방해 혐의 고발 당해",
+   "url": "https://n.news.naver.com/article/020/0003767628",
+   "press": "동아일보",
    "rank": 1
   }
  ],
  "trends": {
   "google": [
    {
-    "keyword": "어머니",
-    "traffic": "5000+",
-    "news": [
-     {
-      "title": "평생 어머니 혼자 일군 재산…집나간 아버지에게 뺏길 위기 처한 아들 [결혼과 이혼]",
-      "url": "http://www.inews24.com/view/2032912"
-     },
-     {
-      "title": "[지식의 발견] 바람피운 배우자가 내 명의 집을 나눠 달라고 하면? ft. 이숙캠 변호사",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876785"
-     }
-    ]
-   },
-   {
-    "keyword": "전북특별자치도교육청",
+    "keyword": "고양 소노 대 안양 정관장",
     "traffic": "200+",
     "news": [
      {
-      "title": "전북교육청, 현장 실천 중심 교육영상 콘텐츠 개발 지원",
-      "url": "https://nuriilbo.com/news/article.html?no=955449"
+      "title": "[D리그] ‘프로 첫 두자릿수 득점’ 장지민 “의지할 수 있는 선수가 되고 싶다“",
+      "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065590569432333&dt=m"
      },
      {
-      "title": "전북교육청, 교육영상자료 개발위원 공개 모집",
-      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2403260"
+      "title": "[D리그] 소준혁 18점 활약 소노, 72-56으로 정관장에 승리",
+      "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065589765599592&dt=m"
      }
     ]
    },
    {
-    "keyword": "이삭토스트",
-    "traffic": "100+",
-    "news": [
-     {
-      "title": "1천만 뷰 돌파한 ’토스트 달인’ 영상에…본사 ’일당백 상’ 포상",
-      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205105427fC2"
-     },
-     {
-      "title": "1000만뷰 터진 '이삭' 알바생 영상...\"500만원 포상\" 본사도 나섰다",
-      "url": "https://www.mt.co.kr/society/2026/12/05/2026120422315814073"
-     }
-    ]
+    "keyword": "창원 lg 대 대구 한국가스공사",
+    "traffic": "500+",
+    "news": []
    },
    {
-    "keyword": "오경미",
+    "keyword": "김천상무 대 포항",
     "traffic": "2000+",
     "news": [
      {
-      "title": "오경미 대법관 기조강연문에 나온 시 \"아, 입이 없는 것들...\"",
-      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291565"
+      "title": "[현장인터뷰]'역사적 엔딩' 주승진 감독 \"하루하루 쌓이다 보면 포텐은 터질 것\" vs '시즌 끝' 김성재 대행 \"마지막이지만 2027년의 스타트\"",
+      "url": "https://www.chosun.com/sports/football/2026/12/05/GE3WCZRYGVRTGYJSGY2TIOJRGI/"
      },
      {
-      "title": "원민경 장관, 현대사회와 성범죄 연구의 공개토론회 참석",
-      "url": "https://www.news1.kr/photos/8248974"
+      "title": "K리그 경쟁 뒤흔드는 상무 축구단, 공정성→형평성 논란…이제라도 '정체성' 찾아야 한다는 목소리",
+      "url": "https://www.sportschosun.com/football/2026-12-03/202612020100015130000833"
      }
     ]
    },
    {
-    "keyword": "이찬원",
+    "keyword": "이규한",
+    "traffic": "200+",
+    "news": [
+     {
+      "title": "솔비♥이규한, 결혼 앞두고 매니저에 통 큰 선물…“고마운 마음”",
+      "url": "https://www.mk.co.kr/news/hot-issues/12225582"
+     },
+     {
+      "title": "이규한♥솔비, 양가 어머니와 첫 여행 공개",
+      "url": "https://www.ytn.co.kr/_ln/0117_202612040926309118"
+     }
+    ]
+   },
+   {
+    "keyword": "소연",
+    "traffic": "500+",
+    "news": [
+     {
+      "title": "''결혼 4년 만 임신' 소연, 아들맘인 거 진작 알았다…\"10주부터 엄청난 존재감\"",
+      "url": "https://www.chosun.com/entertainments/enter_general/2026/12/04/MFTDOZLEME4DINTDGQ2TCYTBMQ/"
+     },
+     {
+      "title": "'조유민♥' 소연, 임신 10주부터 아들맘 알았다..\"엄청난 존재감으로\"[핫피플]",
+      "url": "https://www.koreadaily.com/article/20261203221903938"
+     }
+    ]
+   },
+   {
+    "keyword": "치지직컵",
     "traffic": "1000+",
     "news": [
      {
-      "title": "‘전지적 참견 시점’ 이찬원, 부모님께 선물한 새 보금자리…대구 본가서 빛난 효심",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=849865"
+      "title": "네이버, 이번 주말 '치지직컵' 개최…롤파크서 스트리머 맞붙는다",
+      "url": "https://www.etnews.com/20261204000215"
      },
      {
-      "title": "'전참시' 이찬원, 해병대 축제 출격...특급 팬서비스",
-      "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120509007296683"
+      "title": "[테크스냅] 네이버 치지직컵, 5∼6일 롤파크서 플레이오프",
+      "url": "https://stock.mk.co.kr/news/view/1211595"
      }
     ]
    },
    {
-    "keyword": "보이스 피싱",
-    "traffic": "500+",
-    "news": [
-     {
-      "title": "서울 명문대 다니는 중국인 유학생 “생활비 벌려고···” 보이스피싱 수거책 가담",
-      "url": "https://www.khan.co.kr/article/202612050816001"
-     },
-     {
-      "title": "일당 16만원에 혹했다가 ‘날벼락’…서울 명문대생의 위험한 알바 뭐길래",
-      "url": "https://www.mk.co.kr/news/society/12226778"
-     }
-    ]
-   },
-   {
-    "keyword": "부산 날씨",
-    "traffic": "100+",
-    "news": [
-     {
-      "title": "부산·울산·경남 30∼80㎜ 강한 비…강풍 유의",
-      "url": "https://www.yna.co.kr/view/AKR20261205009100051"
-     },
-     {
-      "title": "부산, 대체로 맑은 날씨…낮 최고기온 19도",
-      "url": "https://www.newsis.com/view/NISX20261204_0003895260"
-     }
-    ]
-   },
-   {
-    "keyword": "로봇",
-    "traffic": "2000+",
-    "news": [
-     {
-      "title": "이게 미래 전장? ‘로봇 병사’ 포복 이동에 ‘로봇 늑대’와 협동 작전까지···중국, 군사용 휴머노이드 첫 공개",
-      "url": "https://www.khan.co.kr/article/202612041459011"
-     },
-     {
-      "title": "중국, 휴머노이드 병사 군사훈련 장면 첫 공개",
-      "url": "https://www.ytn.co.kr/_ln/0104_202612041507134834"
-     }
-    ]
-   },
-   {
-    "keyword": "삼성바이오로직스",
+    "keyword": "어벤져스: 둠스데이",
     "traffic": "200+",
     "news": [
      {
-      "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 원료 위탁생산",
-      "url": "https://www.yna.co.kr/view/AKR20261204145600017"
+      "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
+      "url": "https://www.yna.co.kr/view/AKR20261204162700005"
      },
      {
-      "title": "삼성바이오, 알테오젠 ‘아이럭스비’ 생산 수주…글로벌 공급망 확대",
-      "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=64615"
+      "title": "아이언맨인 줄 알았는데 빌런?…’어벤져스: 둠스데이’ 20분 분량 예고편 공개",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261205084303TuZ"
      }
     ]
    },
    {
-    "keyword": "김병만",
-    "traffic": "500+",
+    "keyword": "고려항공",
+    "traffic": "100+",
     "news": [
      {
-      "title": "김병만 \"뉴질랜드 땅 45만평 2억원에 100년 장기임대\"",
-      "url": "https://www.fnnews.com/news/202612010759333876"
+      "title": "비핵화 입 다문 중국, 무얼 계산하고 있나",
+      "url": "https://h21.hani.co.kr/arti/world/world_general/60278.html"
      },
      {
-      "title": "김병만 “집에서는 내가 막내”…두 아이와 친구처럼 지내는 이유",
-      "url": "https://www.donga.com/news/Culture/article/all/20261201/135120355/2"
+      "title": "김정은, 중국방문 마치고 귀국...경제팀은 러시아로",
+      "url": "https://www.ytn.co.kr/_ln/0101_202612042045217370"
+     }
+    ]
+   },
+   {
+    "keyword": "개그콘서트",
+    "traffic": "100+",
+    "news": [
+     {
+      "title": "장민호, '개그콘서트' 공개재판 피고석 앉은 사연은?",
+      "url": "https://www.etnews.com/20261204000079"
+     },
+     {
+      "title": "장민호, 과거 신분 세탁 논란? 아이돌 시절 무대 소환 (개콘)",
+      "url": "https://biz.chosun.com/entertainment/tv/2026/12/04/GBSGMMRTG5SWCNJZMYYGGNDEGU/"
+     }
+    ]
+   },
+   {
+    "keyword": "캐디",
+    "traffic": "10000+",
+    "news": [
+     {
+      "title": "\"골프장 갈 때마다 15만원씩 냈는데\"…캐디피 시장 '술렁' [프라이스&]",
+      "url": "https://www.hankyung.com/article/202612023066i"
+     },
+     {
+      "title": "\"박세리도 실수하는데\"...골퍼들 위로받았다는 이 장면",
+      "url": "https://www.mt.co.kr/entertainment/2026/12/01/2026120117294696590"
      }
     ]
    }
   ],
   "buzz": [
    {
-    "word": "없이",
+    "word": "1위",
     "boards": [
      "네이트판",
      "더쿠",
      "디시"
     ],
     "titles": [
-     "[폰카] 카메라 없이 폰카만 있던 폰붕이 시절",
-     "이재명 대통령 X: 해외의 불법성착취물 사이트는 이제부터 복잡한 법적절차 없이 즉시 차단 또는 파괴될 것입니다.",
-     "이유 없이 잘해주는 사람은 없다는거 진짜임?"
+     "[백갤] 1위 리센느, 2위 신민아, 3위 임영웅ㄷㄷㄷㄷㄷ",
+     "빌보드 1위 글로벌 남돌 인성 썰(인스타툰)",
+     "코쿤 국힙역사상 최초로 미국 아이튠즈 1위 (feat 정국)"
     ]
    },
    {
-    "word": "만남",
+    "word": "베스티",
     "boards": [
      "네이트판",
-     "더쿠",
-     "루리웹"
+     "디시"
     ],
     "titles": [
-     "인생의 모든 만남은 하나의 수행이고, 수행의 끝은 모든 사람을 이해하는 것이 아니라 마침내 자신을 똑바로 보는 것이다.",
-     "페르소나) AGF에서 와다 아저씨 만남",
-     "소개팅 첫 만남에 연봉 물어보는 남자 처음 봄"
-    ]
-   },
-   {
-    "word": "결혼",
-    "boards": [
-     "네이트판",
-     "루리웹",
-     "엠팍"
-    ],
-    "titles": [
-     "소전2) 전술 인형들의 지휘관과 결혼 사유",
-     "결혼 2주만에 남편이 성범죄자가 될거같아요",
-     "결혼은 신중히 해야함"
+     "[한갤] 베스티 빌보드 순위 최신 근황 ㄷㄷㄷㄷ",
+     "현재 논란중인 베스티 다혜 인스타스토리",
+     "베스티 다혜가 한 남자친구랑 13년을 만났다는데"
     ]
    },
    {
@@ -953,114 +946,80 @@
     ]
    },
    {
-    "word": "비트코인",
-    "boards": [
-     "루리웹",
-     "엠팍"
-    ],
-    "titles": [
-     "비트코인을 본 워렌버핏의 한마디.jpg",
-     "비트코인 5만 깨졌을때 저점이니!? 지금!!!",
-     "비트코인 사볼까하는데..."
-    ]
-   },
-   {
-    "word": "기사",
-    "boards": [
-     "디시",
-     "보배드림"
-    ],
-    "titles": [
-     "[삼갤] 쓱붕이들이 내년에 볼 기사....txt",
-     "강경화 축사 안 읽은 거 교체각 떠서 무시한건가 기사 떴네"
-    ]
-   },
-   {
-    "word": "유단자",
-    "boards": [
-     "디시",
-     "보배드림"
-    ],
-    "titles": [
-     "[싱갤] 흉기난동 2차 피해 막은 검도 유단자",
-     "대전 칼부림 막은 검도 유단자 ㄷㄷㄷ"
-    ]
-   },
-   {
-    "word": "막은",
-    "boards": [
-     "디시",
-     "보배드림"
-    ],
-    "titles": [
-     "[싱갤] 흉기난동 2차 피해 막은 검도 유단자",
-     "대전 칼부림 막은 검도 유단자 ㄷㄷㄷ"
-    ]
-   },
-   {
-    "word": "검도",
-    "boards": [
-     "디시",
-     "보배드림"
-    ],
-    "titles": [
-     "[싱갤] 흉기난동 2차 피해 막은 검도 유단자",
-     "대전 칼부림 막은 검도 유단자 ㄷㄷㄷ"
-    ]
-   },
-   {
-    "word": "인스타",
-    "boards": [
-     "디시",
-     "루리웹"
-    ],
-    "titles": [
-     "[삼갤] 얘 인스타 프로필은 왜 아직도 안 바꾸는 거임?ㅋㅋㅋㅋ",
-     "하루만에 인스타 조회수 900만 찍은 K리그 영상"
-    ]
-   },
-   {
-    "word": "유튜브",
-    "boards": [
-     "디시",
-     "엠팍"
-    ],
-    "titles": [
-     "[한갤] 리센느 '안원잘부' 올해 유튜브 한국 최고 크리에이터 선정",
-     "AV배우 세토 칸나 유튜브 규제 심경고백.jpg"
-    ]
-   },
-   {
-    "word": "1위",
+    "word": "빌보드",
     "boards": [
      "더쿠",
      "디시"
     ],
     "titles": [
-     "[백갤] 1위 리센느, 2위 신민아, 3위 임영웅ㄷㄷㄷㄷㄷ",
+     "[한갤] 베스티 빌보드 순위 최신 근황 ㄷㄷㄷㄷ",
      "빌보드 1위 글로벌 남돌 인성 썰(인스타툰)"
     ]
    },
    {
-    "word": "칼부림",
+    "word": "존나",
     "boards": [
-     "디시",
-     "보배드림"
+     "더쿠",
+     "디시"
     ],
     "titles": [
-     "[징갤] 세종시 중학교 칼부림 범인 1991년생 김건학 신상공개",
-     "대전 칼부림 막은 검도 유단자 ㄷㄷㄷ"
+     "[치갤] 와 채현찌 실물 존나 이쁘네",
+     "현실에 존재하는게 존나 신기한......배달거부도 못하는 배달 진상"
     ]
    },
    {
-    "word": "갑자기",
+    "word": "말하",
     "boards": [
-     "디시",
-     "루리웹"
+     "더쿠",
+     "디시"
+    ],
+    "titles": [
+     "[싱갤] 싱글벙글..파친코 작가가 말하는 사치를 하는 진짜 이유",
+     "요즘 경기 어려운거 어디서 느끼는지 말하는 달글"
+    ]
+   },
+   {
+    "word": "프로필",
+    "boards": [
+     "더쿠",
+     "디시"
+    ],
+    "titles": [
+     "[삼갤] 얘 인스타 프로필은 왜 아직도 안 바꾸는 거임?ㅋㅋㅋㅋ",
+     "배현진 오세훈 편입학 내역 홍보물, 프로필에 누락 기재"
+    ]
+   },
+   {
+    "word": "만나면",
+    "boards": [
+     "네이트판",
+     "디시"
+    ],
+    "titles": [
+     "[잡갤] 키작남을 만나면 안 되는 이유..jpg",
+     "나 당신 만나면"
+    ]
+   },
+   {
+    "word": "최초",
+    "boards": [
+     "네이트판",
+     "디시"
+    ],
+    "titles": [
+     "[응갤] 미나미, 리센느 역주행→연예대상 최초 외국인 MC",
+     "코쿤 국힙역사상 최초로 미국 아이튠즈 1위 (feat 정국)"
+    ]
+   },
+   {
+    "word": "이해",
+    "boards": [
+     "더쿠",
+     "디시"
     ],
     "titles": [
      "[대갤] 나는 갑자기 한일중 밀던게 이해 못하겠더라",
-     "유명 세계사 유튜버 영상 보는데 갑자기 500배드립 나오네;"
+     "손님 예약시간 응대 상황이 이해 안 간다는 미용사"
     ]
    },
    {
@@ -1072,6 +1031,50 @@
     "titles": [
      "[싱갤] 남편이 \"사\" 씨인데 이름 같이 고민해줘.jpg",
      "해외에서 엄마와 딸 같이 닮았다는 레드벨벳 아이린과..."
+    ]
+   },
+   {
+    "word": "없이",
+    "boards": [
+     "더쿠",
+     "디시"
+    ],
+    "titles": [
+     "[폰카] 카메라 없이 폰카만 있던 폰붕이 시절",
+     "이재명 대통령 X: 해외의 불법성착취물 사이트는 이제부터 복잡한 법적절차 없이 즉시 차단 또는 파괴될 것입니다."
+    ]
+   },
+   {
+    "word": "세계",
+    "boards": [
+     "더쿠",
+     "디시"
+    ],
+    "titles": [
+     "세계 3대 게임 행사, 게임스컴을 가보다 (행사편 上)",
+     "세계의 연봉 8000만원정도의 집"
+    ]
+   },
+   {
+    "word": "현재",
+    "boards": [
+     "네이트판",
+     "더쿠"
+    ],
+    "titles": [
+     "현재 미국에서 엄청 불타는중인 지하철살인사건..jpg",
+     "현재 논란중인 베스티 다혜 인스타스토리"
+    ]
+   },
+   {
+    "word": "지하철",
+    "boards": [
+     "더쿠",
+     "보배드림"
+    ],
+    "titles": [
+     "日 지하철 사건 후 한국 스크린도어 모두 설치된 것 화제, 일본반응",
+     "미국에서 난리 난 지하철 살인 사건"
     ]
    }
   ]
