@@ -11855,5 +11855,63 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-05_1200_teen-billiards-champ-phone-game/video.mp4"
   },
   "seconds": 2098
+ },
+ {
+  "key": "2026-12-05-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-05T18:00:00+09:00",
+  "started": "2026-12-05T15:21:02.364635+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-05_1800_no-caddie-golf-cart-fee/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-05_1800_no-caddie-golf-cart-fee/video.mp4', '--detail', 'l"
+  },
+  "open_bg": true,
+  "quote_voices": 0,
+  "stock_clips": [
+   "https://pixabay.com/photos/golf-golf-ball-golfing-hole-1284011/",
+   "https://pixabay.com/videos/id-213181/",
+   "https://pixabay.com/videos/id-313632/"
+  ],
+  "cc_clips": [],
+  "duration": 22.06,
+  "matches": [
+   0.96,
+   1.0,
+   0.91,
+   0.93,
+   0.95,
+   0.95,
+   1.0,
+   0.98,
+   0.98,
+   0.9
+  ],
+  "sfx": 9,
+  "illustrations": 5,
+  "cuts": 10,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "결국 캐디 뺀 골퍼들이 받은 계산서 #shorts",
+  "source_post": "https://n.news.naver.com/article/015/0005362283",
+  "facts_used": [
+   "한국경제 2026-12-05 권용훈 기자 '\"골프장 갈 때마다 15만원씩 냈는데\"…캐디피 시장 술렁 [프라이스&]': 캐디선택제 260곳(46.1%, 2026년 5월, 한국골프소비자원), 팀당 15만 원 4명이면 1인 3만7500원·월 2회면 연 90만 원, 캐디 2023년 4만301명→지난해 3만5188명(5,113명·12.7% 감소), 일부 골프장 노캐디 팀 카트비 2만~4만 원 추가 — https://www.hankyung.com/article/202612023066i (네이버 https://n.news.naver.com/article/015/0005362283)",
+   "한국경제 2026-07-01 권용훈 기자 '\"캐디 없이 칠게요\" 한국 골퍼들 돌변 이유가…': 2006년 팀당 캐디피 8만1800원 → 2026년 2월 14만6300원(78.9%), 18홀 표준 15만 원, 18홀 이상 406곳 중 306곳(75.4%)이 15만 원대 — https://www.hankyung.com/article/202606305615i",
+   "세계일보 2026-07-11 권준영 기자 '15만원 내고 캐디 꼭 써야 하나요?…골프장 절반이 바꾼 필드의 룰': 캐디선택제 257곳(45.6%), 20년 캐디피 인상률 79.7%, 15만 원 캐디피 골프장 2021년 4곳→306곳 — https://v.daum.net/v/1CI8jVKpj7",
+   "세계일보 2026-10-11 칼럼(매일경제·한국리서치 'MK 대한민국 골프장 평가' 인용): 응답 2316명 중 64.2% 캐디 필요 없다, 27.6% 필요하다, 2023년 첫 조사 이후 최고 — https://segye.com/newsView/20261011500785"
+  ],
+  "slug": "2026-12-05_1800_no-caddie-golf-cart-fee",
+  "late": false,
+  "video_id": "fD_X5yyanhQ",
+  "url": "https://youtube.com/shorts/fD_X5yyanhQ",
+  "privacy": "private",
+  "scheduled_for": "2026-12-05T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b13b2fb553e4aa09cf64f36",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-05T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-05_1800_no-caddie-golf-cart-fee/video.mp4"
+  },
+  "seconds": 1455
  }
 ]
