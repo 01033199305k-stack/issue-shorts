@@ -11975,5 +11975,77 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-06_0700_avante-dashboard-option-tesla/video.mp4"
   },
   "seconds": 1569
+ },
+ {
+  "key": "2026-12-06-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-06T12:00:00+09:00",
+  "started": "2026-12-06T09:19:26.639438+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-06_1200_parenting-hours-4pm-coworker/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-06_1200_parenting-hours-4pm-coworker/video.mp4', '--d"
+  },
+  "open_bg": true,
+  "quote_voices": 6,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-3174/",
+   "https://pixabay.com/videos/id-87146/",
+   "https://pixabay.com/photos/american-bills-business-cheque-1239040/",
+   "https://pixabay.com/videos/id-2712/",
+   "https://pixabay.com/videos/id-36724/",
+   "https://pixabay.com/videos/id-55443/",
+   "https://pixabay.com/videos/id-50352/"
+  ],
+  "cc_clips": [],
+  "duration": 42.12,
+  "matches": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.97,
+   1.0,
+   0.95,
+   1.0,
+   0.98,
+   0.97,
+   0.97,
+   1.0,
+   0.99,
+   0.99,
+   0.99,
+   1.0,
+   0.92,
+   1.0,
+   0.94
+  ],
+  "sfx": 18,
+  "illustrations": 15,
+  "cuts": 19,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "2시간어치 / 업무는 (55)"
+  ],
+  "title": "4시 퇴근 동료가 남긴 2시간의 주인 #shorts",
+  "source_post": "https://www.fnnews.com/news/202612031404339794",
+  "facts_used": [
+   "파이낸셜뉴스 2026-12-06 문영진 기자 '\"애 낳다고 오후 4시 칼퇴, 미혼은 야근 독박?\"…직장인들 제대로 붙은 육아복지 논쟁 [어떻게 생각하세요]' (네이버 댓글 많은 기사): 공기업 직원 A씨 글 '오전 9시 출근, 오후 4시 퇴근…나머지 2시간어치 업무는 남은 직원들에게 떠넘긴다', '월급과 성과급은 하루 8시간 일한 것과 똑같이 받고', 누리꾼 '현장직인데 기혼자들의 육아휴직 공백 때문에 죽을 맛이다', '…경력 인정으로 승진을 꼬박꼬박 하는 걸 보면 허탈하다', 워킹맘 '주변 도움 없이 다자녀를 키우며 회사를 다니는 부모에게 육아시간은 말 그대로 구원의 제도', 누리꾼 '제도를 없앨 것이 아니라 대체 인력을 충원하거나 대직자에게 정당한 보상을 주는 방향으로 풀어야 한다', 공무원 육아시간 8세 이하·초2 이하 36개월 하루 최대 2시간 유급 특별휴가, 사기업 단축은 줄어든 시간만큼 임금 삭감(고용보험 급여로 일부 보전) — https://www.fnnews.com/news/202612031404339794 (네이버 https://n.news.naver.com/article/014/0005614729)",
+   "위키트리 2026-12-03 김현정 기자 '\"육아복지 제도 손 봐야\"…공기업 직원 호소에 온라인 시끌': 오전 9시 출근·오후 4시 퇴근, 워킹맘 '정말 구원의 제도다', 국가공무원 복무규정 하루 최대 2시간 육아시간, 일반 근로자 육아기 근로시간 단축과 차이 — https://www.wikitree.co.kr/articles/1179974",
+   "세계일보 2026-10-26 양다훈 기자 '제도 쓰는 이는 칼퇴, 남은 이는 야근 독박…' (배경 참고, 대본엔 숫자 미사용) — https://www.segye.com/newsView/20261025507308"
+  ],
+  "slug": "2026-12-06_1200_parenting-hours-4pm-coworker",
+  "late": false,
+  "video_id": "MgMmLXErHew",
+  "url": "https://youtube.com/shorts/MgMmLXErHew",
+  "privacy": "private",
+  "scheduled_for": "2026-12-06T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b14b24c1c202fc1dc3ccb18",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-06T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-06_1200_parenting-hours-4pm-coworker/video.mp4"
+  },
+  "seconds": 2112
  }
 ]
