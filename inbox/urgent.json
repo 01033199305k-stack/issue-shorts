@@ -1,149 +1,29 @@
 {
- "detected_at": "2026-12-05T22:15+09:00",
+ "detected_at": "2026-12-06T09:11+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "'한준호' 공방 가열...\"인생 날조, 사퇴해야\" vs \"저열한 정치공세\"",
-   "url": "https://n.news.naver.com/article/052/0002442579",
-   "press": "YTN",
-   "why": "언론사 5곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "시사저널",
-     "title": "'한준호 논란' 두고 여야 공방…\"잘 짜인 사기 드라마\" vs \"저열한 정치공세\"",
-     "url": "https://n.news.naver.com/article/586/0000143704"
-    },
-    {
-     "press": "연합뉴스TV",
-     "title": "한준호 의혹 일파만파…\"인생 날조\"·\"억지공세\"",
-     "url": "https://n.news.naver.com/article/422/0000933359"
-    },
-    {
-     "press": "뉴시스",
-     "title": "여야 한준호 공방…野 \"허위학력 수사대상\" vs \"저열한 정치공세\"",
-     "url": "https://n.news.naver.com/article/003/0014365485"
-    },
-    {
-     "press": "MBN",
-     "title": "국힘 \"한준호, 사기 범죄 드라마\" vs 민주 \"저열한 정치 공세\"",
-     "url": "https://n.news.naver.com/article/057/0001981312"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "한동훈 \"'조작 징계' 바로잡고 복귀…우리가 이기기 위해서\"",
-   "url": "https://n.news.naver.com/article/469/0000969689",
-   "press": "한국일보",
+   "title": "장동혁 “조희대 탄핵, 개가 주인을 무는 짓…李재판 재개하라”",
+   "url": "https://n.news.naver.com/article/016/0002733004",
+   "press": "헤럴드경제",
    "why": "언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "매일경제",
-     "title": "한동훈 “조작 징계 바로잡고 당 돌아갈 것…보수가 합쳐야 이긴다”",
-     "url": "https://n.news.naver.com/article/009/0005773759"
+     "press": "YTN",
+     "title": "'조희대 탄핵' 공방 가열...\"사법부 성찰해야\" vs. \"개가 주인 무는 짓\"",
+     "url": "https://n.news.naver.com/article/052/0002442618"
     },
     {
      "press": "조선비즈",
-     "title": "한동훈 “조작 징계 바로잡고 복귀할 것… 보수, 합쳐야 이긴다”",
-     "url": "https://n.news.naver.com/article/366/0001209614"
+     "title": "국힘, 경북 영주서 규탄대회… “조희대 탄핵은 개가 주인 무는 짓”",
+     "url": "https://n.news.naver.com/article/366/0001209621"
     },
     {
-     "press": "한국경제",
-     "title": "한동훈 \"합쳐야 이긴다…'조작 징계' 바로잡고 국힘 복귀할 것\"",
-     "url": "https://n.news.naver.com/article/015/0005362320"
+     "press": "대전일보",
+     "title": "장동혁 대표 \"대법원장 탄핵, 개가 주인 무는 짓\"…李 대통령 재판 재개 압박",
+     "url": "https://n.news.naver.com/article/656/0000194610"
     }
    ]
-  },
-  {
-   "kind": "news",
-   "title": "장동혁과 같은 날, TK 찾은 한동훈 “합쳐야 이긴다, 그게 복귀 이유”",
-   "url": "https://n.news.naver.com/article/025/0003570331",
-   "press": "중앙일보",
-   "why": "언론사 6곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "매일경제",
-     "title": "한동훈 “조작 징계 바로잡고 당 돌아갈 것…보수가 합쳐야 이긴다”",
-     "url": "https://n.news.naver.com/article/009/0005773759"
-    },
-    {
-     "press": "조선일보",
-     "title": "한동훈 “‘조작제명’으로 모욕 겪었지만 복귀할 것... 보수, 합쳐야 이긴다”",
-     "url": "https://n.news.naver.com/article/023/0004013654"
-    },
-    {
-     "press": "조선비즈",
-     "title": "한동훈 “조작 징계 바로잡고 복귀할 것… 보수, 합쳐야 이긴다”",
-     "url": "https://n.news.naver.com/article/366/0001209614"
-    },
-    {
-     "press": "한국경제",
-     "title": "한동훈 \"합쳐야 이긴다…'조작 징계' 바로잡고 국힘 복귀할 것\"",
-     "url": "https://n.news.naver.com/article/015/0005362320"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "“더러운 인종” 한준호 발언, 외신도 보도…외교문제 번지나",
-   "url": "https://n.news.naver.com/article/020/0003767641",
-   "press": "동아일보",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "문화일보",
-     "title": "[속보]이준석 “지금 싱가포르 와있는데, 한준호 ‘더러운 인종’ 발언 일파만파”",
-     "url": "https://n.news.naver.com/article/021/0002837881"
-    },
-    {
-     "press": "SBS",
-     "title": "\"싱가포르, 더러운 인종\"…현지도 보도한 한준호 발언",
-     "url": "https://n.news.naver.com/article/055/0001408337"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "TK 찾은 한동훈 \"대충하면 與 못이긴다…국힘 복귀해 선봉설 것\"",
-   "url": "https://n.news.naver.com/article/082/0001410493",
-   "press": "부산일보",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "서울경제",
-     "title": "한동훈 “국힘 복귀해 앞장서 싸울 것”…張과 같은 날 영주 방문",
-     "url": "https://n.news.naver.com/article/011/0004689753"
-    },
-    {
-     "press": "한국경제",
-     "title": "한동훈 \"합쳐야 이긴다…'조작 징계' 바로잡고 국힘 복귀할 것\"",
-     "url": "https://n.news.naver.com/article/015/0005362320"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보]예비신랑 살해 후 음주운전 도주한 예비신부, 검거",
-   "url": "https://n.news.naver.com/article/016/0002732997",
-   "press": "헤럴드경제",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "[속보] ‘학력 누락’ 한준호 행안장관 후보자, 중수청 고발당해",
-   "url": "https://n.news.naver.com/article/029/0003062854",
-   "press": "디지털타임스",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 결혼 약속한 남자친구 살해한 30대女⋯도주 후 자수",
-   "url": "https://n.news.naver.com/article/031/0001081488",
-   "press": "아이뉴스24",
-   "why": "[속보] 기사",
-   "related": []
   }
  ]
 }
