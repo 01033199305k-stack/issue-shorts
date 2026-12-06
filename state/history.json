@@ -12047,5 +12047,68 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-06_1200_parenting-hours-4pm-coworker/video.mp4"
   },
   "seconds": 2112
+ },
+ {
+  "key": "2026-12-06-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-06T18:00:00+09:00",
+  "started": "2026-12-06T15:19:10.516509+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-06_1800_unpaid-pension-payslip-half-credit/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-06_1800_unpaid-pension-payslip-half-credit/vide"
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-293084/",
+   "https://pixabay.com/photos/calendar-a-book-date-year-day-3045826/",
+   "https://pixabay.com/videos/id-27710/",
+   "https://pixabay.com/videos/id-150527/",
+   "https://pixabay.com/photos/calendar-date-time-month-week-660670/"
+  ],
+  "cc_clips": [],
+  "duration": 25.21,
+  "matches": [
+   1.0,
+   1.0,
+   1.0,
+   0.92,
+   0.92,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.88,
+   0.88,
+   0.9
+  ],
+  "sfx": 12,
+  "illustrations": 8,
+  "cuts": 13,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "명세서엔 찍혔는데 회사가 안 냈다는 국민연금 #shorts",
+  "source_post": "https://n.news.naver.com/article/014/0005614779",
+  "facts_used": [
+   "세계일보 2026-11-27 이동준 기자 '회사가 안 낸 국민연금, 피해는 근로자가…연금 10년 못 채운 13만명 넘어': 2026년 9월 기준 사업주 체납으로 최소 가입기간 120개월 못 채운 근로자 13만4616명, 수급 연령 도달 1만5050명, 119개월 5만6883명, 건강·고용·산재보험과 달리 국민연금은 체납 기간이 가입기간에서 빠짐, 원천공제 확인 시 절반 인정·나머지 개별 납부, 공단 '성실 납부자와의 형평성' 고려 입장 — https://www.segye.com/newsView/20261127507268",
+   "연합뉴스 2026-11-27 서한기 기자(서플 재게재) '월급서 떼인 국민연금 보험료…사업주 체납에 13만명 수급권 위협': 같은 숫자·절반 인정·개별 납부 이중 부담 — https://supple.kr/news/cmwy35upjci2gkwp8w8aa8n3b",
+   "위드뉴스 2026-11-30 박수진 기자 '\"월급서 연금 떼갔는데 회사가 안 냈다니\"…받을 나이 돼도 못 받는 1만5천 명 분통': 보험료율 근로자·회사 각 4.75%(2026년 1월), 월급 300만 원 기준 본인 부담 월 14만2500원, 1년 체납 시 171만 원 공제돼도 인정 6개월, 기사 댓글 '저도 그런 피해를 입어서 추납했어요' — https://car.withnews.kr/economy/nps-employer-arrears-134k",
+   "파이낸셜뉴스 2026-12-06 '\"매달 월급서 떼갔는데 연금 '0원'\"…직장인 13만 명 날벼락 왜?' (네이버 댓글 많은 기사, 본문 WebFetch 막힘) — https://n.news.naver.com/article/014/0005614779"
+  ],
+  "slug": "2026-12-06_1800_unpaid-pension-payslip-half-credit",
+  "late": false,
+  "video_id": "KbNef2xVdwI",
+  "url": "https://youtube.com/shorts/KbNef2xVdwI",
+  "privacy": "private",
+  "scheduled_for": "2026-12-06T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1506861c202fc1dc5fb91f",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-06T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-06_1800_unpaid-pension-payslip-half-credit/video.mp4"
+  },
+  "seconds": 2090
  }
 ]
