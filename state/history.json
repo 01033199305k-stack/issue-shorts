@@ -12110,5 +12110,76 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-06_1800_unpaid-pension-payslip-half-credit/video.mp4"
   },
   "seconds": 2090
+ },
+ {
+  "key": "2026-12-07-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-07T07:00:00+09:00",
+  "started": "2026-12-07T04:22:04.653111+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-07_0700_sports-day-noise-complaint-bow/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-07_0700_sports-day-noise-complaint-bow/video.mp4', "
+  },
+  "open_bg": true,
+  "quote_voices": 6,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-334302/",
+   "https://pixabay.com/videos/id-21118/",
+   "https://pixabay.com/videos/id-43731/",
+   "https://pixabay.com/photos/playground-grandstand-school-track-1472828/",
+   "https://pixabay.com/videos/id-43739/",
+   "https://pixabay.com/photos/school-supplies-stationery-backpack-5541102/",
+   "https://pixabay.com/videos/id-34330/"
+  ],
+  "cc_clips": [],
+  "duration": 42.34,
+  "matches": [
+   1.0,
+   0.99,
+   0.99,
+   0.93,
+   0.92,
+   1.0,
+   0.96,
+   0.96,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.98,
+   0.98,
+   0.89
+  ],
+  "sfx": 15,
+  "illustrations": 9,
+  "cuts": 16,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "초등학교 / 운동회 (55)"
+  ],
+  "title": "운동회 전 아이들이 아파트에 한 인사 #shorts",
+  "source_post": "https://gall.dcinside.com/board/view/?id=dcbest&no=484500&_dcbest=1&page=1",
+  "facts_used": [
+   "세계일보(뉴시스) 2026-12-06 '\"애 우는 소리도 나야지\"…유재석, 운동회 민원 현실에 씁쓸': 12월 5일 유튜브 채널 '뜬뜬' 깡촌캉스2 EP.3, 유재석 '저희 때문에 시끄럽지는 않으셨어요?', 주민 '시끄러워야지. 애 우는 소리도 없고 동네가', 유재석 '서울에서는 운동회 하면 민원 넣고 진짜', 이동욱 '그게 말이 되냐' — https://www.segye.com/newsView/20261206500014",
+   "인사이트 2026-12 '유재석, 운동회 민원에 한숨' 같은 발언 확인 — https://www.insight.co.kr/news/584959 ; 뉴스엔 2026-12-05 — https://www.newsen.com/news_view.php?uid=202612051113556310",
+   "경향신문 2025-07-30 '초품아는 좋지만 운동회는 시끄러워…운동회 소음민원 7년새 3배 증가': 서울시교육청 자료(609개 초교) 2018년 77건 → 2024년 214건, 교사 A씨 '대부분의 운동회가 레크리에이션 대행업체를 불러 체육관에서 게임을 즐기는 수준으로 끝난다' — https://www.khan.co.kr/article/202507300600121/",
+   "뉴시스 2025-09-11 [단독] 운동회 전 '죄송해요' 사과하는 아이들: 학생 '죄송합니다. 오늘 저희들 조금만 놀게요. 감사합니다', 인천 민원 '아침부터 체육대회 장기자랑 연습을 핑계로 소리를 질러 시끄럽다'(뒤만 씀), 충북 민원 '…소음 문제로 심각한 피해를 입고 있다'(뒤만 씀) — https://www.newsis.com/view/NISX20250911_0003324960",
+   "서울신문 2026-04-20 '운동회 시끄럽다고 학교에 순찰차가?…고작 0.1% 민원에도 어린이들은 죄송합니다': 학부모 C씨 '아이 키우며 사는 게 죄인이 된 것 같다', 지난해 학생들 운동회 시작 전 인근 아파트 주민 향해 사과 영상 — https://m.seoul.co.kr/news/2026/04/20/20260420500192"
+  ],
+  "slug": "2026-12-07_0700_sports-day-noise-complaint-bow",
+  "late": false,
+  "video_id": "HGaBl8wGcLs",
+  "url": "https://youtube.com/shorts/HGaBl8wGcLs",
+  "privacy": "private",
+  "scheduled_for": "2026-12-06T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b15c0f6d2f760b733a0551a",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-06T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-07_0700_sports-day-noise-complaint-bow/video.mp4"
+  },
+  "seconds": 2844
  }
 ]
