@@ -1,29 +1,139 @@
 {
- "detected_at": "2026-12-06T09:11+09:00",
+ "detected_at": "2026-12-06T15:11+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "장동혁 “조희대 탄핵, 개가 주인을 무는 짓…李재판 재개하라”",
-   "url": "https://n.news.naver.com/article/016/0002733004",
-   "press": "헤럴드경제",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "title": "김민석 직격한 정청래 \"민주당, 무능…개혁 선봉장될 것\"[영상]",
+   "url": "https://n.news.naver.com/article/079/0004217342",
+   "press": "노컷뉴스",
+   "why": "언론사 5곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "YTN",
-     "title": "'조희대 탄핵' 공방 가열...\"사법부 성찰해야\" vs. \"개가 주인 무는 짓\"",
-     "url": "https://n.news.naver.com/article/052/0002442618"
+     "press": "한국일보",
+     "title": "김민석 때리며 '깃발' 든 정청래 \"與, 무능·무기력... 개혁 선봉장 되겠다\"",
+     "url": "https://n.news.naver.com/article/469/0000969724"
     },
     {
-     "press": "조선비즈",
-     "title": "국힘, 경북 영주서 규탄대회… “조희대 탄핵은 개가 주인 무는 짓”",
-     "url": "https://n.news.naver.com/article/366/0001209621"
+     "press": "MBC",
+     "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격",
+     "url": "https://n.news.naver.com/article/214/0001540267"
     },
     {
-     "press": "대전일보",
-     "title": "장동혁 대표 \"대법원장 탄핵, 개가 주인 무는 짓\"…李 대통령 재판 재개 압박",
-     "url": "https://n.news.naver.com/article/656/0000194610"
+     "press": "오마이뉴스",
+     "title": "'김민석의 민주당' 저격한 정청래 \"할 말 하겠다\"",
+     "url": "https://n.news.naver.com/article/047/0002538495"
+    },
+    {
+     "press": "조선일보",
+     "title": "‘反김민석 깃발’ 든 정청래 “민주당, 국민과 멀어지고 당원 뜻 외면...쇄신 앞장서겠다”",
+     "url": "https://n.news.naver.com/article/023/0004013681"
     }
    ]
+  },
+  {
+   "kind": "news",
+   "title": "반기 든 정청래 “민주당, 되는 게 없어…위헌·범법 정당 만든 게 누군가”",
+   "url": "https://n.news.naver.com/article/028/0002835547",
+   "press": "한겨레",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "오마이뉴스",
+     "title": "'김민석의 민주당' 저격한 정청래 \"할 말 하겠다\"",
+     "url": "https://n.news.naver.com/article/047/0002538495"
+    },
+    {
+     "press": "한국경제TV",
+     "title": "정청래 \"위헌·범법정당 만든 게 누군가\"…反김민석 깃발",
+     "url": "https://n.news.naver.com/article/215/0001275154"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "\"당대표 1인 중심정당 안 돼\"…'반석' 깃발 든 정청래",
+   "url": "https://n.news.naver.com/article/586/0000143715",
+   "press": "시사저널",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "JTBC",
+     "title": "'깃발' 든 정청래 \"민주당, 당대표 1인 중심 정당 아냐\"",
+     "url": "https://n.news.naver.com/article/437/0000524166"
+    },
+    {
+     "press": "동아일보",
+     "title": "정청래, 反김민석 깃발 들었다…“당대표 1인 중심 안돼”",
+     "url": "https://n.news.naver.com/article/020/0003767661"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 정청래 “오죽하면 대표 사퇴 시위하겠나... 앞으로 할 말 하겠다”",
+   "url": "https://n.news.naver.com/article/018/0006420807",
+   "press": "이데일리",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "오마이뉴스",
+     "title": "'김민석의 민주당' 저격한 정청래 \"할 말 하겠다\"",
+     "url": "https://n.news.naver.com/article/047/0002538495"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "정청래, '反김민석' 깃발 꽂았다…李 만찬 하루 앞두고 파격 회견",
+   "url": "https://n.news.naver.com/article/015/0005362396",
+   "press": "한국경제",
+   "why": "언론사 5곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "MBC",
+     "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격",
+     "url": "https://n.news.naver.com/article/214/0001540267"
+    },
+    {
+     "press": "오마이뉴스",
+     "title": "'김민석의 민주당' 저격한 정청래 \"할 말 하겠다\"",
+     "url": "https://n.news.naver.com/article/047/0002538495"
+    },
+    {
+     "press": "동아일보",
+     "title": "정청래, 反김민석 깃발 들었다…“당대표 1인 중심 안돼”",
+     "url": "https://n.news.naver.com/article/020/0003767661"
+    },
+    {
+     "press": "한국경제TV",
+     "title": "정청래 \"위헌·범법정당 만든 게 누군가\"…反김민석 깃발",
+     "url": "https://n.news.naver.com/article/215/0001275154"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 내란특수본, ‘YTN 민영화 부당개입 의혹’ 추경호 소환 조사중",
+   "url": "https://n.news.naver.com/article/011/0004689843",
+   "press": "서울경제",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 진중권 “한준호 조종사 시험 준비 거짓말...전문가 상담 받아봐야”",
+   "url": "https://n.news.naver.com/article/655/0000033839",
+   "press": "CJB청주방송",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 조국혁신당, 독도 방문 연기…“풍랑주의보, 참여자 안전 최우선”",
+   "url": "https://n.news.naver.com/article/016/0002733117",
+   "press": "헤럴드경제",
+   "why": "[속보] 기사",
+   "related": []
   }
  ]
 }
