@@ -12248,5 +12248,77 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-07_1200_living-at-home-rent-fifty-comments/video.mp4"
   },
   "seconds": 2993
+ },
+ {
+  "key": "2026-12-07-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-07T18:00:00+09:00",
+  "started": "2026-12-07T15:20:53.160571+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-07_1800_nephew-gift-lego-link-sister/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-07_1800_nephew-gift-lego-link-sister/video.mp4', '--d"
+  },
+  "open_bg": true,
+  "quote_voices": 4,
+  "stock_clips": [
+   "https://pixabay.com/photos/bricks-wall-red-bricks-brick-wall-1846939/",
+   "https://pixabay.com/videos/id-736/",
+   "https://pixabay.com/videos/id-21118/",
+   "https://pixabay.com/videos/id-204803/",
+   "https://pixabay.com/videos/id-390100/",
+   "https://pixabay.com/videos/id-159029/"
+  ],
+  "cc_clips": [],
+  "duration": 43.8,
+  "matches": [
+   1.0,
+   0.98,
+   0.98,
+   1.0,
+   1.0,
+   1.0,
+   0.96,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.97,
+   0.97,
+   0.97,
+   0.98,
+   0.98,
+   1.0,
+   1.0
+  ],
+  "sfx": 19,
+  "illustrations": 16,
+  "cuts": 20,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "학원등록 / 링크 (55)"
+  ],
+  "title": "크리스마스 앞두고 언니가 보낸 레고 링크 #shorts",
+  "source_post": "https://pann.nate.com/talk/375756171",
+  "facts_used": [
+   "네이트판 '조카 크리스마스 선물 10만원 넘게 써야 돼?' (2026-12-07 inbox, 댓글 36) — WebFetch 로 원글 열람: 본문 언니가 '은근히 레고 링크' 보냄, 댓글 37개, '언니 염치 더럽게 없네 ㅋㅋㅋㅋㅋ 난 조카 셋인데.. 태어날때 한번챙기고 그이후는 안챙겼음.'(추천 17), '좀 써라 / 다 너한테 돌아 온다', '언니 자녀면 내 자녀 느낌이지 않아?', '난 조카들한테 정확하게 말했음. 어린이날,졸업식, 추석, 설날 이때만 용돈 줄거라고.', '언니를 지금이라도 손절치지 않으면, 조카 학원등록 링크 보낸다.' — https://pann.nate.com/talk/375756171",
+   "YTN 2025-12-23 이세나 '\"장난감 선물도 10만 원\"...엄마들의 소액 선물 교환 놀이 주목 [앵커리포트]': 인기 블록 장난감 10만 원 넘음, 캐릭터 장난감도 10만 원 이상 — https://www.ytn.co.kr/_ln/0103_202512231426587659",
+   "SBS Biz 2026-05-07 신채연 '\"가정의달이 괴롭다\"…포켓몬카드도 50% 가격 인상': 레고코리아 지난달(4월) 초부터 일부 제품 가격 6~11% 인상, 스피드챔피언 10% 올라 4만 원 넘음 — https://biz.sbs.co.kr/amp/article/20000308768"
+  ],
+  "slug": "2026-12-07_1800_nephew-gift-lego-link-sister",
+  "late": false,
+  "video_id": "orAR63y70uo",
+  "url": "https://youtube.com/shorts/orAR63y70uo",
+  "privacy": "private",
+  "scheduled_for": "2026-12-07T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1658b6d51de05ba65ec524",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-07T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-07_1800_nephew-gift-lego-link-sister/video.mp4"
+  },
+  "seconds": 2163
  }
 ]
