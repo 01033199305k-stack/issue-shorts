@@ -12181,5 +12181,72 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-07_0700_sports-day-noise-complaint-bow/video.mp4"
   },
   "seconds": 2844
+ },
+ {
+  "key": "2026-12-07-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-07T12:00:00+09:00",
+  "started": "2026-12-07T09:19:01.034694+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-07_1200_living-at-home-rent-fifty-comments/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-07_1200_living-at-home-rent-fifty-comments/vide"
+  },
+  "open_bg": false,
+  "quote_voices": 5,
+  "stock_clips": [
+   "https://pixabay.com/photos/dining-room-living-room-modern-3108037/",
+   "https://pixabay.com/videos/id-186537/",
+   "https://pixabay.com/videos/id-11323/",
+   "https://pixabay.com/videos/id-63843/",
+   "https://pixabay.com/videos/id-216021/",
+   "https://pixabay.com/videos/id-6782/"
+  ],
+  "cc_clips": [],
+  "duration": 39.0,
+  "matches": [
+   0.91,
+   0.93,
+   0.93,
+   0.96,
+   0.96,
+   1.0,
+   0.93,
+   1.0,
+   0.96,
+   1.0,
+   1.0,
+   1.0,
+   0.99,
+   0.99,
+   1.0,
+   0.98,
+   0.98
+  ],
+  "sfx": 17,
+  "illustrations": 11,
+  "cuts": 17,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "본가 살면 월 50 내라는 집의 베스트 댓글 #shorts",
+  "source_post": "https://pann.nate.com/talk/375756206",
+  "facts_used": [
+   "네이트판 '본가 살면서 생활비 월 50 내라는 게 맞아?' (2026-12-07 inbox, 댓글 62) — WebFetch 로 원글 열람: 본문 '자취하면 월세만 60이긴 함' 한 줄, 추천 11·반대 30, 베스트 댓글 '혼자살면 숨만 쉬어도 100은 나감'(추천 43), 댓글 '관리비(가스,수도, 전기값 등) ╋ 생필품(…) ╋ 식비만 해도 50은 넘을듯', '이게 사실 월세겸 내는게 맞긴하거든?'(추천 3), '난 집잘살아서 아예 안냄. 부모님이 오히려 카드 주고 쓰라고함.' — https://pann.nate.com/talk/375756206",
+   "뉴시스 2026-08-07 박정영 기자 '\"용돈은 괜찮은데 독립은 아직\"…취업청년 70%는 캥거루족': 한국고용정보원 고용동향브리프 2026년 제5호, 청년패널 2021 코호트(만 19~28세 1만2000명) 2021→2024 추적, 경제적 독립 75.4%·주거 독립 30.4% — https://www.newsis.com/view/NISX20260806_0003739331",
+   "세계일보 2026-08-10 손유나 인턴기자 '\"집 나가면 다 돈\"… 취업 청년 절반은 부모와 함께 사는 캥거루족': 같은 보고서, 경제적 독립·부모 동거 50.2%(2024), 경제·주거 모두 독립 25.2%; 진학사 캐치 구직자 1,615명 조사 동거 이유 1순위 주거·생활비 절약 61% — https://www.segye.com/newsView/20260810504771"
+  ],
+  "slug": "2026-12-07_1200_living-at-home-rent-fifty-comments",
+  "late": false,
+  "video_id": "pe4FwTumH_U",
+  "url": "https://youtube.com/shorts/pe4FwTumH_U",
+  "privacy": "private",
+  "scheduled_for": "2026-12-07T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b16072416d4a81b5a099399",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-07T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-07_1200_living-at-home-rent-fifty-comments/video.mp4"
+  },
+  "seconds": 2993
  }
 ]
