@@ -1,22 +1,124 @@
 {
- "detected_at": "2026-12-07T11:04+09:00",
+ "detected_at": "2026-12-07T15:13+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "李대통령·민주당 지지율, ‘텃밭’ 호남서도 두 자릿수 폭락 [리얼미터]",
-   "url": "https://n.news.naver.com/article/011/0004690028",
-   "press": "서울경제",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "title": "한준호, 학력 부풀리기 사과…\"학벌사회서 자유롭지 못했다\"(종합)",
+   "url": "https://n.news.naver.com/article/001/0016483892",
+   "press": "연합뉴스",
+   "why": "언론사 9곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "YTN",
+     "title": "한준호, '학력' 등 논란에 \"송구...학벌사회서 자유롭지 못해\"",
+     "url": "https://n.news.naver.com/article/052/0002443099"
+    },
+    {
+     "press": "SBS",
+     "title": "고개 숙인 한준호 \"학벌로 사람 평가하는 사회서 자유롭지 못했다\" [바로이뉴스]",
+     "url": "https://n.news.naver.com/article/055/0001408603"
+    },
+    {
+     "press": "파이낸셜뉴스",
+     "title": "한준호, 학력 누락·싱가포르 비하 사과…\"청문회서 소명\"",
+     "url": "https://n.news.naver.com/article/014/0005615181"
+    },
+    {
+     "press": "한겨레",
+     "title": "한준호 “학벌로 평가하는 사회서 자유롭지 못했다”…학력 누락 사과",
+     "url": "https://n.news.naver.com/article/028/0002835671"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "한준호, 8년 전 “조종훈련생 합격했다”…이듬해엔 “시험 떨어져”",
+   "url": "https://n.news.naver.com/article/023/0004013870",
+   "press": "조선일보",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
     {
      "press": "경향신문",
-     "title": "이 대통령 지지율 35.3%, 1%p 하락…국민의힘, 4주 연속 오차 범위 밖 민주당 앞서[리얼미터]",
-     "url": "https://n.news.naver.com/article/032/0003487363"
+     "title": "한준호, 8년 전 “조종훈련생 합격했다”…이듬해엔 “시험 떨어져”",
+     "url": "https://n.news.naver.com/article/032/0003487396"
     },
     {
-     "press": "경기일보",
-     "title": "李대통령 국정 지지율 35.3%…호남서 처음 50% 아래로 [리얼미터]",
-     "url": "https://n.news.naver.com/article/666/0000135387"
+     "press": "JTBC",
+     "title": "[단독] \"조종사 합격\", \"떨어져 좌절\"…한준호, 조종훈련생 시험 서사도 세 가지 버전",
+     "url": "https://n.news.naver.com/article/437/0000524285"
+    },
+    {
+     "press": "한국경제",
+     "title": "[단독] 한준호 '조종훈련생 시험 합격→실패'…말 바꾸기 논란",
+     "url": "https://n.news.naver.com/article/015/0005362691"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 여론조사꽃, 여권 조국·야권 오세훈 각 1위 꼽아…민주 역전 당하자 김어준 “심각”",
+   "url": "https://n.news.naver.com/article/029/0003063142",
+   "press": "디지털타임스",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "\"스쿨존 난폭운전\" 지적하던 강유정, 본인은 8차례 스쿨존 법규 위반",
+   "url": "https://n.news.naver.com/article/469/0000969881",
+   "press": "한국일보",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "MBN",
+     "title": "'스쿨존 난폭 운전' 비판한 강유정, 스쿨존서 8번 위반",
+     "url": "https://n.news.naver.com/article/057/0001981544"
+    },
+    {
+     "press": "MBC",
+     "title": "강유정 \"세심히 살피지 못했다\"‥스쿨존 위반 8차례 '사과'",
+     "url": "https://n.news.naver.com/article/214/0001540415"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] '曺탄핵 대응' 서울중앙지법 단독판사회의 1시간16분만 종료",
+   "url": "https://n.news.naver.com/article/277/0005852967",
+   "press": "아시아경제",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 배우 조진웅, TV로 복귀⋯'두번째 시그널' 첫 방영",
+   "url": "https://n.news.naver.com/article/031/0001081714",
+   "press": "아이뉴스24",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "서울신문",
+     "title": "조진웅, 오늘 TV 복귀… 정의로운 형사로 ‘두번째 시그널’ 시청자 만난다",
+     "url": "https://n.news.naver.com/article/081/0003706570"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "고개 숙인 한준호 “내가 걸어온 길 정확히 말하지 못했다”",
+   "url": "https://n.news.naver.com/article/005/0001889632",
+   "press": "국민일보",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "SBS",
+     "title": "고개 숙인 한준호 \"학벌로 사람 평가하는 사회서 자유롭지 못했다\" [바로이뉴스]",
+     "url": "https://n.news.naver.com/article/055/0001408603"
+    },
+    {
+     "press": "중앙일보",
+     "title": "한준호 “걸어온 길 그대로 말했어야…학벌 평가서 자유롭지 못했다”",
+     "url": "https://n.news.naver.com/article/025/0003570580"
     }
    ]
   }
