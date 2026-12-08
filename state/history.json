@@ -12460,5 +12460,75 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-08_1200_ai-ballad-dreamed-adult-chart/video.mp4"
   },
   "seconds": 2927
+ },
+ {
+  "key": "2026-12-08-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-08T18:00:00+09:00",
+  "started": "2026-12-08T15:23:13.169780+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-08_1800_single-tax-post-soviet-six-percent/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-08_1800_single-tax-post-soviet-six-percent/vide"
+  },
+  "open_bg": false,
+  "quote_voices": 5,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-30872/",
+   "https://pixabay.com/videos/id-736/",
+   "https://pixabay.com/photos/forms-tax-return-additional-expenses-2004856/",
+   "https://pixabay.com/videos/id-21118/",
+   "https://pixabay.com/videos/id-209890/",
+   "https://pixabay.com/videos/id-202333/",
+   "https://pixabay.com/photos/money-coins-currency-metal-old-93206/"
+  ],
+  "cc_clips": [],
+  "duration": 41.54,
+  "matches": [
+   0.92,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.91,
+   0.96,
+   0.98,
+   1.0,
+   1.0,
+   0.94,
+   0.94,
+   0.97,
+   0.9,
+   0.9,
+   0.9,
+   1.0
+  ],
+  "sfx": 17,
+  "illustrations": 14,
+  "cuts": 18,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "진짜 독신 벌금 걷었다는 나라의 세율 #shorts",
+  "source_post": "https://pann.nate.com/talk/375759547",
+  "facts_used": [
+   "네이트판 '우리도 혼자사는 독신들에게 벌금을 받아야함' (2026-12-08 inbox, 댓글 32) — WebFetch 원글 열람: 본문 딩크·독신에게 벌금·추가 세금, 결혼 강제·해외여행 제한 주장, 댓글 33개. '이미 내고 있어. 그거 알아? 독신이나 딩크도 교육세 내고 있는거?'(27), '지금도 세금 더 내고 있잖아요....'(15), '이미 연말정산 종합소득세 신고할때 자녀관련 인적공제,교육비공제등 아무것도 못받고 있고'(7), '그냥 나라 복지혜택을 애있는 가구에게 더 주면 그만이야'(3), '딩크나 독신이나 본인들 의사결정인데'(3) — https://pann.nate.com/talk/375759547",
+   "뉴시스 2025-12-09 '1인 가구 첫 800만 돌파 역대 최고' — 국가데이터처 '2025 통계로 보는 1인 가구': 2024년 기준 804만5000가구, 전체의 36.1% — https://www.newsis.com/view/NISX20251209_0003433761",
+   "아시아경제 2023-12-05 \"Collect 6% of Income as 'Single Tax'...\" — 소련 1941년 스탈린 때 무자녀세 도입, 자녀 없는 사람 월급의 6% — https://view.asiae.co.kr/en/article/2023120508184498951",
+   "위키백과 Tax on childlessness / Bachelor tax — 소련 무자녀세 1941~1992, 월급 6%, 소련 붕괴까지 유지 — https://en.wikipedia.org/wiki/Tax_on_childlessness"
+  ],
+  "slug": "2026-12-08_1800_single-tax-post-soviet-six-percent",
+  "late": false,
+  "video_id": "MOWeJ8owA4Q",
+  "url": "https://youtube.com/shorts/MOWeJ8owA4Q",
+  "privacy": "private",
+  "scheduled_for": "2026-12-08T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b17af81eec48920d0f716cf",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-08T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-08_1800_single-tax-post-soviet-six-percent/video.mp4"
+  },
+  "seconds": 3378
  }
 ]
