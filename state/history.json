@@ -12530,5 +12530,69 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-08_1800_single-tax-post-soviet-six-percent/video.mp4"
   },
   "seconds": 3378
+ },
+ {
+  "key": "2026-12-09-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-09T07:00:00+09:00",
+  "started": "2026-12-09T04:17:56.049882+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-09_0700_bank-calendar-shortage-paid-luck/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-09_0700_bank-calendar-shortage-paid-luck/video.mp"
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "stock_clips": [
+   "https://pixabay.com/photos/office-wall-armchair-desk-calendar-4827467/",
+   "https://pixabay.com/videos/id-197974/",
+   "https://pixabay.com/videos/id-330502/",
+   "https://pixabay.com/videos/id-152728/",
+   "https://pixabay.com/videos/id-233382/",
+   "https://pixabay.com/photos/piggy-bank-money-savings-financial-970340/"
+  ],
+  "cc_clips": [],
+  "duration": 22.94,
+  "matches": [
+   1.0,
+   0.92,
+   0.92,
+   1.0,
+   1.0,
+   1.0,
+   0.98,
+   1.0,
+   0.92,
+   0.92,
+   1.0
+  ],
+  "sfx": 10,
+  "illustrations": 8,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "결국 은행이 줄인 공짜 달력의 몸값 #shorts",
+  "source_post": "https://gall.dcinside.com/board/view/?id=dcbest&no=485169&_dcbest=1&page=1",
+  "facts_used": [
+   "비즈한국 2023-11-15 김초영 기자 '\"중고장터서 9만 원\" 은행 실적은 역대급인데 달력은 또 줄었다?': 한 시중은행 달력 입찰 공고 수량 2020년 283만 부·2021년 193만·2022년 165만·2023년 157만·2024년 163만 부, 은행권 'ESG경영에 따른 불가피한 결정' — http://bizhankook.com/articles/26600.html",
+   "이코노미스트 2026-12-06 김윤주 기자 '\"재물복 불러온다\" 은행 영업점에 달력 오픈런 사연은?': 배포 첫날(12월 1일) 준비 물량 당일 소진, 은행 직원 A씨 '달력 배부 첫날 동났어요', 은행권 관계자 '달력을 걸어두면 돈이 들어온다는 속설', 당근마켓 등 2,500~2만 원 거래, 제작 물량 축소 — https://economist.co.kr/article/view/ecn202612040038",
+   "헤럴드경제(영문) 2026-12-05: 고객들이 은행 문 열기 전부터 줄, 중고 플랫폼 웃돈 재판매, 조폐공사 2027 머니 캘린더 벽걸이 2만2천 원·탁상 1만8천 원, 지난해판 첫 4천 부 하루 만에 매진 후 4천 부 추가 — https://biz.heraldcorp.com/article/10959705",
+   "헤럴드K 2025-11-10 '조폐공사, 돈가루로 만든 첫 달력 출시': 벽걸이 2만2천 원 — https://www.heraldk.com/article/2025111023060840106",
+   "위키트리: 은행 달력 중고 5천~2만 원, 수년 전부터 배부 물량 축소 / 조폐공사 새해 달력 하루 만에 완판 — https://www.wikitree.co.kr/articles/1101605 , https://www.wikitree.co.kr/articles/1099006",
+   "inbox 디시 실베 '[기갤] 은행 달력은 왜 매년 부족한 것일까...?.jpg' 댓글 143 (2026-12-09 04:11 수집)"
+  ],
+  "slug": "2026-12-09_0700_bank-calendar-shortage-paid-luck",
+  "late": false,
+  "video_id": "7jnAl_EaPXM",
+  "url": "https://youtube.com/shorts/7jnAl_EaPXM",
+  "privacy": "private",
+  "scheduled_for": "2026-12-08T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b185d741199022a16b547ac",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-08T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-09_0700_bank-calendar-shortage-paid-luck/video.mp4"
+  },
+  "seconds": 1426
  }
 ]
