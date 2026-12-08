@@ -1,0 +1,633 @@
+{
+ "skip": false,
+ "skip_reason": "",
+ "slug": "ai-ballad-dreamed-adult-chart",
+ "title_lines": [
+  "결국 1위까지 했다는",
+  "발라드 가수의 정체"
+ ],
+ "credit": "",
+ "segments": [
+  {
+   "text": "결국 1위까지 했다는 발라드 가수의 정체",
+   "say": "결국 일 위까지 했다는 발라드 가수의 정체",
+   "sfx": "dudung",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "결국 1위까지 했다는\n발라드 가수의 정체",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "멜론에서 30·40대가 66%나 듣는 노래가 있음.",
+   "say": "멜론에서 삼사십 대가 육십육 퍼센트나 듣는 노래가 있음.",
+   "sfx": "punch",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서",
+   "visual": {
+    "bg": "subway",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ヘッドホン 男性",
+       "音楽 聴く 男性",
+       "ヘッドホン"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎧",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "subway train interior",
+     "subway station",
+     "train commuters platform"
+    ],
+    "cam": "punch"
+   }
+  },
+  {
+   "text": "제목부터 '꿈꾸던 어른이 되었나요'인데,",
+   "say": "제목부터 꿈꾸던 어른이 되었나요인데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "🎵",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "headphones music",
+     "earphones phone",
+     "headphones"
+    ]
+   }
+  },
+  {
+   "text": "이런 댓글이 줄줄이 달림.",
+   "say": "이런 댓글이 줄줄이 달림.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "bus",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "スマートフォン 男性",
+       "スマホ 見る 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💬",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "bus window city",
+     "city bus interior",
+     "bus night city"
+    ]
+   }
+  },
+  {
+   "text": "“출근길에 듣다가 눈물이 터졌다”",
+   "say": "출근길에 듣다가 눈물이 터졌다",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "tone": "울컥한 마음을 꾹 누르듯 떨리게, 말끝은 분명하게",
+   "visual": {
+    "bg": "subway",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "泣く 会社員",
+       "泣く 男性",
+       "涙 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "grok": {
+     "prompt": "Medium shot of a tired Korean office worker in his late thirties with short black hair and a gray suit, wearing white earphones, quietly wiping a tear while holding a subway hand strap, crowded morning subway car with soft blue light, slow push-in camera"
+    }
+   }
+  },
+  {
+   "text": "“가사에 공감이 간다”",
+   "say": "가사에 공감이 간다",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "うなずく 男性",
+       "納得 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👍",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "근데 이 노래 1위 점수표가 좀 이상했음.",
+   "say": "근데 이 노래 1위 점수표가 좀 이상했음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "テレビ 見る 男性",
+       "テレビ"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👀",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "fade"
+     }
+    ],
+    "video": [
+     "stage lights concert",
+     "concert stage lights",
+     "spotlight stage"
+    ],
+    "tr": "whoosh"
+   }
+  },
+  {
+   "text": "음반·SNS·실시간 투표가 전부 0점이었는데,",
+   "say": "음반 에스엔에스 실시간 투표가 전부 영 점이었는데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "인기가요 점수",
+      "lines": [
+       "음반 0 · SNS 0",
+       "실시간 투표 0",
+       "음원 4883점",
+       "총점 4997점"
+      ],
+      "mark": 2,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "驚く 男性",
+       "びっくり 男性"
+      ],
+      "pos": "bottom-right",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "거의 음원 점수만으로 인기가요 1위를 찍음.",
+   "say": "거의 음원 점수만으로 인기가요 일 위를 찍음.",
+   "sfx": "stamp",
+   "visual": {
+    "bg": "sky",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "トロフィー",
+       "優勝 トロフィー"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🏆",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "trophy gold",
+     "gold trophy",
+     "award trophy"
+    ]
+   }
+  },
+  {
+   "text": "알고 보니 노래를 부른 목소리가",
+   "say": "알고 보니 노래를 부른 목소리가",
+   "sfx": "whoosh",
+   "join": true,
+   "tone": "소곤소곤 비밀 털어놓듯 낮게, 발음은 또박또박",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "マイク",
+       "歌手 マイク"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎤",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "recording studio microphone",
+     "studio microphone",
+     "microphone studio"
+    ]
+   }
+  },
+  {
+   "text": "AI가 만든 가상 가수였음.",
+   "say": "에이아이가 만든 가상 가수였음.",
+   "sfx": "exclaim",
+   "cap": "hit",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "人工知能",
+       "ロボット 歌う",
+       "ロボット"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "shake"
+     },
+     {
+      "type": "emoji",
+      "text": "💥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "computer music production",
+     "music software screen",
+     "audio waveform screen"
+    ],
+    "tr": "flash"
+   }
+  },
+  {
+   "text": "그러자 반응이 확 갈림.",
+   "say": "그러자 반응이 확 갈림.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "喧嘩 男性",
+       "言い争い"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "⚡",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "seoul street crowd",
+     "city crosswalk crowd",
+     "street crosswalk"
+    ]
+   }
+  },
+  {
+   "text": "“AI로 만든 줄 전혀 몰랐다”",
+   "say": "에이아이로 만든 줄 전혀 몰랐다",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "cafe",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "驚く 女性",
+       "びっくり 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😳",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“기계가 부른 노래에 무슨 감동이 있느냐”",
+   "say": "“기계가 부른 노래에 무슨 감동이 있느냐”",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "tone": "어이없다는 듯 또박또박 힘주어",
+   "visual": {
+    "bg": "red",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "怒る 男性",
+       "怒る おじさん"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "근데 반대쪽 댓글도 붙었음.",
+   "say": "근데 반대쪽 댓글도 붙었음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ソファ 音楽",
+       "リラックス 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🛋️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "“알고도 계속 듣게 된다”",
+   "say": "“알고도 계속 듣게 된다”",
+   "sfx": "whoosh",
+   "cap": "quote",
+   "visual": {
+    "bg": "bedroom",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "音楽 聴く 女性",
+       "ヘッドホン 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎶",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "사실 가사는 제작자가 직접 썼는데,",
+   "say": "사실 가사는 제작자가 직접 썼는데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "作詞",
+       "ノート 書く 男性",
+       "書く 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "✍️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "notebook pen",
+     "writing notebook",
+     "pen paper"
+    ]
+   }
+  },
+  {
+   "text": "어른이 되고 나서 생긴 고민을 담았다고.",
+   "say": "어른이 되고 나서 생긴 고민을 담았다고.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "nightcity",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "考える 男性",
+       "悩む 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💭",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "city night lights",
+     "night city traffic",
+     "city skyline night"
+    ]
+   }
+  },
+  {
+   "text": "목소리만 AI, 고민은 진짜였음.",
+   "say": "목소리만 에이아이, 고민은 진짜였음.",
+   "sfx": "none",
+   "cap": "react",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게",
+   "visual": {
+    "bg": "sky",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ハート 手",
+       "ハート"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "💡",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  }
+ ],
+ "youtube": {
+  "title": "결국 1위까지 했다는 발라드 가수의 정체 #shorts",
+  "description": "30·40대가 66%나 듣는다는 노래 '꿈꾸던 어른이 되었나요'. 출근길에 듣다 울었다는 댓글까지 달렸다.\n11월 29일 인기가요 1위 점수표는 음반·SNS·실시간 투표가 모두 0점, 거의 음원 점수만으로 1위였다.\n알고 보니 목소리는 AI로 만든 가상 가수였고, 반응은 '몰랐다'와 '알고도 듣는다'로 갈렸다. 가사는 제작자가 직접 썼다.\n\n※ AI 음성으로 제작했습니다.\n#꿈꾸던어른이되었나요 #AI노래 #멜론1위 #인기가요 #shorts",
+  "tags": [
+   "꿈꾸던 어른이 되었나요",
+   "머무르",
+   "AI 노래",
+   "AI 가수",
+   "멜론 1위",
+   "인기가요",
+   "수노",
+   "썰"
+  ]
+ },
+ "source_post": "https://gall.dcinside.com/board/view/?id=dcbest&no=484754&_dcbest=1&page=1",
+ "facts_used": [
+  "디시 실베 '꿈꾸던 어른이 되었나요 <- 존나 싫은 이유' (inbox 2026-12-08 09:13, 댓글 556, 원글 조회 26,483·추천 516 — WebFetch 본문만, 댓글 영역 안 열림) — 화제 근거로만 사용",
+  "주간경향 2026-11-13 'AI 작곡·노래 멜론 톱 100 첫 1위' — 11/13 오후 5시 멜론 1위, 6월 발매 5개월 만, 청취자 30대 36%(연합뉴스 인용), 보컬 수노 AI 가상 가수 — https://weekly.khan.co.kr/article/202611132235001",
+  "한겨레 2026-12-02 (서플 게재) 'AI 노래로 1위 오른 머무르 제작자' — 11/29 SBS 인기가요 1위, 멜론 청취자 30대 36%·40대 30%, 제작자 '막상 그 어른이 되고 나니 그때는 미처 생각하지 못했던 고민들도 생겼습니다' — https://supple.kr/news/cmx5rnobp6ni7qv7iqvz3o71t",
+  "인기가요 11/29 점수: 음반·SNS·실시간 앱 투표 0점, 시청자 사전투표 1점, ON-AIR 113점, 음원 4883점, 총점 4997점, 지상파 음악방송 AI 곡 첫 1위 — 톱스타뉴스·텐아시아 등 보도 검색 요약 https://www.topstarnews.net/news/articleView.html?idxno=16290838 , https://www.tenasia.co.kr/article/2026120250354",
+  "위키트리 2026-10-15 '멜론 3위까지 찍은 노래, 뒤늦게 알려진 가수 정체에 술렁' — 머무르가 기획·작사·프로듀싱, 멜로디·보컬은 수노 AI. 누리꾼 '가사에 공감이 간다', 'AI가 불렀다는 사실을 알고도 계속 듣게 된다', '기계가 부른 노래에 무슨 감동이 있느냐', 'AI로 만든 줄 전혀 몰랐다' — https://www.wikitree.co.kr/articles/1166383",
+  "서플 커뮤니티 2026-11-23 '많은 이들을 울린 노래 알고 보니 AI였다고요?' — 댓글 '출근길에 듣다가 눈물이 터졌다' — https://supple.kr/community/culture/138531382",
+  "톱스타뉴스 2026-12-01 장한별 커버 200만 회, 원곡은 글로리웨이브가 가사 작업·수노로 제작 — https://www.topstarnews.net/news/articleView.html?idxno=16290800"
+ ],
+ "brief": "점수(우리얘기 30): 내 얘기 5×2=10(멜론 청취자 30대 36%·40대 30% — 시청자 78%가 25~54세, '꿈꾸던 어른' 가사가 바로 그 나이 얘기) / 갈림 5(눈물 났다·공감 vs 몰랐다·기계 노래에 무슨 감동 vs 알고도 듣는다) / 몰랐던 이유 5(6월 23일 발매→11/13 멜론 1위→11/29 인기가요 1위, 음반·SNS·투표 0점·음원 4883점·총점 4997점, 보컬은 수노 AI·가사는 제작자) / 한 장면 4(출근길에 듣다 운 직장인) / 누구나 아는 대상 4 + 화제 +5 = 33\n지금 가장 뜨거운 5개 (inbox 2026-12-08 09:13, gather 수동 실행 — inbox 커밋은 됐고 마지막 '긴급 대본 루틴 깨우기' 단계만 실패, 에펨·개드립·루리웹·엠팍 수집 실패): ①디시 실베 '꿈꾸던 어른이 되었나요 <- 존나 싫은 이유'(댓글 556·점수 1.0, 원글 추천 516)+'선민선민 꿈꾸던 어른 들을때마다'(366) — 두 글이 실베 상위, 채택 ②디시 HIT '그 시절 우리가 사랑했던 디시인사이드 만화'(927) — 만화 감상글이라 썰 각도 없음 ③더쿠 '스테이크·토스트·커피 취향'(542) — 취향 사진 글, 확인할 사실 없음 ④네이트판 '결혼자금 적금 만기, 남친이랑 합칠지'(베스트 댓글 4, 조회 1.9만)+buzz '결혼' — 댓글이 거의 한쪽(반대)이라 갈림 약함, 다음 후보 ⑤구글 성유리(2000+) 핑클 21년 만 완전체 — 연예 발표 소식, 다음 후보. news_hot 은 김민석·정청래·한준호 등 정치가 대부분이라 제외\n화제: AI가 부른 '꿈꾸던 어른이 되었나요' 갑론을박 (inbox 디시 실베 댓글 556·366 두 글 상위, 멜론 11/13 1위·인기가요 11/29 1위 보도, 장한별 커버 12/1 200만 회)\n레인: 우리얘기 — 12시 우리 얘기 자리. 30·40대 시청자가 '나도 출근길에 들었다/난 AI라 안 듣는다' 하고 자기 반응을 다는 소재\n유행: 꿈꾸던 어른이 되었나요 (커뮤니티 — 디시 실베 두 글, 앞 회차 07시 brief 에도 후보로 나옴)\n댓글: 5개 (서플 커뮤니티 2026-11-23 글이 옮긴 댓글 '출근길에 듣다가 눈물이 터졌다' / 위키트리 2026-10-15 기사 누리꾼 반응 '가사에 공감이 간다'·'AI로 만든 줄 전혀 몰랐다'·'기계가 부른 노래에 무슨 감동이 있느냐'·'AI가 불렀다는 사실을 알고도 계속 듣게 된다'(앞부분은 앞 내레이션으로 풀고 '알고도 계속 듣게 된다'만 인용). 디시 원글은 WebFetch 로 본문은 열렸지만 댓글 영역이 안 불러와짐 — 원글 주장('불행 포르노')은 쓰지 않음) — 댓글 배틀형\n구조: 발단=30·40대가 66% 듣는 '꿈꾸던 어른이 되었나요' / 반응='출근길에 듣다가 눈물이 터졌다'→'가사에 공감이 간다' / 이유=인기가요 1위인데 음반·SNS·실시간 투표 0점, 음원 4883점(총 4997점 — 사전투표 1·ON-AIR 113) → 보컬이 수노로 만든 AI 가상 가수 / 갈림='AI로 만든 줄 전혀 몰랐다'·'기계가 부른 노래에 무슨 감동이 있느냐' vs '알고도 계속 듣게 된다' / 한 방=가사는 제작자가 어른이 되고 생긴 고민을 직접 씀 → 목소리만 AI, 고민은 진짜였음\n댓글거리: 이 노래 처음 듣고 AI인 줄 알았는지, 출근길 플레이리스트에 있는지, AI 노래는 안 듣는다는 사람\n첫장면: 의외 (지하철 영상 위 헤드폰 남자 + 🎧, 숫자 66% — 앞 편은 교실 아이+💬, 그 앞은 언니 문자 소품. 이번 순서: 글 카드→지하철 영상→헤드폰 사진만→버스 영상→지하철 재연(grok)→사무실→밤 무대 영상→점수표 소품→트로피 사진→녹음실 영상→AI 영상(flash)→거리 영상→카페→red→거실→침실→노트 사진→밤 도시 영상→하트. warn 안 씀)\n훅 3안: ①'멜론에서 30·40대가 66%나 듣는 노래가 있음'(채택 — 보는 사람 나이를 숫자로 바로 찌름) ②'출근길에 듣다 울었다는 댓글이 달린 노래가 있음'(댓글을 훅에서 쓰면 4번과 겹침) ③'인기가요 1위인데 투표 0점인 노래가 있음'(중간 반전을 앞당겨 버림). 제목 3안: '결국 1위까지 했다는 발라드 가수의 정체'(채택 — 정체=AI 가상 가수, 결국 앞머리는 앞 두 편에 없음, 공백 빼고 17자) · '30대가 출근길에 울었다는 노래의 정체'(30대와 운 사람이 같은 사람이라는 근거 없음) · '투표 0점으로 1위 한 노래의 목소리'(점수 설명이 필요)\n이해검사: 30·40대가 많이 듣고 출근길에 울었다는 댓글까지 달린 '꿈꾸던 어른이 되었나요'가 실시간 투표 0점에도 거의 음원 점수만으로 인기가요 1위를 했는데, 알고 보니 목소리는 AI로 만든 가상 가수라 반응이 갈렸고, 가사는 제작자가 어른이 되고 생긴 고민을 직접 썼다는 이야기.\n그림대조: 완료 (글 카드·헤드폰 남자+지하철 영상·헤드폰 사진만+🎵·스마트폰 남자+버스 영상·우는 회사원+지하철 재연·끄덕이는 남자 사무실·TV 보는 남자+무대 조명 영상·점수표 소품+놀란 남자·트로피 사진+🏆·마이크+녹음실 영상·로봇/인공지능+음악 프로그램 화면 영상·다투는 사람+거리 영상·놀란 여자 카페·화난 남자 red·쉬는 남자 거실·음악 듣는 여자 침실·쓰는 남자+노트 사진·고민하는 남자+밤 도시 영상·하트 — 한국 이야기, 일본 지도·국기·엔화 없음. video/pic 에 사람·가수·곡명 검색어 없음, 앨범 표지·방송 화면·커버 영상 안 씀)\n주의: 머무르는 가상 가수 프로젝트 — 보컬은 수노(Suno)로 구현, 기획·작사·프로듀싱은 사람(위키트리 10/15, 톱스타뉴스 12/1, 경향 11/13). '30·40대 66%'는 한겨레 12/2(서플 게재) 멜론 청취자 30대 36%·40대 30% 합, 30대 36%는 주간경향 11/13(연합 인용)로 교차 확인. 인기가요 점수(음반·SNS·실시간 앱 투표 0점, 사전투표 1점, ON-AIR 113점, 음원 4883점, 총점 4997점)는 톱스타뉴스 기사 WebFetch 로 확인 — 11/29 방송. 그래서 '투표 0'이 아니라 '실시간 투표 0', '음원 하나로'가 아니라 '거의 음원 점수만으로'. '어른이 되고 나서 생긴 고민'은 한겨레 서면 인터뷰 '막상 그 어른이 되고 나니 그때는 미처 생각하지 못했던 고민들도 생겼습니다'를 풂. 장한별 커버·디시 원글 주장·저작권 논쟁은 길이 때문에 뺌. 화면에 곡 표지·가수 이미지 없음. WebFetch: 네이트판·디시 본문·톱스타뉴스·주간경향·위키트리·서플 열림."
+}
