@@ -1,138 +1,63 @@
 {
- "detected_at": "2026-12-08T15:13+09:00",
+ "detected_at": "2026-12-08T20:50+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "주진우 \"한준호 2010년 육아휴직 중 싱가포르 유학\" 의혹 제기",
-   "url": "https://n.news.naver.com/article/214/0001540660",
-   "press": "MBC",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "매일신문",
-     "title": "MBC 첫 男아나 육아휴직, 정작 홀로 싱가포르 유학?…한준호 또 의혹",
-     "url": "https://n.news.naver.com/article/088/0001044578"
-    },
-    {
-     "press": "이데일리",
-     "title": "한준호, 육아휴직 중 아내 두고 홀로 유학?… 주진우 \"부정수급 의혹\"",
-     "url": "https://n.news.naver.com/article/018/0006421868"
-    },
-    {
-     "press": "부산일보",
-     "title": "\"아내 도우려 육아휴직 한준호, 나홀로 싱가포르 유학?\" 주진우 추가의혹 제기",
-     "url": "https://n.news.naver.com/article/082/0001410843"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] NHN페이코 개인회원 570만명 정보 유출…주민번호 등 포함",
-   "url": "https://n.news.naver.com/article/079/0004218054",
-   "press": "노컷뉴스",
-   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "한국경제TV",
-     "title": "'개인회원 570만명' 계좌·주민번호 등 정보 유출…초대형 '보안사고' 또 터졌다",
-     "url": "https://n.news.naver.com/article/215/0001275417"
-    },
-    {
-     "press": "kbc광주방송",
-     "title": "NHN페이코 개인·가맹점 600만 명 정보 털렸다",
-     "url": "https://n.news.naver.com/article/660/0000123141"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "李대통령이 울컥한 이유…“빚 때문에 죽는 사람 너무 많아”",
-   "url": "https://n.news.naver.com/article/005/0001889920",
-   "press": "국민일보",
+   "title": "이 대통령, 제주 일가족 사망 언급하며 '울컥'…\"죽을 때까지 빚 갚아야 한다는 고정관념 너무 강해\"",
+   "url": "https://n.news.naver.com/article/437/0000524502",
+   "press": "JTBC",
    "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "한국경제",
-     "title": "李대통령 \"빚 때문에 죽는 사람 너무 많다\"…채무 해결 당부",
-     "url": "https://n.news.naver.com/article/015/0005363257"
+     "press": "조선일보",
+     "title": "李, 제주 일가족 사망에 ‘울컥’...“죽음 택할 빚이라면 면책해줘야”",
+     "url": "https://n.news.naver.com/article/023/0004014119"
     },
     {
-     "press": "뉴스1",
-     "title": "李대통령 제주 일가족 사망에 '울컥'…\"빚 때문에 죽는 사람 너무 많아\"",
-     "url": "https://n.news.naver.com/article/421/0009332599"
+     "press": "서울경제",
+     "title": "울컥한 李 “죽더라도 빚 갚아야 한단 고정관념 너무 강해”",
+     "url": "https://n.news.naver.com/article/011/0004690552"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "한준호 “전북체전 투포환 1등”…진종오 “수상 이력 어디에도 없어”",
-   "url": "https://n.news.naver.com/article/025/0003570911",
-   "press": "중앙일보",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "한겨레",
-     "title": "한준호 “전북체전 투포환 1등” 또 거짓 의혹…국힘 “기록 없어”",
-     "url": "https://n.news.naver.com/article/028/0002835850"
-    },
-    {
-     "press": "연합뉴스TV",
-     "title": "한준호 \"수학경시대회 다수 수상\"…교육부 \"기록 없어\"",
-     "url": "https://n.news.naver.com/article/422/0000934075"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "與 '조희대 탄핵' 의총 생중계에…한동훈 \"실시간으로 반박하겠다\"",
-   "url": "https://n.news.naver.com/article/586/0000143847",
-   "press": "시사저널",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "머니투데이",
-     "title": "한동훈, 민주당 '曺 탄핵안 생중계'에 \"라방 켜고 실시간 반박할 것\"",
-     "url": "https://n.news.naver.com/article/008/0005452240"
-    },
-    {
-     "press": "한국일보",
-     "title": "민주당, 오늘 '조희대 탄핵 사유' 생중계... \"국민이 직접 듣고 판단할 수 있게\"",
-     "url": "https://n.news.naver.com/article/469/0000970111"
-    },
-    {
-     "press": "오마이뉴스",
-     "title": "'조희대 탄핵 의총' 생중계, 화력 집중하는 민주당",
-     "url": "https://n.news.naver.com/article/047/0002538734"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 현직 판사, ‘조희대 탄핵’ 추진에 “1971년 유신 연상…독재의 명분, ‘개혁’이었다”",
-   "url": "https://n.news.naver.com/article/029/0003063384",
-   "press": "디지털타임스",
+   "title": "[속보] 李대통령, '조작기소 의혹' 특검보 7명 임명안 재가",
+   "url": "https://n.news.naver.com/article/014/0005616150",
+   "press": "파이낸셜뉴스",
    "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "JTBC",
-     "title": "대법원장 탄핵 정국에 현직 부장판사 \"유신 독재의 명분도 개혁\"",
-     "url": "https://n.news.naver.com/article/437/0000524491"
+     "press": "KBS",
+     "title": "이 대통령, 김근식 등 조작 기소 진상규명 특검보 7명 임명",
+     "url": "https://n.news.naver.com/article/056/0012309119"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보]한동훈“아나운서·국회의원…거짓 한준호가 빼앗은 자리”",
-   "url": "https://n.news.naver.com/article/021/0002838433",
-   "press": "문화일보",
-   "why": "[속보] 기사",
-   "related": []
+   "title": "한동훈, 6가지 탄핵 사유에 6글자 반박…\"아무 이유 없다\"",
+   "url": "https://n.news.naver.com/article/057/0001981744",
+   "press": "MBN",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "이데일리",
+     "title": "유튜브 라이브 켠 한동훈 \"與 탄핵안, 6자로 '아무 이유 없다'\"",
+     "url": "https://n.news.naver.com/article/018/0006422209"
+    },
+    {
+     "press": "뉴시스",
+     "title": "한동훈, '조희대 탄핵안' 공개에 실시간 반박…\"탄핵 사유 단 하나도 없어\"",
+     "url": "https://n.news.naver.com/article/003/0014370773"
+    }
+   ]
   },
   {
    "kind": "news",
-   "title": "[속보] “직장 내 괴롭힘에 불만”…부산 도시철도서 방화 시도한 20대 구속",
-   "url": "https://n.news.naver.com/article/087/0001236251",
-   "press": "강원일보",
+   "title": "[속보] 현대카드도 해킹⋯가맹점주 '80만명' 정보 유출",
+   "url": "https://n.news.naver.com/article/031/0001082293",
+   "press": "아이뉴스24",
    "why": "[속보] 기사",
    "related": []
   }
