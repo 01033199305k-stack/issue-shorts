@@ -290,7 +290,8 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
                 break
         clips.append(clip)
     print(f"  stock clips: {sum(1 for c in clips if c)}/{sum(1 for v in visuals if (v or {}).get('video') or (v or {}).get('pic'))}")
-    open_bg = motion.open_clip(clips, script.get("episode"))
+    # 2026-12-08 off: on 11/23-28 the odd episodes with footage behind the title stayed 47.4 % vs 52.4 %
+    open_bg = motion.open_clip(clips, script.get("episode")) if cfg.get("open_bg_test") else False
     html, cuts = motion.build(segments, visuals, times, cues, script["title_lines"], script.get("credit", ""),
                               picker, repo / "assets" / "fonts" / "BlackHanSans-Regular.ttf", clips,
                               episode=script.get("episode"))

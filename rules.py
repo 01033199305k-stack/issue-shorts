@@ -464,15 +464,14 @@ def lint(script: dict) -> list[str]:
     # 2026-11-23 comment battle: @쓱삭숏's hits (3만~60만) are a viral post + 5-6 real replies read in other voices,
     # 45-55 s; their own five videos without replies got 112-2,940 views. A script that quotes four or more
     # replies gets room for them (about 35-40 s); everything else stays 25-30 s.
+    # 2026-12-08: the 35-40 s comment battle is gone. 11/23-12/6: 32 s+ 17 videos median 1,180 vs under 32 s
+    # 21 videos 1,642; the channel's best ever (12/5 캐디피 29.6천, stay 77 %) was 22 s with no quote screen.
     n_quote = sum(1 for s in segs if _pure_quote(s))
-    battle = n_quote >= 4
-    if battle and (len(segs) > 25 or total > 380):
-        p.append(f"{len(segs)} screens / {total} chars - a comment-battle video is the title + up to 24 screens, "
-                 "at most 380 chars (35-40 s): post, 4-6 replies, one checked fact, one punch")
-    elif not battle and (len(segs) > 17 or total > 240):
+    if len(segs) > 17 or total > 240:
         p.append(f"{len(segs)} screens / {total} chars - write the title + 8-15 screens, 170-230 chars (25-30 s): "
-                 "hook, one reveal, one punch - cut background and the in-between stages "
-                 "(only a comment battle with 4+ quoted replies, each alone on a cap:quote screen, may run to 380)")
+                 "hook, one reveal, one punch - cut background and the in-between stages (real replies: 2 at most)")
+    if n_quote > 2:
+        p.append(f"{n_quote} quote screens - at most 2 real replies in a 25-30 s video (2026-12-08, ROUTINE 맨 위)")
     if len(segs) < 8:   # the 1.7만 112-짜장면 video had 8
         p.append(f"only {len(segs)} screens - one short line per screen (a new picture every ~2 s), 8-16 screens")
     if total < 160:
@@ -557,7 +556,7 @@ def lint(script: dict) -> list[str]:
                  "or '화제: 없음 — <why none of the 5 hottest could be used at any angle>'")
     if "댓글:" not in brief:   # 2026-11-23 comment battle (ROUTINE 맨 위): how many real replies were found, and where
         p.append("brief has no '댓글:' line - write '댓글: <n>개 (<the articles/post they are quoted from>)'; with 4 or more "
-                 "write the comment-battle format, with fewer '댓글: n개뿐 (<where you looked>)'")
+                 "or '댓글: 0개 (<where you looked>)' - quote at most 2 of them")
     if "레인:" not in brief:   # 2026-11-13 네 번째 전환: 12·18시는 우리 얘기, 07시는 사건 (ROUTINE 맨 위) - 레인별 조회수 비교용
         p.append("brief has no '레인:' line - write '레인: 우리얘기' or '레인: 사건' (ROUTINE 2026-11-13: 12시·18시 = 우리 얘기)")
     elif "레인: 우리얘기" in brief and "댓글거리:" not in brief:
