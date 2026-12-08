@@ -1,65 +1,77 @@
 {
- "detected_at": "2026-12-08T20:50+09:00",
+ "detected_at": "2026-12-09T08:30+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "이 대통령, 제주 일가족 사망 언급하며 '울컥'…\"죽을 때까지 빚 갚아야 한다는 고정관념 너무 강해\"",
-   "url": "https://n.news.naver.com/article/437/0000524502",
-   "press": "JTBC",
+   "title": "'조희대 탄핵안' 오늘 발의...\"이번 주 처리 방침\"",
+   "url": "https://n.news.naver.com/article/052/0002444033",
+   "press": "YTN",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "아시아경제",
+     "title": "김민석, 조희대 탄핵안 신속처리에 \"인용 확신에 기초한 결정\"",
+     "url": "https://n.news.naver.com/article/277/0005853715"
+    },
+    {
+     "press": "뉴스1",
+     "title": "조희대 대법원장 탄핵 초읽기…與 '曺 탄핵안' 9일 발의·이르면 10일 표결",
+     "url": "https://n.news.naver.com/article/421/0009333985"
+    },
+    {
+     "press": "중앙일보",
+     "title": "[단독] 269쪽 조희대 탄핵안 입수…“대법관·재판연구관 증인신문”",
+     "url": "https://n.news.naver.com/article/025/0003571144"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "한준호, '육아휴직 중 유학' 인정하고 사과…\"급여 반납 등 신속 조치\"",
+   "url": "https://n.news.naver.com/article/082/0001410989",
+   "press": "부산일보",
+   "why": "언론사 5곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "문화일보",
+     "title": "[속보]한준호, 육아휴직 도중 해외유학 인정 “급여 반납하겠다”",
+     "url": "https://n.news.naver.com/article/021/0002838613"
+    },
+    {
+     "press": "MBC",
+     "title": "한준호, 육아휴직 도중 해외유학 사과‥\"휴직급여 반납할 것\"",
+     "url": "https://n.news.naver.com/article/214/0001540820"
+    },
+    {
+     "press": "한국일보",
+     "title": "한준호, '육아휴직 중 유학'에 \"급여 반납 신속히 조치… 국민들께 사과\"",
+     "url": "https://n.news.naver.com/article/469/0000970239"
+    },
+    {
+     "press": "헤럴드경제",
+     "title": "한준호, ‘육아휴직 중 홀로 해외 유학’ 인정 “급여 반납…국민께 사과”",
+     "url": "https://n.news.naver.com/article/016/0002734303"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "유엔 특별보고관 “조희대 탄핵 추진, 사법부 독립 위협”…외교부 “개인 의견”",
+   "url": "https://n.news.naver.com/article/056/0012309490",
+   "press": "KBS",
    "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "조선일보",
-     "title": "李, 제주 일가족 사망에 ‘울컥’...“죽음 택할 빚이라면 면책해줘야”",
-     "url": "https://n.news.naver.com/article/023/0004014119"
+     "press": "JTBC",
+     "title": "유엔 특별보고관 \"조희대 탄핵 추진, 사법부 독립 위협\"…외교부 \"입장 표명 적절치 않아\"",
+     "url": "https://n.news.naver.com/article/437/0000524608"
     },
     {
-     "press": "서울경제",
-     "title": "울컥한 李 “죽더라도 빚 갚아야 한단 고정관념 너무 강해”",
-     "url": "https://n.news.naver.com/article/011/0004690552"
+     "press": "서울신문",
+     "title": "유엔특별보고관 “한국 조희대 탄핵 추진 타이밍이…” 탄식, 정부에 우려 전달",
+     "url": "https://n.news.naver.com/article/081/0003707238"
     }
    ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 李대통령, '조작기소 의혹' 특검보 7명 임명안 재가",
-   "url": "https://n.news.naver.com/article/014/0005616150",
-   "press": "파이낸셜뉴스",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "KBS",
-     "title": "이 대통령, 김근식 등 조작 기소 진상규명 특검보 7명 임명",
-     "url": "https://n.news.naver.com/article/056/0012309119"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "한동훈, 6가지 탄핵 사유에 6글자 반박…\"아무 이유 없다\"",
-   "url": "https://n.news.naver.com/article/057/0001981744",
-   "press": "MBN",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "이데일리",
-     "title": "유튜브 라이브 켠 한동훈 \"與 탄핵안, 6자로 '아무 이유 없다'\"",
-     "url": "https://n.news.naver.com/article/018/0006422209"
-    },
-    {
-     "press": "뉴시스",
-     "title": "한동훈, '조희대 탄핵안' 공개에 실시간 반박…\"탄핵 사유 단 하나도 없어\"",
-     "url": "https://n.news.naver.com/article/003/0014370773"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 현대카드도 해킹⋯가맹점주 '80만명' 정보 유출",
-   "url": "https://n.news.naver.com/article/031/0001082293",
-   "press": "아이뉴스24",
-   "why": "[속보] 기사",
-   "related": []
   }
  ]
 }
