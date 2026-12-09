@@ -12656,5 +12656,69 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-09_1200_minor-injury-settlement-cut-premium/video.mp4"
   },
   "seconds": 1983
+ },
+ {
+  "key": "2026-12-09-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-09T18:00:00+09:00",
+  "started": "2026-12-09T15:20:13.972771+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-09_1800_benz-friend-k5-reunion-dutch-pay/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-09_1800_benz-friend-k5-reunion-dutch-pay/video.mp"
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-3152/",
+   "https://pixabay.com/photos/brick-wall-empty-lighted-night-1834446/",
+   "https://pixabay.com/videos/id-1192/",
+   "https://pixabay.com/videos/id-10881/",
+   "https://pixabay.com/videos/id-3176/",
+   "https://pixabay.com/photos/porsche-911-gt2-sports-car-road-5795128/"
+  ],
+  "cc_clips": [],
+  "duration": 26.75,
+  "matches": [
+   0.98,
+   0.98,
+   0.98,
+   0.96,
+   0.96,
+   0.9,
+   0.9,
+   0.95,
+   1.0,
+   1.0,
+   1.0,
+   0.96
+  ],
+  "sfx": 11,
+  "illustrations": 9,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "결국 손절당했다는 벤츠 동창의 한마디 #shorts",
+  "source_post": "https://n.news.naver.com/article/014/0005616328",
+  "facts_used": [
+   "파이낸셜뉴스 2026-12-09 한승곤 기자 '벤츠 타고 동창회 온 친구, K5 타는 친구에게 \"쟤 요즘 어렵니?\"…결국 손절': 고등학교 동창 6명, 차 가져온 사람 2명(벤츠·기아 K5), '쟤 요즘 어렵니?', A씨 'K5가 어려운 사람들이 타는 차냐' 반문·'솔직히 부럽긴 하다', 비용은 참석자들이 정확하게 나눠 냄, 친구들과 손절하기로, 누리꾼 '차로 판단하는 사람은 거르라고 했다'·'차 자랑하려고 동창회 나온 거냐? 차가 재산의 전부일 듯' — https://www.fnnews.com/news/202612090724566497",
+   "한국사회복지저널 2026-12-09 정세연 기자 '동창회서 차종으로 친구 형편 거론…\"손절하기로\" 사연 화제': 같은 사실, 분위기가 얼어붙음, 같은 누리꾼 반응 두 문장 — https://www.ksw-news.com/news/articleView.html?idxno=3074048",
+   "뉴스1 2026-12-09 김학진 기자 ''손절할 결심'…벤츠 타고 동창회 온 친구, K5 친구에게 \"쟤 요즘 어렵니?\"' — https://www.news1.kr/society/general-society/6379601",
+   "디지털데일리 2026-07-02 '기아 '더 2027 K5' 출시…2763만원부터' — https://www.ddaily.co.kr/page/view/2026070209345134855 (기아 가격표 https://www.kia.com/kr/vehicles/k5/price 2,763만 원대)",
+   "inbox news_hot 파이낸셜뉴스 언론사별 1위 (2026-12-09 15:12 수집)"
+  ],
+  "slug": "2026-12-09_1800_benz-friend-k5-reunion-dutch-pay",
+  "late": false,
+  "video_id": "a82Y61O23aU",
+  "url": "https://youtube.com/shorts/a82Y61O23aU",
+  "privacy": "private",
+  "scheduled_for": "2026-12-09T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b18fbe6638e076e19a5b6f1",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-09T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-09_1800_benz-friend-k5-reunion-dutch-pay/video.mp4"
+  },
+  "seconds": 2250
  }
 ]
