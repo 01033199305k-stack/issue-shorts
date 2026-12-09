@@ -12594,5 +12594,67 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-09_0700_bank-calendar-shortage-paid-luck/video.mp4"
   },
   "seconds": 1426
+ },
+ {
+  "key": "2026-12-09-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-09T12:00:00+09:00",
+  "started": "2026-12-09T09:20:34.046558+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-09_1200_minor-injury-settlement-cut-premium/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-09_1200_minor-injury-settlement-cut-premium/vi"
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "stock_clips": [
+   "https://pixabay.com/photos/wheelchair-hand-wheel-hospital-10566839/",
+   "https://pixabay.com/videos/id-1192/",
+   "https://pixabay.com/videos/id-24386/",
+   "https://pixabay.com/videos/id-214888/",
+   "https://pixabay.com/photos/car-keys-open-handle-unlock-5246178/"
+  ],
+  "cc_clips": [],
+  "duration": 26.62,
+  "matches": [
+   1.0,
+   0.89,
+   0.89,
+   0.89,
+   1.0,
+   1.0,
+   0.87,
+   1.0,
+   1.0,
+   0.98,
+   0.98,
+   1.0
+  ],
+  "sfx": 11,
+  "illustrations": 9,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "100% 피해자도 15만 원이라는 합의금 #shorts",
+  "source_post": "https://www.bobaedream.co.kr/view?code=best&No=1053540",
+  "facts_used": [
+   "세계일보 2026-12-07 김기환 기자 '\"아이고! 내 목·허리야\"…돈 더 달라고 떼쓰던 나이롱환자 철퇴 맞나?': 9월 10일 개편 시행, 2024년 향후치료비 1조6800억 원 중 12~14급 경상 1조4100억 원(84%), 경상 향후치료비 2019년 1조3000억→2024년 1조4100억, 경상자 2019년 155만4000명→2024년 149만 명(약 4% 감소), 8주룰, 8주 초과 검토 신청 11월 현재 5700여 건, 피해자 질문 '100% 상대방 과실 사고인데 치료비와 위자료 15만원 밖에 안 나온다는데, 이게 맞나요?', 정부 추정 보험료 약 3% 인하, 업계 관계자 '보험료 인하를 논하기는 이르다' — https://www.segye.com/newsView/20261206507664",
+   "경북매일 2026-12-06 김진홍 기자 '교통사고 경상환자 향후치료비 제한…위자료는 지급': 12~14급 위자료 15만 원, 실제 통원일 하루 8천 원, 8주 초과 시 전문의료인 검토(9월 10일 이후 사고), 향후치료비 기준은 9월 10일 이후 체결 계약 중 10월 25일부터 보험기간 시작 계약에 적용, 보험료 약 3% 인하 기대 — https://kbmaeil.com/article/20261206500052",
+   "SBS Biz '車사고 8주룰 10일부터 시행…경상환자 장기치료 심사받는다' — https://biz.sbs.co.kr/amp/article/20000332265",
+   "inbox 보배드림 베스트 '대인 합의금 제도 폐지 됐음' 댓글 35 (2026-12-09 09:13 수집) — WebFetch 로 원글 열어 댓글 확인: '제대로 고치려면 보험료를 내려줘야지'(추천 75), '사지멀쩡하면 입원 못하게 해야함'"
+  ],
+  "slug": "2026-12-09_1200_minor-injury-settlement-cut-premium",
+  "late": false,
+  "video_id": "CEPTUQvNFtM",
+  "url": "https://youtube.com/shorts/CEPTUQvNFtM",
+  "privacy": "private",
+  "scheduled_for": "2026-12-09T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b18a68f03621d50714fe6d8",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-09T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-09_1200_minor-injury-settlement-cut-premium/video.mp4"
+  },
+  "seconds": 1983
  }
 ]
