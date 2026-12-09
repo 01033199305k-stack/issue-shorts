@@ -1,77 +1,101 @@
 {
- "detected_at": "2026-12-09T08:30+09:00",
+ "detected_at": "2026-12-09T15:12+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "'조희대 탄핵안' 오늘 발의...\"이번 주 처리 방침\"",
-   "url": "https://n.news.naver.com/article/052/0002444033",
-   "press": "YTN",
+   "title": "조희대 탄핵소추안 발의…이르면 내일 표결",
+   "url": "https://n.news.naver.com/article/055/0001409211",
+   "press": "SBS",
    "why": "언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "아시아경제",
-     "title": "김민석, 조희대 탄핵안 신속처리에 \"인용 확신에 기초한 결정\"",
-     "url": "https://n.news.naver.com/article/277/0005853715"
+     "press": "kbc광주방송",
+     "title": "범여권 5당, 조희대 대법원장 '탄핵소추안' 발의…헌정 사상 두 번째",
+     "url": "https://n.news.naver.com/article/660/0000123218"
     },
     {
-     "press": "뉴스1",
-     "title": "조희대 대법원장 탄핵 초읽기…與 '曺 탄핵안' 9일 발의·이르면 10일 표결",
-     "url": "https://n.news.naver.com/article/421/0009333985"
+     "press": "머니투데이",
+     "title": "[속보]민주당 등 범여권 5당, 조희대 대법원장 탄핵소추안 발의",
+     "url": "https://n.news.naver.com/article/008/0005452795"
     },
     {
-     "press": "중앙일보",
-     "title": "[단독] 269쪽 조희대 탄핵안 입수…“대법관·재판연구관 증인신문”",
-     "url": "https://n.news.naver.com/article/025/0003571144"
+     "press": "서울경제",
+     "title": "민주당, 오늘 조희대 탄핵안 발의…“이번주 본회의 처리”",
+     "url": "https://n.news.naver.com/article/011/0004690871"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "한준호, '육아휴직 중 유학' 인정하고 사과…\"급여 반납 등 신속 조치\"",
-   "url": "https://n.news.naver.com/article/082/0001410989",
-   "press": "부산일보",
-   "why": "언론사 5곳이 댓글 많은 기사 1위로",
+   "title": "[속보] 李지지율, 30대·남성·중도·TK 급락…‘한준호 반대’ 54% ‘법관 의견 적절’ 44%",
+   "url": "https://n.news.naver.com/article/029/0003063601",
+   "press": "디지털타임스",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "한준호 임명 찬성 24.5%뿐…민주 지지층도 등 돌렸다 [KSOI]",
+   "url": "https://n.news.naver.com/article/586/0000143922",
+   "press": "시사저널",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "문화일보",
-     "title": "[속보]한준호, 육아휴직 도중 해외유학 인정 “급여 반납하겠다”",
-     "url": "https://n.news.naver.com/article/021/0002838613"
+     "press": "조선일보",
+     "title": "한준호 임명 ‘반대 53.9% vs 찬성 24.5%’",
+     "url": "https://n.news.naver.com/article/023/0004014300"
     },
     {
-     "press": "MBC",
-     "title": "한준호, 육아휴직 도중 해외유학 사과‥\"휴직급여 반납할 것\"",
-     "url": "https://n.news.naver.com/article/214/0001540820"
+     "press": "미디어오늘",
+     "title": "한준호 첫 여론조사, 임명반대 과반… 반대 53.9% 찬성 24.5%",
+     "url": "https://n.news.naver.com/article/006/0000139185"
     },
     {
-     "press": "한국일보",
-     "title": "한준호, '육아휴직 중 유학'에 \"급여 반납 신속히 조치… 국민들께 사과\"",
-     "url": "https://n.news.naver.com/article/469/0000970239"
-    },
-    {
-     "press": "헤럴드경제",
-     "title": "한준호, ‘육아휴직 중 홀로 해외 유학’ 인정 “급여 반납…국민께 사과”",
-     "url": "https://n.news.naver.com/article/016/0002734303"
+     "press": "부산일보",
+     "title": "한준호 임명 반대 53.9%·찬성 24.5%[KSOI]",
+     "url": "https://n.news.naver.com/article/082/0001411028"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "유엔 특별보고관 “조희대 탄핵 추진, 사법부 독립 위협”…외교부 “개인 의견”",
-   "url": "https://n.news.naver.com/article/056/0012309490",
-   "press": "KBS",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "title": "[속보] 한동훈 \"6.25 남침 때도 '자성이 먼저'라 할 사람들… 역대급 뻘소리\"",
+   "url": "https://n.news.naver.com/article/655/0000033875",
+   "press": "CJB청주방송",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "'한준호 임명' 어떻게 생각?…반대 53.9%로 찬성보다 2배 높아 [KSOI]",
+   "url": "https://n.news.naver.com/article/057/0001981873",
+   "press": "MBN",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "JTBC",
-     "title": "유엔 특별보고관 \"조희대 탄핵 추진, 사법부 독립 위협\"…외교부 \"입장 표명 적절치 않아\"",
-     "url": "https://n.news.naver.com/article/437/0000524608"
+     "press": "조선일보",
+     "title": "한준호 임명 ‘반대 53.9% vs 찬성 24.5%’",
+     "url": "https://n.news.naver.com/article/023/0004014300"
     },
     {
-     "press": "서울신문",
-     "title": "유엔특별보고관 “한국 조희대 탄핵 추진 타이밍이…” 탄식, 정부에 우려 전달",
-     "url": "https://n.news.naver.com/article/081/0003707238"
+     "press": "미디어오늘",
+     "title": "한준호 첫 여론조사, 임명반대 과반… 반대 53.9% 찬성 24.5%",
+     "url": "https://n.news.naver.com/article/006/0000139185"
+    },
+    {
+     "press": "부산일보",
+     "title": "한준호 임명 반대 53.9%·찬성 24.5%[KSOI]",
+     "url": "https://n.news.naver.com/article/082/0001411028"
     }
    ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 먹는 임신중지약 판매 정식 허가…낙태죄 헌법불합치 7년만",
+   "url": "https://n.news.naver.com/article/654/0000216027",
+   "press": "강원도민일보",
+   "why": "[속보] 기사",
+   "related": []
   }
  ]
 }
