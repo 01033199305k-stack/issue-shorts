@@ -1,99 +1,65 @@
 {
- "detected_at": "2026-12-09T15:12+09:00",
+ "detected_at": "2026-12-09T16:55+09:00",
  "candidates": [
   {
-   "kind": "news",
-   "title": "조희대 탄핵소추안 발의…이르면 내일 표결",
-   "url": "https://n.news.naver.com/article/055/0001409211",
-   "press": "SBS",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
-   "related": [
+   "kind": "community",
+   "title": "세종 살해범 궤변 “남자에 법 가혹…스토킹 피해자가 반성해야”",
+   "url": "https://theqoo.net/hot/4432250372",
+   "board": "더쿠 HOT",
+   "why": "커뮤니티 2곳 동시 화제 + 기사화(동아일보)",
+   "news": [
     {
-     "press": "kbc광주방송",
-     "title": "범여권 5당, 조희대 대법원장 '탄핵소추안' 발의…헌정 사상 두 번째",
-     "url": "https://n.news.naver.com/article/660/0000123218"
-    },
-    {
-     "press": "머니투데이",
-     "title": "[속보]민주당 등 범여권 5당, 조희대 대법원장 탄핵소추안 발의",
-     "url": "https://n.news.naver.com/article/008/0005452795"
-    },
-    {
-     "press": "서울경제",
-     "title": "민주당, 오늘 조희대 탄핵안 발의…“이번주 본회의 처리”",
-     "url": "https://n.news.naver.com/article/011/0004690871"
+     "url": "https://n.news.naver.com/article/020/0003768466",
+     "headline": "세종 살해범 궤변 “남자에 법 가혹…스토킹 피해자가 반성해야”"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 李지지율, 30대·남성·중도·TK 급락…‘한준호 반대’ 54% ‘법관 의견 적절’ 44%",
-   "url": "https://n.news.naver.com/article/029/0003063601",
-   "press": "디지털타임스",
+   "title": "[속보]다음주에 회의 다시 연다는 서울중앙지법 부장판사들···‘성찰론’ 추가 논의",
+   "url": "https://n.news.naver.com/article/032/0003487938",
+   "press": "경향신문",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "한준호 임명 찬성 24.5%뿐…민주 지지층도 등 돌렸다 [KSOI]",
-   "url": "https://n.news.naver.com/article/586/0000143922",
-   "press": "시사저널",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "title": "박지원 “한준호 잘생겨서 자기도취…사과했으니 장관 결격사유 아냐”",
+   "url": "https://n.news.naver.com/article/028/0002836019",
+   "press": "한겨레",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "조선일보",
-     "title": "한준호 임명 ‘반대 53.9% vs 찬성 24.5%’",
-     "url": "https://n.news.naver.com/article/023/0004014300"
+     "press": "경기일보",
+     "title": "박지원 “한준호, 잘생겨서 자기도취한 것…장관 못 할 사유 아냐”",
+     "url": "https://n.news.naver.com/article/666/0000135828"
     },
     {
-     "press": "미디어오늘",
-     "title": "한준호 첫 여론조사, 임명반대 과반… 반대 53.9% 찬성 24.5%",
-     "url": "https://n.news.naver.com/article/006/0000139185"
-    },
-    {
-     "press": "부산일보",
-     "title": "한준호 임명 반대 53.9%·찬성 24.5%[KSOI]",
-     "url": "https://n.news.naver.com/article/082/0001411028"
+     "press": "헤럴드경제",
+     "title": "박지원 “한준호, 장관 못할 결격사유 아니다…결정적 한방 없어”",
+     "url": "https://n.news.naver.com/article/016/0002734659"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 한동훈 \"6.25 남침 때도 '자성이 먼저'라 할 사람들… 역대급 뻘소리\"",
-   "url": "https://n.news.naver.com/article/655/0000033875",
-   "press": "CJB청주방송",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "'한준호 임명' 어떻게 생각?…반대 53.9%로 찬성보다 2배 높아 [KSOI]",
-   "url": "https://n.news.naver.com/article/057/0001981873",
-   "press": "MBN",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "title": "[속보] 박지원 \"한준호, 결정적 '한방' 없다…'소년 스타' 자아도취돼 한 말이 꼬인 것\"",
+   "url": "https://n.news.naver.com/article/002/0002469600",
+   "press": "프레시안",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "조선일보",
-     "title": "한준호 임명 ‘반대 53.9% vs 찬성 24.5%’",
-     "url": "https://n.news.naver.com/article/023/0004014300"
-    },
-    {
-     "press": "미디어오늘",
-     "title": "한준호 첫 여론조사, 임명반대 과반… 반대 53.9% 찬성 24.5%",
-     "url": "https://n.news.naver.com/article/006/0000139185"
-    },
-    {
-     "press": "부산일보",
-     "title": "한준호 임명 반대 53.9%·찬성 24.5%[KSOI]",
-     "url": "https://n.news.naver.com/article/082/0001411028"
+     "press": "헤럴드경제",
+     "title": "박지원 “한준호, 장관 못할 결격사유 아니다…결정적 한방 없어”",
+     "url": "https://n.news.naver.com/article/016/0002734659"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 먹는 임신중지약 판매 정식 허가…낙태죄 헌법불합치 7년만",
-   "url": "https://n.news.naver.com/article/654/0000216027",
-   "press": "강원도민일보",
+   "title": "[속보] 경찰, '민주당 당사 폭파' 협박 게시글 20대 체포",
+   "url": "https://n.news.naver.com/article/082/0001411088",
+   "press": "부산일보",
    "why": "[속보] 기사",
    "related": []
   }
