@@ -1,65 +1,11 @@
 {
- "detected_at": "2026-12-09T16:55+09:00",
+ "detected_at": "2026-12-10T08:23+09:00",
  "candidates": [
   {
-   "kind": "community",
-   "title": "세종 살해범 궤변 “남자에 법 가혹…스토킹 피해자가 반성해야”",
-   "url": "https://theqoo.net/hot/4432250372",
-   "board": "더쿠 HOT",
-   "why": "커뮤니티 2곳 동시 화제 + 기사화(동아일보)",
-   "news": [
-    {
-     "url": "https://n.news.naver.com/article/020/0003768466",
-     "headline": "세종 살해범 궤변 “남자에 법 가혹…스토킹 피해자가 반성해야”"
-    }
-   ]
-  },
-  {
    "kind": "news",
-   "title": "[속보]다음주에 회의 다시 연다는 서울중앙지법 부장판사들···‘성찰론’ 추가 논의",
-   "url": "https://n.news.naver.com/article/032/0003487938",
-   "press": "경향신문",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "박지원 “한준호 잘생겨서 자기도취…사과했으니 장관 결격사유 아냐”",
-   "url": "https://n.news.naver.com/article/028/0002836019",
-   "press": "한겨레",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "경기일보",
-     "title": "박지원 “한준호, 잘생겨서 자기도취한 것…장관 못 할 사유 아냐”",
-     "url": "https://n.news.naver.com/article/666/0000135828"
-    },
-    {
-     "press": "헤럴드경제",
-     "title": "박지원 “한준호, 장관 못할 결격사유 아니다…결정적 한방 없어”",
-     "url": "https://n.news.naver.com/article/016/0002734659"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 박지원 \"한준호, 결정적 '한방' 없다…'소년 스타' 자아도취돼 한 말이 꼬인 것\"",
-   "url": "https://n.news.naver.com/article/002/0002469600",
+   "title": "[속보] 법원노조 \"조희대, 정치적 입지 높일 생각 말고 사퇴해야\"",
+   "url": "https://n.news.naver.com/article/002/0002469750",
    "press": "프레시안",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "헤럴드경제",
-     "title": "박지원 “한준호, 장관 못할 결격사유 아니다…결정적 한방 없어”",
-     "url": "https://n.news.naver.com/article/016/0002734659"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 경찰, '민주당 당사 폭파' 협박 게시글 20대 체포",
-   "url": "https://n.news.naver.com/article/082/0001411088",
-   "press": "부산일보",
    "why": "[속보] 기사",
    "related": []
   }
