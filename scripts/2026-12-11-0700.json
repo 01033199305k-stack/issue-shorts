@@ -1,0 +1,463 @@
+{
+ "skip": false,
+ "skip_reason": "",
+ "slug": "layered-mochi-cease-letter",
+ "title_lines": [
+  "결국 카페 50여 곳이",
+  "받았다는 찹쌀떡 내용증명"
+ ],
+ "credit": "",
+ "segments": [
+  {
+   "text": "카페 50여 곳에 날아온 찹쌀떡 내용증명",
+   "say": "카페 오십여 곳에 날아온 찹쌀떡 내용증명",
+   "sfx": "dudung",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "카페 50여 곳에 날아온\n찹쌀떡 내용증명",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "떡이랑 초콜릿 겹겹이 쌓은 디저트가 뜨자,",
+   "say": "떡이랑 초콜릿 겹겹이 쌓은 디저트가 뜨자,",
+   "sfx": "whoosh",
+   "join": true,
+   "tone": "신기한 걸 발견한 듯 목소리를 확 높여서",
+   "visual": {
+    "bg": "cafe",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "🍫",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "chocolate dessert",
+     "chocolate cake",
+     "layered dessert"
+    ]
+   }
+  },
+  {
+   "text": "카페마다 따라 내놨는데,",
+   "say": "카페마다 따라 내놨는데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "cafe",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "カフェ 店員",
+       "カフェ"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "☕",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "cafe counter",
+     "coffee shop interior",
+     "cafe dessert display"
+    ]
+   }
+  },
+  {
+   "text": "판매 중단하라는 서류가 날아옴.",
+   "say": "판매 중단하라는 서류가 날아옴.",
+   "sfx": "punch",
+   "cap": "hit",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 힘주어",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "내용증명",
+      "lines": [
+       "판매·광고 중단",
+       "14일 안에 회신"
+      ],
+      "mark": 0,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "驚く 女性",
+       "驚く 店員"
+      ],
+      "pos": "bottom-right",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "판매량까지 알려 달라고 했다고.",
+   "say": "판매량까지 알려 달라고 했다고.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "cafe",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "困る 女性",
+       "悩む 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💦",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "cash register",
+     "store counter payment",
+     "receipt printer"
+    ]
+   }
+  },
+  {
+   "text": "국내 원조라는 업체가 보낸 건데,",
+   "say": "국내 원조라는 업체가 보낸 건데,",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "社長 男性",
+       "社長"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📮",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "office desk",
+     "office building",
+     "business office"
+    ]
+   }
+  },
+  {
+   "text": "모양을 베꼈다는 거임.",
+   "say": "모양을 베꼈다는 거임.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ケーキ 作る",
+       "パティシエ"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📐",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "chocolate layers",
+     "dessert slice"
+    ],
+    "grok": {
+     "prompt": "Close-up shot, hands of a pastry chef in a white apron stacking thin sheets of rice cake and chocolate ganache layer by layer on a wooden board, then slicing the block to reveal striped layers, warm bakery kitchen light, slow push in"
+    }
+   }
+  },
+  {
+   "text": "근데 여기서 반전.",
+   "say": "근데 여기서 반전.",
+   "sfx": "question",
+   "tone": "소곤소곤 비밀 털어놓듯 낮게, 발음은 또박또박",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "探偵",
+       "虫眼鏡 調べる"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👀",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "fade"
+     }
+    ]
+   }
+  },
+  {
+   "text": "일본 도쿄 카페가 2월에",
+   "say": "일본 도쿄 카페가 2월에",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "white",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "📍",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "tokyo street",
+     "tokyo city",
+     "japan street"
+    ],
+    "cc": [
+     "tokyo shibuya crossing",
+     "tokyo street walk"
+    ]
+   }
+  },
+  {
+   "text": "이미 비슷한 걸 올렸었음.",
+   "say": "이미 비슷한 걸 올렸었음.",
+   "sfx": "exclaim",
+   "cap": "hit",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게",
+   "visual": {
+    "bg": "white",
+    "cam": "punch",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "スマートフォン 女性",
+       "スマホ 見る 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📱",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "서류 받은 사장 반응은 이랬음.",
+   "say": "서류 받은 사장 반응은 이랬음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "cafe",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "怒る 女性",
+       "怒る 店員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "small cafe",
+     "coffee shop",
+     "cafe interior"
+    ]
+   }
+  },
+  {
+   "text": "“일본 거 자기도 모방을 하셨잖아요”",
+   "say": "일본 거 자기도 모방을 하셨잖아요",
+   "sfx": "exclaim",
+   "cap": "quote",
+   "tone": "어이없다는 듯 또박또박 힘주어",
+   "visual": {
+    "bg": "red",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "あきれる 女性",
+       "呆れる"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🙄",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "게다가 특허는 출원만 한 상태임.",
+   "say": "게다가 특허는 출원만 한 상태임.",
+   "sfx": "stamp",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "특허",
+      "lines": [
+       "2026.10.31 출원",
+       "우선심사 중",
+       "등록 전"
+      ],
+      "mark": 2,
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "弁護士",
+       "書類 男性"
+      ],
+      "pos": "bottom-right",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "떡보다 서류가 더 겹겹임.",
+   "say": "떡보다 서류가 더 겹겹임.",
+   "sfx": "none",
+   "cap": "react",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게",
+   "visual": {
+    "bg": "sky",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "書類 山積み",
+       "書類 たくさん"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "📄",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ]
+   }
+  }
+ ],
+ "youtube": {
+  "title": "결국 카페 50여 곳이 받았다는 찹쌀떡 내용증명 #shorts",
+  "description": "얇은 찹쌀떡과 초콜릿을 겹겹이 쌓은 디저트가 인기를 끌며 전국 카페들이 신메뉴로 내놓자, 국내에서 처음 선보였다고 주장하는 업체가 판매·광고 중단과 판매량 공개를 요구하는 내용증명을 보냈다(SBS 궁금한 이야기Y 취재, 50여 곳).\n이 업체는 10월 31일 제품·제조 방법 특허를 출원해 우선심사를 받고 있다고 밝혔지만, 일본 도쿄의 한 카페는 올해 2월 이미 비슷한 디저트를 소개했다(연합뉴스 11월 19일).\n\n※ AI 음성으로 제작했습니다.\n#찹쌀떡 #겹겹이찹쌀떡 #내용증명 #자영업 #카페 #shorts",
+  "tags": [
+   "겹겹이 찹쌀떡",
+   "찹쌀떡",
+   "내용증명",
+   "원조 논란",
+   "카페",
+   "자영업",
+   "디저트",
+   "특허",
+   "궁금한이야기Y",
+   "썰"
+  ]
+ },
+ "source_post": "https://www.wikitree.co.kr/articles/1180355",
+ "facts_used": [
+  "카페 사장들에게 판매 중단·법적 대응 내용증명, 판매량 공개 요구, 발송 50여 곳, 사장 발언 '8년 장사하면서…' '일본 거 자기도 모방을 하셨잖아요' — 위키트리 2026-12-04 (SBS 궁금한 이야기Y 806회 예고) https://www.wikitree.co.kr/articles/1180355",
+  "원조 격 업체가 비슷한 제품 업체들에 판매·광고 중단 내용증명, 14일 이내 회신, 겹겹 단면·직사각형 블록 형태 주장, 10/31 특허 출원·우선심사, 2026년 2월 도쿄 카페 인스타 '모치 초콜릿' — 연합뉴스 2026-11-19 (서플 재게재) https://supple.kr/news/cmwmmx9znlyrztevd4mezklit"
+ ],
+ "brief": "점수(사건 30+화제): 이게됨 4(디저트 하나로 카페 50여 곳에 판매 중단 서류) / 궁금증 4(그래서 진짜 원조는? → 일본 도쿄 카페 2월 게시, 특허는 출원만) / 감정 8(8년 장사한 사장들의 '소송 건다니 무섭다'·억울함, 자영업자 손해) / 대상 5(찹쌀떡·카페 디저트) / 판정 5(원조 보호 vs 흔한 모양 독점 — 갈림) + 화제 +5 = 31\n지금 가장 뜨거운 5개 (inbox 2026-12-11 04:13 수집, gather 수동 실행 성공 — 에펨·개드립·루리웹·엠팍 경고): ①조희대 대법원장 탄핵 가결(더쿠·news_hot 다수 — 정치 제외) ②한준호 청문회 이력 논란(news_hot 다수·커뮤니티 동시 — 정치인 제외) ③대학 시국선언문(디시·더쿠 동시 — 정치 제외) ④겹겹이 찹쌀떡 업체 내용증명(더쿠 HOT 댓글 478 + 디시 실베 동시, 커뮤니티 동시 단어 찹쌀떡·겹겹·내용증명·모방제품 — 채택) ⑤페이코 해킹 570만 명(구글 급상승 '우마무스메' 연관 — 피해 규모·후속 보도 정리 덜 됨, 다음 후보)\n화제: 겹겹이 찹쌀떡 모방 내용증명 (inbox 더쿠 HOT 댓글 478·점수 1.3 + 디시 실베 동시 화제, buzz 단어 찹쌀떡·겹겹·내용증명·모방제품, SBS 궁금한 이야기Y 12/4 방송)\n레인: 사건 — 07시 사건 자리. 12/8 절 규칙 2의 '자영업·가게' 소재(30~50대 남성 자영업자·가게 주인이 자기 일로 여김). 해외 이야기 아님(일본은 반전 사실로만 등장)\n유행: 찹쌀떡·내용증명 (커뮤니티 동시 단어) — 위 화제로 씀\n댓글: 1개 (위키트리 2026-12-04 궁금한 이야기Y 예고 기사 속 내용증명 받은 카페 사장 발언 「일본 거 자기도 모방을 하셨잖아요」) — 짧은 형식, 인용 1개. 연합 기사 누리꾼 반응(「초코, 말차, 직사각형 모양 역시 일반적이라 독점 불가예요」 등)은 길이 때문에 안 씀\n구조: 시작=얇은 찹쌀떡+초콜릿 겹겹 디저트가 SNS에서 뜨고 전국 카페가 신메뉴로 냄 / 커짐=국내 원조라는 업체가 판매·광고 중단 내용증명→그간 판매량까지 알려 달라 요구→보낸 곳 50여 곳 / 뒤집힘=일본 도쿄 카페가 2026년 2월 이미 비슷한 '모치 초콜릿'을 인스타에 소개 / 정체=원조 주장 업체도 특허는 10/31 출원·우선심사 중일 뿐 등록 전 / 그 뒤=받은 사장 '일본 거 자기도 모방을 하셨잖아요' → 떡보다 서류가 더 겹겹\n첫장면: 의외 (찹쌀떡 디저트 사진 + 카페 → 내용증명 doc. 앞 회차들의 가격표 시작과 다르게 사진으로 시작, warn 안 씀)\n훅 3안: ①'떡이랑 초콜릿 겹겹 쌓은 디저트가 뜨자 전국 카페가 따라 팔았는데 판매 중단 서류가 날아옴'(채택 — 설정+사건 한 호흡) ②'판매량까지 대라는 서류가 카페에 날아옴'(무슨 디저트인지 늦게 나옴) ③'원조라는 업체가 카페 50곳에 서류를 보냄'(제목 반복). 제목 3안: '결국 카페 50여 곳이 받았다는 찹쌀떡 내용증명'(채택 — 사람들+결과, 물건으로 끝) · '원조라며 50곳에 날린 찹쌀떡 서류'(사람 안 보임) · '판매량까지 대라는 찹쌀떡 원조의 서류'(숫자 없음)\n이해검사: 겹겹이 찹쌀떡이 뜨자 따라 판 카페 50여 곳에 국내 원조라는 업체가 판매 중단 내용증명을 보냈는데, 일본 도쿄 카페가 2월에 이미 비슷한 걸 올렸고 그 업체 특허도 출원만 한 상태라는 이야기.\n그림대조: 완료 (글 카드·떡 그림+🍫+초콜릿 디저트 사진·카페 점원+☕+카페 영상·내용증명 doc(기사 사실: 판매·광고 중단, 14일 회신)+놀란 점원·곤란한 여성+💦+계산대 영상·사장 그림+📮+사무실 영상·파티시에+📐+디저트 사진+재연(겹겹 쌓아 자르는 손)·밤 탐정+👀·📍+도쿄 거리 영상(일본 이야기 장면이라 도쿄 OK)·스마트폰 여성+📱·화난 점원+💢+카페 영상·어이없는 여성+🙄·특허 doc+변호사·서류 더미+📄 — 일본 지도·국기·엔화 없음, 사람 검색어 없음)\n주의: 업체 실명(브랜드명)은 쓰지 않음 — '국내 원조라는 업체'로만. '50여 곳'과 '판매량 요구'는 SBS 궁금한 이야기Y 취재 내용(위키트리 12/4 예고)으로 전함. 내용증명 '판매·광고 중단 요구', '14일 이내 회신', 특허 '10/31 출원·우선심사', 도쿄 카페 2026년 2월 인스타 '모치 초콜릿' 소개는 연합뉴스 11/19. 일본 쪽이 진짜 원조라고 단정하지 않고 '이미 비슷한 걸 올렸었음'까지만. 특허 '등록 전'은 출원·우선심사 중이라는 보도에서 나온 것. 소송 여부·결과는 미확정이라 말하지 않음."
+}
