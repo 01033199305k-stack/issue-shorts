@@ -12847,5 +12847,72 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-10_1200_toeic-paper-score-not-accepted/video.mp4"
   },
   "seconds": 1767
+ },
+ {
+  "key": "2026-12-10-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-10T18:00:00+09:00",
+  "started": "2026-12-10T15:19:51.766913+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-10_1800_kia-gift-hyundai-union-protest/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-10_1800_kia-gift-hyundai-union-protest/video.mp4', "
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-220153/",
+   "https://pixabay.com/photos/chinatown-streets-new-york-4582511/",
+   "https://pixabay.com/videos/id-3188/",
+   "https://pixabay.com/videos/id-88240/",
+   "https://pixabay.com/videos/id-125975/",
+   "https://pixabay.com/videos/id-110124/"
+  ],
+  "cc_clips": [],
+  "duration": 25.65,
+  "matches": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.73,
+   0.94,
+   1.0,
+   0.94,
+   0.94,
+   0.84,
+   0.92,
+   0.96,
+   1.0
+  ],
+  "sfx": 13,
+  "illustrations": 10,
+  "cuts": 14,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "현대차 / 직원들이었음. (55)"
+  ],
+  "title": "현대차 노조까지 나선 기아 40만 원 선물 #shorts",
+  "source_post": "https://www.hankyung.com/article/202612101422i",
+  "facts_used": [
+   "기아 송호성 사장 명의 12/3 발표: 전 직원 1인당 30만~40만 원 상당 선택형 선물(생활가전·건강기기·여행용품), 2026년 생산·판매 실적 개선 보상 — 한국경제 2026-12-10 https://www.hankyung.com/article/202612101422i",
+   "현대차 소속 직원이 12/7 송 사장에게 이메일, 말미 '죽 쒀서 개 준 꼴' / 현대차 노조 12/10 항의 서한 / 기아 직원 SNS '현대차 사장한테 말하지 그걸 왜 기아 사장한테…' / 업계 관계자 '무파업 임단협 타결에 대한 보상조' — 같은 기사",
+   "현대차 2026 임협 잠정합의 성과금 400%+1270만 원, 8/21 8시간 전면파업 2016년 이후 10년 만 — 뉴스토마토 https://newstomato.com/ReadNews.aspx?no=1311277 , SBS Biz https://biz.sbs.co.kr/amp/article/20000329342",
+   "기아 2026 임단협 잠정합의 성과금 400%+1270만 원(MTN 2026-08-25 https://news.mtn.co.kr/news-detail/2026082521162875942), 6년 연속 무분규 타결(MTN 2026-08-28 https://news.mtn.co.kr/news-detail/2026082817455756278)"
+  ],
+  "slug": "2026-12-10_1800_kia-gift-hyundai-union-protest",
+  "late": false,
+  "video_id": "ZYjEJjhPLU8",
+  "url": "https://youtube.com/shorts/ZYjEJjhPLU8",
+  "privacy": "private",
+  "scheduled_for": "2026-12-10T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1a4b48daef79825d82b6e9",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-10T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-10_1800_kia-gift-hyundai-union-protest/video.mp4"
+  },
+  "seconds": 1731
  }
 ]
