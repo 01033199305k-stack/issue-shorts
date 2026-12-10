@@ -1,11 +1,137 @@
 {
- "detected_at": "2026-12-10T08:23+09:00",
+ "detected_at": "2026-12-10T15:13+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 법원노조 \"조희대, 정치적 입지 높일 생각 말고 사퇴해야\"",
-   "url": "https://n.news.naver.com/article/002/0002469750",
-   "press": "프레시안",
+   "title": "“순경 위는 경위, 경감…” 경찰 계급도 모르는 한준호",
+   "url": "https://n.news.naver.com/article/023/0004014585",
+   "press": "조선일보",
+   "why": "언론사 7곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "노컷뉴스",
+     "title": "\"순경 다음 경위\" 경찰 계급 틀린 한준호…野 \"어지간하면 그만둬\"[영상]",
+     "url": "https://n.news.naver.com/article/079/0004218926"
+    },
+    {
+     "press": "경향신문",
+     "title": "한준호 “순경 위에 경위, 경감…” 경찰 계급 제대로 못 댔다",
+     "url": "https://n.news.naver.com/article/032/0003488176"
+    },
+    {
+     "press": "머니투데이",
+     "title": "주호영 \"순경 바로 위 계급은?\" 묻자 한준호 \"경위, 경감, 경정…\"",
+     "url": "https://n.news.naver.com/article/008/0005453501"
+    },
+    {
+     "press": "중앙일보",
+     "title": "경찰계급 묻자 머뭇거린 한준호…경장∙경사 빼고 “순경 위 경위”",
+     "url": "https://n.news.naver.com/article/025/0003571560"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보]“여의도 전청조”VS “인격 모독” 여야, 한준호 청문회서 격돌",
+   "url": "https://n.news.naver.com/article/016/0002735264",
+   "press": "헤럴드경제",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "연합뉴스TV",
+     "title": "\"여의도 전청조\" vs \"공개 인격 살인\"…한준호 청문회 여야 '격돌'",
+     "url": "https://n.news.naver.com/article/422/0000934888"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 국회 정문서 차량 폭발·화재…민주당원 출신 尹 지지자 분신 추정",
+   "url": "https://n.news.naver.com/article/031/0001082893",
+   "press": "아이뉴스24",
+   "why": "[속보] 기사 + 언론사 5곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "강원일보",
+     "title": "[속보] 국회 정문서 폭발과 동시 차량 화재……분신 추정 50대 운전자 심정지",
+     "url": "https://n.news.naver.com/article/087/0001236947"
+    },
+    {
+     "press": "부산일보",
+     "title": "[속보] 국회 정문서 차량 화재…\"폭발음과 함께 불타\"",
+     "url": "https://n.news.naver.com/article/082/0001411231"
+    },
+    {
+     "press": "디지털타임스",
+     "title": "[속보] ‘탄핵 정국’ 국회 정문앞 차량 폭발, 불탔다…‘분신 추정’ 50대 운전자 심정지",
+     "url": "https://n.news.naver.com/article/029/0003063871"
+    },
+    {
+     "press": "서울경제",
+     "title": "[속보] 국회 정문 앞 차량 화재…내부서 태극기·스피커 나와",
+     "url": "https://n.news.naver.com/article/011/0004691482"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 한준호 “학력·경력 더 정확·충실히 말씀 못 드려 사과…실용 행정 펼칠 것”",
+   "url": "https://n.news.naver.com/article/009/0005775911",
+   "press": "매일경제",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "'태권도 3단·투포환·수학경시' 진위 추궁에…한준호 \"과장했다\"",
+   "url": "https://n.news.naver.com/article/586/0000144025",
+   "press": "시사저널",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "한국일보",
+     "title": "한준호 \"IQ 163·태권도 3단 과장했다\" 사과… 野 공세에 與 \"마녀사냥\" 반발",
+     "url": "https://n.news.naver.com/article/469/0000970581"
+    },
+    {
+     "press": "국민일보",
+     "title": "청문회 시작하자마자 들통…‘투포환 1위·태권도 3단’ 한준호 ‘과장’ 시인",
+     "url": "https://n.news.naver.com/article/005/0001890417"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "한준호 “학력 콤플렉스 있었다…이력 전체가 허위·과장이란 건 유감”",
+   "url": "https://n.news.naver.com/article/028/0002836205",
+   "press": "한겨레",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "SBS",
+     "title": "한준호 \"학력 콤플렉스 있었다…저 자신 이기려 애써온 과정\"",
+     "url": "https://n.news.naver.com/article/055/0001409484"
+    },
+    {
+     "press": "뉴스1",
+     "title": "한준호 \"학력 콤플렉스 있었다\"…육아휴직 수당 \"필요하면 반납\"",
+     "url": "https://n.news.naver.com/article/421/0009337584"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보]한준호 \"중수청 인력 부족이 최대 문제…정원 90% 충원 추진\"",
+   "url": "https://n.news.naver.com/article/277/0005854683",
+   "press": "아시아경제",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보]한준호 \"투포환 대회, 예선 1위…결선 실격해 입상 못해\"",
+   "url": "https://n.news.naver.com/article/003/0014375535",
+   "press": "뉴시스",
    "why": "[속보] 기사",
    "related": []
   }
