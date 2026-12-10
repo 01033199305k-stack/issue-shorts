@@ -12784,5 +12784,68 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-10_0700_private-taxi-license-lottery/video.mp4"
   },
   "seconds": 1559
+ },
+ {
+  "key": "2026-12-10-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-10T12:00:00+09:00",
+  "started": "2026-12-10T09:19:11.430568+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-10_1200_toeic-paper-score-not-accepted/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-10_1200_toeic-paper-score-not-accepted/video.mp4', "
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "stock_clips": [
+   "https://pixabay.com/photos/homework-school-problem-number-2521144/",
+   "https://pixabay.com/videos/id-122739/",
+   "https://pixabay.com/videos/id-91744/",
+   "https://pixabay.com/videos/id-2988/"
+  ],
+  "cc_clips": [],
+  "duration": 22.18,
+  "matches": [
+   1.0,
+   0.92,
+   0.92,
+   1.0,
+   1.0,
+   1.0,
+   0.91,
+   0.91,
+   0.96,
+   1.0,
+   1.0
+  ],
+  "sfx": 10,
+  "illustrations": 7,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "토익 / 평균이 (55)",
+   "부분 / 처리할 (55)"
+  ],
+  "title": "결국 필기 토익 안 받는다는 대기업 6곳 #shorts",
+  "source_post": "https://theqoo.net/hot/4432702090",
+  "facts_used": [
+   "한국경제 2026-06-03 이미경 기자 '토익으로 취업하는 시대 끝났다…AI가 바꾼 취업 공식': 캐치 이력서 9791건 분석, 말하기 시험 등록 52% vs 지필 토익 48%, 말하기 2022년 30%→2023년 32%→2024년 39%→2025년 47%, 10대 그룹 8곳(삼성·현대자동차·LG·한화·롯데·포스코·HD현대·GS) 어학 필수 중 지필 토익 인정은 현대자동차그룹과 LG그룹 일부 계열사뿐, 인사팀 관계자 '영어 이메일이나 서류 작성은 AI로 상당 부분 처리할 수 있다', 컴활 1급 필기 접수자 2021년 50만6309명→지난해 20만1965명 — https://www.hankyung.com/article/202606034600i",
+   "한국경제 2026-06-12 같은 분석 후속(1~5월 52.1% vs 47.9%, 10대 그룹 지필 토익 인정 현대차·LG) — https://www.hankyung.com/article/2026061237421",
+   "잡코리아 2023-01-11 '2022년 대기업 합격자 스펙 분석': 합격자 1176건, 토익 보유 54.9%·평균 834점, 2018년 평균 702점 — https://www.jobkorea.co.kr/goodjob/tip/view?News_No=20241",
+   "inbox 더쿠 HOT '00년대, 10년대, 20년대 취준생 스펙.jpg' 댓글 414 + 디시 실베 동시 화제 (2026-12-10 09:11 수집)"
+  ],
+  "slug": "2026-12-10_1200_toeic-paper-score-not-accepted",
+  "late": false,
+  "video_id": "XyentJSsoSc",
+  "url": "https://youtube.com/shorts/XyentJSsoSc",
+  "privacy": "private",
+  "scheduled_for": "2026-12-10T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b19f6e4c48a849739689504",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-10T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-10_1200_toeic-paper-score-not-accepted/video.mp4"
+  },
+  "seconds": 1767
  }
 ]
