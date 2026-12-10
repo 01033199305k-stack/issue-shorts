@@ -12914,5 +12914,69 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-10_1800_kia-gift-hyundai-union-protest/video.mp4"
   },
   "seconds": 1731
+ },
+ {
+  "key": "2026-12-11-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-11T07:00:00+09:00",
+  "started": "2026-12-11T04:26:10.850013+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-11_0700_layered-mochi-cease-letter/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-11_0700_layered-mochi-cease-letter/video.mp4', '--detai"
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "stock_clips": [
+   "https://pixabay.com/photos/chocolates-chocolate-confiserie-1737503/",
+   "https://pixabay.com/videos/id-2328/",
+   "https://pixabay.com/videos/id-159164/",
+   "https://pixabay.com/videos/id-1046/",
+   "https://pixabay.com/photos/chocolate-cake-cake-slice-cake-9390172/",
+   "https://pixabay.com/videos/id-41957/",
+   "https://pixabay.com/videos/id-201947/"
+  ],
+  "cc_clips": [],
+  "duration": 25.3,
+  "matches": [
+   0.99,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.96,
+   0.96,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.94,
+   0.96
+  ],
+  "sfx": 13,
+  "illustrations": 9,
+  "cuts": 14,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "결국 카페 50여 곳이 받았다는 찹쌀떡 내용증명 #shorts",
+  "source_post": "https://www.wikitree.co.kr/articles/1180355",
+  "facts_used": [
+   "카페 사장들에게 판매 중단·법적 대응 내용증명, 판매량 공개 요구, 발송 50여 곳, 사장 발언 '8년 장사하면서…' '일본 거 자기도 모방을 하셨잖아요' — 위키트리 2026-12-04 (SBS 궁금한 이야기Y 806회 예고) https://www.wikitree.co.kr/articles/1180355",
+   "원조 격 업체가 비슷한 제품 업체들에 판매·광고 중단 내용증명, 14일 이내 회신, 겹겹 단면·직사각형 블록 형태 주장, 10/31 특허 출원·우선심사, 2026년 2월 도쿄 카페 인스타 '모치 초콜릿' — 연합뉴스 2026-11-19 (서플 재게재) https://supple.kr/news/cmwmmx9znlyrztevd4mezklit"
+  ],
+  "slug": "2026-12-11_0700_layered-mochi-cease-letter",
+  "late": false,
+  "video_id": "YN15HZjwT-w",
+  "url": "https://youtube.com/shorts/YN15HZjwT-w",
+  "privacy": "private",
+  "scheduled_for": "2026-12-10T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1b04e6244e24c9f7803470",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-10T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-11_0700_layered-mochi-cease-letter/video.mp4"
+  },
+  "seconds": 2069
  }
 ]
