@@ -12978,5 +12978,70 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-11_0700_layered-mochi-cease-letter/video.mp4"
   },
   "seconds": 2069
+ },
+ {
+  "key": "2026-12-11-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-11T12:00:00+09:00",
+  "started": "2026-12-11T09:23:26.128855+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-11_1200_casper-rust-warranty-europe/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-11_1200_casper-rust-warranty-europe/video.mp4', '--det"
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-144675/",
+   "https://pixabay.com/videos/id-72541/",
+   "https://pixabay.com/videos/id-220153/",
+   "https://pixabay.com/videos/id-30/",
+   "https://pixabay.com/videos/id-200682/"
+  ],
+  "cc_clips": [],
+  "duration": 24.77,
+  "matches": [
+   0.97,
+   0.86,
+   0.86,
+   1.0,
+   1.0,
+   0.91,
+   0.9,
+   0.9,
+   1.0,
+   0.98,
+   0.98,
+   0.97
+  ],
+  "sfx": 11,
+  "illustrations": 8,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "탄 / 캐스퍼 (75)"
+  ],
+  "title": "5년 만에 녹슨 캐스퍼 차주가 받은 수리 안내 #shorts",
+  "source_post": "https://gall.dcinside.com/board/view/?id=dcbest&no=486440&_dcbest=1&page=1",
+  "facts_used": [
+   "KBC광주방송 2026-12-07 '출시 5년 만에 '녹슨 캐스퍼'...GGM·현대차 \"조사 중\"': 뒷바퀴 펜더 부식 사례, GGM·현대차 원인 조사(설계·생산), 안전과 무관 입장, 동호회 관통부식 사례 — https://news.ikbc.co.kr/article/view/kbc202612070081 (본문 502, 요약은 겟차 https://web.getcha.kr/blog/hyundai-casper-rust-investigation-owner-check-20261207 · 검색 요약으로 확인)",
+   "뉴스필드 2026-12-08 진용준 기자 '현대차 캐스퍼 출시 5년 만에 부식 논란…유럽 수출형은 관통부식 12년 보증': 2021년 9월 출시, 3만8000km 차량 사례, 10/19 소비자고발센터 민원·보증기간 지났다는 답변, GGM·현대차 조사·안전 영향 없음, 인스터도 GGM 광주공장 생산, 현대차 독일법인 12년 관통부식 보증 — https://newsfield.net/english-47468/",
+   "더드라이브 2026-09-23 조하은 기자 '\"2022년식인데 벌써 녹이?\" 캐스퍼 휀더 부식에 온라인 시끌': 사고·침수 이력 없다는 차주, 보증기간 지나 무상수리 어렵다는 설명 — https://thedrive.co.kr/news/newsview.php?ncode=1065604149824517",
+   "현대차 독일 공식 보증 안내: INSTER 포함 12 Jahre Garantie gegen Durchrostung von innen nach außen, 주행거리 제한 없음 — https://www.hyundai.com/de/de/service/serviceleistungen/garantien.html",
+   "inbox 디시 실베 '[자갤] 5년만에 난리난 현대 캐스퍼 부족함 근황..jpg' 댓글 93·점수 0.939 (2026-12-11 09:13 수집)"
+  ],
+  "slug": "2026-12-11_1200_casper-rust-warranty-europe",
+  "late": false,
+  "video_id": "AxRioV08hog",
+  "url": "https://youtube.com/shorts/AxRioV08hog",
+  "privacy": "private",
+  "scheduled_for": "2026-12-11T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1b4918a46e408d2092dc09",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-11T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-11_1200_casper-rust-warranty-europe/video.mp4"
+  },
+  "seconds": 1692
  }
 ]
