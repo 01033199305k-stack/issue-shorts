@@ -13108,5 +13108,66 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-11_1800_mokpo-id-photo-gamjatang/video.mp4"
   },
   "seconds": 2295
+ },
+ {
+  "key": "2026-12-12-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-12T07:00:00+09:00",
+  "started": "2026-12-12T04:20:09.201948+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-12_0700_snu-regular-admission-40-points/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-12_0700_snu-regular-admission-40-points/video.mp4'"
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-158618/",
+   "https://pixabay.com/videos/id-10824/",
+   "https://pixabay.com/photos/san-jose-california-university-92464/",
+   "https://pixabay.com/videos/id-21233/",
+   "https://pixabay.com/photos/christmas-background-book-read-old-1659717/"
+  ],
+  "cc_clips": [],
+  "duration": 24.18,
+  "matches": [
+   1.0,
+   0.92,
+   0.92,
+   0.97,
+   0.97,
+   0.96,
+   0.95,
+   0.92,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sfx": 10,
+  "illustrations": 7,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "수능 만점자도 떨어진다는 서울대 정시 40점 #shorts",
+  "source_post": "https://www.newstong.co.kr/view3.aspx?seq=14876534",
+  "facts_used": [
+   "2028 서울대 정시 일반전형 1단계 수능 3배수, 2단계 수능 60+교과역량평가 40(기존 20), 정시 정원 내 1,349명→1,107명 약 18% 감소, 강성태 12/10 영상, 장승수 공사장 막노동·다섯 번째 도전·서울대 인문계열 수석 — 뉴시스 2026-12-11 (뉴스통 재게재) https://www.newstong.co.kr/view3.aspx?seq=14876534",
+   "강성태 영상 제목 '수능 만점자도 서울대 못갑니다, 정시마저 내신 40%', 개편 내용·인원 감소 — 서플 2026-12-11 https://supple.kr/news/cmximz3wq1w31vrxhivo4vp0z",
+   "강성태 발언 '지금 같은 입시였다면 나도 서울대 못 갔다' — MHN 2026-12-11 (네이트 뉴스) https://m.news.nate.com/view/20261211n31292",
+   "장승수 '공부가 가장 쉬웠어요' 저자, 막노동하며 서울대 수석 — 머니투데이 2011-10-12 https://www.mt.co.kr/industry/2011/10/12/2011101116315429554"
+  ],
+  "slug": "2026-12-12_0700_snu-regular-admission-40-points",
+  "late": false,
+  "video_id": "2mW9FXBr6Co",
+  "url": "https://youtube.com/shorts/2mW9FXBr6Co",
+  "privacy": "private",
+  "scheduled_for": "2026-12-11T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1c52fab64bd9c0f1e28671",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-11T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-12_0700_snu-regular-admission-40-points/video.mp4"
+  },
+  "seconds": 1556
  }
 ]
