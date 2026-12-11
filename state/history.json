@@ -13043,5 +13043,70 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-11_1200_casper-rust-warranty-europe/video.mp4"
   },
   "seconds": 1692
+ },
+ {
+  "key": "2026-12-11-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-11T18:00:00+09:00",
+  "started": "2026-12-11T15:21:28.847593+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-11_1800_mokpo-id-photo-gamjatang/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-11_1800_mokpo-id-photo-gamjatang/video.mp4', '--detail', "
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "stock_clips": [
+   "https://pixabay.com/photos/korean-ttukbaegi-cheonggukjang-7644353/",
+   "https://pixabay.com/videos/id-910/",
+   "https://pixabay.com/videos/id-63970/",
+   "https://pixabay.com/photos/orange-peel-oranges-food-waste-4719185/",
+   "https://pixabay.com/videos/id-23842/",
+   "https://pixabay.com/videos/id-202987/"
+  ],
+  "cc_clips": [],
+  "duration": 25.22,
+  "matches": [
+   1.0,
+   0.95,
+   0.95,
+   0.97,
+   1.0,
+   1.0,
+   0.97,
+   1.0,
+   0.93,
+   0.93,
+   0.92,
+   0.92,
+   0.97
+  ],
+  "sfx": 12,
+  "illustrations": 9,
+  "cuts": 13,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "신분증 사진 내민 손님이 두고 간 감자탕 #shorts",
+  "source_post": "https://www.news1.kr/society/general-society/6383521",
+  "facts_used": [
+   "뉴스1 2026-12-11 김학진 기자 '\"우린 술 마시려 온 것\"…신분증 요구하자 감자탕값 계산 않고 나간 여성들': 목포 감자탕집, 여성 2명, 술 추가 주문, 실물 대신 사진, 주류 판매 거절, 음식값 안 내고 나감, 조리된 음식 폐기 — https://www.news1.kr/society/general-society/6383521",
+   "인사이트 2026-12-11 이하영 기자 (출처 JTBC 사건반장): 지난달 30일, 감자탕 먼저 주문 뒤 술 추가, 신분증 찍은 사진, 손님 \"저희는 술 마시려고 온 건데요\", 업주 '미성년자들이 위조 신분증으로 술을 주문해 영업정지를 당한 적이 있다' — https://www.insight.co.kr/news/585722",
+   "스페셜타임스 2026-12-11: 11월 30일 발생·12월 10일 방송, 휴대전화에 저장된 신분증 사진, 사진으로는 나이 확인 어렵다며 거절, 과거 영업정지 — https://www.specialtimes.co.kr/news/articleView.html?idxno=497179",
+   "헤럴드경제 2026-07-02 김도윤·이준영 기자 '1만5000원에 산 가짜 모바일 신분증…술집·모텔 다 뚫렸다': 처음 3만 원 → 흥정 끝 1만5000원, 제작 2분 남짓 — https://www.heraldk.com/article/2026070519401308326",
+   "구글 검색 급상승(한국) '신분증' 500+ (inbox 2026-12-11 15:14 수집)"
+  ],
+  "slug": "2026-12-11_1800_mokpo-id-photo-gamjatang",
+  "late": false,
+  "video_id": "uaxKIVz7Kag",
+  "url": "https://youtube.com/shorts/uaxKIVz7Kag",
+  "privacy": "private",
+  "scheduled_for": "2026-12-11T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1b9f5d04d05f6a7375f974",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-11T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-11_1800_mokpo-id-photo-gamjatang/video.mp4"
+  },
+  "seconds": 2295
  }
 ]
