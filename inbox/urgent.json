@@ -1,70 +1,134 @@
 {
- "detected_at": "2026-12-10T20:32+09:00",
+ "detected_at": "2026-12-11T09:13+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 조희대, 탄핵 가결에 '조목조목' 반박... \"유감, 소추 사유 부당함 심판서 밝힐 것\" [입장문 전문]",
-   "url": "https://n.news.naver.com/article/469/0000970725",
-   "press": "한국일보",
-   "why": "[속보] 기사 + 언론사 4곳이 댓글 많은 기사 1위로",
+   "title": "태권도 3단, 골수 기증 아니었다…한준호, 이력 논란에 \"청년께 송구\"",
+   "url": "https://n.news.naver.com/article/008/0005453873",
+   "press": "머니투데이",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "MBC",
-     "title": "조희대 대법원장 \"탄핵 사유 부당\" 반박",
-     "url": "https://n.news.naver.com/article/214/0001541329"
+     "press": "JTBC",
+     "title": "골수 기증했다던 한준호, 또 사과…알고보니 \"헌혈이었다\"",
+     "url": "https://n.news.naver.com/article/437/0000525018"
     },
     {
-     "press": "조선비즈",
-     "title": "조희대, 탄핵안 가결에 유감…“탄핵심판서 부당함 밝힐 것”",
-     "url": "https://n.news.naver.com/article/366/0001210887"
+     "press": "MBN",
+     "title": "\"학력 콤플렉스\"...골수 기증·태권도 3단·투포환 1위도 거짓 인정",
+     "url": "https://n.news.naver.com/article/057/0001982161"
     },
     {
-     "press": "경향신문",
-     "title": "[속보]조희대, 탄핵 사유 6개 조목조목 반박…“계엄 때 강경한 성명서 마련해 공표할 준비했다”",
-     "url": "https://n.news.naver.com/article/032/0003488291"
+     "press": "조선일보",
+     "title": "한준호, 골수 기증도 거짓말… “확인 결과 성분 헌혈” 사과",
+     "url": "https://n.news.naver.com/article/023/0004014654"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "헌정사 초유의 대법원장 직무정지…‘탄핵’ 판단 헌재로 넘어갔다",
-   "url": "https://n.news.naver.com/article/020/0003768869",
-   "press": "동아일보",
+   "title": "“상황 어떤가요?”…한준호, 청문회 중 靑 관계자와 문자",
+   "url": "https://n.news.naver.com/article/005/0001890599",
+   "press": "국민일보",
    "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "중앙일보",
-     "title": "‘조희대 탄핵안’ 국회 통과…헌정사 초유의 대법원장 직무정지",
-     "url": "https://n.news.naver.com/article/025/0003571676"
+     "press": "한국경제TV",
+     "title": "\"잘하고 계셔요♥\"…한준호, 청문회 중 靑 관계자와 문자",
+     "url": "https://n.news.naver.com/article/215/0001275815"
     },
     {
-     "press": "YTN",
-     "title": "조희대 탄핵안 통과...헌정사 첫 대법원장 탄핵소추",
-     "url": "https://n.news.naver.com/article/052/0002445051"
+     "press": "노컷뉴스",
+     "title": "한준호, 청문회 정회 중 '靑 관계자와 문자' 의혹…\"송구\"",
+     "url": "https://n.news.naver.com/article/079/0004219229"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 靑 \"헌재가 독립적 판단…정부, 민생·외교 전념\"",
-   "url": "https://n.news.naver.com/article/422/0000935043",
-   "press": "연합뉴스TV",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
+   "title": "청문회서도 거짓말한 한준호…\"골수 기증\" 주장하다 기록 나오자 \"헌혈이었다\"",
+   "url": "https://n.news.naver.com/article/448/0000656670",
+   "press": "TV조선",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "부산일보",
-     "title": "청와대, 탄핵안 가결에 \"헌재가 독립적 판단…정부, 민생·외교안보 전념\"",
-     "url": "https://n.news.naver.com/article/082/0001411344"
+     "press": "JTBC",
+     "title": "골수 기증했다던 한준호, 또 사과…알고보니 \"헌혈이었다\"",
+     "url": "https://n.news.naver.com/article/437/0000525018"
+    },
+    {
+     "press": "조선일보",
+     "title": "한준호, 골수 기증도 거짓말… “확인 결과 성분 헌혈” 사과",
+     "url": "https://n.news.naver.com/article/023/0004014654"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보]김민석, 曺탄핵안 통과에 \"무거운 결단…헌재 객관·엄중 판단 기대\"",
-   "url": "https://n.news.naver.com/article/421/0009338841",
-   "press": "뉴스1",
-   "why": "[속보] 기사",
-   "related": []
+   "title": "한준호 “골수 기증 아닌 성분 헌혈… 기억 오류 사과드린다\"",
+   "url": "https://n.news.naver.com/article/366/0001210897",
+   "press": "조선비즈",
+   "why": "언론사 6곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "JTBC",
+     "title": "골수 기증했다던 한준호, 또 사과…알고보니 \"헌혈이었다\"",
+     "url": "https://n.news.naver.com/article/437/0000525018"
+    },
+    {
+     "press": "부산일보",
+     "title": "\"골수 기증 맞다\"던 한준호, 계속되는 지적에 \"성분 헌혈로 확인… 무지해서 죄송\"",
+     "url": "https://n.news.naver.com/article/082/0001411360"
+    },
+    {
+     "press": "조선일보",
+     "title": "한준호, 골수 기증도 거짓말… “확인 결과 성분 헌혈” 사과",
+     "url": "https://n.news.naver.com/article/023/0004014654"
+    },
+    {
+     "press": "강원일보",
+     "title": "한준호 행안부 장관 후보자, 골수 기증 발언 정정…“성분 헌혈로 확인”",
+     "url": "https://n.news.naver.com/article/087/0001237130"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "“골수 기증인 줄 알았다”…위증 지적에 한준호가 내놓은 해명 보니",
+   "url": "https://n.news.naver.com/article/009/0005776386",
+   "press": "매일경제",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "JTBC",
+     "title": "골수 기증했다던 한준호, 또 사과…알고보니 \"헌혈이었다\"",
+     "url": "https://n.news.naver.com/article/437/0000525018"
+    },
+    {
+     "press": "디지털타임스",
+     "title": "‘골수기증’ 했다더니…한준호, 위증 지적에 “헌혈이었다”",
+     "url": "https://n.news.naver.com/article/029/0003063998"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보]李대통령 “코스피 5000, 임기 말에나 갈줄 알았어…이제 조정 국면”",
+   "url": "https://n.news.naver.com/article/021/0002839207",
+   "press": "문화일보",
+   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "중앙일보",
+     "title": "李대통령 “주식시장 너무 급격하게 많이 올라…이제 조정 국면”",
+     "url": "https://n.news.naver.com/article/025/0003571711"
+    },
+    {
+     "press": "시사저널",
+     "title": "李대통령 \"코스피 5000, 임기 말에나 갈 줄 알았다…지금은 조정 국면\"",
+     "url": "https://n.news.naver.com/article/586/0000144102"
+    }
+   ]
   }
  ]
 }
