@@ -13293,5 +13293,68 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-12_1800_toast-parttimer-store-count/video.mp4"
   },
   "seconds": 2134
+ },
+ {
+  "key": "2026-12-13-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-13T07:00:00+09:00",
+  "started": "2026-12-13T04:19:25.095886+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-13_0700_pension-rate-ten-percent-bill/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-13_0700_pension-rate-ten-percent-bill/video.mp4', '-"
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "stock_clips": [
+   "https://pixabay.com/photos/money-coins-stack-stacked-coins-2180330/",
+   "https://pixabay.com/videos/id-197974/",
+   "https://pixabay.com/videos/id-50621/",
+   "https://pixabay.com/videos/id-15421/",
+   "https://pixabay.com/videos/id-141317/"
+  ],
+  "cc_clips": [],
+  "duration": 22.19,
+  "matches": [
+   1.0,
+   1.0,
+   1.0,
+   0.94,
+   0.94,
+   0.94,
+   0.89,
+   0.91,
+   0.91,
+   1.0
+  ],
+  "sfx": 9,
+  "illustrations": 6,
+  "cuts": 10,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "직장인 / 국민연금이 (55)"
+  ],
+  "title": "다음 달 월급에서 더 빠진다는 국민연금 계산서 #shorts",
+  "source_post": "https://n.news.naver.com/article/009/0005776854",
+  "facts_used": [
+   "경기일보 2026-12-09 '내년 국민연금 보험료 또 오른다': 보험료율 9.5%→10%(내년 1월), 매년 0.5%p 인상해 2033년 13%, 월 300만원 직장가입자 14만2,500원→15만원(연 9만원↑, 사업주와 절반), 지역가입자 28만5,000원→30만원(월 1만5,000원, 연 18만원↑) — https://www.kyeonggi.com/article/20261209580053",
+   "인사이트 2026-12-12 '새해부터 국민연금 보험료 또 올라... 월급 300만원 직장인, 연간 9만원 더 낸다': 직장인 실부담 4.75%→5%, 월 7,500원·연 9만원, 자영업자 연 18만원, 2033년 13% — https://www.insight.co.kr/news/585865",
+   "스페셜타임스 2026-12-12: 내년 1월 10%, 월 300만원 직장인 7500원 더, 2033년까지 매년 0.5%p 최종 13% — https://www.specialtimes.co.kr/news/articleView.html?idxno=497591",
+   "뉴시스 2025-12-29: 2033년까지 13%(본인 6.5%) 도달 예정 — https://www.newsis.com/view/NISX20251229_0003457395 (19만 5천 원 = 300만 원 × 6.5%, 지금 월급 그대로일 때의 계산)",
+   "매일경제 2026-12-11 '내달부터 국민연금 또 오른다…월 300만원 벌면 얼마 더 내는지 보니' — inbox news_hot 언론사 1위 (네이트 미러 https://m.news.nate.com/view/20261211n30952)"
+  ],
+  "slug": "2026-12-13_0700_pension-rate-ten-percent-bill",
+  "late": false,
+  "video_id": "vN0pXOpVPMo",
+  "url": "https://youtube.com/shorts/vN0pXOpVPMo",
+  "privacy": "private",
+  "scheduled_for": "2026-12-12T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1da3fbe4127730e17d4337",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-12T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-13_0700_pension-rate-ten-percent-bill/video.mp4"
+  },
+  "seconds": 1472
  }
 ]
