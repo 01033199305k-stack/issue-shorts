@@ -13232,5 +13232,66 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-12_1200_chef-car-gift-absent-call/video.mp4"
   },
   "seconds": 1677
+ },
+ {
+  "key": "2026-12-12-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-12T18:00:00+09:00",
+  "started": "2026-12-12T15:19:55.074018+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-12_1800_toast-parttimer-store-count/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-12_1800_toast-parttimer-store-count/video.mp4', '--det"
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-597/",
+   "https://pixabay.com/videos/id-394422/",
+   "https://pixabay.com/photos/bread-slices-organic-healthy-5671124/",
+   "https://pixabay.com/videos/id-138495/"
+  ],
+  "cc_clips": [],
+  "duration": 26.65,
+  "matches": [
+   1.0,
+   0.98,
+   0.98,
+   1.0,
+   0.84,
+   0.91,
+   0.91,
+   0.96,
+   0.93,
+   0.93,
+   0.92,
+   0.97
+  ],
+  "sfx": 11,
+  "illustrations": 9,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "알바생 덕에 대박 난 토스트집의 성적표 #shorts",
+  "source_post": "https://theqoo.net/hot/4434697895",
+  "facts_used": [
+   "세계일보 2026-12-08 '주요 토스트 3사 가맹점 2년 새 115곳 감소': 공정위 정보공개서 기준 이삭토스트·에그드랍·석봉토스트 2023년 1,117곳→2025년 1,002곳(115곳, 10.3%), 에그드랍 152→77, 석봉 48→35, 이삭 917→890, 11월 빵값 전년 대비 6.1%, 500원 올린 사장 '어쩔 수 없이 가게를 유지는 해야 하니까', 다른 사장 '사람을 안 쓰고 혼자서 욕심 없이 장사하니까 그나마 버티고 있다', 한 매장 1분에 한 건꼴 주문 — https://www.segye.com/newsView/20261208513282",
+   "위키트리 2026-12-10 이삭토스트 본사 전 지점 홍삼 세트: 베이글 메뉴 3종 일 판매량 출시 첫날 대비 약 378%(11월 24일 기준), 출시 2주 누적 31만 개, 알바생 포상금 실수령 500만 원, 첫 영상 1900만 회 — https://www.wikitree.co.kr/articles/1182049",
+   "가맹점 수·감소율 교차 확인: 데일리안(https://m.dailian.co.kr/news/view/1714745/)·위키트리 검색 요약",
+   "inbox 2026-12-12 15:12 더쿠 HOT '순채효과로 매출이 무려 378%나 상승했다는 이삭토스트' 댓글 562"
+  ],
+  "slug": "2026-12-12_1800_toast-parttimer-store-count",
+  "late": false,
+  "video_id": "XUuftud8C-Y",
+  "url": "https://youtube.com/shorts/XUuftud8C-Y",
+  "privacy": "private",
+  "scheduled_for": "2026-12-12T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1cefdfeb81417f37f3878c",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-12T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-12_1800_toast-parttimer-store-count/video.mp4"
+  },
+  "seconds": 2134
  }
 ]
