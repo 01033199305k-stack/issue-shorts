@@ -13169,5 +13169,68 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-12_0700_snu-regular-admission-40-points/video.mp4"
   },
   "seconds": 1556
+ },
+ {
+  "key": "2026-12-12-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-12T12:00:00+09:00",
+  "started": "2026-12-12T09:19:40.775188+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-12_1200_chef-car-gift-absent-call/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-12_1200_chef-car-gift-absent-call/video.mp4', '--detail'"
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-24999/",
+   "https://pixabay.com/photos/car-keys-open-handle-unlock-5246178/",
+   "https://pixabay.com/videos/id-84841/",
+   "https://pixabay.com/videos/id-110124/",
+   "https://pixabay.com/videos/id-50628/",
+   "https://pixabay.com/videos/id-1190/"
+  ],
+  "cc_clips": [],
+  "duration": 21.36,
+  "matches": [
+   1.0,
+   0.98,
+   0.98,
+   1.0,
+   1.0,
+   1.0,
+   0.96,
+   0.98,
+   0.98,
+   1.0
+  ],
+  "sfx": 9,
+  "illustrations": 8,
+  "cuts": 10,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "5년 버티면 차 주는 셰프 주방의 결근 전화 #shorts",
+  "source_post": "https://theqoo.net/hot/4434516910",
+  "facts_used": [
+   "뉴스1 2026-08 '사당귀' 정지선 \"5년 이상 근속자에 고급차·명품백 선물\" 통큰 복지: 5년 이상 근속 직원 고급 자동차, 최근에도 5명에게 차, 차가 부담스러우면 명품백, 3개월마다 인센티브 — https://www.news1.kr/amp/entertain/broadcast-tv/6246472",
+   "다음(뉴스엔) 2026-08-03 '정지선, 역대급 통 큰 사내 복지…장기 근속자에 고급 자동차 선물(사당귀)' — https://v.daum.net/v/20260803172250037",
+   "머니투데이 2026-02-26 ''MZ 직원' 부모와 면접, 출근 10분 전 숙취 결근 통보…정지선도 골머리': 10시 출근 9시 50분 전화, 과음 후 구토, 30세 넘은 지원자 부모 동반 — https://www.mt.co.kr/entertainment/2026/02/26/2026022617272475784",
+   "다음 2026-02-26 '정지선, MZ 직원 실태 증명 \"부모 동반 면접→출근 10분 전 숙취 결근\"(옥문아들)': '술을 많이 마셔서 토하느라 출근 못 하겠다', '서른 살이 넘었는데', 3개월 직원 2주 요청 3일 만에 연락 퇴사 처리 — https://v.daum.net/v/20260226213943120",
+   "OSEN 2026-02-27 '정지선, MZ 직원 위해 명품 or 차 선물 \"그래도 직원 안 뽑혀\"(옥문아들)': 5년 이상 근무 원하는 차, 그럼에도 지원하는 사람이 드묾, 9시 50분 연락, 3개월 직원 퇴사 처리 — http://www.osen.co.kr/article/G1112750585",
+   "inbox 2026-12-12 09:12 더쿠 HOT 'MZ 직원들 때문에 빡친 적이 있다는 정지선 셰프' 댓글 607 + 보배드림 베스트 동시 화제(https://www.bobaedream.co.kr/view?code=best&No=1054518)"
+  ],
+  "slug": "2026-12-12_1200_chef-car-gift-absent-call",
+  "late": false,
+  "video_id": "8h4hwxznuUg",
+  "url": "https://youtube.com/shorts/8h4hwxznuUg",
+  "privacy": "private",
+  "scheduled_for": "2026-12-12T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1c99a7eb81417f37e02460",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-12T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-12_1200_chef-car-gift-absent-call/video.mp4"
+  },
+  "seconds": 1677
  }
 ]
