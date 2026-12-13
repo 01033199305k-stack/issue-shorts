@@ -1,24 +1,175 @@
 {
- "detected_at": "2026-12-13T09:11+09:00",
+ "detected_at": "2026-12-13T13:19+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "고교생들도 동참했다... ‘탄핵 반대’ 시국선언 확산",
-   "url": "https://n.news.naver.com/article/023/0004015001",
+   "title": "이 대통령 \"허위 사실 기초 선동 행위, 엄벌해야\"",
+   "url": "https://n.news.naver.com/article/214/0001541775",
+   "press": "MBC",
+   "why": "언론사 7곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "파이낸셜뉴스",
+     "title": "李대통령 \"허위사실 기초 선동행위, 엄벌해야 할 중대 사회악\"",
+     "url": "https://n.news.naver.com/article/014/0005618201"
+    },
+    {
+     "press": "연합뉴스",
+     "title": "李대통령 \"허위 선동은 사회악\"…26분 뒤 한준호 \"책임 묻겠다\"(종합)",
+     "url": "https://n.news.naver.com/article/001/0016495975"
+    },
+    {
+     "press": "KBS",
+     "title": "이 대통령 “허위 사실 기초한 선동, 엄벌해야 할 중대 사회악”",
+     "url": "https://n.news.naver.com/article/056/0012312188"
+    },
+    {
+     "press": "SBS",
+     "title": "이 대통령 \"허위사실 기초 선동, 엄벌해야 할 사회악\"",
+     "url": "https://n.news.naver.com/article/055/0001410120"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "한준호, 사퇴론에도 정면돌파…\"스폰서·유흥업소 의혹 허위, 책임 묻겠다\"",
+   "url": "https://n.news.naver.com/article/469/0000971055",
+   "press": "한국일보",
+   "why": "언론사 7곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "헤럴드경제",
+     "title": "[속보]한준호 “스폰서 의혹 모두 사실무근, 허위사실 책임 묻겠다”",
+     "url": "https://n.news.naver.com/article/016/0002736258"
+    },
+    {
+     "press": "머니투데이",
+     "title": "한준호 \"스폰서 의혹, 유흥업소 영상 모두 사실무근…책임 묻겠다\"",
+     "url": "https://n.news.naver.com/article/008/0005454519"
+    },
+    {
+     "press": "이데일리",
+     "title": "한준호 \"피부과·스폰서·유흥업소 주장 모두 사실무근…책임 물을 것\"",
+     "url": "https://n.news.naver.com/article/018/0006424471"
+    },
+    {
+     "press": "연합뉴스",
+     "title": "李대통령 \"허위 선동은 사회악\"…26분 뒤 한준호 \"책임 묻겠다\"(종합)",
+     "url": "https://n.news.naver.com/article/001/0016495975"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "李 “허위사실 선동은 사회악”… 26분 뒤 한준호 “모두 사실무근, 책임 묻겠다”",
+   "url": "https://n.news.naver.com/article/023/0004015026",
    "press": "조선일보",
+   "why": "언론사 11곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "헤럴드경제",
+     "title": "[속보]한준호 “스폰서 의혹 모두 사실무근, 허위사실 책임 묻겠다”",
+     "url": "https://n.news.naver.com/article/016/0002736258"
+    },
+    {
+     "press": "머니투데이",
+     "title": "한준호 \"스폰서 의혹, 유흥업소 영상 모두 사실무근…책임 묻겠다\"",
+     "url": "https://n.news.naver.com/article/008/0005454519"
+    },
+    {
+     "press": "이데일리",
+     "title": "한준호 \"피부과·스폰서·유흥업소 주장 모두 사실무근…책임 물을 것\"",
+     "url": "https://n.news.naver.com/article/018/0006424471"
+    },
+    {
+     "press": "연합뉴스",
+     "title": "李대통령 \"허위 선동은 사회악\"…26분 뒤 한준호 \"책임 묻겠다\"(종합)",
+     "url": "https://n.news.naver.com/article/001/0016495975"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "이 대통령 \"부동산 불법 투기 전담기구 설치...이익 이상 환수\"",
+   "url": "https://n.news.naver.com/article/052/0002446009",
+   "press": "YTN",
    "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "MBC",
-     "title": "\"탄핵 비판\" 대학 시국선언 확산, 다음 주 전국 학생대표 공동행동",
-     "url": "https://n.news.naver.com/article/214/0001541734"
+     "press": "세계일보",
+     "title": "[속보] 李 대통령 “불법 부동산 투기 전담기구 설치…투기 이익 이상 환수”",
+     "url": "https://n.news.naver.com/article/022/0004182616"
     },
     {
-     "press": "연합뉴스TV",
-     "title": "계엄 비판했던 대학생들…이번엔 '탄핵 반대' 시국선언",
-     "url": "https://n.news.naver.com/article/422/0000935667"
+     "press": "문화일보",
+     "title": "[속보]李 “불법 부동산 투기, 전담 기구 설치…예외없는 형사처벌”",
+     "url": "https://n.news.naver.com/article/021/0002839609"
     }
    ]
+  },
+  {
+   "kind": "news",
+   "title": "'조희대 탄핵 반대 대자보 갈기갈기'…고려대 게시판 훼손 논란",
+   "url": "https://n.news.naver.com/article/015/0005365040",
+   "press": "한국경제",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "JTBC",
+     "title": "대학가엔 '탄핵 반대' 대자보 줄줄이…서초동선 \"파면하라\"",
+     "url": "https://n.news.naver.com/article/437/0000525285"
+    },
+    {
+     "press": "노컷뉴스",
+     "title": "조희대 탄핵에 대학가 '시국선언 지도'까지",
+     "url": "https://n.news.naver.com/article/079/0004219600"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "이 대통령 “진영에 매달려 허위사실 퍼트려 선동…중대 사회악”",
+   "url": "https://n.news.naver.com/article/028/0002836593",
+   "press": "한겨레",
+   "why": "언론사 7곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "파이낸셜뉴스",
+     "title": "李대통령 \"허위사실 기초 선동행위, 엄벌해야 할 중대 사회악\"",
+     "url": "https://n.news.naver.com/article/014/0005618201"
+    },
+    {
+     "press": "KBS",
+     "title": "이 대통령 “허위 사실 기초한 선동, 엄벌해야 할 중대 사회악”",
+     "url": "https://n.news.naver.com/article/056/0012312188"
+    },
+    {
+     "press": "SBS",
+     "title": "이 대통령 \"허위사실 기초 선동, 엄벌해야 할 사회악\"",
+     "url": "https://n.news.naver.com/article/055/0001410120"
+    },
+    {
+     "press": "동아일보",
+     "title": "李 진영 매달려 허위사실 선동…엄벌할 중대 사회악”",
+     "url": "https://n.news.naver.com/article/020/0003769315"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] \"잠 좀 잡시다\" 항의에 이웃 폭행…출동 경찰관까지 때린 50대",
+   "url": "https://n.news.naver.com/article/654/0000216624",
+   "press": "강원도민일보",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 서울대도 시국선언…\"의석수에 의존한 결정, 민주주의 근간 흔들어\"",
+   "url": "https://n.news.naver.com/article/448/0000657088",
+   "press": "TV조선",
+   "why": "[속보] 기사",
+   "related": []
   }
  ]
 }
