@@ -13484,5 +13484,70 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-13_1800_warm-december-shop-owners/video.mp4"
   },
   "seconds": 1547
+ },
+ {
+  "key": "2026-12-14-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-14T07:00:00+09:00",
+  "started": "2026-12-14T04:22:56.784091+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-14_0700_forty-banned-hoodie-comeback/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-14_0700_forty-banned-hoodie-comeback/video.mp4', '--d"
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "muse_scenes": [],
+  "stock_clips": [
+   "https://pixabay.com/videos/id-21118/",
+   "https://pixabay.com/videos/id-31511/",
+   "https://pixabay.com/videos/id-2165/",
+   "https://pixabay.com/photos/clothes-hangers-coat-hangers-582212/",
+   "https://pixabay.com/videos/id-87977/",
+   "https://pixabay.com/videos/id-63970/"
+  ],
+  "cc_clips": [],
+  "duration": 25.44,
+  "matches": [
+   0.91,
+   1.0,
+   0.95,
+   0.95,
+   1.0,
+   1.0,
+   0.96,
+   0.97,
+   0.94,
+   0.94,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sfx": 12,
+  "illustrations": 8,
+  "cuts": 13,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "40대 금지 목록 입고 나온 개그맨이 받은 댓글 #shorts",
+  "source_post": "https://n.news.naver.com/article/469/0000971033",
+  "facts_used": [
+   "이코노미스트 2026-12-03 '수천만원 들여도 영포티룩 왜?…금지 목록 연예계까지 불똥'(김기론): 44세 코미디언 강재준 12월 2일 SNS에 '얘들아, 이렇게 입고 나가면 안 되는 거야?' 글과 슈프림 볼캡·빨간 후드티·베이지 와이드 팬츠·검은 포터 크로스백 사진, 금지 목록 아이템을 일부러 입음; 누리꾼 '후드티는 우리가 20대 때부터 입던 옷인데 왜 금지냐', '포터는 트럭만 타야 하느냐'; 금지 목록 후드티·미니스커트·크록스·어그·유니클로·아이폰·에코백 — https://economist.co.kr/article/view/ecn202612030044",
+   "머니투데이 2026-12-10(서플 12-12 전재) ''40대는 후드티도 입지 마' 금지 목록 우수수…2030 영포티 조롱, 왜': 목록 후드티·미니스커트·에코백·크록스·유니클로·아이폰·성수동·더현대서울, 겨울 목록 스톤아일랜드·살로몬·포터; 강재준 '얘들아 이렇게 입고 나가면 안 되는 거야?'; 한국리서치 2026-02-06~09 만 18세 이상 1,000명 — 들어본 850명 중 부정 50%·긍정 32%, '40대는 젊은 세대 패션·취미·문화를 따라 한다'에 40대 64% 비동의; 임명호 단국대 교수 '10대 후반~20대 초중반에 형성된 취향을 유지하는 것일 수 있다'(회고 절정) — https://www.mt.co.kr/article/2026121015455731951 , https://supple.kr/news/cmxjhc67kixdavrxhfhk3v2ga",
+   "한국리서치 여론속의여론 374-1호(2026-04-08) '영포티 현상' — 2026-02-06~09 1,000명, 850명 중 부정 50%·긍정 32% (검색 요약, 헤럴드경제 2026-04-08 보도) — https://www.heraldk.com/article/2026040804300045912",
+   "한국일보 2026-12-13 '\"영포티는 ㅇㅇ 금지\"... 나이 값 못하는 중년? 40대는 억울하다' (inbox news_hot 언론사 1위, 본문 열람 불가) — https://n.news.naver.com/article/469/0000971033"
+  ],
+  "slug": "2026-12-14_0700_forty-banned-hoodie-comeback",
+  "late": false,
+  "video_id": "ZSCcNEQy_uU",
+  "url": "https://youtube.com/shorts/ZSCcNEQy_uU",
+  "privacy": "private",
+  "scheduled_for": "2026-12-13T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1efc3c409ff957988f1aa4",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-13T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-14_0700_forty-banned-hoodie-comeback/video.mp4"
+  },
+  "seconds": 2990
  }
 ]
