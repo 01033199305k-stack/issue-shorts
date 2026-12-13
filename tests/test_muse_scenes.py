@@ -1,0 +1,331 @@
+import base64
+import os
+import urllib.error
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from types import SimpleNamespace
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "tools"))
+
+import musescenes
+import rules
+import muse_upload
+
+
+PROMPT = (
+    "Medium shot inside a small Korean restaurant on a cold December evening, "
+    "a fictional owner in his fifties with short gray hair and a dark green apron "
+    "holding a disposable heat pack beside empty tables, worried expression, "
+    "warm window light against blue winter dusk, slow push in, no text, no logo"
+)
+
+
+def visual(muse=None, grok=False):
+    v = {"bg": "white", "items": [{"type": "emoji", "text": "💦", "pos": "right", "size": "s"}]}
+    if muse is not None:
+        v["muse"] = muse
+    if grok:
+        v["grok"] = {"prompt": PROMPT}
+    return v
+
+
+def script_with(muse_indexes=(), grok_indexes=(), n=9):
+    segments = []
+    for i in range(n):
+        muse = {"prompt": PROMPT, "kind": "image",
+                "character": "fictional Korean restaurant owner, short gray hair, dark green apron"} \
+            if i in muse_indexes else None
+        segments.append({"text": f"문장 {i}", "say": f"문장 {i}", "sfx": "none",
+                         "visual": visual(muse, grok=i in grok_indexes)})
+    return {"segments": segments, "title_lines": ["제목", "둘째 줄"]}
+
+
+class RulesTest(unittest.TestCase):
+    def test_valid_muse_scene(self):
+        v = visual({"prompt": PROMPT, "kind": "video",
+                    "character": "fictional Korean restaurant owner, short gray hair, dark green apron"})
+        self.assertEqual([], rules._check_visual(3, v))
+
+    def test_muse_rejects_bad_kind_character_and_requests(self):
+        cases = [
+            {"prompt": PROMPT, "kind": "gif"},
+            {"prompt": PROMPT, "kind": "image", "character": "owner"},
+            {"prompt": PROMPT.replace("no logo", "a famous celebrity logo"), "kind": "image"},
+            {"prompt": PROMPT.replace("no text", "readable text on a sign"), "kind": "image"},
+            {"prompt": PROMPT, "kind": "image", "surprise": True},
+        ]
+        for muse in cases:
+            with self.subTest(muse=muse):
+                self.assertTrue(any("muse" in p for p in rules._check_visual(3, visual(muse))))
+
+    def test_muse_and_generated_scene_limits(self):
+        problems = rules.lint(script_with(muse_indexes=(1, 2, 3, 4, 5)))
+        self.assertTrue(any("5 muse scenes - max 4" in p for p in problems))
+
+        problems = rules.lint(script_with(muse_indexes=(1, 2, 3), grok_indexes=(4, 5)))
+        self.assertTrue(any("5 generated scenes (grok + muse) - max 4" in p for p in problems))
+
+        problems = rules.lint(script_with(muse_indexes=(0,)))
+        self.assertTrue(any("opening post card takes no muse scene" in p for p in problems))
+
+
+class MuseScenesTest(unittest.TestCase):
+    def test_wanted_kinds_and_asset_choice(self):
+        script = script_with(muse_indexes=(2, 5))
+        script["segments"][5]["visual"]["muse"]["kind"] = "video"
+        self.assertEqual([2, 5], musescenes.wanted(script))
+        chosen = musescenes.choose_assets(
+            ["start.json", "scene_02.mp4", "scene_02.png", "scene_05.jpg", "scene_05.mp4", "scene_09.jpg"],
+            [2, 5], musescenes.kinds(script))
+        self.assertEqual({2: "scene_02.png", 5: "scene_05.mp4"}, chosen)
+
+    def test_suppress_items_keeps_only_information_props(self):
+        items = [
+            {"type": "illust", "q": "驚く 男性"},
+            {"type": "crowd", "q": "男性"},
+            {"type": "emoji", "text": "💥"},
+            {"type": "text", "text": "숫자"},
+            {"type": "doc", "title": "청구서", "lines": ["12월"]},
+            {"type": "sms", "from": "회사", "lines": ["확인"]},
+            {"type": "price", "new": "10만 원"},
+            {"type": "warn"},
+        ]
+        self.assertEqual(["doc", "sms", "price", "warn"],
+                         [it["type"] for it in musescenes.suppress_items(items)])
+
+    def test_fetch_downloads_only_wanted_assets(self):
+        script = script_with(muse_indexes=(2,))
+        release = {"assets": [
+            {"name": "start.json", "url": "start"},
+            {"name": "scene_02.jpg", "url": "scene"},
+            {"name": "scene_03.jpg", "url": "other"},
+            {"name": "done.json", "url": "done"},
+        ]}
+        with tempfile.TemporaryDirectory() as td, \
+                mock.patch.object(musescenes, "_release", return_value=release), \
+                mock.patch.object(musescenes, "_branch_get",
+                                  side_effect=urllib.error.HTTPError("u", 404, "nf", None, None)), \
+                mock.patch.object(musescenes, "_get", return_value=b"jpeg-bytes") as get:
+            got = musescenes.fetch("2026-12-14-1800", script, Path(td))
+            self.assertEqual([2], sorted(got))
+            self.assertEqual(b"jpeg-bytes", got[2].read_bytes())
+            get.assert_called_once_with("scene", binary=True)
+
+    def test_fetch_without_start_falls_back_without_waiting_when_limit_is_zero(self):
+        script = script_with(muse_indexes=(2,))
+        env = {"MUSE_START_WAIT_MIN": "0", "MUSE_DONE_WAIT_MIN": "0", "MUSE_POLL_SECONDS": "0.05"}
+        with tempfile.TemporaryDirectory() as td, mock.patch.dict(os.environ, env), \
+                mock.patch.object(musescenes, "_branch_get",
+                                  side_effect=urllib.error.HTTPError("u", 404, "nf", None, None)), \
+                mock.patch.object(musescenes, "_release", return_value=None):
+            self.assertEqual({}, musescenes.fetch("2026-12-14-1800", script, Path(td)))
+
+    def test_fetch_no_muse_scenes_never_waits(self):
+        with tempfile.TemporaryDirectory() as td, \
+                mock.patch.object(musescenes, "_release", side_effect=AssertionError("must not poll")):
+            self.assertEqual({}, musescenes.fetch("key", script_with(), Path(td)))
+
+    @unittest.skipUnless(shutil.which("ffmpeg"), "ffmpeg is required for frame extraction")
+    def test_image_and_video_become_panel_frames(self):
+        with tempfile.TemporaryDirectory() as td:
+            td = Path(td)
+            image = td / "scene_02.jpg"
+            video = td / "scene_03.mp4"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi",
+                            "-i", "color=c=red:s=640x640", "-frames:v", "1", str(image)], check=True)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi",
+                            "-i", "color=c=blue:s=640x640:r=30", "-t", "0.5", str(video)], check=True)
+            for src in (image, video):
+                clip = musescenes.scene_frames(src, 1.0, td / src.stem, fps=10)
+                self.assertIsNotNone(clip)
+                self.assertEqual("muse", clip["source"])
+                self.assertEqual("재연", clip["tag"])
+                self.assertGreaterEqual(clip["n"], 10)
+
+
+class BranchPathTest(unittest.TestCase):
+    def _branch(self, files):
+        def get(key, name):
+            if name in files:
+                return files[name]
+            raise urllib.error.HTTPError("u", 404, "nf", None, None)
+        return get
+
+    def test_decode_b64_asset(self):
+        raw = b"\x00\x01jpeg-bytes"
+        encoded = base64.encodebytes(raw)  # includes newlines
+        self.assertEqual(raw, musescenes.decode_b64_asset(encoded))
+        with self.assertRaises(ValueError):
+            musescenes.decode_b64_asset(b"not!!base64")
+        with self.assertRaises(ValueError):
+            musescenes.decode_b64_asset(base64.b64encode(b"x" * 100), max_bytes=10)
+        with self.assertRaises(ValueError):
+            musescenes.decode_b64_asset(b"")
+
+    def test_choose_branch_assets(self):
+        chosen = musescenes.choose_branch_assets(
+            ["start.json", "scene_02.mp4.b64", "scene_02.png.b64", "scene_05.jpg.b64",
+             "scene_05.mp4.b64", "scene_09.jpg.b64", "scene_02.jpg", "evil.jpg.b64"],
+            [2, 5], {2: "image", 5: "video"})
+        self.assertEqual({2: "scene_02.png.b64", 5: "scene_05.mp4.b64"}, chosen)
+
+    def test_fetch_branch_only_single_push(self):
+        # start + scene + done arriving in one push must work.
+        script = script_with(muse_indexes=(2,))
+        files = {"start.json": b"{}", "done.json": b"{}",
+                 "scene_02.jpg.b64": base64.b64encode(b"branch-jpeg")}
+        with tempfile.TemporaryDirectory() as td, \
+                mock.patch.object(musescenes, "_release", return_value=None), \
+                mock.patch.object(musescenes, "_branch_get", side_effect=self._branch(files)):
+            got = musescenes.fetch("2026-12-14-1800", script, Path(td))
+            self.assertEqual([2], sorted(got))
+            self.assertEqual("scene_02.jpg", got[2].name)
+            self.assertEqual(b"branch-jpeg", got[2].read_bytes())
+
+    def test_fetch_branch_corrupt_and_oversize_fall_back(self):
+        script = script_with(muse_indexes=(2,))
+        for payload, limit in ((b"not!!base64", None),
+                               (base64.b64encode(b"x" * 100), 10)):
+            files = {"start.json": b"{}", "done.json": b"{}", "scene_02.jpg.b64": payload}
+            patches = [mock.patch.object(musescenes, "_release", return_value=None),
+                       mock.patch.object(musescenes, "_branch_get", side_effect=self._branch(files))]
+            if limit is not None:
+                patches.append(mock.patch.object(musescenes, "MAX_ASSET_BYTES", limit))
+            with tempfile.TemporaryDirectory() as td:
+                for patch in patches:
+                    patch.start()
+                try:
+                    self.assertEqual({}, musescenes.fetch("2026-12-14-1800", script, Path(td)))
+                finally:
+                    for patch in patches:
+                        patch.stop()
+
+    def test_fetch_branch_wins_over_release(self):
+        script = script_with(muse_indexes=(2,))
+        release = {"assets": [{"name": "done.json", "url": "done"},
+                              {"name": "scene_02.jpg", "url": "scene"}]}
+        files = {"done.json": b"{}", "scene_02.png.b64": base64.b64encode(b"branch-png")}
+        with tempfile.TemporaryDirectory() as td, \
+                mock.patch.object(musescenes, "_release", return_value=release), \
+                mock.patch.object(musescenes, "_get", return_value=b"release-jpeg"), \
+                mock.patch.object(musescenes, "_branch_get", side_effect=self._branch(files)):
+            got = musescenes.fetch("2026-12-14-1800", script, Path(td))
+            self.assertEqual(b"branch-png", got[2].read_bytes())
+
+    def test_branch_url_env_override(self):
+        env = {"MUSE_ASSETS_REPO": "someone/other", "MUSE_ASSETS_BRANCH": "assets-x"}
+        with mock.patch.dict(os.environ, env):
+            self.assertEqual(
+                "https://raw.githubusercontent.com/someone/other/assets-x/"
+                "2026-12-14-1800/scene_02.jpg.b64",
+                musescenes._branch_url("2026-12-14-1800", "scene_02.jpg.b64"))
+
+
+class UploadHelperTest(unittest.TestCase):
+    def test_validate_scenes_rejects_duplicates_and_bad_names(self):
+        with tempfile.TemporaryDirectory() as td:
+            td = Path(td)
+            a, b, bad = td / "scene_02.jpg", td / "scene_02.png", td / "final.jpg"
+            for p in (a, b, bad):
+                p.write_bytes(b"x")
+            with self.assertRaises(ValueError):
+                muse_upload.validate_scenes([a, b])
+            with self.assertRaises(ValueError):
+                muse_upload.validate_scenes([bad])
+
+    def test_done_json_is_uploaded_last(self):
+        with tempfile.TemporaryDirectory() as td:
+            scene = Path(td) / "scene_02.jpg"
+            scene.write_bytes(b"x")
+            calls = []
+            ok = SimpleNamespace(returncode=0, stdout="", stderr="")
+            with mock.patch.object(muse_upload, "ensure_release", return_value="muse-key"), \
+                    mock.patch.object(muse_upload, "upload_json",
+                                      side_effect=lambda tag, name, payload: calls.append(name)), \
+                    mock.patch.object(muse_upload, "gh",
+                                      side_effect=lambda *args: calls.append(Path(args[3]).name) or ok):
+                muse_upload.upload("key", [scene])
+            self.assertEqual(["start.json", "scene_02.jpg", "done.json"], calls)
+
+
+class RenderPriorityTest(unittest.TestCase):
+    def test_muse_beats_grok_and_corrupt_muse_falls_back(self):
+        from pipeline import render as render_mod
+
+        script = script_with(muse_indexes=(1, 2), grok_indexes=(1, 2), n=3)
+        for seg in script["segments"]:
+            seg["visual"]["items"] = [
+                {"type": "illust", "q": "驚く 男性"},
+                {"type": "emoji", "text": "💥"},
+                {"type": "doc", "title": "청구서", "lines": ["12월"]},
+            ]
+        script["_key"] = "2026-12-14-1800"
+        cfg = {"engine": "test", "voice": "test", "instruct": "", "like_cta": {"enabled": False},
+               "sfx_dir": "no-sfx", "transition_sfx": "none"}
+
+        with tempfile.TemporaryDirectory() as td:
+            td = Path(td)
+            good = td / "scene_01.jpg"
+            if shutil.which("ffmpeg"):
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi",
+                                "-i", "color=c=green:s=640x640", "-frames:v", "1", str(good)], check=True)
+            else:
+                good.write_bytes(b"not an image")
+            corrupt = td / "scene_02.jpg"
+            corrupt.write_bytes(b"not an image")
+
+            def fake_synth(text, path, **kwargs):
+                path = Path(path)
+                path.write_bytes(b"wav")
+                return SimpleNamespace(audio_path=path, duration=1.0, words=[], match=1.0)
+
+            captured = {}
+
+            def fake_build(segments, visuals, times, cues, title, credit, picker, font, clips, episode=None):
+                captured["visuals"] = visuals
+                captured["clips"] = clips
+                return "<html></html>", [1.0, 2.0]
+
+            def fake_capture(page, out, total, qa):
+                Path(out).write_bytes(b"mp4")
+                return Path(out)
+
+            grok_clip = {"dir": str(td), "n": 1, "id": "grok-scene_02", "url": "", "by": "", "tag": "재연"}
+            with mock.patch.object(render_mod.tts, "synthesize", side_effect=fake_synth), \
+                    mock.patch.object(render_mod.tts, "release_models"), \
+                    mock.patch.object(render_mod.tts, "run"), \
+                    mock.patch.object(render_mod, "_pad"), \
+                    mock.patch.object(render_mod, "Picker", return_value=SimpleNamespace(used=set())), \
+                    mock.patch.object(render_mod.musescenes, "fetch", return_value={1: good, 2: corrupt}), \
+                    mock.patch.object(render_mod.grokclips, "fetch", return_value={1: td / "g1.mp4", 2: td / "g2.mp4"}), \
+                    mock.patch.object(render_mod.grokclips, "clip_frames", return_value=grok_clip), \
+                    mock.patch.object(render_mod.motion, "caption_cues", return_value=[]), \
+                    mock.patch.object(render_mod.motion, "build", side_effect=fake_build), \
+                    mock.patch.object(render_mod.motion, "capture", side_effect=fake_capture), \
+                    mock.patch.object(render_mod.motion, "qa_summary", return_value=[]), \
+                    mock.patch.object(render_mod.motion, "bad_breaks", return_value=[]), \
+                    mock.patch.object(render_mod.motion, "qa_sheet"), \
+                    mock.patch.object(render_mod.assemble, "concat_audio", return_value=td / "narration.wav"), \
+                    mock.patch.object(render_mod.assemble, "mux_final"), \
+                    mock.patch("pipeline.sound_qa.check", return_value={}):
+                result = render_mod.render(script, cfg, ROOT, td / "work", td / "out.mp4")
+
+            if shutil.which("ffmpeg"):
+                self.assertEqual([1], result["muse_scenes"])
+                self.assertEqual("muse", captured["clips"][1]["source"])
+                self.assertEqual(["doc"], [it["type"] for it in captured["visuals"][1]["items"]])
+            # Segment 2's Muse asset is corrupt, so Grok fallback and all items remain.
+            self.assertEqual("grok-scene_02", captured["clips"][2]["id"])
+            self.assertEqual(["illust", "emoji", "doc"],
+                             [it["type"] for it in captured["visuals"][2]["items"]])
+
+
+if __name__ == "__main__":
+    unittest.main()

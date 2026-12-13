@@ -19,6 +19,7 @@ import photo
 import stillphoto
 import ccvideo
 import grokclips
+import musescenes
 import stock
 from illust import Picker
 from pipeline import assemble, tts
@@ -251,10 +252,25 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
     found: dict = {}   # agency -> its photo, looked up once per video
     article_urls = list(dict.fromkeys(re.findall(r"https?://[^\s,)\]\"']+", " ".join(script.get("facts_used") or [])
                                                  + " " + (script.get("source_post") or ""))))
-    grok = grokclips.fetch(script.get("_key", ""), script, work_dir / "grok")
+    # Muse and the PC Grok extension work at the same time; waiting for them in
+    # sequence could add both timeouts to a slot that is already being produced.
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        muse_f = pool.submit(musescenes.fetch, script.get("_key", ""), script, work_dir / "muse")
+        grok_f = pool.submit(grokclips.fetch, script.get("_key", ""), script, work_dir / "grok")
+        muse, grok = muse_f.result(), grok_f.result()
+    muse_used = set()
     for i, (vis, (st, en)) in enumerate(zip(visuals, times)):
         qs = (vis or {}).get("video") or []
         clip = None
+        # A checked Muse scene is the most specific picture we have: it was made for this
+        # exact person/prop/action, so it beats Grok, agency photos and every stock source.
+        # If it is missing or undecodable, execution simply falls through to those fallbacks.
+        if i in muse and (clip := musescenes.scene_frames(muse[i], en - st + motion.LEAD + 0.2,
+                                                           work_dir / f"muse_{i:02d}", motion.FPS)):
+            muse_used.add(i)
+            clips.append(clip)
+            continue
         if i in grok and (clip := grokclips.clip_frames(grok[i], en - st + motion.LEAD + 0.2, work_dir / f"grok_{i:02d}",
                                                          motion.FPS)):
             clips.append(clip)
@@ -292,7 +308,11 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
     print(f"  stock clips: {sum(1 for c in clips if c)}/{sum(1 for v in visuals if (v or {}).get('video') or (v or {}).get('pic'))}")
     # 2026-12-08 off: on 11/23-28 the odd episodes with footage behind the title stayed 47.4 % vs 52.4 %
     open_bg = motion.open_clip(clips, script.get("episode")) if cfg.get("open_bg_test") else False
-    html, cuts = motion.build(segments, visuals, times, cues, script["title_lines"], script.get("credit", ""),
+    # Only a Muse scene that actually rendered loses its generic drawing/emoji overlay.
+    # Factual props stay; a fallback scene keeps every item Claude wrote for it.
+    render_visuals = [dict(vis, items=musescenes.suppress_items((vis or {}).get("items")))
+                      if i in muse_used else vis for i, vis in enumerate(visuals)]
+    html, cuts = motion.build(segments, render_visuals, times, cues, script["title_lines"], script.get("credit", ""),
                               picker, repo / "assets" / "fonts" / "BlackHanSans-Regular.ttf", clips,
                               episode=script.get("episode"))
     page = work_dir / "motion.html"
@@ -350,6 +370,7 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
     if sound.get("skipped") or sound.get("error"):
         print(f"  소리 검수 건너뜀: {sound.get('skipped') or sound.get('error')}")
     return {"sound_qa": sound, "open_bg": open_bg, "quote_voices": n_voiced,
+            "muse_scenes": sorted(muse_used),
             "stock_clips": [c["url"] for i, c in enumerate(clips) if c and not (open_bg and i == 0)],
             "cc_clips": [{"url": c["url"], "by": c["by"], "license": c["license"]} for i, c in enumerate(clips)
                          if c and c.get("license") and not (open_bg and i == 0)], "duration": round(cursor, 2), "matches": [round(r.match, 2) for r in results],
