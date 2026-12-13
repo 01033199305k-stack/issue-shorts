@@ -1,0 +1,82 @@
+# Muse 장면 프로토콜
+
+Claude 루틴과 Muse가 썰가챠의 구하기 힘든 장면을 주고받는 약속이다. 목적은 영상 형식을 바꾸는 것이 아니라, 범용 스톡·그림이 인물·장소·한국 소품을 틀리게 보여주는 장면만 정확하게 교체하는 것이다.
+
+## 역할
+
+- **Claude**: 소재 취재와 대본을 맡는다. 스톡이나 いらすとや 그림으로 정확히 보여주기 힘든 장면 2~4개를 골라 `visual.muse`로 표시한다.
+- **Muse**: 표시된 장면을 생성하고 검수한 뒤 릴리스 자산으로 전달한다. 대본의 사실, 길이, 제목, 목소리, 결말은 바꾸지 않는다.
+- **렌더러**: Muse 자산을 최우선으로 쓰고, 늦거나 실패하면 기존 Grok·기관 사진·스톡·그림 화면으로 자동 폴백한다.
+
+2026-12-22까지 길이, 제목 카드와 제목 낭독, 목소리, 질문 없는 결말 등 측정 중인 형식은 바꾸지 않는다. Muse 장면은 0번 제목 카드에 넣지 않는다.
+
+## 대본 표시
+
+```json
+"visual": {
+  "bg": "restaurant",
+  "items": [
+    {"type": "illust", "q": ["驚く 男性"], "pos": "center", "size": "l"},
+    {"type": "emoji", "text": "💦", "pos": "right", "size": "s"}
+  ],
+  "video": ["empty restaurant winter", "restaurant tables night"],
+  "muse": {
+    "prompt": "Medium shot inside a small Korean restaurant on a cold December evening, a fictional owner in his fifties with short gray hair and a dark green apron holding a disposable heat pack beside empty tables, worried expression, warm window light against blue winter dusk, slow push in, no text, no logo",
+    "kind": "image",
+    "character": "fictional Korean restaurant owner in his fifties, short gray hair, dark green apron"
+  }
+}
+```
+
+- `prompt`: 영어 15~90단어. 샷 종류, 가상의 인물 외형, 행동 또는 표정 하나, 한국 맥락의 장소·소품, 조명, 카메라 움직임을 적는다.
+- `kind`: 정적인 소품·표정·대비 장면은 `image`, 행동이 이야기의 핵심일 때만 `video`.
+- `character`: 같은 인물이 여러 장면에 나오면 나이대·머리·옷을 같은 문구로 반복한다. 실존 인물의 이름이나 닮은 얼굴을 요구하지 않는다.
+- 브랜드, 로고, 읽을 수 있는 글자, 실사처럼 보이는 표현은 넣지 않는다. 금액·날짜·문구 같은 사실은 생성 이미지에 맡기지 않고 기존 `doc`·`sms`·`price` 소품으로 보여준다.
+- `items`와 `video`/`pic` 폴백은 평소대로 채운다. Muse 자산이 실제로 쓰인 장면에서만 범용 `illust`·`crowd`·`emoji`·`text` 오버레이가 빠지고, `doc`·`sms`·`price`·`warn` 정보 소품은 남는다.
+- 한 영상에 Muse 장면은 최대 4개, Grok과 합쳐도 최대 4개다. Grok의 기존 최대 2개 규칙은 그대로다.
+
+어떤 장면을 고를지는 다음 순서로 판단한다.
+
+1. 한국 맥락 소품이 핵심인데 스톡이 엉뚱한 나라·업종을 보여줄 장면: 월급명세서, 내용증명 봉투, 손편지, 주문 알림이 폭주하는 휴대폰 등. 단, 읽어야 하는 글자는 소품 카드가 맡는다.
+2. 같은 인물의 표정이나 행동이 이어져야 하는 장면.
+3. 반전 숫자를 전후 대비로 보여주는 장면.
+4. 국내 장소와 업종이 동시에 맞아야 하는 장면.
+
+설명만 하는 장면, 숫자 카드로 충분한 장면, 이미 정확한 기관 사진이 있는 장면은 Muse로 표시하지 않는다.
+
+## 자산 전달
+
+대본 회차 key가 `2026-12-14-1800`이면 릴리스 태그는 `muse-2026-12-14-1800`이다.
+
+| 자산 | 의미 |
+|---|---|
+| `start.json` | Muse가 작업을 시작했다는 표시. 생성 전에 가장 먼저 올린다. |
+| `scene_03.jpg` / `.png` / `.mp4` | 3번 세그먼트 장면. 번호는 대본 세그먼트 인덱스와 같다. |
+| `done.json` | 모든 장면 업로드가 끝났다는 표시. 반드시 마지막에 올린다. |
+
+업로드 도우미:
+
+```bash
+python tools/muse_upload.py --key 2026-12-14-1800 --start-only
+python tools/muse_upload.py --key 2026-12-14-1800 scene_03.jpg scene_07.mp4
+```
+
+렌더러는 Muse 장면이 표시된 대본에서만 기다린다. 기본값은 시작 표시까지 20분, 완료까지 40분이며 `MUSE_START_WAIT_MIN`, `MUSE_DONE_WAIT_MIN` 환경변수로 조절할 수 있다. Muse와 Grok 대기는 병렬로 진행된다. 시간이 지나면 도착한 장면만 쓰고 나머지는 기존 화면으로 폴백한다.
+
+## Muse 검수 기준
+
+업로드 전에 장면마다 다음을 확인한다.
+
+- 나레이션이 말하는 인물, 장소, 소품, 행동이 한눈에 맞는가.
+- 같은 인물의 얼굴·머리·옷이 장면 사이에서 유지되는가.
+- 읽을 수 있는 글자, 로고, 실존 인물처럼 보이는 얼굴이 없는가.
+- 손가락, 얼굴, 소품 형태가 깨지지 않았는가.
+- 핵심 인물과 소품이 패널 가장자리나 자막 영역에서 잘리지 않는가.
+- 그림체가 다른 장면과 지나치게 동떨어지지 않는가.
+
+하나라도 크게 어긋나면 다시 만들거나 그 장면을 빼고 폴백을 쓴다. 틀린 장면을 억지로 넣는 것보다 기존 화면이 낫다. 화면 구석 표시는 실제 사건 영상이 아니라는 뜻으로 기존 Grok 장면과 같은 `재연`을 쓴다.
+
+## 운영상 남은 확인점
+
+- Muse가 새 대본을 얼마나 빨리 감지해 `start.json`을 올리는지가 실제 적용률을 좌우한다. 머지 전에 검수용 대본 1편으로 감지부터 렌더링까지 시간을 재야 한다.
+- 생성 장면이 조회율이나 계속 시청 비율을 실제로 높이는지는 형식 고정 기간이 끝난 뒤 기존 편과 비교해 판단한다. 조회수만으로 인과관계를 단정하지 않는다.

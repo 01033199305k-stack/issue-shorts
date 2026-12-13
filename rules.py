@@ -39,10 +39,26 @@ V_SIZE = ["s", "m", "l", "xl"]
 
 
 # 2026-11-10: Grok scenes stay obviously drawn - a photoreal clip of a real event would need YouTube's
-# altered/synthetic label, and real faces/brands/words don't belong in a re-enactment
-GROK_BAD = re.compile(r"photo ?real|realistic|real[- ]life|live[- ]action|cinematic photo|documentary|news footage|"
-                      r"cctv|bodycam|dashcam|celebrity|famous|logo|brand|blood|gore|"
-                      r"corpse|dead body|weapon|gun|knife", re.I)
+# altered/synthetic label, and real faces/brands/words don't belong in a re-enactment.
+# Muse scenes follow the same rule: they are checked re-enactments, never a likeness, a brand,
+# or a document whose generated words a viewer might read as evidence.
+GENERATED_BAD = re.compile(
+    r"photo ?real|realistic|real[- ]life|live[- ]action|cinematic photo|documentary|news footage|"
+    r"cctv|bodycam|dashcam|celebrity|famous|public figure|real person|actual person|influencer|"
+    r"politician|logo|brand|trademark|watermark|readable (?:text|words?|letters?)|"
+    r"\b(?:text|lettering)\s+(?:on|in|across)\b|\b(?:words?|letters?)\s+(?:on|across)\b|"
+    r"\b(?:typography|signage|subtitles?|captions?)\b|"
+    r"blood|gore|corpse|dead body|weapon|gun|knife", re.I)
+GROK_BAD = GENERATED_BAD
+# "no text / no logo" is an instruction to leave those things out, not a request for them.
+GENERATED_NEGATED = re.compile(
+    r"\b(?:no|without|avoid|free of)\s+(?:readable\s+)?"
+    r"(?:text|words?|letters?|typography|signage|subtitles?|captions?|logos?|brands?|trademarks?|watermarks?)\b",
+    re.I)
+
+
+def _generated_bad(text: str):
+    return GENERATED_BAD.search(GENERATED_NEGATED.sub("", text or ""))
 
 
 def _check_visual(i: int, v: dict) -> list[str]:
@@ -88,9 +104,31 @@ def _check_visual(i: int, v: dict) -> list[str]:
         gp = gk.get("prompt") if isinstance(gk, dict) else None
         if not (isinstance(gp, str) and 15 <= len(gp.split()) <= 90 and re.fullmatch(r"[ -~]+", gp)):
             p.append(f"segment {i}: grok must be {{\"prompt\": \"<15-90 English words>\"}}, got {gk!r}")
-        elif GROK_BAD.search(gp):
-            p.append(f"segment {i}: grok prompt asks for {GROK_BAD.search(gp).group(0)!r} - webtoon 2D only, no real "
+        elif _generated_bad(gp):
+            p.append(f"segment {i}: grok prompt asks for {_generated_bad(gp).group(0)!r} - webtoon 2D only, no real "
                      "people/brands/text (a realistic AI clip of a real event needs a synthetic-media label)")
+    ms = v.get("muse")   # musescenes.py: a checked Muse image/video for a hard-to-source scene
+    if ms is not None:
+        if not isinstance(ms, dict) or set(ms) - {"prompt", "kind", "character"}:
+            p.append(f"segment {i}: muse must be {{\"prompt\": \"<15-90 English words>\", "
+                     f"\"kind\": \"image|video\", \"character\": \"<optional continuity>\"}}, got {ms!r}")
+        else:
+            mp = ms.get("prompt")
+            if not (isinstance(mp, str) and 15 <= len(mp.split()) <= 90 and re.fullmatch(r"[ -~]+", mp)):
+                p.append(f"segment {i}: muse prompt must be 15-90 English words, got {mp!r}")
+            elif _generated_bad(mp):
+                p.append(f"segment {i}: muse prompt asks for {_generated_bad(mp).group(0)!r} - drawn re-enactment only, "
+                         "no real people/brands/readable text (facts belong in doc/sms/price props)")
+            if ms.get("kind", "image") not in ("image", "video"):
+                p.append(f"segment {i}: muse kind must be image or video, got {ms.get('kind')!r}")
+            ch = ms.get("character")
+            if ch is not None and not (isinstance(ch, str) and 3 <= len(ch.split()) <= 30
+                                       and re.fullmatch(r"[ -~]+", ch)):
+                p.append(f"segment {i}: muse character must be 3-30 English words describing the same fictional "
+                         f"person (age, hair, clothes), got {ch!r}")
+            elif isinstance(ch, str) and _generated_bad(ch):
+                p.append(f"segment {i}: muse character asks for {_generated_bad(ch).group(0)!r} - use a fictional "
+                         "person, never a real person's likeness or a brand")
     ph = v.get("photo")
     if ph is not None and not (isinstance(ph, dict) and isinstance(ph.get("who"), str) and 2 <= len(ph["who"]) <= 20
                                and (ph.get("src") is None or re.match(r"https?://", str(ph["src"])))):
@@ -415,6 +453,13 @@ def lint(script: dict) -> list[str]:
     n_grok = sum(1 for s in segs_ if (s.get("visual") or {}).get("grok"))
     if n_grok > 2:   # 25-30 s since 2026-11-17 (was 4 for 40-60 s)
         p.append(f"{n_grok} grok scenes - max 2 (the ones a single picture can't tell: someone doing something)")
+    muse_at = [i for i, s in enumerate(segs_) if (s.get("visual") or {}).get("muse")]
+    if len(muse_at) > 4:
+        p.append(f"{len(muse_at)} muse scenes - max 4 (only the hard-to-source scenes stock/illustration gets wrong)")
+    if n_grok + len(muse_at) > 4:
+        p.append(f"{n_grok + len(muse_at)} generated scenes (grok + muse) - max 4 in a 25-30 s video")
+    if muse_at and muse_at[0] == 0:
+        p.append("segment 0: the opening post card takes no muse scene - keep the measured title format unchanged")
     media = [a or b or bool((s.get("visual") or {}).get("photo")) for a, b, s in zip(vids, pics, segs_)]
     if sum(pics) < 1:
         p.append(f"only {sum(pics)} scenes with a real photo - give 1-3 screens \"pic\": [English words for the place/"
