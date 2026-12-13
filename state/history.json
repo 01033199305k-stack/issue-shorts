@@ -13422,5 +13422,67 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-13_1200_hong-changki-handwritten-letter/video.mp4"
   },
   "seconds": 1522
+ },
+ {
+  "key": "2026-12-13-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-13T18:00:00+09:00",
+  "started": "2026-12-13T15:18:48.019392+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-13_1800_warm-december-shop-owners/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-13_1800_warm-december-shop-owners/video.mp4', '--detail'"
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-246297/",
+   "https://pixabay.com/videos/id-7418/",
+   "https://pixabay.com/photos/ice-cream-cone-strawberry-ice-cream-926426/",
+   "https://pixabay.com/videos/id-189309/",
+   "https://pixabay.com/videos/id-44860/",
+   "https://pixabay.com/videos/id-31958/"
+  ],
+  "cc_clips": [],
+  "duration": 25.22,
+  "matches": [
+   0.97,
+   0.88,
+   1.0,
+   1.0,
+   0.98,
+   0.98,
+   0.98,
+   0.98,
+   1.0,
+   1.0
+  ],
+  "sfx": 9,
+  "illustrations": 8,
+  "cuts": 10,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "23년 사장님이 12월에 폐업 고민한 이유 #shorts",
+  "source_post": "https://theqoo.net/hot/4435352378",
+  "facts_used": [
+   "한국신용신문 2026-12-11 '\"12월 진짜 미치겠음\" 25도 고온에 겨울 성수기 날린 자영업'(김형진): 23년째 장사한 자영업자 A씨 커뮤니티 글 '12월 들어서 날씨가 안 추워져 장사가 안된다', 폐업 생각, 10일 기준 조회 42만 회 넘음; 2일 성산 25.4도 1971년 관측 이래 12월 최고; 홍천·무주 스키장 개장 열흘 안팎 임시 휴장 — https://www.creditnews.kr/news/articleView.html?idxno=33640",
+   "아시아경제 2026-12-08 '더위 먹은 겨울…편의점 얼음 매출 껑충, 방한복·스키장 울상': CU 12월 1~7일 아이스크림 34.1%↑·핫팩 27.7%↓, 비발디파크 지난달 27일 개장 후 11일 만에 운영 중단, 무주덕유산 개장 9일 만인 6일 휴장 — https://view.asiae.co.kr/article/2026120810254036430",
+   "톱스타뉴스 2026-12-08: CU 12월 1~7일 아이스크림 34.1%↑·핫팩 27.7%↓, GS샵 패딩·코트 31.5%↓·경량패딩 15.7배, 비발디파크 12월 8일부터 스키장 임시 중단, 군밤·붕어빵 노점은 추위가 손님을 모으는 조건 — https://www.topstarnews.net/news/articleView.html?idxno=16296873",
+   "파이낸셜뉴스 2026-12-06·07(검색 요약): 성산 12월 2일 25.4도, 1일 24.4도, 종전 기록 2023년 22.4도 — https://www.fnnews.com/news/202612061059598054",
+   "더쿠 HOT '통계를 봐도 현재 역대 최악이라는 자영업.jpg'(댓글 561, inbox 39위) — 원글 WebFetch 403, 화제 근거로만 씀"
+  ],
+  "slug": "2026-12-13_1800_warm-december-shop-owners",
+  "late": false,
+  "video_id": "rht24GouQUA",
+  "url": "https://youtube.com/shorts/rht24GouQUA",
+  "privacy": "private",
+  "scheduled_for": "2026-12-13T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1e3ed157640054285ea981",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-13T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-13_1800_warm-december-shop-owners/video.mp4"
+  },
+  "seconds": 1547
  }
 ]
