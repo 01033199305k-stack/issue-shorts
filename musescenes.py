@@ -2,12 +2,21 @@
 
 Claude marks a segment with ``visual.muse`` when generic stock or an
 illustration would show the wrong person, place, or Korean prop.  Muse
-creates and checks the replacement image/video, then uploads it to a
-prerelease tagged ``muse-<script-key>``:
+creates and checks the replacement image/video, then delivers it through
+either of two paths:
 
-    start.json                  uploaded as soon as work starts
-    scene_XX.jpg|png|mp4        one asset per marked segment
-    done.json                   uploaded last
+1. Branch path (used by the Muse automation, which can only push UTF-8
+   text through the GitHub connector): branch ``muse-assets``, files
+   ``<script-key>/start.json``, ``<script-key>/scene_XX.jpg.b64`` (or
+   ``.png.b64`` / ``.mp4.b64``, base64 text), ``<script-key>/done.json``.
+   Repository and branch can be overridden with ``MUSE_ASSETS_REPO`` and
+   ``MUSE_ASSETS_BRANCH``.
+2. Release path (used from a PC with a logged-in ``gh`` CLI): prerelease
+   tagged ``muse-<script-key>`` with ``start.json``,
+   ``scene_XX.jpg|png|mp4`` and ``done.json`` assets.
+
+Whichever path shows ``start.json``/``done.json`` first drives the wait, so
+a single push carrying start, scenes and done together also works.
 
 The renderer only waits for scripts that actually contain a Muse scene.
 If Muse is late, unavailable, or an asset cannot be decoded, that segment
@@ -18,18 +27,24 @@ Wait limits can be tuned without a code change:
 ``MUSE_START_WAIT_MIN`` (default 20) and ``MUSE_DONE_WAIT_MIN`` (default 40).
 ``MUSE_POLL_SECONDS`` is mainly useful for tests and local previews.
 """
+import base64
+import binascii
 import json
 import os
 import re
 import subprocess
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
 REPO_SLUG = os.environ.get("GITHUB_REPOSITORY") or "01033199305k-stack/issue-shorts"
 PANEL = (1080, 960)
 ASSET_RE = re.compile(r"^scene_(\d{2})\.(jpg|png|mp4)$")
+BRANCH_ASSET_RE = re.compile(r"^scene_(\d{2})\.(jpg|png|mp4)\.b64$")
+KEY_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
+MAX_ASSET_BYTES = 25 * 1024 * 1024
 # Information props carry facts from the story.  Generic drawings and emoji
 # are decoration, and are suppressed only when a Muse asset really renders.
 KEEP_ITEM_TYPES = {"doc", "sms", "price", "warn"}
@@ -74,17 +89,11 @@ def kinds(script: dict) -> dict[int, str]:
     return out
 
 
-def choose_assets(names, want: list[int], kind_by_index: dict[int, str] | None = None) -> dict[int, str]:
-    """Pick at most one release asset per wanted segment.
-
-    A matching kind wins when both an image and a video were uploaded for
-    the same scene; otherwise any supported asset is accepted so a useful
-    scene is not discarded over a filename/kind mismatch.
-    """
+def _choose(names, want, kind_by_index, pattern, strip_suffix=""):
     kind_by_index = kind_by_index or {}
     by_index: dict[int, list[str]] = {}
     for name in names or []:
-        m = ASSET_RE.match(str(name))
+        m = pattern.match(str(name))
         if not m:
             continue
         i = int(m.group(1))
@@ -94,8 +103,44 @@ def choose_assets(names, want: list[int], kind_by_index: dict[int, str] | None =
     chosen = {}
     for i, candidates in by_index.items():
         preferred = ("mp4", "jpg", "png") if kind_by_index.get(i) == "video" else ("jpg", "png", "mp4")
-        chosen[i] = min(candidates, key=lambda n: preferred.index(n.rsplit(".", 1)[-1]))
+        def ext(n):
+            base = n[:-len(strip_suffix)] if strip_suffix and n.endswith(strip_suffix) else n
+            return base.rsplit(".", 1)[-1]
+        chosen[i] = min(candidates, key=lambda n: preferred.index(ext(n)))
     return chosen
+
+
+def choose_assets(names, want: list[int], kind_by_index: dict[int, str] | None = None) -> dict[int, str]:
+    """Pick at most one release asset per wanted segment.
+
+    A matching kind wins when both an image and a video were uploaded for
+    the same scene; otherwise any supported asset is accepted so a useful
+    scene is not discarded over a filename/kind mismatch.
+    """
+    return _choose(names, want, kind_by_index, ASSET_RE)
+
+
+def choose_branch_assets(names, want: list[int], kind_by_index: dict[int, str] | None = None) -> dict[int, str]:
+    """Same selection for branch-path ``scene_XX.<ext>.b64`` names."""
+    return _choose(names, want, kind_by_index, BRANCH_ASSET_RE, strip_suffix=".b64")
+
+
+def decode_b64_asset(data: bytes, max_bytes: int | None = None) -> bytes:
+    """Decode a branch-path base64 asset, rejecting junk and oversize files."""
+    limit = MAX_ASSET_BYTES if max_bytes is None else max_bytes
+    compact = b"".join((data or b"").split())
+    # Reject before decoding so a huge text file cannot blow up memory.
+    if len(compact) > (limit // 3 + 2) * 4:
+        raise ValueError(f"base64 asset over {limit} byte limit")
+    try:
+        raw = base64.b64decode(compact, validate=True)
+    except (binascii.Error, ValueError) as ex:
+        raise ValueError("invalid base64 asset") from ex
+    if not raw:
+        raise ValueError("empty asset")
+    if len(raw) > limit:
+        raise ValueError(f"decoded asset over {limit} byte limit")
+    return raw
 
 
 def suppress_items(items: list | None) -> list:
@@ -122,8 +167,82 @@ def _release(key: str) -> dict | None:
         raise
 
 
+def _assets_repo() -> str:
+    return os.environ.get("MUSE_ASSETS_REPO") or REPO_SLUG
+
+
+def _assets_branch() -> str:
+    return os.environ.get("MUSE_ASSETS_BRANCH") or "muse-assets"
+
+
+def _branch_url(key: str, name: str) -> str:
+    repo = "/".join(urllib.parse.quote(part, safe="") for part in _assets_repo().split("/"))
+    branch = urllib.parse.quote(_assets_branch(), safe="/")
+    return (f"https://raw.githubusercontent.com/{repo}/{branch}/"
+            f"{urllib.parse.quote(key, safe='')}/{urllib.parse.quote(name, safe='')}")
+
+
+def _branch_get(key: str, name: str) -> bytes:
+    """Raw branch file bytes. Raises HTTPError(404) when absent."""
+    if not KEY_RE.match(key or "") or ".." in key:
+        raise ValueError(f"unsafe script key: {key!r}")
+    headers = {"User-Agent": "issue-shorts"}
+    if os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
+    req = urllib.request.Request(_branch_url(key, name), headers=headers)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read()
+
+
+def _branch_markers(key: str) -> set[str]:
+    """Which of start.json/done.json exist on the assets branch."""
+    found = set()
+    for name in ("start.json", "done.json"):
+        try:
+            _branch_get(key, name)
+            found.add(name)
+        except urllib.error.HTTPError as ex:
+            if ex.code != 404:
+                print(f"  muse: branch {name} lookup failed: {ex}")
+        except Exception as ex:
+            print(f"  muse: branch {name} lookup failed: {ex}")
+    return found
+
+
+def _fetch_branch_assets(key: str, want: list[int], kind_by_index: dict[int, str],
+                         out_dir: Path) -> dict[int, Path]:
+    """Download branch-path .b64 scenes; bad ones fall back per scene."""
+    got = {}
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for i in want:
+        preferred = ("mp4", "jpg", "png") if kind_by_index.get(i) == "video" else ("jpg", "png", "mp4")
+        for ext in preferred:
+            name = f"scene_{i:02d}.{ext}.b64"
+            try:
+                raw = decode_b64_asset(_branch_get(key, name))
+            except urllib.error.HTTPError as ex:
+                if ex.code == 404:
+                    continue
+                print(f"  muse: branch download {name} failed: {ex}")
+                continue
+            except Exception as ex:
+                print(f"  muse: branch asset {name} unusable: {ex}")
+                continue
+            dst = out_dir / f"scene_{i:02d}.{ext}"
+            dst.write_bytes(raw)
+            got[i] = dst
+            break
+    return got
+
+
 def fetch(key: str, script: dict, out_dir: Path) -> dict[int, Path]:
-    """Download Muse assets for this script, or {} when none arrive in time."""
+    """Download Muse assets for this script, or {} when none arrive in time.
+
+    Both delivery paths are polled: the ``muse-assets`` branch (.b64 text)
+    and the ``muse-<key>`` release (binary).  The first start/done marker
+    on either path drives the wait.  Branch assets win when both paths
+    carry the same scene, since that is the automation's path.
+    """
     want = wanted(script)
     if not want or not key:
         return {}
@@ -137,6 +256,7 @@ def fetch(key: str, script: dict, out_dir: Path) -> dict[int, Path]:
             print(f"  muse: release lookup failed: {ex}")
             rel = None
         names = {a.get("name") for a in (rel or {}).get("assets", []) if a.get("name")}
+        names |= _branch_markers(key)
         waited = time.monotonic() - t0
         if "done.json" in names:
             break
@@ -144,16 +264,15 @@ def fetch(key: str, script: dict, out_dir: Path) -> dict[int, Path]:
             print(f"  muse: no scenes started for {key} in {start_wait / 60:g} min - scenes keep their usual pictures")
             return {}
         if waited > done_wait:
-            ready = choose_assets(names, want, kinds(script))
-            print(f"  muse: not finished after {done_wait / 60:g} min - using the {len(ready)} scenes there")
+            print(f"  muse: not finished after {done_wait / 60:g} min - using the scenes there")
             break
         time.sleep(_poll_seconds())
 
+    out_dir.mkdir(parents=True, exist_ok=True)
+    got = {}
     chosen = choose_assets(
         {a.get("name") for a in (rel or {}).get("assets", [])}, want, kinds(script))
     assets = {a.get("name"): a for a in (rel or {}).get("assets", [])}
-    out_dir.mkdir(parents=True, exist_ok=True)
-    got = {}
     for i, name in sorted(chosen.items()):
         dst = out_dir / name
         try:
@@ -164,6 +283,7 @@ def fetch(key: str, script: dict, out_dir: Path) -> dict[int, Path]:
         except Exception as ex:
             dst.unlink(missing_ok=True)
             print(f"  muse: download {name} failed: {ex}")
+    got.update(_fetch_branch_assets(key, want, kinds(script), out_dir))
     print(f"  muse: {len(got)}/{len(want)} scenes for {key}")
     return got
 

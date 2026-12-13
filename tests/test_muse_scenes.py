@@ -1,4 +1,6 @@
+import base64
 import os
+import urllib.error
 import shutil
 import subprocess
 import sys
@@ -108,6 +110,8 @@ class MuseScenesTest(unittest.TestCase):
         ]}
         with tempfile.TemporaryDirectory() as td, \
                 mock.patch.object(musescenes, "_release", return_value=release), \
+                mock.patch.object(musescenes, "_branch_get",
+                                  side_effect=urllib.error.HTTPError("u", 404, "nf", None, None)), \
                 mock.patch.object(musescenes, "_get", return_value=b"jpeg-bytes") as get:
             got = musescenes.fetch("2026-12-14-1800", script, Path(td))
             self.assertEqual([2], sorted(got))
@@ -118,6 +122,8 @@ class MuseScenesTest(unittest.TestCase):
         script = script_with(muse_indexes=(2,))
         env = {"MUSE_START_WAIT_MIN": "0", "MUSE_DONE_WAIT_MIN": "0", "MUSE_POLL_SECONDS": "0.05"}
         with tempfile.TemporaryDirectory() as td, mock.patch.dict(os.environ, env), \
+                mock.patch.object(musescenes, "_branch_get",
+                                  side_effect=urllib.error.HTTPError("u", 404, "nf", None, None)), \
                 mock.patch.object(musescenes, "_release", return_value=None):
             self.assertEqual({}, musescenes.fetch("2026-12-14-1800", script, Path(td)))
 
@@ -142,6 +148,84 @@ class MuseScenesTest(unittest.TestCase):
                 self.assertEqual("muse", clip["source"])
                 self.assertEqual("재연", clip["tag"])
                 self.assertGreaterEqual(clip["n"], 10)
+
+
+class BranchPathTest(unittest.TestCase):
+    def _branch(self, files):
+        def get(key, name):
+            if name in files:
+                return files[name]
+            raise urllib.error.HTTPError("u", 404, "nf", None, None)
+        return get
+
+    def test_decode_b64_asset(self):
+        raw = b"\x00\x01jpeg-bytes"
+        encoded = base64.encodebytes(raw)  # includes newlines
+        self.assertEqual(raw, musescenes.decode_b64_asset(encoded))
+        with self.assertRaises(ValueError):
+            musescenes.decode_b64_asset(b"not!!base64")
+        with self.assertRaises(ValueError):
+            musescenes.decode_b64_asset(base64.b64encode(b"x" * 100), max_bytes=10)
+        with self.assertRaises(ValueError):
+            musescenes.decode_b64_asset(b"")
+
+    def test_choose_branch_assets(self):
+        chosen = musescenes.choose_branch_assets(
+            ["start.json", "scene_02.mp4.b64", "scene_02.png.b64", "scene_05.jpg.b64",
+             "scene_05.mp4.b64", "scene_09.jpg.b64", "scene_02.jpg", "evil.jpg.b64"],
+            [2, 5], {2: "image", 5: "video"})
+        self.assertEqual({2: "scene_02.png.b64", 5: "scene_05.mp4.b64"}, chosen)
+
+    def test_fetch_branch_only_single_push(self):
+        # start + scene + done arriving in one push must work.
+        script = script_with(muse_indexes=(2,))
+        files = {"start.json": b"{}", "done.json": b"{}",
+                 "scene_02.jpg.b64": base64.b64encode(b"branch-jpeg")}
+        with tempfile.TemporaryDirectory() as td, \
+                mock.patch.object(musescenes, "_release", return_value=None), \
+                mock.patch.object(musescenes, "_branch_get", side_effect=self._branch(files)):
+            got = musescenes.fetch("2026-12-14-1800", script, Path(td))
+            self.assertEqual([2], sorted(got))
+            self.assertEqual("scene_02.jpg", got[2].name)
+            self.assertEqual(b"branch-jpeg", got[2].read_bytes())
+
+    def test_fetch_branch_corrupt_and_oversize_fall_back(self):
+        script = script_with(muse_indexes=(2,))
+        for payload, limit in ((b"not!!base64", None),
+                               (base64.b64encode(b"x" * 100), 10)):
+            files = {"start.json": b"{}", "done.json": b"{}", "scene_02.jpg.b64": payload}
+            patches = [mock.patch.object(musescenes, "_release", return_value=None),
+                       mock.patch.object(musescenes, "_branch_get", side_effect=self._branch(files))]
+            if limit is not None:
+                patches.append(mock.patch.object(musescenes, "MAX_ASSET_BYTES", limit))
+            with tempfile.TemporaryDirectory() as td:
+                for patch in patches:
+                    patch.start()
+                try:
+                    self.assertEqual({}, musescenes.fetch("2026-12-14-1800", script, Path(td)))
+                finally:
+                    for patch in patches:
+                        patch.stop()
+
+    def test_fetch_branch_wins_over_release(self):
+        script = script_with(muse_indexes=(2,))
+        release = {"assets": [{"name": "done.json", "url": "done"},
+                              {"name": "scene_02.jpg", "url": "scene"}]}
+        files = {"done.json": b"{}", "scene_02.png.b64": base64.b64encode(b"branch-png")}
+        with tempfile.TemporaryDirectory() as td, \
+                mock.patch.object(musescenes, "_release", return_value=release), \
+                mock.patch.object(musescenes, "_get", return_value=b"release-jpeg"), \
+                mock.patch.object(musescenes, "_branch_get", side_effect=self._branch(files)):
+            got = musescenes.fetch("2026-12-14-1800", script, Path(td))
+            self.assertEqual(b"branch-png", got[2].read_bytes())
+
+    def test_branch_url_env_override(self):
+        env = {"MUSE_ASSETS_REPO": "someone/other", "MUSE_ASSETS_BRANCH": "assets-x"}
+        with mock.patch.dict(os.environ, env):
+            self.assertEqual(
+                "https://raw.githubusercontent.com/someone/other/assets-x/"
+                "2026-12-14-1800/scene_02.jpg.b64",
+                musescenes._branch_url("2026-12-14-1800", "scene_02.jpg.b64"))
 
 
 class UploadHelperTest(unittest.TestCase):
