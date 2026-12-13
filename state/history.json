@@ -13356,5 +13356,71 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-13_0700_pension-rate-ten-percent-bill/video.mp4"
   },
   "seconds": 1472
+ },
+ {
+  "key": "2026-12-13-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-13T12:00:00+09:00",
+  "started": "2026-12-13T09:21:42.286763+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-13_1200_hong-changki-handwritten-letter/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-13_1200_hong-changki-handwritten-letter/video.mp4'"
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-133206/",
+   "https://pixabay.com/videos/id-19627/",
+   "https://pixabay.com/photos/paper-crumpled-texture-shadows-5985445/",
+   "https://pixabay.com/videos/id-5614/",
+   "https://pixabay.com/videos/id-165713/",
+   "https://pixabay.com/photos/letter-calligraphy-ink-written-447577/",
+   "https://pixabay.com/videos/id-24166/"
+  ],
+  "cc_clips": [],
+  "duration": 24.51,
+  "matches": [
+   0.97,
+   0.9,
+   0.9,
+   0.99,
+   0.99,
+   0.94,
+   0.94,
+   1.0,
+   1.0,
+   1.0,
+   0.95,
+   1.0,
+   0.92
+  ],
+  "sfx": 11,
+  "illustrations": 6,
+  "cuts": 13,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "결국 100억에 떠난 출루왕이 남긴 손편지 #shorts",
+  "source_post": "https://isplus.com/article/view/isp202612110009",
+  "facts_used": [
+   "일간스포츠 2026-12-11 '\"창기 트윈스 과분했다\" KIA로 떠난 홍창기의 삐뚤빼뚤 자필 고백': 10일 SNS에 자필 편지, 계약 소식 몇 시간 뒤, '수백 번 썼다 지웠다', 2015년 지명·2018년 첫 안타·2023년 우승, ''창기트윈스'라는 말이 늘 쑥스럽고 과분해서 티 내지는 못했지만, 사실 저도 그 말을 참 좋아했다', 'LG 트윈스에서 야구할 수 있어서 정말 행복했다' — https://isplus.com/article/view/isp202612110009",
+   "일간스포츠 2026-12-10 KIA 홍창기 4년 총액 100억(계약금 40억·연봉 40억·인센티브 20억), 출루율 1위 3회·골든글러브 2회 — https://isplus.com/article/view/isp202612100131",
+   "세계일보 2026-12-10 KIA 4년 100억(계약금 40억·연봉 40억·인센티브 20억), 홍창기 '나를 필요로 해주고 좋은 조건을 제시해 준 KIA 타이거즈 구단에 진심으로 감사드린다' — https://www.segye.com/newsView/20261210508164",
+   "2020년 연봉 3,800만 원(2021년 1억): OSEN 'FA까지 3년이나 남았는데…홍창기 연봉 5억1000만원' 검색 요약 — https://osen.co.kr/article/G1112259280",
+   "구글 급상승(한국) '홍창기 보상 선수' 100+ — inbox 2026-12-13 09:11 trends"
+  ],
+  "slug": "2026-12-13_1200_hong-changki-handwritten-letter",
+  "late": false,
+  "video_id": "sGHhGW64Ltc",
+  "url": "https://youtube.com/shorts/sGHhGW64Ltc",
+  "privacy": "private",
+  "scheduled_for": "2026-12-13T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b1deb062efac0defce9a27d",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-13T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-13_1200_hong-changki-handwritten-letter/video.mp4"
+  },
+  "seconds": 1522
  }
 ]
