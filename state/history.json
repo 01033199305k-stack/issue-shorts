@@ -13678,5 +13678,70 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-14_1800_pension-first-generation-26x/video.mp4"
   },
   "seconds": 1486
+ },
+ {
+  "key": "2026-12-15-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-15T07:00:00+09:00",
+  "started": "2026-12-15T04:46:29.484337+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-15_0700_banpo-playground-school-route/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-15_0700_banpo-playground-school-route/video.mp4', '-"
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-33889/",
+   "https://pixabay.com/photos/playground-play-structure-park-2618271/",
+   "https://pixabay.com/videos/id-83812/",
+   "https://pixabay.com/photos/hammer-weight-bodybuilding-3293961/",
+   "https://pixabay.com/videos/id-365403/",
+   "https://pixabay.com/photos/stop-sign-traffic-sign-road-6874064/"
+  ],
+  "cc_clips": [],
+  "duration": 27.75,
+  "matches": [
+   0.99,
+   0.93,
+   0.93,
+   0.96,
+   1.0,
+   1.0,
+   0.99,
+   0.99,
+   0.98,
+   1.0,
+   0.91
+  ],
+  "sfx": 10,
+  "illustrations": 8,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "현재 반포 아파트들이 놀이터 막는 진짜 이유 #shorts",
+  "source_post": "https://www.bobaedream.co.kr/view?code=best&No=1055137",
+  "facts_used": [
+   "주간경향 2026-12-14 '반포 천룡인 아파트 전쟁…분쟁 원인 거슬러 올라가 보니 ‘판레기’ 때문?': 12/14 X·스레드 게시물이 커뮤니티로 확산, 단지 내 어린이집 아이들이 옆 단지 놀이터에서 외부인이라 쫓겨났고 반발한 쪽이 아이들 통학로(잠원초 쪽문)를 막았다는 주장, 차단물 문구 '…사유지 외부인 출입금지', 2016-11-15 서울중앙지법 판결(2015-03-19 강남구 아파트 놀이터, 생후 16개월 비입주민 A양 손가락 사고, 안내문은 면책 사유 아님, 총 835만 1,884원) — https://weekly.khan.co.kr/article/202612142128011/",
+   "주간경향 2020-07-24 '(6)어린이집·키즈카페에서 아이가 다치면': 같은 사고, '외부인 사용 중 사고는 책임지지 않는다' 안내판, 입주민 아닌 사람의 놀이터 이용은 예상 가능, 총 840여만 원 배상 — https://weekly.khan.co.kr/article/202007241602191",
+   "보배드림 베스트 2026-12-14 '반포 원베일리 vs 래미안퍼스티지 단지간 싸움남' 댓글 33·조회 9,702, 베스트 댓글 '놀이터도 같은 단지 아니면 못놀게 하는 세상이라..' — https://www.bobaedream.co.kr/view?code=best&No=1055137",
+   "파이낸셜뉴스 2026-05-19 '\"관리비도 안 내면서\"…아파트 놀이터 외부 어린이 출입금지, 너무 각박한가요?': 누리꾼 반응 '다른 아파트 아이가 와서 놀다 다치면 누가 책임지냐' — https://www.fnnews.com/news/202605190855040994"
+  ],
+  "slug": "2026-12-15_0700_banpo-playground-school-route",
+  "late": false,
+  "video_id": "SXcoypp6TGU",
+  "url": "https://youtube.com/shorts/SXcoypp6TGU",
+  "privacy": "private",
+  "scheduled_for": "2026-12-14T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b204ed2b27f954c3b082ed7",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-14T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-15_0700_banpo-playground-school-route/video.mp4"
+  },
+  "seconds": 1855
  }
 ]
