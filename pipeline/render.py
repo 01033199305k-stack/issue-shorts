@@ -260,6 +260,7 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
         grok_f = pool.submit(grokclips.fetch, script.get("_key", ""), script, work_dir / "grok")
         muse, grok = muse_f.result(), grok_f.result()
     muse_used = set()
+    grok_used = set()
     for i, (vis, (st, en)) in enumerate(zip(visuals, times)):
         qs = (vis or {}).get("video") or []
         clip = None
@@ -273,6 +274,7 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
             continue
         if i in grok and (clip := grokclips.clip_frames(grok[i], en - st + motion.LEAD + 0.2, work_dir / f"grok_{i:02d}",
                                                          motion.FPS)):
+            grok_used.add(i)
             clips.append(clip)
             continue
         if (ph := (vis or {}).get("photo")):   # the real photo an agency released beats any stock footage
@@ -370,7 +372,9 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
     if sound.get("skipped") or sound.get("error"):
         print(f"  소리 검수 건너뜀: {sound.get('skipped') or sound.get('error')}")
     return {"sound_qa": sound, "open_bg": open_bg, "quote_voices": n_voiced,
-            "muse_scenes": sorted(muse_used),
+            "muse_scenes": sorted(muse_used), "grok_scenes": sorted(grok_used),
+            # a photoreal AI re-enactment that actually rendered -> YouTube synthetic disclosure
+            "contains_synthetic_media": bool(muse_used or grok_used),
             "stock_clips": [c["url"] for i, c in enumerate(clips) if c and not (open_bg and i == 0)],
             "cc_clips": [{"url": c["url"], "by": c["by"], "license": c["license"]} for i, c in enumerate(clips)
                          if c and c.get("license") and not (open_bg and i == 0)], "duration": round(cursor, 2), "matches": [round(r.match, 2) for r in results],

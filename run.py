@@ -172,8 +172,11 @@ def main() -> int:
         # 설명란 외부 링크는 '스팸·현혹' 정책으로 영상이 삭제된 적 있어 URL·출처 줄은 전부 제거한다
         desc = re.sub(r"https?://\S+", "", yt["description"])
         desc = "\n".join(l.rstrip() for l in desc.splitlines() if not l.lstrip().startswith("출처"))
+        # photoreal AI re-enactment actually rendered -> disclose as synthetic media
+        synthetic = bool(stats.get("contains_synthetic_media"))
+        record["contains_synthetic_media"] = synthetic
         res = upload.upload(str(video), yt["title"], desc, yt["tags"], publish_at,
-                            private_only=late)
+                            private_only=late, contains_synthetic_media=synthetic)
         record["late"] = late
         record.update({"video_id": res["id"], "url": res["url"], "privacy": res["privacy"],
                        "scheduled_for": res["publish_at"]})

@@ -38,13 +38,16 @@ V_BG = ["white", "sky", "beach", "room", "city", "paper", "night", "red"] + [x f
 V_SIZE = ["s", "m", "l", "xl"]
 
 
-# 2026-11-10: Grok scenes stay obviously drawn - a photoreal clip of a real event would need YouTube's
-# altered/synthetic label, and real faces/brands/words don't belong in a re-enactment.
-# Muse scenes follow the same rule: they are checked re-enactments, never a likeness, a brand,
-# or a document whose generated words a viewer might read as evidence.
+# 2026-12-14: generated scenes are photoreal fictional re-enactments. Photoreal wording
+# (photorealistic / realistic / live-action / cinematic photo) is allowed, but only for an
+# invented person: never a real person's likeness or name, a brand, or readable words a
+# viewer might read as evidence. Footage-of-record wording (news/CCTV/dashcam) stays banned
+# because it claims the clip is the actual event. When a generated scene actually renders,
+# run.py sets YouTube's containsSyntheticMedia disclosure on upload.
 GENERATED_BAD = re.compile(
-    r"photo ?real|realistic|real[- ]life|live[- ]action|cinematic photo|documentary|news footage|"
+    r"documentary|news footage|"
     r"cctv|bodycam|dashcam|celebrity|famous|public figure|real person|actual person|influencer|"
+    r"likeness of|lookalike|look-alike|resembling|"
     r"politician|logo|brand|trademark|watermark|readable (?:text|words?|letters?)|"
     r"\b(?:text|lettering)\s+(?:on|in|across)\b|\b(?:words?|letters?)\s+(?:on|across)\b|"
     r"\b(?:typography|signage|subtitles?|captions?)\b|"
@@ -105,8 +108,8 @@ def _check_visual(i: int, v: dict) -> list[str]:
         if not (isinstance(gp, str) and 15 <= len(gp.split()) <= 90 and re.fullmatch(r"[ -~]+", gp)):
             p.append(f"segment {i}: grok must be {{\"prompt\": \"<15-90 English words>\"}}, got {gk!r}")
         elif _generated_bad(gp):
-            p.append(f"segment {i}: grok prompt asks for {_generated_bad(gp).group(0)!r} - webtoon 2D only, no real "
-                     "people/brands/text (a realistic AI clip of a real event needs a synthetic-media label)")
+            p.append(f"segment {i}: grok prompt asks for {_generated_bad(gp).group(0)!r} - photoreal fictional "
+                     "re-enactment only, no real person's likeness, brands or readable text")
     ms = v.get("muse")   # musescenes.py: a checked Muse image/video for a hard-to-source scene
     if ms is not None:
         if not isinstance(ms, dict) or set(ms) - {"prompt", "kind", "character"}:
@@ -117,8 +120,9 @@ def _check_visual(i: int, v: dict) -> list[str]:
             if not (isinstance(mp, str) and 15 <= len(mp.split()) <= 90 and re.fullmatch(r"[ -~]+", mp)):
                 p.append(f"segment {i}: muse prompt must be 15-90 English words, got {mp!r}")
             elif _generated_bad(mp):
-                p.append(f"segment {i}: muse prompt asks for {_generated_bad(mp).group(0)!r} - drawn re-enactment only, "
-                         "no real people/brands/readable text (facts belong in doc/sms/price props)")
+                p.append(f"segment {i}: muse prompt asks for {_generated_bad(mp).group(0)!r} - photoreal fictional "
+                         "re-enactment only, no real person's likeness/brands/readable text "
+                         "(facts belong in doc/sms/price props)")
             if ms.get("kind", "image") not in ("image", "video"):
                 p.append(f"segment {i}: muse kind must be image or video, got {ms.get('kind')!r}")
             ch = ms.get("character")
