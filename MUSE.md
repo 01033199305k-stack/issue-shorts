@@ -21,17 +21,19 @@ Claude 루틴과 Muse가 썰가챠의 구하기 힘든 장면을 주고받는 �
   ],
   "video": ["empty restaurant winter", "restaurant tables night"],
   "muse": {
-    "prompt": "Medium shot inside a small Korean restaurant on a cold December evening, a fictional owner in his fifties with short gray hair and a dark green apron holding a disposable heat pack beside empty tables, worried expression, warm window light against blue winter dusk, slow push in, no text, no logo",
+    "prompt": "Photorealistic waist-up shot inside a small Korean restaurant on a cold December evening, a fictional owner in his fifties with short gray hair and a dark green apron holding a disposable heat pack beside empty tables, mildly worried expression, warm window light against blue winter dusk, slow push in, no text, no logo",
     "kind": "image",
     "character": "fictional Korean restaurant owner in his fifties, short gray hair, dark green apron"
   }
 }
 ```
 
-- `prompt`: 영어 15~90단어. 샷 종류, 가상의 인물 외형, 행동 또는 표정 하나, 한국 맥락의 장소·소품, 조명, 카메라 움직임을 적는다.
+- `prompt`: 영어 15~90단어. **실사 재연이 기본이다** (`photorealistic`·`realistic`·`live-action` 같은 표현 허용). 샷 종류, 가상의 인물 외형, 행동 또는 표정 하나, 한국 맥락의 장소·소품, 조명, 카메라 움직임을 적는다.
 - `kind`: 정적인 소품·표정·대비 장면은 `image`, 행동이 이야기의 핵심일 때만 `video`.
 - `character`: 같은 인물이 여러 장면에 나오면 나이대·머리·옷을 같은 문구로 반복한다. 실존 인물의 이름이나 닮은 얼굴을 요구하지 않는다.
-- 브랜드, 로고, 읽을 수 있는 글자, 실사처럼 보이는 표현은 넣지 않는다. 금액·날짜·문구 같은 사실은 생성 이미지에 맡기지 않고 기존 `doc`·`sms`·`price` 소품으로 보여준다.
+- **구도·표정 기준**: 전신 정면 포즈와 엄지척은 금지한다. 허리 위 구도를 중심으로, 카메라를 의식하지 않는 자연스러운 행동·표정을 쓴다. 놀람·분노 같은 표정 강도는 한 단계 낮춘다 (과장된 눈·입은 반려 사유). 실제 한국 장소 디테일(골목, 전봇대, 편의점 유리창, 작은 트럭 등)을 넣되 간판 글자는 흐릿하게 둔다.
+- 실존 인물 닮음·실명, 브랜드, 로고, 읽을 수 있는 글자는 넣지 않는다. 뉴스·CCTV·블랙박스처럼 실제 사건 영상으로 오해될 표현도 금지한다. 금액·날짜·문구 같은 사실은 생성 이미지에 맡기지 않고 기존 `doc`·`sms`·`price` 소품으로 보여준다.
+- 실사 AI 장면이 실제로 렌더링된 영상은 업로드 때 유튜브 합성 콘텐츠 표시(`status.containsSyntheticMedia`)가 자동으로 켜진다. 화면 구석 `재연` 표시도 그대로 유지한다.
 - `items`와 `video`/`pic` 폴백은 평소대로 채운다. Muse 자산이 실제로 쓰인 장면에서만 범용 `illust`·`crowd`·`emoji`·`text` 오버레이가 빠지고, `doc`·`sms`·`price`·`warn` 정보 소품은 남는다.
 - 한 영상에 Muse 장면은 최대 4개, Grok과 합쳐도 최대 4개다. Grok의 기존 최대 2개 규칙은 그대로다.
 
@@ -86,7 +88,8 @@ python tools/muse_upload.py --key 2026-12-14-1800 scene_03.jpg scene_07.mp4
 - 읽을 수 있는 글자, 로고, 실존 인물처럼 보이는 얼굴이 없는가.
 - 손가락, 얼굴, 소품 형태가 깨지지 않았는가.
 - 핵심 인물과 소품이 패널 가장자리나 자막 영역에서 잘리지 않는가.
-- 그림체가 다른 장면과 지나치게 동떨어지지 않는가.
+- 전신 정면 포즈·엄지척·과장된 표정이 아닌가. 허리 위 구도와 자연스러운 행동인가.
+- 실사 질감(피부·옷·장소 디테일)이 다른 장면과 지나치게 동떨어지지 않는가.
 
 하나라도 크게 어긋나면 다시 만들거나 그 장면을 빼고 폴백을 쓴다. 틀린 장면을 억지로 넣는 것보다 기존 화면이 낫다. 화면 구석 표시는 실제 사건 영상이 아니라는 뜻으로 기존 Grok 장면과 같은 `재연`을 쓴다.
 

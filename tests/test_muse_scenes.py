@@ -14,9 +14,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
 
+import datetime as dt
+
 import musescenes
 import rules
 import muse_upload
+import upload
 
 
 PROMPT = (
@@ -74,6 +77,50 @@ class RulesTest(unittest.TestCase):
 
         problems = rules.lint(script_with(muse_indexes=(0,)))
         self.assertTrue(any("opening post card takes no muse scene" in p for p in problems))
+
+
+PHOTOREAL = (
+    "Photorealistic waist-up shot in a narrow Seoul alley on a winter afternoon, "
+    "a fictional man in his forties with short black hair wearing a red hoodie "
+    "and beige wide pants, glancing at his phone with a mild amused expression, "
+    "small parked truck and convenience store window behind him, natural light, "
+    "slow push in, no text, no logo"
+)
+
+
+class PhotorealRulesTest(unittest.TestCase):
+    def test_photoreal_fictional_reenactment_is_allowed(self):
+        v = visual({"prompt": PHOTOREAL, "kind": "image",
+                    "character": "fictional Korean man in his forties, short black hair, red hoodie"})
+        self.assertEqual([], rules._check_visual(3, v))
+        v = visual(grok=True)
+        v["grok"] = {"prompt": PHOTOREAL}
+        self.assertEqual([], rules._check_visual(3, v))
+
+    def test_likeness_and_footage_of_record_still_rejected(self):
+        for bad in ("a famous celebrity in a red hoodie",
+                    "the likeness of a real person smiling",
+                    "cctv footage of a man in an alley",
+                    "news footage of a restaurant owner",
+                    "readable text on a shop sign"):
+            prompt = PHOTOREAL.replace("a fictional man in his forties", bad)
+            with self.subTest(bad=bad):
+                v = visual({"prompt": prompt, "kind": "image"})
+                self.assertTrue(any("muse" in p for p in rules._check_visual(3, v)))
+
+
+class SyntheticDisclosureTest(unittest.TestCase):
+    def test_metadata_sets_contains_synthetic_media(self):
+        now = dt.datetime(2026, 12, 14, tzinfo=dt.timezone.utc)
+        meta = upload.video_metadata("제목", "설명", ["태그"], now + dt.timedelta(hours=3),
+                                     contains_synthetic_media=True, now=now)
+        self.assertIs(True, meta["status"]["containsSyntheticMedia"])
+        self.assertEqual("private", meta["status"]["privacyStatus"])  # scheduled
+        self.assertIn("publishAt", meta["status"])
+
+        meta = upload.video_metadata("제목", "설명", [], None, now=now)
+        self.assertIs(False, meta["status"]["containsSyntheticMedia"])
+        self.assertEqual("public", meta["status"]["privacyStatus"])
 
 
 class MuseScenesTest(unittest.TestCase):
@@ -322,6 +369,8 @@ class RenderPriorityTest(unittest.TestCase):
                 self.assertEqual("muse", captured["clips"][1]["source"])
                 self.assertEqual(["doc"], [it["type"] for it in captured["visuals"][1]["items"]])
             # Segment 2's Muse asset is corrupt, so Grok fallback and all items remain.
+            self.assertEqual([2], result["grok_scenes"])
+            self.assertIs(True, result["contains_synthetic_media"])
             self.assertEqual("grok-scene_02", captured["clips"][2]["id"])
             self.assertEqual(["illust", "emoji", "doc"],
                              [it["type"] for it in captured["visuals"][2]["items"]])

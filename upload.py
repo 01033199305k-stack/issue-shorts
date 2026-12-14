@@ -35,13 +35,17 @@ def access_token() -> str:
         raise RuntimeError("token refresh -> %d %s" % (ex.code, ex.read()[:200]))
 
 
-def upload(video_path: str, title: str, description: str, tags: list[str],
-           publish_at: dt.datetime | None, private_only: bool = False) -> dict:
-    """publish_at: aware datetime; None or past -> public now.
-    private_only: park it as private with no schedule (the slot was missed by
-    hours - the operator decides in YouTube Studio)."""
-    now = dt.datetime.now(dt.timezone.utc)
-    status = {"selfDeclaredMadeForKids": False}
+def video_metadata(title: str, description: str, tags: list[str],
+                   publish_at: dt.datetime | None, private_only: bool = False,
+                   contains_synthetic_media: bool = False,
+                   now: dt.datetime | None = None) -> dict:
+    """The videos.insert body. contains_synthetic_media is YouTube's altered/
+    synthetic disclosure (status.containsSyntheticMedia): run.py sets it when a
+    photoreal AI re-enactment scene (Muse or Grok) actually rendered, which is
+    the realistic generated scene YouTube requires creators to disclose."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    status = {"selfDeclaredMadeForKids": False,
+              "containsSyntheticMedia": bool(contains_synthetic_media)}
     if private_only:
         status["privacyStatus"] = "private"
     elif publish_at and publish_at > now + dt.timedelta(minutes=2):   # 긴급 대본은 3분 뒤 예약
@@ -49,12 +53,22 @@ def upload(video_path: str, title: str, description: str, tags: list[str],
         status["publishAt"] = publish_at.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     else:
         status["privacyStatus"] = "public"
-    meta = {
+    return {
         "snippet": {"title": title[:100], "description": description[:4900],
                     "tags": tags[:15], "categoryId": "24",          # 엔터테인먼트
                     "defaultLanguage": "ko", "defaultAudioLanguage": "ko"},
         "status": status,
     }
+
+
+def upload(video_path: str, title: str, description: str, tags: list[str],
+           publish_at: dt.datetime | None, private_only: bool = False,
+           contains_synthetic_media: bool = False) -> dict:
+    """publish_at: aware datetime; None or past -> public now.
+    private_only: park it as private with no schedule (the slot was missed by
+    hours - the operator decides in YouTube Studio)."""
+    meta = video_metadata(title, description, tags, publish_at, private_only,
+                          contains_synthetic_media)
     with open(video_path, "rb") as fp:
         video = fp.read()
     auth = {"Authorization": "Bearer " + access_token()}
@@ -83,4 +97,5 @@ def upload(video_path: str, title: str, description: str, tags: list[str],
     vid = res["id"]
     return {"id": vid, "url": "https://youtube.com/shorts/" + vid,
             "privacy": res.get("status", {}).get("privacyStatus"),
-            "publish_at": res.get("status", {}).get("publishAt")}
+            "publish_at": res.get("status", {}).get("publishAt"),
+            "contains_synthetic_media": res.get("status", {}).get("containsSyntheticMedia")}
