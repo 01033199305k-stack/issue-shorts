@@ -13743,5 +13743,74 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-15_0700_banpo-playground-school-route/video.mp4"
   },
   "seconds": 1855
+ },
+ {
+  "key": "2026-12-15-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-15T12:00:00+09:00",
+  "started": "2026-12-15T09:21:07.071783+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-15_1200_kondae-angelinus-meeting-spot-closed/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-15_1200_kondae-angelinus-meeting-spot-closed/"
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-118868/",
+   "https://pixabay.com/photos/tuba-music-store-musical-instrument-388989/",
+   "https://pixabay.com/videos/id-201947/",
+   "https://pixabay.com/videos/id-233024/",
+   "https://pixabay.com/photos/glass-facade-building-architecture-8016589/",
+   "https://pixabay.com/videos/id-17338/",
+   "https://pixabay.com/photos/coffee-coffee-cup-cup-drink-beans-2714970/"
+  ],
+  "cc_clips": [],
+  "duration": 26.73,
+  "matches": [
+   0.97,
+   0.97,
+   0.92,
+   0.92,
+   0.95,
+   0.98,
+   0.92,
+   0.92,
+   1.0,
+   0.92,
+   1.0
+  ],
+  "sfx": 10,
+  "illustrations": 7,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "출구 / 약속 (55)"
+  ],
+  "title": "결국 22년 만에 문 닫은 건대 약속 장소 #shorts",
+  "source_post": "https://n.news.naver.com/article/277/0005856171",
+  "facts_used": [
+   "마이데일리 2026-12-14 '건대 앞 22년 지킨 엔제리너스 건대역점, 결국 간판 내렸다': 13일 오후 6시 영업 종료(임대차 계약 만료), 2014년 927개 → 현재 240여 개, 2023년 376 → 2024년 297 → 249(2년 새 33.8%), 메가커피 4,500호점 넘어섬, 롯데GRS '인근 매장으로 이전할 계획은 없다' — https://www.mydaily.co.kr/page/view/2026121417495189503",
+   "진일보(연합뉴스) 2026-12-14 '건대 만남의 장소 엔제리너스 22년 만에 폐점': 2004년 '자바커피'로 개점, 2006년 12월 엔제리너스로 변경, 메가MGC커피 2015년 홍대 1호점 → 10월 1일 4500호점 돌파 — https://www.jnilbo.com/news/articleView.html?idxno=90000093181",
+   "인사이트 2026-12-14: 2004년 자바커피, 2006년 12월 간판 변경, 927개 → 240여 개, 이전·전환 계획 없음 — https://www.insight.co.kr/news/586075",
+   "네이버 댓글 많은 기사 아시아경제 '900개 넘던 매장 70% 이상 사라졌다…저가 커피에 밀린 토종 브랜드' — https://n.news.naver.com/article/277/0005856171",
+   "댓글: 에펨코리아 포텐 '건대 사거리에 있는 엔제리너스 매장 최신 근황' 댓글 '약속장소 그 자체인데' (https://www.fmkorea.com/best/10649251343), 개드립 '저가커피에 밀린 1세대 커피... 엔제리너스 건대역점 22년만에 폐점' 댓글 '이제 건대입구역 몇 번 출구에서 보자고 해야 하나' (https://www.dogdrip.net/739577270) — 웹 검색 요약에서 확인"
+  ],
+  "slug": "2026-12-15_1200_kondae-angelinus-meeting-spot-closed",
+  "late": false,
+  "video_id": "-5qpV5v8fmM",
+  "url": "https://youtube.com/shorts/-5qpV5v8fmM",
+  "privacy": "private",
+  "scheduled_for": "2026-12-15T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b20901ecc963722843e2649",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-15T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-15_1200_kondae-angelinus-meeting-spot-closed/video.mp4"
+  },
+  "seconds": 2093
  }
 ]
