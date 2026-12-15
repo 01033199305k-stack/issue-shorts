@@ -13812,5 +13812,72 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-15_1200_kondae-angelinus-meeting-spot-closed/video.mp4"
   },
   "seconds": 2093
+ },
+ {
+  "key": "2026-12-15-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-15T18:00:00+09:00",
+  "started": "2026-12-15T15:18:25.114756+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-15_1800_osaka-apartment-datacenter-hot-tapwater/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-15_1800_osaka-apartment-datacenter-hot-tap"
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/photos/tap-black-faucet-kitchen-sink-791172/",
+   "https://pixabay.com/videos/id-240062/",
+   "https://pixabay.com/videos/id-124947/",
+   "https://pixabay.com/videos/id-1192/",
+   "https://pixabay.com/photos/office-notes-notepad-entrepreneur-620817/",
+   "https://pixabay.com/videos/id-14907/",
+   "https://pixabay.com/photos/yemeni-lava-hot-steam-fire-81175/"
+  ],
+  "cc_clips": [],
+  "duration": 25.84,
+  "matches": [
+   0.97,
+   0.93,
+   0.96,
+   0.97,
+   0.87,
+   0.87,
+   1.0,
+   0.92,
+   0.92,
+   0.96,
+   0.96,
+   0.98
+  ],
+  "sfx": 11,
+  "illustrations": 7,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "지하에 데이터센터 들인 일본 아파트의 수돗물 #shorts",
+  "source_post": "https://n.news.naver.com/article/277/0005856365",
+  "facts_used": [
+   "아시아경제 2026-12-15 '앗 뜨거! 45도 수돗물이 콸콸…아파트 지하에 데이터센터 들어서자 이상 현상 잇따라': 오사카시 히가시요도가와구 약 1,400가구, 지난해 12월 가동, 어린이집 에어컨 19도에 실내 28도, 정형외과 수돗물 40도 가까이·여름 45도 초과, 바깥 14도일 때 환기구 주변 31도, 와인 코르크 밀려 나옴, 업체 병원 수돗물 인과 일부 인정·가동 중단 계획 없음 — https://view.asiae.co.kr/article/2026121509060800659",
+   "헤럴드경제 2026-12-14 '데이터센터 생기자…갑자기 45도 수돗물 콸콸 난리난 日 아파트': 1,400가구, 2025년 12월 가동, 1층 보육원·정형외과, 수돗물 약 40도·여름 45도 초과, 에어컨 19도·실내 28도, 와인 코르크 — https://biz.heraldcorp.com/article/10969158",
+   "MBS뉴스(일본) 2026-12: 클리닉 수돗물 '곧 40도'·여름 45도 초과, 술가게 외기 14도·통기구 31도, 운영사 '클리닉 수온 상승은 데이터센터와 인과관계 있었다', 가동 정지는 생각하지 않음 — https://topics.smt.docomo.ne.jp/article/mbs_news/region/mbs_news-3150776",
+   "네이버 댓글 많은 기사 아시아경제 — https://n.news.naver.com/article/277/0005856365"
+  ],
+  "slug": "2026-12-15_1800_osaka-apartment-datacenter-hot-tapwater",
+  "late": false,
+  "video_id": "EGSTlRcw3Z0",
+  "url": "https://youtube.com/shorts/EGSTlRcw3Z0",
+  "privacy": "private",
+  "scheduled_for": "2026-12-15T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b20e198a5cb3e7f610b3e53",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-15T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-15_1800_osaka-apartment-datacenter-hot-tapwater/video.mp4"
+  },
+  "seconds": 1513
  }
 ]
