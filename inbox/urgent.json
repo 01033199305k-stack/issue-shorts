@@ -1,13 +1,62 @@
 {
- "detected_at": "2026-12-14T17:45+09:00",
+ "detected_at": "2026-12-15T09:13+09:00",
  "candidates": [
   {
-   "kind": "community",
-   "title": "티모시샬라메 한국 의상 표절 논란",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77733498",
-   "board": "루리웹 베스트",
-   "why": "커뮤니티 3곳 동시 화제",
-   "news": []
+   "kind": "news",
+   "title": "靑관계자 “한준호 철회한다고 지지율 안올라”…속전속결 임명",
+   "url": "https://n.news.naver.com/article/020/0003769827",
+   "press": "동아일보",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "KBS",
+     "title": "정부여당, 우려에도 속전속결 한준호 임명…야 “대국민 선전포고”",
+     "url": "https://n.news.naver.com/article/056/0012312981"
+    },
+    {
+     "press": "YTN",
+     "title": "이 대통령, 한준호 장관 임명...속전속결로 순방지서 결론",
+     "url": "https://n.news.naver.com/article/052/0002446717"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "한준호, 임명 하루 전 모교 원광보건대 방문…'손가락 하트' 기념사진",
+   "url": "https://n.news.naver.com/article/437/0000525554",
+   "press": "JTBC",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "파이낸셜뉴스",
+     "title": "한준호, 장관 임명 전날 원광보건대 총동문회 찾아가 \"송구\"",
+     "url": "https://n.news.naver.com/article/014/0005619170"
+    },
+    {
+     "press": "한국경제",
+     "title": "한준호, 임명 전날 원광보건대 방문…15일 공식 업무 돌입",
+     "url": "https://n.news.naver.com/article/015/0005365705"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "순방 중 한준호 전격 임명…오늘 공식 업무 시작",
+   "url": "https://n.news.naver.com/article/055/0001410540",
+   "press": "SBS",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "MBC",
+     "title": "순방 중 장관 임명‥한준호 오늘부터 공식 업무",
+     "url": "https://n.news.naver.com/article/214/0001542119"
+    },
+    {
+     "press": "한국경제",
+     "title": "한준호, 임명 전날 원광보건대 방문…15일 공식 업무 돌입",
+     "url": "https://n.news.naver.com/article/015/0005365705"
+    }
+   ]
   }
  ]
 }
