@@ -13879,5 +13879,71 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-15_1800_osaka-apartment-datacenter-hot-tapwater/video.mp4"
   },
   "seconds": 1513
+ },
+ {
+  "key": "2026-12-16-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-16T07:00:00+09:00",
+  "started": "2026-12-16T04:19:19.969281+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-16_0700_tax-debtor-upstairs-closet-luxury/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-16_0700_tax-debtor-upstairs-closet-luxury/video."
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/photos/chairs-conference-room-empty-2181919/",
+   "https://pixabay.com/videos/id-336755/",
+   "https://pixabay.com/videos/id-1980/",
+   "https://pixabay.com/videos/id-20459/",
+   "https://pixabay.com/videos/id-751/",
+   "https://pixabay.com/photos/clothes-hangers-coat-hangers-582212/"
+  ],
+  "cc_clips": [],
+  "duration": 25.07,
+  "matches": [
+   0.95,
+   0.94,
+   0.97,
+   0.97,
+   0.98,
+   0.98,
+   0.97,
+   0.97,
+   1.0,
+   0.98,
+   0.98,
+   0.89
+  ],
+  "sfx": 11,
+  "illustrations": 7,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "세금 10년 안 냈다는 체납자 옷방의 9억 #shorts",
+  "source_post": "https://n.news.naver.com/article/662/0000110714",
+  "facts_used": [
+   "세계일보 2026-12-15 '세탁 바구니에 현금 5000만원 은닉하고, 개문도 거부…국세청, 고액체납자 914명 집중 추적': 상가 건물 양도 후 양도소득세 수십억 원 체납, 10년 넘게 자진납부 없음, 체납관리단 방문 실태확인 거부, 부부가 주민등록상 주소지에 살지 않고 배우자 소유 아파트 같은 동 위층을 임차해 거주, 휴대전화로 개문 요청하자 거주 사실 부인하며 거부, 장시간 설득에도 응하지 않아 강제개문, 경찰 입회 하에 야간까지 수색, 옷방에서 명품가방·시계·신발 등 60점 9억 원 상당 압류, 사진 국세청 제공 — https://www.segye.com/newsView/20261215507831",
+   "조세금융신문 2026-12-15 '무조건 문 못 열어준다는 고액체납자…세탁바구니에 돈다발‧무더기 명품': 상가 건물 매각 소득 미신고, 수십억 원 체납, 10년 넘게 자진납부 전혀 없음, 배우자 소유 아파트와 같은 동 위층 아파트 임차 거주, 강한 개문 거부에 경찰 불러 강제 개문, 옷방에서 명품가방·시계·신발 등 60점 9억 원 압류, [자료=국세청] — https://www.tfmedia.co.kr/news/article.html?no=209770",
+   "부산일보·SBS Biz 2026-12-15 국세청 고액체납자 914명 재산추적조사 발표 — https://www.busan.com/view/busan/view.php?code=2026121511045443471 , https://biz.sbs.co.kr/article/20000352827",
+   "네이버 댓글 많은 기사 농민신문 '세금 10년 넘게 안 냈는데…옷방 열자 9억원어치 명품 우르르' — https://n.news.naver.com/article/662/0000110714"
+  ],
+  "slug": "2026-12-16_0700_tax-debtor-upstairs-closet-luxury",
+  "late": false,
+  "video_id": "X8ilQQQRXKA",
+  "url": "https://youtube.com/shorts/X8ilQQQRXKA",
+  "privacy": "private",
+  "scheduled_for": "2026-12-15T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2198ff5356aafa371de1d5",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-15T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-16_0700_tax-debtor-upstairs-closet-luxury/video.mp4"
+  },
+  "seconds": 1610
  }
 ]
