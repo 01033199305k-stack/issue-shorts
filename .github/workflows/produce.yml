@@ -156,6 +156,8 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_TIKTOK_CHANNEL_ID: ${{ vars.BUFFER_TIKTOK_CHANNEL_ID }}
           GITHUB_TOKEN: ${{ github.token }}
+          # Muse 장면은 그림 전용 저장소에서 받는다 (2026-12-16: Muse 토큰이 이 저장소에 쓰지 못하게 분리)
+          MUSE_ASSETS_REPO: 01033199305k-stack/issue-shorts-muse
           PYTHONUNBUFFERED: "1"
           FILES: ${{ steps.find.outputs.files }}
           SLOT: ${{ inputs.slot || 'auto' }}
