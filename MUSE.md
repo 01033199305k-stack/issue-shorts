@@ -52,7 +52,7 @@ Claude 루틴과 Muse가 썰가챠의 구하기 힘든 장면을 주고받는 �
 Muse VM의 GitHub 커넥터는 UTF-8 텍스트만 푸시할 수 있어 바이너리 장면을 직접 올릴 수 없다. 그래서 장면을 base64 텍스트로 바꿔 전용 브랜치에 올린다.
 
 - 브랜치: `muse-assets` (환경변수 `MUSE_ASSETS_BRANCH`로 변경 가능)
-- 저장소: 기본 `01033199305k-stack/issue-shorts` (환경변수 `MUSE_ASSETS_REPO`로 변경 가능)
+- 저장소: **`01033199305k-stack/issue-shorts-muse`** (그림 전용 공개 저장소, `produce.yml`의 `MUSE_ASSETS_REPO`). 2026-12-16부터 Muse는 이 저장소 하나에만 쓸 수 있는 전용 토큰으로 올린다. GitHub 커넥터의 승인 창이 새벽 회차를 막았고, `issue-shorts`에 쓰기 권한을 주면 대본·코드·영상 공개까지 건드릴 수 있어서 저장소를 나눴다. 코드 기본값(`issue-shorts`)은 환경변수가 없을 때만 쓰인다.
 - 경로: `<script-key>/start.json`, `<script-key>/scene_XX.jpg.b64` (또는 `.png.b64` / `.mp4.b64`), `<script-key>/done.json`
 - 렌더러는 `raw.githubusercontent.com`으로 가져와 base64를 디코딩한 뒤 기존 이미지/영상 변환과 깨진 자산 검사를 거친다. 디코딩 실패, 디코딩 후 25MB 초과, 잘못된 파일 이름은 그 장면만 폴백한다.
 - 한 번의 푸시로 `start.json`과 장면, `done.json`이 함께 도착해도 동작한다. 다만 생성이 오래 걸리면 `start.json`만 먼저 푸시해 렌더러 대기를 연장한다.
