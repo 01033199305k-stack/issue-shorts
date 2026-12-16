@@ -1,45 +1,21 @@
 {
- "generated_at": "2026-12-16T09:12+09:00",
+ "generated_at": "2026-12-16T11:39+09:00",
  "warnings": [
   "에펨 포텐: HTTPError HTTP Error 430: Unknown",
-  "개드립: HTTPError HTTP Error 403: Forbidden"
+  "개드립: HTTPError HTTP Error 403: Forbidden",
+  "루리웹 베스트: URLError <urlopen error timed out>",
+  "엠팍 불펜: RemoteDisconnected Remote end closed connection without response"
  ],
  "posts": [
   {
-   "title": "연세대 부정행위 사태 레전드",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77750430",
-   "views": 35426,
-   "comments": 59,
-   "board": "루리웹 베스트",
-   "heat": 0.967741935483871,
-   "also_on": [
-    "더쿠"
-   ],
-   "score": 1.468,
-   "news": []
-  },
-  {
-   "title": "오늘자 연세대 부정행위 사태 레전드",
-   "url": "https://theqoo.net/hot/4437258051",
-   "views": 73401,
-   "comments": 276,
-   "board": "더쿠 HOT",
-   "heat": 0.65,
-   "also_on": [
-    "루리웹"
-   ],
-   "score": 1.15,
-   "news": []
-  },
-  {
    "title": "김혜경 여사 명품 착용 논란",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055495",
-   "views": 2320,
-   "comments": 17,
+   "views": 0,
+   "comments": 48,
    "board": "보배드림 베스트",
-   "heat": 0.8181818181818182,
+   "heat": 0.9130434782608695,
    "also_on": [],
-   "score": 1.118,
+   "score": 1.213,
    "in_news": "동아일보",
    "news": [
     {
@@ -49,10 +25,44 @@
    ]
   },
   {
-   "title": "[국갤] [조원] 민주 35.2%, 국힘 43.5%..양당 최대격차",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489375&_dcbest=1&page=1",
-   "views": 2862,
-   "comments": 112,
+   "title": "[중갤] 김혜경 여사, G20서 '명품 치장' 의혹 일축…알고 보니 성수동 5만원대 구두·남대문 팔찌",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489395&_dcbest=1&page=1",
+   "views": 4320,
+   "comments": 130,
+   "board": "디시 실베",
+   "heat": 0.8367346938775511,
+   "also_on": [],
+   "score": 1.137,
+   "in_news": "경기일보",
+   "news": [
+    {
+     "url": "https://n.news.naver.com/article/666/0000136858",
+     "headline": "김혜경 여사 G20 명품 논란에 청와대 “성수동 구두·남대문 팔찌 착용”"
+    }
+   ]
+  },
+  {
+   "title": "[단독] 서초소방서 소방관 2명, 미성년자 성폭행 혐의 입건",
+   "url": "https://theqoo.net/hot/4437288812",
+   "views": 42617,
+   "comments": 346,
+   "board": "더쿠 HOT",
+   "heat": 0.75,
+   "also_on": [],
+   "score": 1.05,
+   "in_news": "노컷뉴스",
+   "news": [
+    {
+     "url": "https://n.news.naver.com/article/079/0004220658",
+     "headline": "[단독] 서초소방서 소방관 2명, 미성년자 성폭행 혐의 입건"
+    }
+   ]
+  },
+  {
+   "title": "[미갤] 와 트럼프 겁나 똑똑하네ㄷㄷㄷ",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489397&_dcbest=1&page=1",
+   "views": 13089,
+   "comments": 264,
    "board": "디시 실베",
    "heat": 1.0,
    "also_on": [],
@@ -62,7 +72,7 @@
   {
    "title": "그 시절, 우리가 사랑했던 디시인사이드...manhwa",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17806&page=1",
-   "views": 149569,
+   "views": 149581,
    "comments": 927,
    "board": "디시 HIT",
    "heat": 1.0,
@@ -71,10 +81,10 @@
    "news": []
   },
   {
-   "title": "김어준 옆 패널이 말한 이순채 영상이 흥한 이유)이순채가 흥한건 4년동안 알바나 하는 짠한 사람이라서",
-   "url": "https://theqoo.net/hot/4437153594",
-   "views": 58653,
-   "comments": 698,
+   "title": "거의 확정된듯한 갤럭시S27 울트라 디자인....",
+   "url": "https://theqoo.net/hot/4437248475",
+   "views": 74696,
+   "comments": 733,
    "board": "더쿠 HOT",
    "heat": 1.0,
    "also_on": [],
@@ -82,32 +92,39 @@
    "news": []
   },
   {
-   "title": "학폭 4호 처분을 받은 아이 생기부가 깨끗했던 이유",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77750945",
-   "views": 24018,
-   "comments": 60,
-   "board": "루리웹 베스트",
-   "heat": 1.0,
-   "also_on": [],
-   "score": 1.0,
-   "news": []
-  },
-  {
-   "title": "남편의 위생관념.. 스트레스 너무 심하네요",
-   "url": "https://pann.nate.com/talk/375772516",
-   "views": 20601,
-   "comments": 49,
+   "title": "긁힌 사람 꽤 많았다는 고아성 결혼 발언",
+   "url": "https://pann.nate.com/talk/375772631",
+   "views": 37112,
+   "comments": 75,
    "board": "네이트판",
    "heat": 1.0,
    "also_on": [],
    "score": 1.0,
-   "news": []
+   "news": [],
+   "best_comments": [
+    {
+     "text": "결혼한 사람들이랑 친하게 못지내겠다는게 아니라 결혼을 인생의 과정이 아닌 최종목표로 삼는 사람들이랑 안맞는다는데 긁힐게 있나…",
+     "likes": 226
+    },
+    {
+     "text": "결혼을 ‘먼저’했다는 이유 하나만으로 고나리짓하는 사람이 많음. 미혼들이 유독 많이 당하는데 나는 이걸 고아성처럼 커리어가 탄…",
+     "likes": 126
+    },
+    {
+     "text": "구분을 잘 해야됨... 결혼이 인생 과정 중 하나의 이벤트나 방향이 아니라, 그냥 '결혼하기'자체가 목표인 기혼들이 있음..",
+     "likes": 118
+    },
+    {
+     "text": "무슨말인지 너무 잘알거같다 근데 그런 인생도 존중은 해 만나긴 만남 쟤는 자신이랑 결이 안맞는다는거겠지 근데 주제도 모르고 남…",
+     "likes": 39
+    }
+   ]
   },
   {
-   "title": "이탈리아 멜로니 총리의 한국사랑",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055468",
+   "title": "번호 물어봤더니 울먹이는 여자.jpg",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055434",
    "views": 0,
-   "comments": 34,
+   "comments": 61,
    "board": "보배드림 베스트",
    "heat": 1.0,
    "also_on": [],
@@ -115,10 +132,10 @@
    "news": []
   },
   {
-   "title": "[야갤] 온라인서 시국선언 쏟아지지만…정작 캠퍼스는 '시큰둥'",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489360&_dcbest=1&page=1",
-   "views": 4872,
-   "comments": 106,
+   "title": "[부갤] 부동산이 하락장때 아비규환 지옥이 펼쳐지는 이유",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489444&_dcbest=1&page=1",
+   "views": 4144,
+   "comments": 206,
    "board": "디시 실베",
    "heat": 0.9795918367346939,
    "also_on": [],
@@ -126,10 +143,10 @@
    "news": []
   },
   {
-   "title": "조카 선물을 고모가 매번 챙길 의무는 없음",
-   "url": "https://pann.nate.com/talk/375772397",
-   "views": 20178,
-   "comments": 34,
+   "title": "‘적재하다‘가 무슨 뜻인지 알아?",
+   "url": "https://pann.nate.com/talk/375772747",
+   "views": 10377,
+   "comments": 54,
    "board": "네이트판",
    "heat": 0.98,
    "also_on": [],
@@ -137,27 +154,27 @@
    "news": [],
    "best_comments": [
     {
-     "text": "새언니.오빠.엄마까지 염치가 없음. 바라는게 추접하네. 사회초년생인데 뭘 바라는거임. 무시해도 됌. 님결혼해서 애낳아도 뭐 안…",
-     "likes": 57
+     "text": "어휘력 딸리는 거 맞아. 요즘은 무식한 것 보다 부끄러움을 모르는 게 더 심각한 듯. 옛날에는 모르면 입 닥치고 있다가 집에…",
+     "likes": 77
     },
     {
-     "text": "쓰니도 생일에 받고 싶은 거 오빠랑 오빠랑 결혼한 ㄴ한테 각각 리스트 보내요. 둘이 겹치지 않게 인당 1개씩 보내라고 덧붙이고…",
-     "likes": 22
-    },
-    {
-     "text": "가는게 있으면 오는게 있어야죠. 커피임티는 동료나 지인들끼리나 하는 건데 ㅎㅎ 목돈 모으는 중이라 돈 없다고 하세요. 저런 집…",
+     "text": "얼마나 어릴때 읽은 책이길래",
      "likes": 21
     },
     {
-     "text": "엄마한테 전화 와서 너 왜 그렇게 성의 없게 했냐고 함 <<엄마가 쓰니 말은 들어보지도 않고 이런말 한거면 자라면서도 더러운…",
-     "likes": 15
+     "text": "다른 사람도 아니고 엄마가 지적하신거면 받아들이고 고칠 생각이라도 해야할텐데 엄마가 말씀하신건데도 이런 반응인게 레전드네..…",
+     "likes": 14
+    },
+    {
+     "text": "'쌓을적, 싣을 재' 이래서 한자교육이 100% 필요함 우리나라 국어는 어쩔수가 없음 결국 한자문화권임",
+     "likes": 13
     }
    ]
   },
   {
    "title": "메피스토펠레스 완성 + 제작 과정",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17809&page=1",
-   "views": 137991,
+   "views": 138005,
    "comments": 858,
    "board": "디시 HIT",
    "heat": 0.9787234042553191,
@@ -166,10 +183,10 @@
    "news": []
   },
   {
-   "title": "긁힌 사람 꽤 많았다는 고아성 결혼 발언",
-   "url": "https://pann.nate.com/talk/375772631",
-   "views": 17712,
-   "comments": 18,
+   "title": "데이트가 맨날 밥-카페-MT에요..",
+   "url": "https://pann.nate.com/talk/375774142",
+   "views": 6278,
+   "comments": 38,
    "board": "네이트판",
    "heat": 0.96,
    "also_on": [],
@@ -177,24 +194,20 @@
    "news": [],
    "best_comments": [
     {
-     "text": "결혼한 사람들이랑 친하게 못지내겠다는게 아니라 결혼을 인생의 과정이 아닌 최종목표로 삼는 사람들이랑 안맞는다는데 긁힐게 있나…",
-     "likes": 75
+     "text": "빨리 헤어지세요.... 이유는 누구나 다 알꺼임.",
+     "likes": 27
     },
     {
-     "text": "결혼을 ‘먼저’했다는 이유 하나만으로 고나리짓하는 사람이 많음. 미혼들이 유독 많이 당하는데 나는 이걸 고아성처럼 커리어가 탄…",
-     "likes": 43
-    },
-    {
-     "text": "구분을 잘 해야됨... 결혼이 인생 과정 중 하나의 이벤트나 방향이 아니라, 그냥 '결혼하기'자체가 목표인 기혼들이 있음..",
-     "likes": 28
+     "text": "남미새는 남자관련해선 그냥 눈이 돌더라 mt빠진 데이트를 원하면서도 정작 mt빼면 남자가 떠날것 같은 불안감이 있는지 절대 못…",
+     "likes": 11
     }
    ]
   },
   {
-   "title": "[중갤] 전용기 “조희대, 중대위법 아니지만 징계성 탄핵”",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489377&_dcbest=1&page=1",
-   "views": 3846,
-   "comments": 92,
+   "title": "[미갤] 뉴욕 살인으로 결집하는 화교들 근황. jpg",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489423&_dcbest=1&page=1",
+   "views": 7696,
+   "comments": 204,
    "board": "디시 실베",
    "heat": 0.9591836734693877,
    "also_on": [],
@@ -204,7 +217,7 @@
   {
    "title": "전에 주워서 키웠던 응애참새",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17763&page=1",
-   "views": 100328,
+   "views": 100330,
    "comments": 760,
    "board": "디시 HIT",
    "heat": 0.9574468085106383,
@@ -213,21 +226,21 @@
    "news": []
   },
   {
-   "title": "번호 물어봤더니 울먹이는 여자.jpg",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055434",
+   "title": "이탈리아 멜로니 총리의 한국사랑",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055468",
    "views": 0,
-   "comments": 31,
+   "comments": 55,
    "board": "보배드림 베스트",
-   "heat": 0.9545454545454546,
+   "heat": 0.9565217391304348,
    "also_on": [],
-   "score": 0.955,
+   "score": 0.957,
    "news": []
   },
   {
-   "title": "거의 확정된듯한 갤럭시S27 울트라 디자인....",
-   "url": "https://theqoo.net/hot/4437248475",
-   "views": 59610,
-   "comments": 574,
+   "title": "남자들이 모든 걸 망쳐 놓는다며 알티 타는 영상",
+   "url": "https://theqoo.net/hot/4437263292",
+   "views": 90125,
+   "comments": 432,
    "board": "더쿠 HOT",
    "heat": 0.95,
    "also_on": [],
@@ -235,36 +248,37 @@
    "news": []
   },
   {
-   "title": "고마워",
-   "url": "https://pann.nate.com/talk/375773370",
-   "views": 1612,
-   "comments": 15,
+   "title": "손주보고 남편 닮았다는 시댁",
+   "url": "https://pann.nate.com/talk/375773947",
+   "views": 4890,
+   "comments": 34,
    "board": "네이트판",
    "heat": 0.94,
    "also_on": [],
    "score": 0.94,
-   "news": []
-  },
-  {
-   "title": "[미갤] 모두의 ai 해외 반응",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489348&_dcbest=1&page=1",
-   "views": 9715,
-   "comments": 84,
-   "board": "디시 실베",
-   "heat": 0.9387755102040817,
-   "also_on": [],
-   "score": 0.939,
-   "news": [
+   "news": [],
+   "best_comments": [
     {
-     "url": "https://www.yna.co.kr/amp/view/AKR20261214060300017",
-     "headline": "국민 누구나 AI 쓰는 시대…모두의 AI '모두아이' 출범 | 연합뉴스"
+     "text": "보통 친정에서는 나 닮았다고 하고, 시댁에서는 남편 닮았다고 많이 듣지 않음?? 익숙한 얼굴이 더 잘 보이는 거니까 그런 거라…",
+     "likes": 11
     }
    ]
   },
   {
+   "title": "[야갤] 온라인서 시국선언 쏟아지지만…정작 캠퍼스는 '시큰둥'",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489360&_dcbest=1&page=1",
+   "views": 7554,
+   "comments": 203,
+   "board": "디시 실베",
+   "heat": 0.9387755102040817,
+   "also_on": [],
+   "score": 0.939,
+   "news": []
+  },
+  {
    "title": "야쿠르트 아줌마의 비밀병기",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17808&page=1",
-   "views": 131688,
+   "views": 131712,
    "comments": 545,
    "board": "디시 HIT",
    "heat": 0.9361702127659575,
@@ -273,44 +287,27 @@
    "news": []
   },
   {
-   "title": "둠스데이 ㅆㅂ 메타 36점",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77751084",
-   "views": 22837,
-   "comments": 57,
-   "board": "루리웹 베스트",
-   "heat": 0.9354838709677419,
-   "also_on": [],
-   "score": 0.935
-  },
-  {
-   "title": "해찬 뭔가 빅뱅 승리 같음",
-   "url": "https://pann.nate.com/talk/375773303",
-   "views": 7272,
-   "comments": 14,
+   "title": "무성욕자는 연애하면 안되겠죠?",
+   "url": "https://pann.nate.com/talk/375774071",
+   "views": 7734,
+   "comments": 31,
    "board": "네이트판",
    "heat": 0.92,
    "also_on": [],
    "score": 0.92,
+   "news": [],
    "best_comments": [
     {
-     "text": "성격 외모 관계성 그룹내취급 다 똑같음ㅋㅋㅋ",
-     "likes": 22
-    },
-    {
-     "text": "병크는 왜 빼먹어 혼자 병크 10인분 치고 다니는것도 승리 해찬 존똑인데",
-     "likes": 19
-    },
-    {
-     "text": "도영 정우 제대해서 행복하게 활동하는데 느그 개해찬 군대가서 말뚝쳐박음ㅋㅋㅋ",
-     "likes": 15
+     "text": "마지막 남친이 못한거 아닐까요? 저도 첫경험했을때 남친이랑은 아무느낌도 안나고 힘들고 부끄럽기만하고 도대체 다들 이런걸 왜하나…",
+     "likes": 17
     }
    ]
   },
   {
-   "title": "[보갤] 딱새들 보고있다면 황철순말 믿지마라. 헬스는 좆망이다.fact",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489364&_dcbest=1&page=1",
-   "views": 6379,
-   "comments": 84,
+   "title": "[국갤] 재명이 20% 찍은거 이해되는 사진",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489438&_dcbest=1&page=1",
+   "views": 7094,
+   "comments": 183,
    "board": "디시 실베",
    "heat": 0.9183673469387755,
    "also_on": [],
@@ -319,58 +316,52 @@
   {
    "title": "하와이안 미트 피자",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17776&page=1",
-   "views": 77261,
-   "comments": 459,
+   "views": 77268,
+   "comments": 460,
    "board": "디시 HIT",
    "heat": 0.9148936170212766,
    "also_on": [],
    "score": 0.915
   },
   {
-   "title": "맞벌이 부부 집안일 분배에 대해 의견을 듣고 싶습니다",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055467",
-   "views": 1994,
-   "comments": 21,
-   "board": "보배드림 베스트",
-   "heat": 0.9090909090909091,
-   "also_on": [],
-   "score": 0.909
-  },
-  {
-   "title": "심사위원 8명 전원에게 퍼펙트점수를 받은 미스콜롬비아",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77751507",
-   "views": 9273,
-   "comments": 39,
-   "board": "루리웹 베스트",
-   "heat": 0.9032258064516129,
-   "also_on": [],
-   "score": 0.903
-  },
-  {
-   "title": "미쳐버린 gpt 6.3 기능",
-   "url": "https://theqoo.net/hot/4437133157",
-   "views": 76015,
-   "comments": 479,
+   "title": "오늘자 회생 역대급 탕감 94%뜸ㅋㅋ",
+   "url": "https://theqoo.net/hot/4437334175",
+   "views": 40137,
+   "comments": 411,
    "board": "더쿠 HOT",
    "heat": 0.9,
    "also_on": [],
    "score": 0.9
   },
   {
-   "title": "아무것도 하지말고 그냥 멈출까..",
-   "url": "https://pann.nate.com/talk/375773141",
-   "views": 2710,
-   "comments": 13,
+   "title": "부모님 용돈 끊겠다고 한 게 그렇게 잘못이야?",
+   "url": "https://pann.nate.com/talk/375772553",
+   "views": 14182,
+   "comments": 26,
    "board": "네이트판",
    "heat": 0.9,
    "also_on": [],
-   "score": 0.9
+   "score": 0.9,
+   "best_comments": [
+    {
+     "text": "부모님 생각이 정상 아니다.",
+     "likes": 45
+    },
+    {
+     "text": "결혼 얌전히 하고 나서 서서히 멀어져라. 부모가 제정신이 아니네.",
+     "likes": 29
+    },
+    {
+     "text": "제 애들도 결혼적령기 나이인데 저런말 하는 부모는 스스로 안 챙피한가 싶네요;;; 키운 돈 갚으라는 부모가 있다니 넘 놀라고…",
+     "likes": 21
+    }
+   ]
   },
   {
-   "title": "[특갤] OAI: 자사 모델의 개발을 제한할 권리를 가진 정부 기관을 원한다",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489322&_dcbest=1&page=1",
-   "views": 7318,
-   "comments": 77,
+   "title": "[국갤] [조원] 민주 35.2%, 국힘 43.5%..양당 최대격차",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489375&_dcbest=1&page=1",
+   "views": 4782,
+   "comments": 182,
    "board": "디시 실베",
    "heat": 0.8979591836734694,
    "also_on": [],
@@ -387,20 +378,26 @@
    "score": 0.894
   },
   {
-   "title": "‘적재하다‘가 무슨 뜻인지 알아?",
-   "url": "https://pann.nate.com/talk/375772747",
-   "views": 3033,
-   "comments": 12,
+   "title": "처가 장례는 사흘, 우리 큰아버지 장례는 한 시간",
+   "url": "https://pann.nate.com/talk/375772606",
+   "views": 5490,
+   "comments": 18,
    "board": "네이트판",
    "heat": 0.88,
    "also_on": [],
-   "score": 0.88
+   "score": 0.88,
+   "best_comments": [
+    {
+     "text": "경사는 몰라도 조사는 신경써야하는데 자기쪽 조사는 모두 참여바는게 당연하고 본인은 모르쇠고 정말 이기적인 배우자네요. 쓰니도…",
+     "likes": 22
+    }
+   ]
   },
   {
-   "title": "[더갤] 조원씨앤아이 대통령 지지율",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489366&_dcbest=1&page=1",
-   "views": 4192,
-   "comments": 70,
+   "title": "[중갤] 전용기 “조희대, 중대위법 아니지만 징계성 탄핵”",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489377&_dcbest=1&page=1",
+   "views": 5826,
+   "comments": 149,
    "board": "디시 실베",
    "heat": 0.8775510204081632,
    "also_on": [],
@@ -409,7 +406,7 @@
   {
    "title": "추석 .MANHWA",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17802&page=1",
-   "views": 161630,
+   "views": 161641,
    "comments": 442,
    "board": "디시 HIT",
    "heat": 0.8723404255319149,
@@ -417,40 +414,30 @@
    "score": 0.872
   },
   {
-   "title": "어제 무슨 서브컬쳐 모가지 써는 날이었냐고",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77751457",
-   "views": 6982,
-   "comments": 25,
-   "board": "루리웹 베스트",
-   "heat": 0.8709677419354839,
-   "also_on": [],
-   "score": 0.871
-  },
-  {
-   "title": "최근 터진 연세대 역대급 부정행위",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055493",
+   "title": "운전중 진짜 흔하게 볼수있는 좌회전 유도선 침범",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055496",
    "views": 0,
-   "comments": 20,
+   "comments": 46,
    "board": "보배드림 베스트",
-   "heat": 0.8636363636363636,
+   "heat": 0.8695652173913043,
    "also_on": [],
-   "score": 0.864
+   "score": 0.87
   },
   {
-   "title": "무성욕자는 연애하면 안되겠죠?",
-   "url": "https://pann.nate.com/talk/375774071",
-   "views": 1134,
-   "comments": 12,
+   "title": "해찬 뭔가 빅뱅 승리 같음",
+   "url": "https://pann.nate.com/talk/375773303",
+   "views": 12912,
+   "comments": 17,
    "board": "네이트판",
    "heat": 0.86,
    "also_on": [],
    "score": 0.86
   },
   {
-   "title": "[미갤] 와 트럼프 겁나 똑똑하네ㄷㄷㄷ",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489397&_dcbest=1&page=1",
-   "views": 3608,
-   "comments": 70,
+   "title": "[더갤] 이탈리아 총리 귀염 터지네 ㅎㅎ",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489419&_dcbest=1&page=1",
+   "views": 7505,
+   "comments": 143,
    "board": "디시 실베",
    "heat": 0.8571428571428571,
    "also_on": [],
@@ -459,7 +446,7 @@
   {
    "title": "세트병) 프리큐어 20년 즈언통의 굿즈모음",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17768&page=1",
-   "views": 52530,
+   "views": 52535,
    "comments": 403,
    "board": "디시 HIT",
    "heat": 0.851063829787234,
@@ -467,10 +454,10 @@
    "score": 0.851
   },
   {
-   "title": "며칠전 몰골이 말이 아닌 푸바오🐼",
-   "url": "https://theqoo.net/hot/4437133623",
-   "views": 50041,
-   "comments": 436,
+   "title": "루이후이가 간 몐양 기지 시설",
+   "url": "https://theqoo.net/hot/4437241235",
+   "views": 60218,
+   "comments": 378,
    "board": "더쿠 HOT",
    "heat": 0.85,
    "also_on": [],
@@ -479,79 +466,69 @@
   {
    "title": "엄마가 보자는데도 결혼얘기 없는 남자친구",
    "url": "https://pann.nate.com/talk/375772849",
-   "views": 2668,
-   "comments": 11,
+   "views": 5676,
+   "comments": 15,
    "board": "네이트판",
    "heat": 0.84,
    "also_on": [],
    "score": 0.84
+  },
+  {
+   "title": "대보협 Mr.YMCA 대회 참가 후기",
+   "url": "https://gall.dcinside.com/board/view/?id=hit&no=17779&page=1",
+   "views": 68653,
+   "comments": 374,
+   "board": "디시 HIT",
+   "heat": 0.8297872340425532,
+   "also_on": [],
+   "score": 0.83
+  },
+  {
+   "title": "요즘 고등학교 급식 수준 근황",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055501",
+   "views": 0,
+   "comments": 39,
+   "board": "보배드림 베스트",
+   "heat": 0.8260869565217391,
+   "also_on": [],
+   "score": 0.826
+  },
+  {
+   "title": "남친이 내 굿즈 방 보고 정리 좀 하라는데 이거 정상 ...",
+   "url": "https://pann.nate.com/talk/375772725",
+   "views": 4199,
+   "comments": 15,
+   "board": "네이트판",
+   "heat": 0.82,
+   "also_on": [],
+   "score": 0.82
+  },
+  {
+   "title": "[이갤] 김주옥 판사 멋지심",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489401&_dcbest=1&page=1",
+   "views": 4868,
+   "comments": 123,
+   "board": "디시 실베",
+   "heat": 0.8163265306122449,
+   "also_on": [],
+   "score": 0.816
+  },
+  {
+   "title": "싱글벙글 내 작은 정원",
+   "url": "https://gall.dcinside.com/board/view/?id=hit&no=17766&page=1",
+   "views": 59775,
+   "comments": 356,
+   "board": "디시 HIT",
+   "heat": 0.8085106382978723,
+   "also_on": [],
+   "score": 0.809
   }
  ],
  "news_hot": [
   {
-   "title": "'윤석열 퇴진' 외쳤던 학생들…지금은 '대법원장 탄핵 반대'",
-   "url": "https://n.news.naver.com/article/437/0000525715",
-   "press": "JTBC",
-   "rank": 1
-  },
-  {
-   "title": "李 “남대문서 만 몇천원 주고 산 팔찌…1억원짜리라니 참으로 즐거운 일”",
-   "url": "https://n.news.naver.com/article/011/0004693218",
-   "press": "서울경제",
-   "rank": 1
-  },
-  {
-   "title": "트럼프, G20 정상회의 돌연 종료…이 대통령 발언 못 해",
-   "url": "https://n.news.naver.com/article/422/0000936697",
-   "press": "연합뉴스TV",
-   "rank": 1
-  },
-  {
-   "title": "박지원 \"한준호, 숨소리·이름 빼고 다 거짓말…직언 단 한명 없어\"",
-   "url": "https://n.news.naver.com/article/014/0005619815",
-   "press": "파이낸셜뉴스",
-   "rank": 1
-  },
-  {
-   "title": "李 지지율 29.8%, 취임 후 첫 20%대…진보층 부정평가 60% 육박 [쿠키뉴스]",
-   "url": "https://n.news.naver.com/article/025/0003572896",
-   "press": "중앙일보",
-   "rank": 1
-  },
-  {
-   "title": "[속보] 李지지율 29%대 추락 잇따라, 민주지지층서 70%선 붕괴…한준호 임명반대 75%↑",
-   "url": "https://n.news.naver.com/article/029/0003064721",
-   "press": "디지털타임스",
-   "rank": 1
-  },
-  {
-   "title": "출근길, 점심길, 퇴근길 여론전...문형배도 재소환 비판",
-   "url": "https://n.news.naver.com/article/052/0002447329",
-   "press": "YTN",
-   "rank": 1
-  },
-  {
-   "title": "집회서 얼굴 맞은 한동훈 “괜찮다…민주공화국 지키는 데 힘 모아야”",
-   "url": "https://n.news.naver.com/article/277/0005856893",
-   "press": "아시아경제",
-   "rank": 1
-  },
-  {
-   "title": "김혜경 여사 명품 착용설에…李 “남대문 시장 가보시라”",
-   "url": "https://n.news.naver.com/article/020/0003770138",
-   "press": "동아일보",
-   "rank": 1
-  },
-  {
-   "title": "[속보] '김여사 명품 팔찌' 논란에 이 대통령 \"남대문시장에서 산 것\"",
-   "url": "https://n.news.naver.com/article/654/0000217372",
-   "press": "강원도민일보",
-   "rank": 1
-  },
-  {
-   "title": "이 대통령 \"남대문시장 팔찌, 1억 원짜리라 생각해주니 즐겁다\"",
-   "url": "https://n.news.naver.com/article/047/0002539669",
-   "press": "오마이뉴스",
+   "title": "한준호 감쌌던 박지원 “韓, 이름 빼곤 다 거짓말…신뢰성 회복 못하면 물러나야”",
+   "url": "https://n.news.naver.com/article/009/0005778399",
+   "press": "매일경제",
    "rank": 1
   },
   {
@@ -561,123 +538,15 @@
    "rank": 1
   },
   {
-   "title": "[속보] 진중권, 이재명 정권에 \"중범죄 피의자를 보스로 모신 이익공동체로 똘똘 뭉친 양아치들 정권\"",
-   "url": "https://n.news.naver.com/article/002/0002470668",
-   "press": "프레시안",
-   "rank": 1
-  },
-  {
-   "title": "'대법원장 탄핵 반대' 거리로 나온 총학생회‥찬반 맞불 기자회견도",
-   "url": "https://n.news.naver.com/article/214/0001542340",
-   "press": "MBC",
-   "rank": 1
-  },
-  {
-   "title": "트럼프, G20 정상회의 서둘러 종료…李대통령 발언 못해",
-   "url": "https://n.news.naver.com/article/001/0016501454",
-   "press": "연합뉴스",
-   "rank": 1
-  },
-  {
-   "title": "한동훈, 에코백 맞고 넘어져…경찰, 70대 여성 ‘폭행 혐의’로 수사",
-   "url": "https://n.news.naver.com/article/028/0002837046",
-   "press": "한겨레",
-   "rank": 1
-  },
-  {
-   "title": "이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\"",
-   "url": "https://n.news.naver.com/article/469/0000971675",
-   "press": "한국일보",
-   "rank": 1
-  },
-  {
-   "title": "[단독] 서초소방서 소방관 2명, 미성년자 성폭행 혐의 입건",
-   "url": "https://n.news.naver.com/article/079/0004220658",
-   "press": "노컷뉴스",
-   "rank": 1
-  },
-  {
-   "title": "‘조희대 대리’ 이종석 전 소장 “선 넘었다”…재판관 기피는 아직",
-   "url": "https://n.news.naver.com/article/056/0012314058",
-   "press": "KBS",
-   "rank": 1
-  },
-  {
-   "title": "김혜경 여사가 억대 명품 착용? 李대통령 \"남대문에서 만 몇 천원 주고 산 팔찌\"",
-   "url": "https://n.news.naver.com/article/008/0005455894",
-   "press": "머니투데이",
-   "rank": 1
-  },
-  {
-   "title": "김혜경 여사 명품 루머에…청와대 \"성수동 수제화·남대문 팔찌\"",
-   "url": "https://n.news.naver.com/article/055/0001410815",
-   "press": "SBS",
-   "rank": 1
-  },
-  {
-   "title": "“콩팥 공격하는 독 만드는 셈” 잡곡밥 먹는 사람 꼭 보세요",
-   "url": "https://n.news.naver.com/article/346/0000120441",
-   "press": "헬스조선",
-   "rank": 1
-  },
-  {
-   "title": "돌연 폭행 당한 한동훈 \"전 괜찮다\"…\"폭력은 안 돼\" 국힘 술렁",
-   "url": "https://n.news.naver.com/article/215/0001276339",
-   "press": "한국경제TV",
-   "rank": 1
-  },
-  {
-   "title": "김혜경 여사 손목에 2억 감았다고?…알고보니 李가 사준 남대문시장표, 국산 로이드",
-   "url": "https://n.news.naver.com/article/088/0001046108",
-   "press": "매일신문",
-   "rank": 1
-  },
-  {
-   "title": "李대통령 지지율 20%대 추락…진보층마저 60% ‘부정평가’[한길리서치]",
-   "url": "https://n.news.naver.com/article/016/0002737531",
-   "press": "헤럴드경제",
-   "rank": 1
-  },
-  {
-   "title": "李대통령 지지율 29.4% '취임 후 최저'…중도층마저 7.7%p 이탈 [조원씨앤아이]",
-   "url": "https://n.news.naver.com/article/018/0006426028",
+   "title": "김혜경 여사 '1억 팔찌' 논란에…李 \"남대문서 만 몇천원 준 것\"",
+   "url": "https://n.news.naver.com/article/018/0006426010",
    "press": "이데일리",
    "rank": 1
   },
   {
-   "title": "'조희대 탄핵' 후폭풍에 민심 살피는 與…청년층 소통·호남행",
-   "url": "https://n.news.naver.com/article/421/0009347154",
-   "press": "뉴스1",
-   "rank": 1
-  },
-  {
-   "title": "광주 여고생 살해범 장윤기 “기절시켰더라면 어땠을까 생각했다”…납치·성폭행 성공시키지 못한 범행 곱씹어",
-   "url": "https://n.news.naver.com/article/087/0001238084",
-   "press": "강원일보",
-   "rank": 1
-  },
-  {
-   "title": "박지원 “한준호, 숨소리·이름 외에 다 거짓말 아니냐\"",
-   "url": "https://n.news.naver.com/article/023/0004015549",
-   "press": "조선일보",
-   "rank": 1
-  },
-  {
-   "title": "한준호 감쌌던 박지원 “韓, 이름 빼곤 다 거짓말…신뢰성 회복 못하면 물러나야”",
-   "url": "https://n.news.naver.com/article/009/0005778399",
-   "press": "매일경제",
-   "rank": 1
-  },
-  {
-   "title": "“이어폰 좀 끼세요!”…지하철 골칫거리 '스피커족', 벌금 물리는 나라들",
-   "url": "https://n.news.naver.com/article/030/0003497357",
-   "press": "전자신문",
-   "rank": 1
-  },
-  {
-   "title": "조희대 탄핵에 지역언론도 비판 \"대구 학생들 불의에 침묵하지 않는 전통\"",
-   "url": "https://n.news.naver.com/article/006/0000139292",
-   "press": "미디어오늘",
+   "title": "김혜경 여사 명품 논란에 이 대통령 “남대문시장서 산 팔찌”",
+   "url": "https://n.news.naver.com/article/028/0002837061",
+   "press": "한겨레",
    "rank": 1
   },
   {
@@ -687,27 +556,57 @@
    "rank": 1
   },
   {
-   "title": "李 지지율 20%대로 추락…40대 방벽도 무너졌다",
-   "url": "https://n.news.naver.com/article/366/0001211935",
-   "press": "조선비즈",
+   "title": "트럼프, G20 정상회의 서둘러 종료…李대통령 발언 못해",
+   "url": "https://n.news.naver.com/article/001/0016501454",
+   "press": "연합뉴스",
    "rank": 1
   },
   {
-   "title": "'배달 오토바이 출입 금지' 청담르엘서 라이더 분신 시도…노조, 인권위 진정 예고",
-   "url": "https://n.news.naver.com/article/092/0002449718",
-   "press": "지디넷코리아",
+   "title": "트럼프, G20 정상회의 돌연 조기 종료...이재명 대통령 발언 못 해",
+   "url": "https://n.news.naver.com/article/052/0002447387",
+   "press": "YTN",
    "rank": 1
   },
   {
-   "title": "한동훈에 에코백 '퍽' \"범인은 70대 여성\"...경찰, 신병 확보",
-   "url": "https://n.news.naver.com/article/655/0000033949",
-   "press": "CJB청주방송",
+   "title": "[비하인드 뉴스] 자리로 보는 국격? \"지난번 영부인은 부끄러웠는데\"",
+   "url": "https://n.news.naver.com/article/437/0000525746",
+   "press": "JTBC",
    "rank": 1
   },
   {
-   "title": "쏟아진 커피 뒤집어 쓴 중년 손님들 반응에, 알바생 ‘울음’…어른의 위로 [포착]",
-   "url": "https://n.news.naver.com/article/081/0003709261",
-   "press": "서울신문",
+   "title": "영남대서 봉변당한 한동훈... 참석 경위 두고 총학과 진실 공방?",
+   "url": "https://n.news.naver.com/article/047/0002539676",
+   "press": "오마이뉴스",
+   "rank": 1
+  },
+  {
+   "title": "'조희대 탄핵 반대' 집회서 봉변당한 한동훈 \"괜찮습니다!\"",
+   "url": "https://n.news.naver.com/article/586/0000144440",
+   "press": "시사저널",
+   "rank": 1
+  },
+  {
+   "title": "\"김혜경 여사 구두는 5만 원‥팔찌는 남대문시장 제품\"",
+   "url": "https://n.news.naver.com/article/214/0001542388",
+   "press": "MBC",
+   "rank": 1
+  },
+  {
+   "title": "김혜경 여사 명품 착용설에…이 대통령 \"남대문서 만 몇천 원 준 것\"",
+   "url": "https://n.news.naver.com/article/082/0001412025",
+   "press": "부산일보",
+   "rank": 1
+  },
+  {
+   "title": "한준호 감쌌던 박지원도 \"숨소리, 이름 빼고 다 거짓말 아니냐\"",
+   "url": "https://n.news.naver.com/article/014/0005619877",
+   "press": "파이낸셜뉴스",
+   "rank": 1
+  },
+  {
+   "title": "한준호 감싸던 박지원 \"숨소리하고 자기 이름 외엔 다 거짓말 아니냐\"",
+   "url": "https://n.news.naver.com/article/053/0000063891",
+   "press": "주간조선",
    "rank": 1
   },
   {
@@ -717,157 +616,295 @@
    "rank": 1
   },
   {
+   "title": "\"이게 1억짜리로 보여요?\"…李대통령, 金여사 '명품설'에 유쾌한 응수",
+   "url": "https://n.news.naver.com/article/277/0005856971",
+   "press": "아시아경제",
+   "rank": 1
+  },
+  {
+   "title": "李대통령 “남대문시장서 만 몇천원 주고 산 아내 팔찌”…金여사 명품 논란 반박",
+   "url": "https://n.news.naver.com/article/081/0003709264",
+   "press": "서울신문",
+   "rank": 1
+  },
+  {
+   "title": "李 지지율 20%대…40대 방파제 무너졌다",
+   "url": "https://n.news.naver.com/article/023/0004015648",
+   "press": "조선일보",
+   "rank": 1
+  },
+  {
+   "title": "李대통령 지지율 결국 20%대로…진보층도 부정평가 60% 육박 [쿠키뉴스]",
+   "url": "https://n.news.naver.com/article/025/0003572896",
+   "press": "중앙일보",
+   "rank": 1
+  },
+  {
+   "title": "李 “남대문서 만 몇천원 주고 산 팔찌…1억원짜리라니 참으로 즐거운 일”",
+   "url": "https://n.news.naver.com/article/011/0004693218",
+   "press": "서울경제",
+   "rank": 1
+  },
+  {
+   "title": "김민석, 오늘 오후 청년주택 현장 방문…오전엔 전북 어린이집에서 최고위",
+   "url": "https://n.news.naver.com/article/056/0012314020",
+   "press": "KBS",
+   "rank": 1
+  },
+  {
+   "title": "김혜경 여사 명품 루머에…청와대 \"성수동 수제화·남대문 팔찌\"",
+   "url": "https://n.news.naver.com/article/055/0001410815",
+   "press": "SBS",
+   "rank": 1
+  },
+  {
+   "title": "李대통령 지지율 20%대 추락…진보층마저 60% ‘부정평가’[한길리서치]",
+   "url": "https://n.news.naver.com/article/016/0002737531",
+   "press": "헤럴드경제",
+   "rank": 1
+  },
+  {
    "title": "이 대통령 \"아내 팔찌, 남대문시장서 만몇천원 줬는데 1억원 짜리라고…즐거운 일\"",
    "url": "https://n.news.naver.com/article/003/0014385802",
    "press": "뉴시스",
    "rank": 1
   },
   {
-   "title": "‘죽을래?’ 폭언 의혹…GC녹십자MS 대표 직무정지",
-   "url": "https://n.news.naver.com/article/024/0000110336",
+   "title": "돈 줄 말랐나, 두려워 못 사나...외국인 매도에 버틸 힘 없는 코스피",
+   "url": "https://n.news.naver.com/article/648/0000053572",
+   "press": "비즈워치",
+   "rank": 1
+  },
+  {
+   "title": "[단독] 서초소방서 소방관 2명, 미성년자 성폭행 혐의 입건",
+   "url": "https://n.news.naver.com/article/079/0004220658",
+   "press": "노컷뉴스",
+   "rank": 1
+  },
+  {
+   "title": "한겨레, 1면에 한준호 임명 작심비판 \"이혜훈·용혜인 철회 뒤 역주행\"",
+   "url": "https://n.news.naver.com/article/006/0000139294",
+   "press": "미디어오늘",
+   "rank": 1
+  },
+  {
+   "title": "광주 여고생 살해범 장윤기 “기절시켰더라면 어땠을까 생각했다”…납치·성폭행 성공시키지 못한 범행 곱씹어",
+   "url": "https://n.news.naver.com/article/087/0001238084",
+   "press": "강원일보",
+   "rank": 1
+  },
+  {
+   "title": "이 대통령 지지율 첫 20%대…진보층 부정 60%",
+   "url": "https://n.news.naver.com/article/422/0000936746",
+   "press": "연합뉴스TV",
+   "rank": 1
+  },
+  {
+   "title": "김혜경 여사 명품 착용설에…李 “남대문 시장 가보시라”",
+   "url": "https://n.news.naver.com/article/020/0003770138",
+   "press": "동아일보",
+   "rank": 1
+  },
+  {
+   "title": "까르띠에인 줄 알았던 시계…영부인이 차니 10만원대가 7300만원 됐다",
+   "url": "https://n.news.naver.com/article/022/0004183429",
+   "press": "세계일보",
+   "rank": 1
+  },
+  {
+   "title": "바닥 대체 어디길래…삼전닉스 물린 개미들 반색할 파격 분석 [주식R]",
+   "url": "https://n.news.naver.com/article/215/0001276350",
+   "press": "한국경제TV",
+   "rank": 1
+  },
+  {
+   "title": "李 지지율 20%대로 추락…40대 방벽도 무너졌다",
+   "url": "https://n.news.naver.com/article/366/0001211935",
+   "press": "조선비즈",
+   "rank": 1
+  },
+  {
+   "title": "[속보] 한동훈 의원 얼굴에 에코백 휘두른 70대 여성 입건",
+   "url": "https://n.news.naver.com/article/654/0000217395",
+   "press": "강원도민일보",
+   "rank": 1
+  },
+  {
+   "title": "이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\"",
+   "url": "https://n.news.naver.com/article/469/0000971675",
+   "press": "한국일보",
+   "rank": 1
+  },
+  {
+   "title": "李 지지율 29.8%…30%선 붕괴 [한길리서치]",
+   "url": "https://n.news.naver.com/article/024/0000110345",
    "press": "매경이코노미",
+   "rank": 1
+  },
+  {
+   "title": "코스피, 2.5% 하락에 '5천피' 붕괴…코스닥 1%대 하락",
+   "url": "https://n.news.naver.com/article/374/0000549625",
+   "press": "SBS Biz",
+   "rank": 1
+  },
+  {
+   "title": "이 대통령, ‘모두의 AI’ 성능 논란에 “우리 아이 바보라 흉보면 진짜 바보 돼”",
+   "url": "https://n.news.naver.com/article/032/0003489287",
+   "press": "경향신문",
+   "rank": 1
+  },
+  {
+   "title": "“콩팥 공격하는 독 만드는 셈” 잡곡밥 먹는 사람 꼭 보세요",
+   "url": "https://n.news.naver.com/article/346/0000120441",
+   "press": "헬스조선",
+   "rank": 1
+  },
+  {
+   "title": "김혜경 여사가 억대 명품 착용? 李대통령 \"남대문에서 만 몇 천원 주고 산 팔찌\"",
+   "url": "https://n.news.naver.com/article/008/0005455894",
+   "press": "머니투데이",
    "rank": 1
   }
  ],
  "trends": {
   "google": [
    {
-    "keyword": "김준호",
+    "keyword": "마크 카니",
     "traffic": "500+",
     "news": [
      {
-      "title": "김준호, 子 출산 앞두고 큰일 날 뻔..“조카들 놀아주다 머리로 넘어져” (기유TV)",
-      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/ME4GCNJRGAYDGNTBMQZGMNDDGU/"
+      "title": "이 대통령, 버넘 영국 총리와 첫 정상회담…FTA·AI·양자 협력 확대",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978064"
      },
      {
-      "title": "김준호♥김지민, 출산 두 달 앞두고 친정 KBS 나들이…김종국에 ‘임신 꿀팁’ 전수",
-      "url": "https://www.sedaily.com/article/20126920"
+      "title": "한영 정상, FTA 개선 협정 조속 발효…교역·투자 확대",
+      "url": "https://www.kyeonggi.com/article/20261216580023"
      }
     ]
    },
    {
-    "keyword": "정성호",
-    "traffic": "200+",
+    "keyword": "이마트",
+    "traffic": "2000+",
     "news": [
      {
-      "title": "경기도 내년 장기요양비 부담 1조원 전망…추미애 \"국비 투입을\"",
-      "url": "https://www.yna.co.kr/view/AKR20261215165900061"
+      "title": "이마트, 23일까지 창립 33주년 할인…\"방어회 반값 판매\"",
+      "url": "https://www.yna.co.kr/view/AKR20261215168800030"
      },
      {
-      "title": "경기도 열린도지사실",
-      "url": "https://www.gg.go.kr/governor/user/governor/TB00000026/BR00000125?currentPage=1"
+      "title": "방어회 반값에 생필품 52% 이상 할인…이마트, 창립 33주년 감사제",
+      "url": "https://www.etnews.com/20261216000048"
      }
     ]
    },
    {
-    "keyword": "정수빈",
+    "keyword": "이스타항공",
     "traffic": "100+",
     "news": [
      {
-      "title": "18년 원클럽맨에게 들이댄 '가두리 시장 논리'…두산, 페어플레이어 정수빈에 그러면 안 된다",
-      "url": "https://www.maniareport.com/view.php?ud=20261215080034577691b55a0d56_19"
+      "title": "이스타항공, 20년 만에 승무원 유니폼 교체‥붉은색 대신 하늘색으로",
+      "url": "https://imnews.imbc.com/news/2026/econo/article/10000687_36932.html"
      },
      {
-      "title": "FA 정수빈은 골든글러브 시상식에서 왜 그런말을 했을까…두산 협상 테이블의 온도 차",
-      "url": "https://sports.khan.co.kr/article/202612101532003"
+      "title": "내년 창립 20주년 맞는 이스타항공 “중국 시장 공략해 연매출 1조 목표”",
+      "url": "https://www.khan.co.kr/article/202612152020015"
      }
     ]
    },
    {
-    "keyword": "vix",
+    "keyword": "이상민 이혜영",
     "traffic": "200+",
     "news": [
      {
-      "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-      "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html"
+      "title": "이혜영 '40억 대납' 반전?…\"이상민, 13억 빚 떠안고 지분 양도\"",
+      "url": "https://www.mt.co.kr/society/2026/12/16/2026121609050926281"
      },
      {
-      "title": "Buyer Spends More Than $220,000 on 'Armageddon' VIX Calls on Quiet Friday",
-      "url": "https://www.tradingview.com/news/binance_news:413cf69db094b:0-buyer-spends-more-than-220-000-on-armageddon-vix-calls-on-quiet-friday/"
+      "title": "'이상민 40억 빚 변제 주장' 이혜영, '10억 기부' 재조명 \"돈 꼴 보기 싫어\"",
+      "url": "https://www.newsis.com/view/NISX20261216_0003910596"
      }
     ]
    },
    {
-    "keyword": "종합부동산세",
-    "traffic": "2000+",
-    "news": [
-     {
-      "title": "‘평당 6.6억’ 24년째 전국에서 가장 비싼 땅은 어디?",
-      "url": "https://story.pay.naver.com/content/4227_3_C1"
-     },
-     {
-      "title": "이명희 회장 자택 327억… 12년째 최고가",
-      "url": "https://www.mt.co.kr/estate/2026/12/16/2026121519252153531"
-     }
-    ]
-   },
-   {
-    "keyword": "다우 존스 산업평균지수",
+    "keyword": "김혜경",
     "traffic": "200+",
     "news": [
      {
-      "title": "뉴욕증시, 긴축 우려에 하락…엔비디아 고점 대비 반토막(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261216011251072"
+      "title": "李, ‘金여사 1억원 팔찌’ 논란에 “남대문시장에서 산 것”",
+      "url": "https://www.chosun.com/politics/politics_general/2026/12/16/YWPGJ6VDXNEZHIEB3E3WU42UPQ/"
      },
      {
-      "title": "AI 수익성 우려·금리 인상 부담에 주가 약세",
-      "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01446486645679176"
+      "title": "“김혜경 구두는 5만원, 멜라니아 정장은 850만원”…G20 패션에 쏠린 눈 [이윤정 기자의 소소월드]",
+      "url": "https://www.khan.co.kr/article/202612160941001"
      }
     ]
    },
    {
-    "keyword": "관리종목",
+    "keyword": "저축은행",
+    "traffic": "200+",
+    "news": [
+     {
+      "title": "저축은행 레버리지 투자는 조이고‥서민·지역 대출은 푼다",
+      "url": "https://imnews.imbc.com/news/2026/econo/article/10000940_36932.html"
+     },
+     {
+      "title": "레버리지 ETF에 수백억 '베팅' 저축은행, 투자한도 규제 강화된다",
+      "url": "https://www.mt.co.kr/finance/2026/12/16/2026121516443489390"
+     }
+    ]
+   },
+   {
+    "keyword": "아파트",
+    "traffic": "10000+",
+    "news": [
+     {
+      "title": "서울 아파트 평균 월세 170만원 돌파",
+      "url": "https://www.chosun.com/economy/real_estate/2026/12/16/RMC4BHCHRFCFDIFQC5SV3TUZUY/"
+     },
+     {
+      "title": "서울 매매·전세 식어도 월세는 '뜀박질'…순수 월세가 상승 주도",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449801"
+     }
+    ]
+   },
+   {
+    "keyword": "김영희",
     "traffic": "500+",
     "news": [
      {
-      "title": "상폐 위기에 자금줄까지 막혔다···코스닥 관리종목 '이중고'",
-      "url": "https://www.newsway.co.kr/news/view?ud=2026121511020662045"
+      "title": "다른 사람인 줄..‘말자할매’ 김영희, 파리지앵 그 자체 “저때 참 날씬했네”",
+      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GE3TCNDFGI3DENRQGYZTQMZVGA/"
      },
      {
-      "title": "크라우드웍스, 결국 거래정지…본지 지적 현실로",
-      "url": "https://www.newskr.kr/news/articleView.html?idxno=108828"
+      "title": "'말자할매' 김영희, '하의실종'으로 뽐낸 늘씬 각선미…\"남친도 없을 때\" [N샷]",
+      "url": "https://www.news1.kr/entertain/celebrity-topic/6388474"
      }
     ]
    },
    {
-    "keyword": "이해욱",
-    "traffic": "1000+",
+    "keyword": "수도권 광역급행철도",
+    "traffic": "500+",
     "news": [
      {
-      "title": "[단독]야간집합 이어 세금폭탄…DL, 계열사·합작사 포함 2000억대 추징",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01220166645678848&mediaCodeNo=257"
+      "title": "'철도지도 바뀐다' 원주시, GTX-D 원주 연결 최종계획 반영 총력",
+      "url": "https://www.yna.co.kr/view/AKR20261215042800062"
      },
      {
-      "title": "‘대기’ 팻말 아래 앉히고 퇴사 압박…DL이앤씨 지속적 ‘갑질’",
-      "url": "https://news.kbs.co.kr/news/view.do?ncd=8739801"
+      "title": "[원주소식]GTX-D 원주 연결, 수도권 광역철도망 편입 첫발 등",
+      "url": "https://www.newsis.com/view/NISX20261215_0003909460"
      }
     ]
    },
    {
-    "keyword": "kt",
+    "keyword": "하비에르 아기레",
     "traffic": "2000+",
     "news": [
      {
-      "title": "AI Assistant Handles Calls, Chats, TV and Train Bookings",
-      "url": "https://dbr.donga.com/kfocus/view/en/article_no/4162"
+      "title": "'4경기 무승' 이강인의 아틀레티코, 컵대회서 분위기 반전 노린다",
+      "url": "https://www.newsis.com/view/NISX20261215_0003910026"
      },
      {
-      "title": "[Morning Briefing - December 16] 'AI for All' Launch · Ruling Party Forms Impeachment Committee on Cho Hee-dae · Bank Funding Rates Rise in November · 3 Trillion Won in Early Withdrawals from Retirement Pensions · 'Free Poll' Yoon Supreme Court Rulin",
-      "url": "https://www.newsworks.co.kr/en/articleView.html?idxno=906839"
-     }
-    ]
-   },
-   {
-    "keyword": "schd",
-    "traffic": "200+",
-    "news": [
-     {
-      "title": "Why Selling SCHD Before Year-End Gets Expensive",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-selling-schd-end-gets-132508637.html"
-     },
-     {
-      "title": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street’s AI Obsession to Thank.",
-      "url": "https://247wallst.com/investing/etf/2026/12/15/this-etf-is-crushing-the-sp-500-by-nearly-5x-in-2026-dividend-investors-have-wall-streets-ai-obsession-to-thank/"
+      "title": "\"4부 팀에 잡히면 진짜 대참사\"… '4경기 무승' AT마드리드 구할 선봉장, 이강인 3주 만의 득점포 정조준",
+      "url": "https://www.fnnews.com/news/202612160842582471"
      }
     ]
    }
@@ -876,184 +913,169 @@
    {
     "word": "둠스데",
     "boards": [
-     "디시",
-     "루리웹",
-     "엠팍"
+     "더쿠",
+     "디시"
     ],
     "titles": [
-     "[오갤] 둠스데이 매점포 비닐뜯어봄",
-     "둠스데이 ㅆㅂ 메타 36점",
-     "MCU)둠스데이 현상황"
+     "[상갤] 스포) 둠스데이 상세리뷰",
+     "[싱갤] 스포) 둠스데이 보고왔다 후기+평가한다",
+     "[상갤] 둠스데이 꺼무 “평가” 칸 수호단 입갤 ㅋㅋㅋㅋ"
+    ]
+   },
+   {
+    "word": "대통령",
+    "boards": [
+     "더쿠",
+     "디시"
+    ],
+    "titles": [
+     "[더갤] 조원씨앤아이 대통령 지지율",
+     "이재명 대통령 트위터 : 여러분, 남대문 시장 가시면 1억원이나 수천만원으로 보이는 악세서리 몇 천원 몇 만원 주면 얼마든지 살 수 있습니다. 한번 가 보십시오.",
+     "너무귀엽다는 G20에서 이재명 대통령이 받은 선물"
+    ]
+   },
+   {
+    "word": "정상",
+    "boards": [
+     "네이트판",
+     "보배드림"
+    ],
+    "titles": [
+     "남친이 내 굿즈 방 보고 정리 좀 하라는데 이거 정상 ...",
+     "[단독] 정상 혈관 찔러 숨졌는데…과실 없다 버티는 서울 대학병원",
+     "정상 혈관을 찔러 숨졌는데도 과실이 없다고 버티는 서울의 대학병원"
+    ]
+   },
+   {
+    "word": "어벤져스",
+    "boards": [
+     "더쿠",
+     "디시"
+    ],
+    "titles": [
+     "[닌갤] ”야 어벤져스“",
+     "<어벤져스: 둠스데이> 씨네21 시사 첫 반응"
+    ]
+   },
+   {
+    "word": "총리",
+    "boards": [
+     "디시",
+     "보배드림"
+    ],
+    "titles": [
+     "[더갤] 이탈리아 총리 귀염 터지네 ㅎㅎ",
+     "이탈리아 멜로니 총리의 한국사랑"
+    ]
+   },
+   {
+    "word": "이탈리아",
+    "boards": [
+     "디시",
+     "보배드림"
+    ],
+    "titles": [
+     "[더갤] 이탈리아 총리 귀염 터지네 ㅎㅎ",
+     "이탈리아 멜로니 총리의 한국사랑"
+    ]
+   },
+   {
+    "word": "없다",
+    "boards": [
+     "디시",
+     "보배드림"
+    ],
+    "titles": [
+     "[U갤] 박준용 \"정찬성·최두호처럼 싸울 생각 없다\"",
+     "[단독] 정상 혈관 찔러 숨졌는데…과실 없다 버티는 서울 대학병원"
+    ]
+   },
+   {
+    "word": "남대문",
+    "boards": [
+     "더쿠",
+     "디시"
+    ],
+    "titles": [
+     "[중갤] 김혜경 여사, G20서 '명품 치장' 의혹 일축…알고 보니 성수동 5만원대 구두·남대문 팔찌",
+     "이재명 대통령 트위터 : 여러분, 남대문 시장 가시면 1억원이나 수천만원으로 보이는 악세서리 몇 천원 몇 만원 주면 얼마든지 살 수 있습니다. 한번 가 보십시오."
+    ]
+   },
+   {
+    "word": "명품",
+    "boards": [
+     "디시",
+     "보배드림"
+    ],
+    "titles": [
+     "[중갤] 김혜경 여사, G20서 '명품 치장' 의혹 일축…알고 보니 성수동 5만원대 구두·남대문 팔찌",
+     "김혜경 여사 명품 착용 논란"
+    ]
+   },
+   {
+    "word": "김혜경",
+    "boards": [
+     "디시",
+     "보배드림"
+    ],
+    "titles": [
+     "[중갤] 김혜경 여사, G20서 '명품 치장' 의혹 일축…알고 보니 성수동 5만원대 구두·남대문 팔찌",
+     "김혜경 여사 명품 착용 논란"
+    ]
+   },
+   {
+    "word": "여사",
+    "boards": [
+     "디시",
+     "보배드림"
+    ],
+    "titles": [
+     "[중갤] 김혜경 여사, G20서 '명품 치장' 의혹 일축…알고 보니 성수동 5만원대 구두·남대문 팔찌",
+     "김혜경 여사 명품 착용 논란"
     ]
    },
    {
     "word": "얼굴",
     "boards": [
      "네이트판",
-     "디시",
-     "보배드림"
+     "디시"
     ],
     "titles": [
      "[파갤] 노잼에 얼굴도 보기힘든데 왜 펫게한테 정이갈까",
-     "그 얼굴로 평생을 살아 온 사람이",
-     "한미일 강력계 형사들 얼굴 평균"
+     "그 얼굴로 평생을 살아 온 사람이"
     ]
    },
    {
-    "word": "부정행위",
+    "word": "결혼",
     "boards": [
-     "더쿠",
-     "루리웹",
-     "보배드림"
+     "네이트판",
+     "디시"
     ],
     "titles": [
-     "오늘자 연세대 부정행위 사태 레전드",
-     "연세대 부정행위 사태 레전드",
-     "최근 터진 연세대 역대급 부정행위"
+     "[계갤] 파혼 위기 왔다는 계약 결혼 커플.jpg",
+     "긁힌 사람 꽤 많았다는 고아성 결혼 발언"
+    ]
+   },
+   {
+    "word": "쓰러져",
+    "boards": [
+     "네이트판",
+     "디시"
+    ],
+    "titles": [
+     "[안갤] 폭행당해 쓰러져, 폭행당해 실신",
+     "[속보] 한동훈 의원, 영남대서 강경 보수 폭행에 쓰러져"
     ]
    },
    {
     "word": "연세대",
     "boards": [
      "더쿠",
-     "루리웹",
      "보배드림"
     ],
     "titles": [
      "오늘자 연세대 부정행위 사태 레전드",
-     "연세대 부정행위 사태 레전드",
      "최근 터진 연세대 역대급 부정행위"
-    ]
-   },
-   {
-    "word": "존재",
-    "boards": [
-     "네이트판",
-     "루리웹",
-     "보배드림"
-    ],
-    "titles": [
-     "게2 보다 부자연스럽고 혐오스러운 존재",
-     "그냥 존재 그 자체로 좋은건",
-     "AI에게 신의 존재를 물어보는 개독"
-    ]
-   },
-   {
-    "word": "MCU",
-    "boards": [
-     "디시",
-     "루리웹"
-    ],
-    "titles": [
-     "[상갤] 둠스데이와 동급, 또는 그 이하인 MCU 영화를 알아보자.arabozi",
-     "(MCU)로다주조차 피할수 없는 운명",
-     "MCU)둠스데이 현상황"
-    ]
-   },
-   {
-    "word": "둠스데이",
-    "boards": [
-     "디시",
-     "엠팍"
-    ],
-    "titles": [
-     "[상갤] 둠스데이와 동급, 또는 그 이하인 MCU 영화를 알아보자.arabozi",
-     "허허 그럼 둠스데이가 인피니티워급은 절대 아니란건가요?",
-     "둠스데이는 예상보다 더 엉망일거 같음"
-    ]
-   },
-   {
-    "word": "ai",
-    "boards": [
-     "디시",
-     "엠팍"
-    ],
-    "titles": [
-     "[미갤] 모두의 ai 해외 반응",
-     "[특갤] [슬롭툰] 인류 멸망 이후 ai 에이전트들의 행동 실험",
-     "ai 속도조절로 가는게 맞는듯.."
-    ]
-   },
-   {
-    "word": "올해",
-    "boards": [
-     "디시",
-     "엠팍"
-    ],
-    "titles": [
-     "[박갤] 2026 올해의 tvN 콘텐츠’ 설문, 박보검 보검매직컬",
-     "홈마카세) 올해 먹은 식사중에 최고였다",
-     "스압) 올해의 마지막 자전거여행"
-    ]
-   },
-   {
-    "word": "받은",
-    "boards": [
-     "더쿠",
-     "루리웹"
-    ],
-    "titles": [
-     "너무귀엽다는 G20에서 이재명 대통령이 받은 선물",
-     "학폭 4호 처분을 받은 아이 생기부가 깨끗했던 이유",
-     "심사위원 8명 전원에게 퍼펙트점수를 받은 미스콜롬비아"
-    ]
-   },
-   {
-    "word": "아이유",
-    "boards": [
-     "네이트판",
-     "더쿠"
-    ],
-    "titles": [
-     "아이유 신곡 뮤비에 나오는...",
-     "아이유 'B-movie' MV Teaser (with허남준)",
-     "치트키 들고 왔구나 말간 아이유"
-    ]
-   },
-   {
-    "word": "시리즈",
-    "boards": [
-     "루리웹",
-     "엠팍"
-    ],
-    "titles": [
-     "건담 시드) 시리즈 전체를 봐도 처세 참 잘하는 캐릭터",
-     "[가면라이더] 시리즈가 같아도 동일선상에 두면 안 되는 이유",
-     "어벤저스 시리즈 가장 아쉬운 캐릭터가 헐크네요"
-    ]
-   },
-   {
-    "word": "같음",
-    "boards": [
-     "네이트판",
-     "엠팍"
-    ],
-    "titles": [
-     "해찬 뭔가 빅뱅 승리 같음",
-     "스파이더맨 최신작 평가가 좋았던 걸 생각해보면 그냥 둠스데이 완성도가 떨어지는 것 같음",
-     "둠스데이는 예상보다 더 엉망일거 같음"
-    ]
-   },
-   {
-    "word": "영화",
-    "boards": [
-     "디시",
-     "엠팍"
-    ],
-    "titles": [
-     "[상갤] 둠스데이와 동급, 또는 그 이하인 MCU 영화를 알아보자.arabozi",
-     "마지막으로 본 마블 영화 뭔 가요"
-    ]
-   },
-   {
-    "word": "알아보자",
-    "boards": [
-     "디시",
-     "루리웹"
-    ],
-    "titles": [
-     "[상갤] 둠스데이와 동급, 또는 그 이하인 MCU 영화를 알아보자.arabozi",
-     "MCU)'닥터 둠'이 나온 영화들을 알아보자"
     ]
    }
   ]
