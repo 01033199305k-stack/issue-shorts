@@ -14010,5 +14010,70 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-16_1200_subway-speaker-noise-fine/video.mp4"
   },
   "seconds": 1629
+ },
+ {
+  "key": "2026-12-16-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-16T18:00:00+09:00",
+  "started": "2026-12-16T15:19:45.350018+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-16_1800_asiana-card-miles-conversion/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-16_1800_asiana-card-miles-conversion/video.mp4', '--d"
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-182719/",
+   "https://pixabay.com/photos/credit-card-master-card-visa-card-851502/",
+   "https://pixabay.com/videos/id-995/",
+   "https://pixabay.com/videos/id-30870/"
+  ],
+  "cc_clips": [],
+  "duration": 25.37,
+  "matches": [
+   0.94,
+   0.86,
+   0.98,
+   0.98,
+   0.93,
+   0.93,
+   0.93,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sfx": 10,
+  "illustrations": 6,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "카드로 모은 아시아나 마일리지가 받은 환율 #shorts",
+  "source_post": "https://www.newsis.com/view/NISX20250930_0003349654",
+  "facts_used": [
+   "뉴시스 2025-09-30 '대한항공·아시아나 마일리지 통합안 나왔다…탑승 1대1 제휴 1대0.82': 탑승 1대1·제휴 1대0.82, 소비자가 투입한 비용 관점에서 도출, 합병일부터 10년 별도 관리, 10년 사이 언제든 전환 가능하나 '일부만 전환하는 것은 불가능하고 전량 전환만 가능', 10년 뒤 자동 전환, 박설민 과장 '시장 기대치보다 상회하는 숫자가 도출됐다' — https://www.newsis.com/view/NISX20250930_0003349654",
+   "뉴데일리 2025-09-30 '아시아나 마일 10년간 별도 관리…공정위 \"제휴 마일 1:0.82 … 어느 소비자도 손해 없어\"': 공정위 '대한항공은 1500원당 1마일이고 아시아나는 1000원당 1마일이 적립되는 경우가 많아', 카드 10만 마일 → 8만 2000마일, 보존 시 10만 마일 그대로 — https://biz.newdaily.co.kr/site/data/html/2025/09/30/2025093000168.html",
+   "SBS Biz 2026-09-15 '묵혀둔 마일리지 턴다': 공정위 14일 최종 승인, 탑승 1:1·제휴 1:0.82, 10년 별도 관리 — https://biz.sbs.co.kr/amp/article/20000334710",
+   "MTN 2026-09-15 통합 대한항공 남은 과제: 탑승 1대1·제휴 1대0.82 확정, 10년 그대로 사용 후 자동 전환 — https://news.mtn.co.kr/news-detail/2026091516144572224",
+   "연합뉴스(한민족센터 게재) 2026-12-13 '1988년 제2민항사로 첫발…16일 밤 인천공항 도착 항공편으로 아듀': 마지막 아시아나 이름 항공편은 16일 오후 10시 30분 인천 도착 나리타발 OZ1073편, 1988년 12월 23일 첫 취항 — https://www.koreancenter.or.kr/news/articleView.html?idxno=1453298",
+   "구글 트렌드 한국 급상승 '아시아나항공' 2000+ (inbox 2026-12-16 15:12)"
+  ],
+  "slug": "2026-12-16_1800_asiana-card-miles-conversion",
+  "late": false,
+  "video_id": "PVT9GrGeDR4",
+  "url": "https://youtube.com/shorts/PVT9GrGeDR4",
+  "privacy": "private",
+  "scheduled_for": "2026-12-16T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b22334fff6a692064753581",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-16T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-16_1800_asiana-card-miles-conversion/video.mp4"
+  },
+  "seconds": 1487
  }
 ]
