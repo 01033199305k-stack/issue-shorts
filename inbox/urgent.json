@@ -1,19 +1,129 @@
 {
- "detected_at": "2026-12-15T15:11+09:00",
+ "detected_at": "2026-12-16T09:12+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보]“술자리에서 처음 만났는데 반말·조롱했다” 여자친구 지인 2명 흉기로 살해한 50대 남성 영장심사 출석",
-   "url": "https://n.news.naver.com/article/087/0001237989",
-   "press": "강원일보",
+   "title": "李 “남대문서 만 몇천원 주고 산 팔찌…1억원짜리라니 참으로 즐거운 일”",
+   "url": "https://n.news.naver.com/article/011/0004693218",
+   "press": "서울경제",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "한국일보",
+     "title": "이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\"",
+     "url": "https://n.news.naver.com/article/469/0000971675"
+    },
+    {
+     "press": "뉴시스",
+     "title": "이 대통령 \"아내 팔찌, 남대문시장서 만몇천원 줬는데 1억원 짜리라고…즐거운 일\"",
+     "url": "https://n.news.naver.com/article/003/0014385802"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "박지원 \"한준호, 숨소리·이름 빼고 다 거짓말…직언 단 한명 없어\"",
+   "url": "https://n.news.naver.com/article/014/0005619815",
+   "press": "파이낸셜뉴스",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "조선일보",
+     "title": "박지원 “한준호, 숨소리·이름 외에 다 거짓말 아니냐\"",
+     "url": "https://n.news.naver.com/article/023/0004015549"
+    },
+    {
+     "press": "매일경제",
+     "title": "한준호 감쌌던 박지원 “韓, 이름 빼곤 다 거짓말…신뢰성 회복 못하면 물러나야”",
+     "url": "https://n.news.naver.com/article/009/0005778399"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "李 지지율 29.8%, 취임 후 첫 20%대…진보층 부정평가 60% 육박 [쿠키뉴스]",
+   "url": "https://n.news.naver.com/article/025/0003572896",
+   "press": "중앙일보",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "헤럴드경제",
+     "title": "李대통령 지지율 20%대 추락…진보층마저 60% ‘부정평가’[한길리서치]",
+     "url": "https://n.news.naver.com/article/016/0002737531"
+    },
+    {
+     "press": "이데일리",
+     "title": "李대통령 지지율 29.4% '취임 후 최저'…중도층마저 7.7%p 이탈 [조원씨앤아이]",
+     "url": "https://n.news.naver.com/article/018/0006426028"
+    },
+    {
+     "press": "MBN",
+     "title": "이 대통령 지지율 20%대로…호남서도 부정평가 50% [조원씨앤아이]",
+     "url": "https://n.news.naver.com/article/057/0001982858"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 李지지율 29%대 추락 잇따라, 민주지지층서 70%선 붕괴…한준호 임명반대 75%↑",
+   "url": "https://n.news.naver.com/article/029/0003064721",
+   "press": "디지털타임스",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "[속보] 서·논술형·절대평가에 대학별시험으로 뽑나...국교위 수능개편 본격화",
-   "url": "https://n.news.naver.com/article/024/0000110322",
-   "press": "매경이코노미",
+   "title": "김혜경 여사 명품 착용설에…李 “남대문 시장 가보시라”",
+   "url": "https://n.news.naver.com/article/020/0003770138",
+   "press": "동아일보",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "머니투데이",
+     "title": "김혜경 여사가 억대 명품 착용? 李대통령 \"남대문에서 만 몇 천원 주고 산 팔찌\"",
+     "url": "https://n.news.naver.com/article/008/0005455894"
+    },
+    {
+     "press": "SBS",
+     "title": "김혜경 여사 명품 루머에…청와대 \"성수동 수제화·남대문 팔찌\"",
+     "url": "https://n.news.naver.com/article/055/0001410815"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] '김여사 명품 팔찌' 논란에 이 대통령 \"남대문시장에서 산 것\"",
+   "url": "https://n.news.naver.com/article/654/0000217372",
+   "press": "강원도민일보",
+   "why": "[속보] 기사 + 언론사 7곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "오마이뉴스",
+     "title": "이 대통령 \"남대문시장 팔찌, 1억 원짜리라 생각해주니 즐겁다\"",
+     "url": "https://n.news.naver.com/article/047/0002539669"
+    },
+    {
+     "press": "한국일보",
+     "title": "이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\"",
+     "url": "https://n.news.naver.com/article/469/0000971675"
+    },
+    {
+     "press": "머니투데이",
+     "title": "김혜경 여사가 억대 명품 착용? 李대통령 \"남대문에서 만 몇 천원 주고 산 팔찌\"",
+     "url": "https://n.news.naver.com/article/008/0005455894"
+    },
+    {
+     "press": "SBS",
+     "title": "김혜경 여사 명품 루머에…청와대 \"성수동 수제화·남대문 팔찌\"",
+     "url": "https://n.news.naver.com/article/055/0001410815"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 진중권, 이재명 정권에 \"중범죄 피의자를 보스로 모신 이익공동체로 똘똘 뭉친 양아치들 정권\"",
+   "url": "https://n.news.naver.com/article/002/0002470668",
+   "press": "프레시안",
    "why": "[속보] 기사",
    "related": []
   }
