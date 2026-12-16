@@ -14075,5 +14075,71 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-16_1800_asiana-card-miles-conversion/video.mp4"
   },
   "seconds": 1487
+ },
+ {
+  "key": "2026-12-17-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-17T07:00:00+09:00",
+  "started": "2026-12-17T04:21:06.286464+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-17_0700_ryu-dodgers-20-seconds-clause/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-17_0700_ryu-dodgers-20-seconds-clause/video.mp4', '-"
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-133206/",
+   "https://pixabay.com/videos/id-171409/",
+   "https://pixabay.com/videos/id-326686/",
+   "https://pixabay.com/photos/glove-baseball-play-sports-4351885/",
+   "https://pixabay.com/videos/id-24166/"
+  ],
+  "cc_clips": [],
+  "duration": 22.99,
+  "matches": [
+   0.99,
+   0.97,
+   0.93,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.99,
+   0.99,
+   1.0,
+   1.0
+  ],
+  "sfx": 11,
+  "illustrations": 8,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "20초에 600만 달러 올린 류현진의 첫 조건 #shorts",
+  "source_post": "https://www.news1.kr/entertain/broadcast-tv/6389448",
+  "facts_used": [
+   "뉴스1 이지현 2026-12-16 '류현진 \"MLB 계약금, 20초 남기고 600만 달러 더 올려\"': \"계약 데드라인 오후 2시까지 1초도 늦으면 안되는 상황\", \"마지막 20초 남기고 600만 불을 더 올렸다\", \"6년에 3000만 불 주겠다고 했는데\", \"첫 번째가 '마이너 거부권'이었다. 커쇼, 그레인키도 없던 조건\", \"계약 데드라인 1시간 전에 추가\", \"1시간 사이에 전화, 팩스 이런 게 엄청나게 왔다 갔다 했다\", \"데드라인 1초 전에 사무국에 접수할 수 있었다\", \"한국에서 잘했던 선수가 마이너에 갔다는 소리가 싫더라\" — https://www.news1.kr/entertain/broadcast-tv/6389448 (네이트 https://m.news.nate.com/view/20261216n37060)",
+   "엑스포츠뉴스 오수정 2026-12-17 '류현진 \"LA다저스 계약 당시, 20초만에 65억 벌었다\"': 데드라인 20초 남기고 계약 완료, 3000만불→600만불 더→최종 3600만불, 마이너 거부권 커쇼·그레인키도 없던 조항·데드라인 한시간 전에 넣음, '한국에서 잘하던 선수가 마이너로 갔다는 말을 듣기 싫었다' — https://m.news.nate.com/view/20261217n00587",
+   "뉴스엔 2026-12-16 '류현진, 미국서 20초만 65억 벌었다‥마이너 거부권 받은 LA다저스와 협상 비화 공개' — https://m.newsen.com/news_view.php?uid=202612162019026110",
+   "스포츠경향 2012-12-11 '류현진 6년 최대 450억 다저스맨'(6년 3,600만 달러 계약 당시 보도) — https://sports.khan.co.kr/article/201212110038216",
+   "구글 트렌드 한국 급상승 '양현종' 100+ 연결 기사 '20초 남기고 600만 달러 더…류현진이 밝힌 다저스 협상 비화' (inbox 2026-12-17 04:12)"
+  ],
+  "slug": "2026-12-17_0700_ryu-dodgers-20-seconds-clause",
+  "late": false,
+  "video_id": "pni1mWH2RVQ",
+  "url": "https://youtube.com/shorts/pni1mWH2RVQ",
+  "privacy": "private",
+  "scheduled_for": "2026-12-16T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b22ec4a3fa8ea8f4f464ca8",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-16T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-17_0700_ryu-dodgers-20-seconds-clause/video.mp4"
+  },
+  "seconds": 1962
  }
 ]
