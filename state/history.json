@@ -13945,5 +13945,70 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-16_0700_tax-debtor-upstairs-closet-luxury/video.mp4"
   },
   "seconds": 1610
+ },
+ {
+  "key": "2026-12-16-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-16T12:00:00+09:00",
+  "started": "2026-12-16T09:19:49.980189+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-16_1200_subway-speaker-noise-fine/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-16_1200_subway-speaker-noise-fine/video.mp4', '--detail'"
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-31511/",
+   "https://pixabay.com/photos/london-street-telephone-cabin-1567903/",
+   "https://pixabay.com/videos/id-71914/",
+   "https://pixabay.com/videos/id-363592/",
+   "https://pixabay.com/videos/id-25392/",
+   "https://pixabay.com/photos/metro-train-interior-subway-1953661/"
+  ],
+  "cc_clips": [],
+  "duration": 24.52,
+  "matches": [
+   0.95,
+   0.95,
+   1.0,
+   0.92,
+   0.92,
+   1.0,
+   1.0,
+   0.96,
+   0.96,
+   1.0,
+   1.0,
+   0.91
+  ],
+  "sfx": 11,
+  "illustrations": 9,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "결국 영국이 매겼다는 지하철 스피커족 벌금 #shorts",
+  "source_post": "https://n.news.naver.com/article/030/0003497357",
+  "facts_used": [
+   "세계일보 2026-07-22 [단독] '이어폰 없이 동영상 시청 소음빌런… 상반기 지하철 민원 접수만 7520건': 서울교통공사 집계 2022년 8,049건·2023년 8,729건·지난해 11,354건·올해 상반기 7,520건, 경범죄처벌법 10만 원 이하 벌금·구류·과료, 여객운송약관 퇴거 조치, 34세 직장인 발언 '소리를 작게 틀었는데 오히려 들릴 듯 말 듯한 소음이 더 짜증 난다'·'한마디 하고 싶었지만 괜히 싸움이 날까 봐 다른 칸으로 자리를 옮겼다', 단속 인력 부족·현장 적발 어려움 — https://www.segye.com/newsView/20260722519692",
+   "SBS 2026-10-21 'UK Cracks Down on Loud Phone and Music Volumes on Public Transit, Imposing 180,000 Won Fines': 영국 정부 지침으로 지역 교통당국이 최대 100파운드(약 18만 원) 과태료, 'Enough is Enough' 캠페인, 국내 민원 지난해 1만 건 넘고 올해 상반기 7,500건 넘음, 국내 최대 10만 원 벌금, 현장 인력 부족 — https://news.sbs.co.kr/english/article.do?news_id=N1008808620",
+   "네이버 댓글 많은 기사 전자신문 '\"이어폰 좀 끼세요!\"…지하철 골칫거리 스피커족, 벌금 물리는 나라들' (2026-12-16 inbox news_hot) — https://n.news.naver.com/article/030/0003497357"
+  ],
+  "slug": "2026-12-16_1200_subway-speaker-noise-fine",
+  "late": false,
+  "video_id": "eKB4482TqPQ",
+  "url": "https://youtube.com/shorts/eKB4482TqPQ",
+  "privacy": "private",
+  "scheduled_for": "2026-12-16T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b21df8012bc60aa18c13771",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-16T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-16_1200_subway-speaker-noise-fine/video.mp4"
+  },
+  "seconds": 1629
  }
 ]
