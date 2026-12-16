@@ -617,6 +617,12 @@ def lint(script: dict) -> list[str]:
     if not any(k in kinds for k in ("doc", "sms", "price")) and "증거없음:" not in brief:
         p.append("no evidence prop - show the story's real paper/text/price (doc/sms/price from the reports) in one scene, "
                  "or write '증거없음: <why>' in brief (viewer comment, 레이디 가가 편: \"사실이면 영상이라도 올리던가\")")
+    # 2026-12-16 사용자: "최소 두 개가 중요한 게 아니라 해당 장면에 알맞는 좋은 장면을 생성하는 게 내 목적" -
+    # no count target; but 9 scripts in a row marked none without saying why, so a script with no muse scene
+    # must show it checked every scene's fallback picture against its sentence (ROUTINE muse 화면 점검)
+    if not any((s.get("visual") or {}).get("muse") for s in segs) and "화면점검:" not in brief:
+        p.append("no muse scene and no '화면점검:' line - check each scene's fallback (stock words / illustration) against its "
+                 "sentence (who/where/doing what); mark the mismatched ones muse, or write '화면점검: <why every scene already fits>'")
     sfx = [s.get("sfx") for s in segs]
     if len(sfx) > 1 and sfx[0] == "dudung" and sfx[1] == "question":
         p.append("opening sfx dudung -> question is the pattern every video used - open by the hook's mood (see ROUTINE sfx)")

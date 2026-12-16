@@ -78,6 +78,16 @@ class RulesTest(unittest.TestCase):
         problems = rules.lint(script_with(muse_indexes=(0,)))
         self.assertTrue(any("opening post card takes no muse scene" in p for p in problems))
 
+    def test_no_count_target_but_zero_muse_needs_scene_check(self):
+        # 2026-12-16: the goal is a fitting scene, not a quota - one muse scene is fine, none needs 화면점검:
+        def has_check_problem(s):
+            return any("화면점검" in p for p in rules.lint(s))
+        self.assertFalse(has_check_problem(script_with(muse_indexes=(3,))))
+        self.assertTrue(has_check_problem(script_with()))
+        s = script_with()
+        s["brief"] = "화면점검: 모든 장면 스톡이 문장 그대로 (치과 → dental clinic)"
+        self.assertFalse(has_check_problem(s))
+
 
 PHOTOREAL = (
     "Photorealistic waist-up shot in a narrow Seoul alley on a winter afternoon, "
