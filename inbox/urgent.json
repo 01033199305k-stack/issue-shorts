@@ -1,79 +1,80 @@
 {
- "detected_at": "2026-12-16T15:12+09:00",
+ "detected_at": "2026-12-16T23:13+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보]서울북부지법원장 사의 표명…대법원장 탄핵 국면 첫 법원장 사의",
-   "url": "https://n.news.naver.com/article/032/0003489345",
-   "press": "경향신문",
-   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
+   "title": "‘조희대 탄핵 반발’ 현직 법원장 첫 사의…‘줄사표’ 던지나",
+   "url": "https://n.news.naver.com/article/056/0012314681",
+   "press": "KBS",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "파이낸셜뉴스",
-     "title": "서울북부지법원장 사의 표명…曺 탄핵소추 후 첫 법원장 사의",
-     "url": "https://n.news.naver.com/article/014/0005620085"
+     "press": "대구MBC",
+     "title": "조희대 대법원장 탄핵 소추 이후 첫 현직 법원장 사의",
+     "url": "https://n.news.naver.com/article/657/0000058573"
     },
     {
-     "press": "KBS",
-     "title": "윤상도 서울북부지방법원장 사의 표명…조희대 탄핵소추 이후 처음",
-     "url": "https://n.news.naver.com/article/056/0012314280"
+     "press": "MBC",
+     "title": "탄핵 국면 첫 현직 법원장 사의‥판사들 \"재판독립 위협 용납 안 돼\"",
+     "url": "https://n.news.naver.com/article/214/0001542609"
+    },
+    {
+     "press": "미디어오늘",
+     "title": "인천지법 단독판사 \"조희대 탄핵 우려, 재판독립 위협 용납 안 돼\" 반발",
+     "url": "https://n.news.naver.com/article/006/0000139301"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "'尹탄핵심판 8대0 설득 발언' 문형배, 직권남용 혐의 고발당해",
-   "url": "https://n.news.naver.com/article/001/0016502100",
+   "title": "美, 삼성 지분 15% 요구에 李 대통령 격분했다?…청와대 “사실 아니다”",
+   "url": "https://n.news.naver.com/article/666/0000137052",
+   "press": "경기일보",
+   "why": "언론사 5곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "kbc광주방송",
+     "title": "\"러트닉 장관, 삼성 지분 15% 요구\"FT 보도 파문… 美 '동맹국 기업 지분 압박' 도마 위",
+     "url": "https://n.news.naver.com/article/660/0000123770"
+    },
+    {
+     "press": "머니투데이",
+     "title": "美 러트닉, 李 대통령에 \"삼성 지분 15% 달라\" 요구?…靑 \"사실무근\"",
+     "url": "https://n.news.naver.com/article/008/0005456394"
+    },
+    {
+     "press": "아시아경제",
+     "title": "\"러트닉, 이재명에 삼성 지분 15% 내놔라 요구\"…트럼프 흉내 내다 선 넘은 美 장관?",
+     "url": "https://n.news.naver.com/article/277/0005857453"
+    },
+    {
+     "press": "SBS Biz",
+     "title": "FT \"美 상무장관, 삼성 지분 15% 요구…李대통령 '격분'\"",
+     "url": "https://n.news.naver.com/article/374/0000549791"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "정청래 \"조희대 탄핵돼야…안돼도 당 분위기 일신엔 좋아\"(종합)",
+   "url": "https://n.news.naver.com/article/001/0016503755",
    "press": "연합뉴스",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "디지털타임스",
-     "title": "“날 못 믿나, 제가 尹탄핵심판 8대0 설득” 문형배, 고발당했다",
-     "url": "https://n.news.naver.com/article/029/0003064801"
-    },
-    {
-     "press": "부산일보",
-     "title": "\"尹 탄핵 8대0으로 설득했다\" 문형배, 직권남용 혐의로 고발… 문 전 대통령도",
-     "url": "https://n.news.naver.com/article/082/0001412061"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "앞자리 '2' 찍은 이 대통령 지지율, 마지노선 깨졌다... 40대·서울 등 돌려",
-   "url": "https://n.news.naver.com/article/469/0000971711",
-   "press": "한국일보",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
     {
      "press": "조선일보",
-     "title": "李 지지율 20%대…40대 방파제 무너졌다",
-     "url": "https://n.news.naver.com/article/023/0004015648"
+     "title": "정청래 “曺 탄핵 인용 안돼도 당 분위기 일신하려고 주장”",
+     "url": "https://n.news.naver.com/article/023/0004015730"
     },
     {
-     "press": "매일경제",
-     "title": "이 대통령 지지율 결국 20%대로…40대도 등돌렸다 [조원씨앤아이]",
-     "url": "https://n.news.naver.com/article/009/0005778439"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "“李는 의연했는데…” 한동훈 폭행 대응에 與 대변인이 한 말",
-   "url": "https://n.news.naver.com/article/005/0001891568",
-   "press": "국민일보",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "YTN",
-     "title": "'한동훈 폭행' 70대 여성 입건...\"범행 시인\"",
-     "url": "https://n.news.naver.com/article/052/0002447552"
+     "press": "한국일보",
+     "title": "정청래 \"조희대 탄핵소추, 인용 안 돼도 당 분위기 일신에 좋을 것이라 판단\"",
+     "url": "https://n.news.naver.com/article/469/0000971878"
     },
     {
-     "press": "강원일보",
-     "title": "한동훈 얼굴에 에코백 휘두른 70대 여성 입건⋯경찰, 멱살 잡힌 경위 등 추가 폭행 여부도 조사",
-     "url": "https://n.news.naver.com/article/087/0001238298"
+     "press": "부산일보",
+     "title": "정청래 \"조희대 탄핵, 인용 안 돼도 당 분위기 일신에 좋을 것 같아서 주장\"",
+     "url": "https://n.news.naver.com/article/082/0001412205"
     }
    ]
   }
