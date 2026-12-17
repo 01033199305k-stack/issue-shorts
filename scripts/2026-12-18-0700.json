@@ -1,0 +1,402 @@
+{
+ "skip": false,
+ "skip_reason": "",
+ "slug": "two-samsung-engineers-sentences",
+ "title_lines": [
+  "같은 회사로 간",
+  "두 삼성 기술자의 형량"
+ ],
+ "credit": "",
+ "segments": [
+  {
+   "text": "같은 회사로 간 두 삼성 기술자의 형량",
+   "say": "같은 회사로 간 두 삼성 기술자의 형량",
+   "sfx": "dudung",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "같은 회사로 간\n두 삼성 기술자의 형량",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "삼성 출신 기술자 둘이 2016년",
+   "say": "삼성 출신 기술자 둘이 이천십육 년",
+   "sfx": "whoosh",
+   "join": true,
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "会社員 男性 二人",
+       "会社員 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a Korean male engineer in his fifties with short graying hair, glasses, navy cardigan over a white shirt",
+     "prompt": "Photorealistic waist-up shot, vertical 9:16, a Korean male engineer in his fifties with short graying hair, glasses, navy cardigan over a white shirt, and a second Korean male engineer in his forties in a gray suit, both carrying cardboard boxes of belongings out of a bright modern Korean office lobby, calm serious faces, soft daylight, slow tracking camera, no text, no logo"
+    }
+   }
+  },
+  {
+   "text": "같은 중국 D램 회사 CXMT로 옮겼음.",
+   "say": "같은 중국 디램 회사 씨엑스엠티로 옮겼음.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "半導体",
+       "工場"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🏭",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "semiconductor wafer",
+     "microchip production",
+     "cleanroom factory"
+    ]
+   }
+  },
+  {
+   "text": "한 명은 삼성 공정 자료를 빼돌려서",
+   "say": "한 명은 삼성 공정 자료를 빼돌려서",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "パソコン 男性",
+       "データ 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💾",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "computer data screen",
+     "server room data",
+     "computer code screen"
+    ]
+   }
+  },
+  {
+   "text": "한국 법원에서 징역 6년을 받았음.",
+   "say": "한국 법원에서 징역 육 년을 받았음.",
+   "sfx": "stamp",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "한국 판결",
+      "lines": [
+       "1심 징역 7년",
+       "2심 징역 6년",
+       "벌금 2억 원"
+      ],
+      "mark": 1
+     },
+     {
+      "type": "illust",
+      "q": [
+       "裁判官",
+       "裁判"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "다른 한 명은 2023년 중국에서 체포됨.",
+   "say": "다른 한 명은 이천이십삼 년 중국에서 체포됨.",
+   "sfx": "whoosh",
+   "tr": "whoosh",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "🔒",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.2,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "handcuffs",
+     "handcuffs metal"
+    ]
+   }
+  },
+  {
+   "text": "중국 법원은 이 사람이",
+   "say": "중국 법원은 이 사람이",
+   "sfx": "whoosh",
+   "join": true,
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "裁判所",
+       "裁判 判決"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "⚖️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "courthouse building",
+     "court building",
+     "government building"
+    ]
+   }
+  },
+  {
+   "text": "조직도와 직원 명단을 국정원에 줬다고 봄.",
+   "say": "조직도와 직원 명단을 국정원에 줬다고 봄.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "書類 渡す",
+       "書類 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📋",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "근데 여기서 반전,",
+   "say": "근데 여기서 반전,",
+   "sfx": "question",
+   "join": true,
+   "tone": "소곤소곤 비밀 털어놓듯 낮게, 발음은 또박또박",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "考える 男性",
+       "疑問 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👀",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.2,
+      "fx": "fade"
+     }
+    ]
+   }
+  },
+  {
+   "text": "형량은 징역 8년이 나왔음.",
+   "say": "형량은 징역 팔 년이 나왔음.",
+   "sfx": "punch",
+   "cap": "hit",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게",
+   "visual": {
+    "bg": "desk",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "doc",
+      "title": "중국 1심",
+      "lines": [
+       "검찰 구형 13년",
+       "선고 징역 8년",
+       "벌금 10만 위안"
+      ],
+      "mark": 1
+     },
+     {
+      "type": "emoji",
+      "text": "💥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.4,
+      "fx": "stamp"
+     }
+    ]
+   }
+  },
+  {
+   "text": "가족은 기밀 볼 직급도 아니었다며 항소한다고.",
+   "say": "가족은 기밀 볼 직급도 아니었다며 항소한다고.",
+   "sfx": "whoosh",
+   "tone": "답답한 듯 한숨 섞어, 말끝은 분명하게",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "家族 心配",
+       "心配 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💦",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "family living room",
+     "living room sofa"
+    ]
+   }
+  },
+  {
+   "text": "자료는 6년, 조직도는 8년임.",
+   "say": "자료는 육 년, 조직도는 팔 년임.",
+   "sfx": "none",
+   "cap": "react",
+   "tone": "기가 막혀 피식 헛웃음 섞인 어이없는 말투로",
+   "visual": {
+    "bg": "white",
+    "cam": "pull",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "天秤",
+       "てんびん"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "⚖️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "scales justice",
+     "balance scale",
+     "gavel court"
+    ]
+   }
+  }
+ ],
+ "youtube": {
+  "title": "같은 회사로 간 두 삼성 기술자의 형량 #shorts",
+  "description": "2016년 삼성전자 출신 기술자 두 명이 중국 D램 업체 CXMT로 옮겼다. 그중 18나노 D램 공정 자료를 CXMT에 넘긴 전 삼성 부장은 한국 법원에서 1심 징역 7년, 2심 징역 6년(벌금 2억 원)을 받았다(한국경제 2025.7.23).\n다른 한 명은 2023년 12월 중국에서 체포됐고, 중국 허페이시 법원은 16일 그가 CXMT 조직도와 일부 직원 명단을 한국 국정원에 전달했다고 보고 반간첩법 위반으로 징역 8년·벌금 10만 위안을 선고했다(검찰 구형 13년). 가족은 기밀에 접근할 직급이 아니었다며 항소 뜻을 밝혔다(전자신문·디지털타임스 12.17).\n\n※ AI 음성으로 제작했습니다.\n#반도체 #삼성전자 #기술유출 #반간첩법 #직장인 #shorts",
+  "tags": [
+   "반도체",
+   "삼성전자",
+   "CXMT",
+   "반간첩법",
+   "기술유출",
+   "징역 8년",
+   "직장인",
+   "이직",
+   "썰"
+  ]
+ },
+ "source_post": "https://n.news.naver.com/article/055/0001411105",
+ "facts_used": [
+  "전자신문 2026-12-17 '韓 반도체 기술 유출 국정원에 제보…삼성전자 출신 기술자, 中서 징역 8년': 16일(현지시간) 안후이성 허페이시 법원, 반간첩법 위반 징역 8년·벌금 10만 위안, 검찰 구형 13년, 법원은 CXMT 조직도와 일부 직원 명단 등을 국정원 관계자에게 전달했다고 판단, 삼성전자 약 20년 근무 후 2016년께 CXMT 이직, 2023년 12월 체포, 딸은 관리자급이었지만 핵심 정보 접근 권한 없었다고 반박, 항소 검토 — https://www.etnews.com/20261217000157",
+  "디지털타임스 2026-12-17 ''반도체 기술 중국 유출' 알린 한국인, 中서 징역 8년…'보복성' 관측': 징역 8년, 구형 13년, 2016년 CXMT 이직, 2023년 12월 허페이시 국가안전국 체포, 가족 '기밀에 해당하는 정보에 접근할 수 있는 직급은 아니었다', 항소 의사 — https://www.dt.co.kr/article/12101068",
+  "머니투데이·이투데이·SBS·SBS Biz·연합뉴스TV 2026-12-16~17 같은 내용 동시 보도 (inbox news_hot) — https://www.mt.co.kr/politics/2026/12/16/2026121623383696623",
+  "한국경제 2025-07-23 '삼성전자 반도체 기술 中 빼돌린 前직원 2심 징역 6년': 삼성전자 메모리사업부 부장 출신 김모씨, 2016년 CXMT 이직, 18나노 D램 공정 정보 유출, 1심 징역 7년·벌금 2억 원 → 2심 징역 6년·벌금 2억 원 — https://www.hankyung.com/article/202507237234i",
+  "inbox 2026-12-18 04:12 디시 실베 '반도체 기술 유출 알린 한국인... 중국서 징역 8년' 댓글 121 (SBS 기사화)"
+ ],
+ "brief": "점수(사건 30): 이게됨 4(기술 빼돌린 쪽보다 조직도 넘겼다는 쪽이 더 무거운 형) / 궁금증 4(두 사람 형량 비교, 답은 끝 숫자) / 감정 8(억울함·직장인 이직 공감, 가족 반박) / 대상 4(삼성·반도체·중국 이직) / 판정 4(누가 더 무거워야 하나) + 화제 +5 = 29\n지금 가장 뜨거운 5개 (inbox 2026-12-18 04:12, gather 수동 실행 — 에펨 430·개드립 403·루리웹 타임아웃·엠팍 끊김 경고): ①조희대 탄핵 시국선언·한준호 취임·지지율·한동훈(news_hot 대부분 — 정치 제외) ②반도체 기술자 중국 징역 8년(news_hot SBS·SBS Biz·연합뉴스TV 3곳 + 디시 실베 121, 기사화 — 채택, 12/8 규칙 2 직장·이직) ③문어 도둑맞은 횟집 사장(더쿠 559+디시 — 기사 없음, 원글 403, CCTV 내용 확인 불가) ④41억 낙찰 김포 아파트(더쿠 388+보배 — 검색으로 확인 안 됨, 집값 투자) ⑤반포 50억 아파트 보복전(news_hot 아시아경제 — 12/15 0700 반포 놀이터 편과 같은 사건). 그 밖: 한은 노조 파업투표(구글 '이창용' 1000+ — 정부 지방이전 정책 정면충돌이라 정치 공방 쪽), 혼인지원금 100만 원(구글 200+ — 전남광주 지역 제도 안내뿐, 숨길 답 약함), 크리스마스 생크림·딸기(더쿠 725 — 원글 403, 국내 부족 기사 못 찾음, 일본 얘기뿐), 스팀 겨울할인(안내성)\n화제: 중국 반간첩법 한국인 반도체 기술자 징역 8년 (inbox news_hot SBS·SBS Biz·연합뉴스TV 언론사별 댓글 많은 기사 + 디시 실베 댓글 121, 12/16~17 전자신문·디지털타임스·머니투데이·이투데이 동시 보도)\n레인: 사건 — 07시 사건 자리. 12/8 규칙 2 '직장·회사·이직'(30~50대 남성 회사원, 삼성·반도체). 실명 없음(보도도 A씨·김모씨). 중국·중국인을 깎아내리는 말 없이 두 판결의 숫자만 나란히 놓음. 국정원 간부 사망·보복성 관측·외교 공방은 뺌. 위급·폭력·질병 없음(첫 문장은 이직 장면)\n유행: 반도체 기술자 중국 징역 8년 (news_hot 3곳 + 디시 실베; 구글 급상승 '토마스 프랑크'·'대진연'·'압구정동'·'이창용'·'혼인'·'스팀 겨울할인' 확인 — 정치·투자·안내성이라 이 회차엔 안 씀)\n댓글: 0개 (검색 '누리꾼 반응 댓글'에서 이번 선고 기사 속 누리꾼 문장 못 찾음, 네이버 기사 WebFetch 막힘) → 인용 화면 없음, 가족 반박은 기사에 실린 간접화법을 내레이션으로\n구조: 시작=삼성 출신 기술자 둘이 2016년 같은 중국 회사 CXMT로 이직 / 커짐=한 명은 공정 자료 빼돌려 한국 2심 징역 6년→다른 한 명은 2023년 중국에서 체포→중국 법원은 조직도·직원 명단을 국정원에 줬다고 판단 / 뒤집힘=근데 형량은 징역 8년(더 무거움) / 정체=가족은 기밀 볼 직급도 아니었다며 항소 / 그 뒤=자료는 6년, 조직도는 8년\n첫장면: 사람 (같은 회사로 떠나는 기술자 둘 muse 영상 → 반도체 공장 영상 → 판결 doc. 앞 1800 은 영상→doc→사진, 이번엔 muse→영상→영상→doc→사진 순. warn 은 앞 대본(12/17 1800)에 있어 안 쓰고 반전은 night 👀 → flash+💥. 0·1번 sfx dudung→whoosh 로 앞 3편(exclaim→whoosh, exclaim→punch, dudung→punch)과 다름)\n훅 3안: ①'삼성 출신 기술자 둘이 2016년 같은 중국 D램 회사 CXMT로 옮겼음.'(채택 — 두 사람 비교 설정을 한 번에, 숫자로 시작) ②'중국 법원이 한국인 기술자에게 징역 8년을 선고함.'(답을 먼저 말해 버림) ③'국정원에 조직도를 줬다는 이유로 8년이 나옴.'(비교 대상이 안 보임). 제목 3안: '같은 회사로 간 두 삼성 기술자의 형량'(채택, 사람들+결과) / '결국 중국에서 8년 받은 삼성 기술자'(앞머리 결국은 12/17 1200 사용, 비교가 안 보임) / '조직도 넘겼다는 기술자가 받은 8년'(판결 내용을 사실처럼 단정)\n이해검사: 2016년 같은 중국 회사로 옮긴 삼성 출신 기술자 둘 중, 공정 자료를 빼돌린 사람은 한국에서 징역 6년, 국정원에 조직도를 줬다고 중국 법원이 본 사람은 중국에서 징역 8년을 받았고 가족은 항소한다.\n그림대조: 완료 (중국 배경이지만 일본 지도·국기 없음, 장소는 office·desk·living·white, 한국 풍경 bg 안 씀. 수갑은 사진 소품만, 사람 사진 없음)\n화면점검: 1번 muse — いらすとや 会社員 그림은 일본 회사원 그림이라 '삼성 출신 50대·40대 한국 기술자 둘이 짐을 들고 나가는' 장면이 안 보임 / 나머지는 반도체 공장·서버·법원 건물 스톡, 판결 doc 소품, 수갑 사진이 문장 그대로라 muse 안 씀"
+}
