@@ -14141,5 +14141,73 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-17_0700_ryu-dodgers-20-seconds-clause/video.mp4"
   },
   "seconds": 1962
+ },
+ {
+  "key": "2026-12-17-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-17T12:00:00+09:00",
+  "started": "2026-12-17T09:18:51.918398+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-17_1200_hyundai-car-price-cost-team/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-17_1200_hyundai-car-price-cost-team/video.mp4', '--det"
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   4
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-2708/",
+   "https://pixabay.com/videos/id-200682/",
+   "",
+   "https://pixabay.com/photos/money-coins-stack-stacked-coins-2180330/",
+   "https://pixabay.com/videos/id-35629/"
+  ],
+  "cc_clips": [],
+  "duration": 26.39,
+  "matches": [
+   0.94,
+   0.98,
+   0.98,
+   0.98,
+   0.98,
+   1.0,
+   0.91,
+   0.91,
+   0.91,
+   0.98,
+   1.0,
+   0.96
+  ],
+  "sfx": 11,
+  "illustrations": 6,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "결국 차값 때문에 현대차가 새로 만든 부서 #shorts",
+  "source_post": "https://www.hankyung.com/article/2026121646421",
+  "facts_used": [
+   "한국경제 2026-12-16 [단독] '차값 비싼데 중국차 살까?…현대차 결국 중대 결단'(양길성): 현대차그룹 R&D본부에 '원가혁신담당'·'아키텍처&이노베이션담당' 신설 조직개편안 공유, 중국 업체와 생산 원가 격차 30% 안팎(업계 추산), 신차 개발 기간 43개월→30개월 추진, 매출원가율 2023년 3분기 79.4%→2026년 3분기 83.8% — https://www.hankyung.com/article/2026121646421",
+   "kpenews '현대차그룹, 설계 단계부터 긴축 재정..연구개발본부 원가·아키텍처 조직 신설' (같은 조직 신설 교차 확인) — https://kpenews.com/View.aspx?No=4361960",
+   "EBN(인베스팅닷컴 게재) 2026-11-02 '현대차, 국내 차값 5년 새 최대 34% 상승...5700만원 시대': 국내 승용 평균 판매가격 2021년 4,759만 원→2026년 상반기 5,703만 원(19.8%), 차종별 가격 평균, 현대차 사업·반기보고서 — https://kr.investing.com/news/stock-market-news/article-2152936",
+   "클리앙 게시글 '현대차 결국 중대 결단 - 조금전 단독 기사' 댓글 '아 원가 줄인다 했지 언제 소비자가를 줄인다고 했냐고' (검색 결과 요약에 실린 문장, 닉네임 없이 인용) — https://www.clien.net/service/board/park/19309455",
+   "inbox 2026-12-17 09:12 루리웹 베스트 '\\'차값이 너무 비싸?\\'…현대차 결국 \\'중대 결단\\'' 댓글 51"
+  ],
+  "slug": "2026-12-17_1200_hyundai-car-price-cost-team",
+  "late": false,
+  "video_id": "dK_C17EzTFg",
+  "url": "https://youtube.com/shorts/dK_C17EzTFg",
+  "privacy": "private",
+  "scheduled_for": "2026-12-17T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b232e689d055cc19db07722",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-17T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-17_1200_hyundai-car-price-cost-team/video.mp4"
+  },
+  "seconds": 1022
  }
 ]
