@@ -22,14 +22,16 @@ Claude 루틴과 Muse가 썰가챠의 구하기 힘든 장면을 주고받는 �
   "video": ["empty restaurant winter", "restaurant tables night"],
   "muse": {
     "prompt": "Photorealistic waist-up shot inside a small Korean restaurant on a cold December evening, a fictional owner in his fifties with short gray hair and a dark green apron holding a disposable heat pack beside empty tables, mildly worried expression, warm window light against blue winter dusk, slow push in, no text, no logo",
-    "kind": "image",
+    "kind": "video",
     "character": "fictional Korean restaurant owner in his fifties, short gray hair, dark green apron"
   }
 }
 ```
 
 - `prompt`: 영어 15~90단어. **실사 재연이 기본이다** (`photorealistic`·`realistic`·`live-action` 같은 표현 허용). 샷 종류, 가상의 인물 외형, 행동 또는 표정 하나, 한국 맥락의 장소·소품, 조명, 카메라 움직임을 적는다.
-- `kind`: 정적인 소품·표정·대비 장면은 `image`, 행동이 이야기의 핵심일 때만 `video`.
+- `kind`: **기본 `video`** (2026-12-18부터 Muse는 장면을 영상 클립으로 준다). 움직임이 전혀 없는 소품 클로즈업만 `image`.
+- **영상 클립 규격**: H.264 mp4, 5~8초, 소리 없음(있어도 렌더러가 버린다). 화면 패널이 1080×960으로 거의 정사각형이라 16:9 영상은 좌우가 약 37%씩 잘린다 — 인물과 핵심 소품을 **화면 가운데**에 둔다. 처음 1초와 마지막 1초는 잘려 나갈 수 있으니 핵심 움직임은 가운데에 둔다. base64로 올리므로 원본 파일은 18MB 이하로(디코딩 후 25MB 제한).
+- **렌더러의 편집**: 한 문장은 보통 1.5~3초라 클립을 그대로 쓰지 않는다. 클립이 문장보다 길면 **가운데 구간**을 잘라 쓰고(생성 영상은 첫 프레임이 멈춰 있는 경우가 많다), 짧으면 최대 1.5배까지 느리게 늘린 뒤 마지막 프레임에서 멈춘다.
 - `character`: 같은 인물이 여러 장면에 나오면 나이대·머리·옷을 같은 문구로 반복한다. 실존 인물의 이름이나 닮은 얼굴을 요구하지 않는다.
 - **구도·표정 기준**: 전신 정면 포즈와 엄지척은 금지한다. 허리 위 구도를 중심으로, 카메라를 의식하지 않는 자연스러운 행동·표정을 쓴다. 놀람·분노 같은 표정 강도는 한 단계 낮춘다 (과장된 눈·입은 반려 사유). 실제 한국 장소 디테일(골목, 전봇대, 편의점 유리창, 작은 트럭 등)을 넣되 간판 글자는 흐릿하게 둔다.
 - 실존 인물 닮음·실명, 브랜드, 로고, 읽을 수 있는 글자는 넣지 않는다. 뉴스·CCTV·블랙박스처럼 실제 사건 영상으로 오해될 표현도 금지한다. 금액·날짜·문구 같은 사실은 생성 이미지에 맡기지 않고 기존 `doc`·`sms`·`price` 소품으로 보여준다.

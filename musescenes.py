@@ -300,11 +300,41 @@ def _decodable(src: Path) -> bool:
         return False
 
 
+# 2026-12-18 사용자: "앞으로 뮤즈가 영상 줄거야 그거 편집해서 진행하자" - Muse scenes now come as
+# clips (usually 5-10 s) while a line lasts 1.5-3 s, so the clip is edited to the line instead of
+# always showing its first seconds: generated clips tend to open on a still frame and settle at the end.
+MAX_SLOW = 1.5   # a short clip is slowed at most this much before its last frame is held
+
+
+def clip_window(clip_seconds: float | None, need: float) -> tuple[float, float]:
+    """(start offset, slow-down factor) for fitting a clip to a line of ``need`` seconds.
+
+    Longer clips give their middle part; shorter ones are slowed (at most MAX_SLOW) and
+    then held on the last frame by the caller.  Unknown length -> from the start, as before.
+    """
+    if not clip_seconds or clip_seconds <= 0:
+        return 0.0, 1.0
+    if clip_seconds >= need:
+        return round((clip_seconds - need) / 2, 2), 1.0
+    return 0.0, round(min(MAX_SLOW, need / clip_seconds), 3)
+
+
+def _clip_seconds(src: Path) -> float | None:
+    try:
+        out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                              "-of", "default=nw=1:nk=1", str(src)],
+                             capture_output=True, text=True, timeout=10).stdout.strip()
+        return float(out)
+    except Exception:
+        return None
+
+
 def scene_frames(src: Path, seconds: float, out_dir: Path, fps: int = 30) -> dict | None:
     """A Muse image/video as panel-sized frames.
 
-    Images are held for the whole line.  Videos are held on their last frame
-    when the narration runs longer than the generated clip.
+    Images are held for the whole line.  Videos are cut to the line (see clip_window):
+    the middle of a longer clip, or a slightly slowed short clip held on its last frame.
+    The clip's own sound is dropped - the narration and sfx carry the audio.
     """
     if not _decodable(src):
         print(f"  muse: {src.name} is not a decodable image/video - scene keeps its fallback")
@@ -322,9 +352,11 @@ def scene_frames(src: Path, seconds: float, out_dir: Path, fps: int = 30) -> dic
                "-t", f"{duration:.2f}", "-i", str(src), "-vf", vf,
                "-q:v", "4", str(out_dir / "f_%04d.jpg")]
     else:
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-t", f"{duration:.2f}",
-               "-vf", vf + f",tpad=stop_mode=clone:stop_duration={duration:.2f}",
-               "-q:v", "4", str(out_dir / "f_%04d.jpg")]
+        start, slow = clip_window(_clip_seconds(src), duration)
+        speed = f"setpts={slow:.3f}*PTS," if slow > 1.0 else ""
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-i", str(src), "-an",
+               "-vf", speed + vf + f",tpad=stop_mode=clone:stop_duration={duration:.2f}",
+               "-t", f"{duration:.2f}", "-q:v", "4", str(out_dir / "f_%04d.jpg")]
     try:
         subprocess.run(cmd, check=True, timeout=30, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     except Exception as ex:
