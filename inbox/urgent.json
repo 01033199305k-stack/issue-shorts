@@ -1,46 +1,30 @@
 {
- "detected_at": "2026-12-17T15:13+09:00",
+ "detected_at": "2026-12-17T18:39+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보]서울 아파트값 낙폭 두 배로 커졌다…송파 일주일 새 0.76% 하락 [부동산360]",
-   "url": "https://n.news.naver.com/article/016/0002738432",
-   "press": "헤럴드경제",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "한준호 \"국민 일상 속 시급한 과제 100일 내 해결\"(종합)",
-   "url": "https://n.news.naver.com/article/001/0016505025",
-   "press": "연합뉴스",
+   "title": "[단독] \"조희대 탄핵 반대\"…국회 앞 차량 분신 50대 남성 사망",
+   "url": "https://n.news.naver.com/article/057/0001983103",
+   "press": "MBN",
    "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "강원일보",
-     "title": "한준호 “시급한 과제 100일 내 해결⋯성과는 직원들이, 책임은 제가 짊어질 것”",
-     "url": "https://n.news.naver.com/article/087/0001238651"
+     "press": "프레시안",
+     "title": "[속보] \"曺탄핵 반대\" 국회서 분신 시도 50대, 끝내 사망…분신 전 \"윤석열 석방\" 주장 영상도",
+     "url": "https://n.news.naver.com/article/002/0002471031"
     },
     {
-     "press": "연합뉴스TV",
-     "title": "한준호 취임식…\"100일 내 시급 과제 해결\"",
-     "url": "https://n.news.naver.com/article/422/0000937204"
+     "press": "kbc광주방송",
+     "title": "국회 앞서 분신한 '민주당원 출신' 尹 지지자 숨져…SNS에 '조희대 탄핵 반대·尹 석방' 요구",
+     "url": "https://n.news.naver.com/article/660/0000123847"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 오늘 단독가구 등 110만가구, 평균 49만원씩 받는다…근로장려금 앞당겨 지급",
-   "url": "https://n.news.naver.com/article/029/0003065036",
-   "press": "디지털타임스",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 춘천지법 판사들 \"재판 독립 침해하는 부당한 탄핵소추 유감\"",
-   "url": "https://n.news.naver.com/article/082/0001412261",
-   "press": "부산일보",
+   "title": "[속보] “정말 잘못했습니다” 장윤정母 눈물 흘렸지만… 또 징역 10개월 선고되자 ‘한숨’",
+   "url": "https://n.news.naver.com/article/081/0003709958",
+   "press": "서울신문",
    "why": "[속보] 기사",
    "related": []
   }
