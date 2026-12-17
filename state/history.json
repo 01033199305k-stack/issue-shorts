@@ -14209,5 +14209,72 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-17_1200_hyundai-car-price-cost-team/video.mp4"
   },
   "seconds": 1022
+ },
+ {
+  "key": "2026-12-17-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-17T18:00:00+09:00",
+  "started": "2026-12-17T15:20:16.038357+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-17_1800_isaac-toast-parttimer-gift-card/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-17_1800_isaac-toast-parttimer-gift-card/video.mp4'"
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "muse_scenes": [
+   5
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-8247/",
+   "https://pixabay.com/photos/valentine-gifts-flat-lay-hearts-5954177/",
+   "",
+   "https://pixabay.com/videos/id-31958/",
+   "https://pixabay.com/videos/id-329392/"
+  ],
+  "cc_clips": [],
+  "duration": 27.85,
+  "matches": [
+   0.96,
+   0.93,
+   0.93,
+   1.0,
+   1.0,
+   1.0,
+   0.97,
+   0.97,
+   0.97,
+   1.0,
+   1.0
+  ],
+  "sfx": 10,
+  "illustrations": 7,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "하루 일한 알바도 받은 이삭토스트 상품권 #shorts",
+  "source_post": "https://view.asiae.co.kr/article/2026121709405987446",
+  "facts_used": [
+   "아시아경제 2026-12-17 '\"하루만 일했어도 우리 식구니까\"…전국 알바생 2340명에 4680만원 깜짝 선물 쏜 이삭토스트'(신은서 인턴기자): 913개 매장 알바생 약 2,340명, 1인당 약 2만 원 올리브영 상품권, 총 4,680만 원, 근무 기간 관계없이 전원, 12월 첫째 주 일평균 매출 약 27%↑, 햄 치즈 베이글 2주 누적 31만 개, 타 매장 알바생 '요즘 너무 바빠져서 울고 싶었다' — https://view.asiae.co.kr/article/2026121709405987446",
+   "헤럴드경제 2026-12-16 '주문 폭주 역대급 매출 이삭토스트, 알바생 2340명에 상품권 쏜다'(김보영): 직영·가맹 913개, 2340여 명, 1인 2만 원, 영상 3500만 회 이상, 한 매장 근무자 '5시간 만에 180만원어치를 팔고 가게 문을 닫았다', 16년 차 점주·창원 점주 '화장실도 못 가고 밥도 못 먹는데 기분은 날아갈 것 같다' — https://biz.heraldcorp.com/article/10971079",
+   "허프포스트코리아 이삭토스트 알바 영상 기사: 점주 댓글 '…화장실도 못 가고 밥도 못 먹는데 기분은 날아갈 것 같다' 교차 확인 — https://www.huffingtonpost.kr/article/262818",
+   "세계일보 2026-12-16 ''이순채 효과'에 역대 최대 매출…이삭토스트, 알바생 2340명에 선물' (교차 확인) — https://www.segye.com/newsView/20261216510769",
+   "inbox 2026-12-17 15:12 news_hot 아시아경제 '\"하루만 일했어도 우리 식구니까\"…전국 알바생 2340명에 4680만원 깜짝 선물 쏜 이삭토스트'"
+  ],
+  "slug": "2026-12-17_1800_isaac-toast-parttimer-gift-card",
+  "late": false,
+  "video_id": "nIsfQLsuWT0",
+  "url": "https://youtube.com/shorts/nIsfQLsuWT0",
+  "privacy": "private",
+  "scheduled_for": "2026-12-17T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2384ec7f34d5a51fdf875f",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-17T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-17_1800_isaac-toast-parttimer-gift-card/video.mp4"
+  },
+  "seconds": 1486
  }
 ]
