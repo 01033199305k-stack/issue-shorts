@@ -1,57 +1,46 @@
 {
- "detected_at": "2026-12-17T11:46+09:00",
+ "detected_at": "2026-12-17T15:13+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 한은 노조 \"협의 없는 기습 이전\"… 총파업 투표 예고",
-   "url": "https://n.news.naver.com/article/469/0000971945",
-   "press": "한국일보",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "SBS Biz",
-     "title": "한은 노조, 지방 이전 반발…파업 찬반 총투표 추진",
-     "url": "https://n.news.naver.com/article/374/0000549889"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 한국은행 부서장들 “지방 이전 논의 즉각 중단해야”",
-   "url": "https://n.news.naver.com/article/016/0002738230",
+   "title": "[속보]서울 아파트값 낙폭 두 배로 커졌다…송파 일주일 새 0.76% 하락 [부동산360]",
+   "url": "https://n.news.naver.com/article/016/0002738432",
    "press": "헤럴드경제",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "[속보] ‘윤석열 체포방해’ 첫 공판, 출석한 나경원 “내란몰이 지긋지긋”",
-   "url": "https://n.news.naver.com/article/032/0003489578",
-   "press": "경향신문",
+   "title": "한준호 \"국민 일상 속 시급한 과제 100일 내 해결\"(종합)",
+   "url": "https://n.news.naver.com/article/001/0016505025",
+   "press": "연합뉴스",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "강원일보",
+     "title": "한준호 “시급한 과제 100일 내 해결⋯성과는 직원들이, 책임은 제가 짊어질 것”",
+     "url": "https://n.news.naver.com/article/087/0001238651"
+    },
+    {
+     "press": "연합뉴스TV",
+     "title": "한준호 취임식…\"100일 내 시급 과제 해결\"",
+     "url": "https://n.news.naver.com/article/422/0000937204"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 오늘 단독가구 등 110만가구, 평균 49만원씩 받는다…근로장려금 앞당겨 지급",
+   "url": "https://n.news.naver.com/article/029/0003065036",
+   "press": "디지털타임스",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "[속보] 한준호 \"국정운영 중추부처 장관, 무거운 책임감\"",
-   "url": "https://n.news.naver.com/article/422/0000937172",
-   "press": "연합뉴스TV",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 국힘 이진숙 \"한준호가 장관? 그럼 난 국방장관, 문체부장관, 총리도 해야 하나?\"",
-   "url": "https://n.news.naver.com/article/002/0002470907",
-   "press": "프레시안",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "[속보]‘대법원장 탄핵 반대’ 49.9%→60.1%로 급증 -미디어토마토",
-   "url": "https://n.news.naver.com/article/021/0002840649",
-   "press": "문화일보",
+   "title": "[속보] 춘천지법 판사들 \"재판 독립 침해하는 부당한 탄핵소추 유감\"",
+   "url": "https://n.news.naver.com/article/082/0001412261",
+   "press": "부산일보",
    "why": "[속보] 기사",
    "related": []
   }
