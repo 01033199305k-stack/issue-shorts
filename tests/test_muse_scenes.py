@@ -78,6 +78,16 @@ class RulesTest(unittest.TestCase):
         problems = rules.lint(script_with(muse_indexes=(0,)))
         self.assertTrue(any("opening post card takes no muse scene" in p for p in problems))
 
+    def test_clip_window_cuts_long_clips_from_the_middle_and_slows_short_ones(self):
+        # 2026-12-18: Muse scenes arrive as 5-8 s clips for 1.5-3 s lines
+        self.assertEqual((2.85, 1.0), musescenes.clip_window(8.0, 2.3))
+        self.assertEqual((0.0, 1.0), musescenes.clip_window(2.3, 2.3))
+        self.assertEqual((0.0, 1.5), musescenes.clip_window(1.2, 2.7))      # capped, then held
+        start, slow = musescenes.clip_window(2.0, 2.4)
+        self.assertEqual(0.0, start)
+        self.assertAlmostEqual(1.2, slow)
+        self.assertEqual((0.0, 1.0), musescenes.clip_window(None, 2.3))     # unknown length: as before
+
     def test_no_count_target_but_zero_muse_needs_scene_check(self):
         # 2026-12-16: the goal is a fitting scene, not a quota - one muse scene is fine, none needs 화면점검:
         def has_check_problem(s):
