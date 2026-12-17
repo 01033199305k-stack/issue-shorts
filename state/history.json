@@ -14276,5 +14276,79 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-17_1800_isaac-toast-parttimer-gift-card/video.mp4"
   },
   "seconds": 1486
+ },
+ {
+  "key": "2026-12-18-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-18T07:00:00+09:00",
+  "started": "2026-12-18T04:22:34.980898+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-18_0700_two-samsung-engineers-sentences/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-18_0700_two-samsung-engineers-sentences/video.mp4'"
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [
+   1
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "https://pixabay.com/videos/id-45676/",
+   "https://pixabay.com/videos/id-144763/",
+   "https://pixabay.com/photos/snow-ice-cream-freedom-shackles-3108069/",
+   "https://pixabay.com/videos/id-72883/",
+   "https://pixabay.com/photos/inner-space-villa-rendering-1026446/",
+   "https://pixabay.com/videos/id-188215/"
+  ],
+  "cc_clips": [],
+  "duration": 24.39,
+  "matches": [
+   0.97,
+   0.96,
+   0.96,
+   0.99,
+   0.99,
+   0.97,
+   0.98,
+   0.98,
+   0.92,
+   0.92,
+   1.0,
+   1.0
+  ],
+  "sfx": 11,
+  "illustrations": 7,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "기술자 / 둘이 (55)",
+   "회사 / CXMT로 (55)",
+   "공정 / 자료를 (55)"
+  ],
+  "title": "같은 회사로 간 두 삼성 기술자의 형량 #shorts",
+  "source_post": "https://n.news.naver.com/article/055/0001411105",
+  "facts_used": [
+   "전자신문 2026-12-17 '韓 반도체 기술 유출 국정원에 제보…삼성전자 출신 기술자, 中서 징역 8년': 16일(현지시간) 안후이성 허페이시 법원, 반간첩법 위반 징역 8년·벌금 10만 위안, 검찰 구형 13년, 법원은 CXMT 조직도와 일부 직원 명단 등을 국정원 관계자에게 전달했다고 판단, 삼성전자 약 20년 근무 후 2016년께 CXMT 이직, 2023년 12월 체포, 딸은 관리자급이었지만 핵심 정보 접근 권한 없었다고 반박, 항소 검토 — https://www.etnews.com/20261217000157",
+   "디지털타임스 2026-12-17 ''반도체 기술 중국 유출' 알린 한국인, 中서 징역 8년…'보복성' 관측': 징역 8년, 구형 13년, 2016년 CXMT 이직, 2023년 12월 허페이시 국가안전국 체포, 가족 '기밀에 해당하는 정보에 접근할 수 있는 직급은 아니었다', 항소 의사 — https://www.dt.co.kr/article/12101068",
+   "머니투데이·이투데이·SBS·SBS Biz·연합뉴스TV 2026-12-16~17 같은 내용 동시 보도 (inbox news_hot) — https://www.mt.co.kr/politics/2026/12/16/2026121623383696623",
+   "한국경제 2025-07-23 '삼성전자 반도체 기술 中 빼돌린 前직원 2심 징역 6년': 삼성전자 메모리사업부 부장 출신 김모씨, 2016년 CXMT 이직, 18나노 D램 공정 정보 유출, 1심 징역 7년·벌금 2억 원 → 2심 징역 6년·벌금 2억 원 — https://www.hankyung.com/article/202507237234i",
+   "inbox 2026-12-18 04:12 디시 실베 '반도체 기술 유출 알린 한국인... 중국서 징역 8년' 댓글 121 (SBS 기사화)"
+  ],
+  "slug": "2026-12-18_0700_two-samsung-engineers-sentences",
+  "late": false,
+  "video_id": "BVcuIdz2_4A",
+  "url": "https://youtube.com/shorts/BVcuIdz2_4A",
+  "privacy": "private",
+  "scheduled_for": "2026-12-17T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b243c2c14222dcac6273c25",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-17T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-18_0700_two-samsung-engineers-sentences/video.mp4"
+  },
+  "seconds": 1459
  }
 ]
