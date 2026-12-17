@@ -1,49 +1,57 @@
 {
- "detected_at": "2026-12-17T09:12+09:00",
+ "detected_at": "2026-12-17T11:46+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "“어젠 서울대생, 오늘은 고대생?”…曺탄핵 시국선언 ‘비니女’ 논란",
-   "url": "https://n.news.naver.com/article/025/0003573083",
-   "press": "중앙일보",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "title": "[속보] 한은 노조 \"협의 없는 기습 이전\"… 총파업 투표 예고",
+   "url": "https://n.news.naver.com/article/469/0000971945",
+   "press": "한국일보",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "헤럴드경제",
-     "title": "‘서울대 시국선언’ 비니女, 어제는 고대생, 오늘은 시립대생?…중복 참여 논란",
-     "url": "https://n.news.naver.com/article/016/0002738020"
-    },
-    {
-     "press": "MBN",
-     "title": "어젠 서울대, 오늘은 고대생?…'조희대 탄핵' 시국선언 동일인물 논란",
-     "url": "https://n.news.naver.com/article/057/0001983038"
+     "press": "SBS Biz",
+     "title": "한은 노조, 지방 이전 반발…파업 찬반 총투표 추진",
+     "url": "https://n.news.naver.com/article/374/0000549889"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 이 대통령, 임웅순 외교장관 임명안 재가",
-   "url": "https://n.news.naver.com/article/422/0000937106",
+   "title": "[속보] 한국은행 부서장들 “지방 이전 논의 즉각 중단해야”",
+   "url": "https://n.news.naver.com/article/016/0002738230",
+   "press": "헤럴드경제",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보] ‘윤석열 체포방해’ 첫 공판, 출석한 나경원 “내란몰이 지긋지긋”",
+   "url": "https://n.news.naver.com/article/032/0003489578",
+   "press": "경향신문",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 한준호 \"국정운영 중추부처 장관, 무거운 책임감\"",
+   "url": "https://n.news.naver.com/article/422/0000937172",
    "press": "연합뉴스TV",
-   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "KBS",
-     "title": "이 대통령, 임웅순 외교부장관 임명안 재가…한미 정상회담 참석 전망",
-     "url": "https://n.news.naver.com/article/056/0012314925"
-    },
-    {
-     "press": "kbc광주방송",
-     "title": "李대통령, 임웅순 외교부 장관 임명 재가…19일 한미정상회담 참석 전망",
-     "url": "https://n.news.naver.com/article/660/0000123793"
-    }
-   ]
+   "why": "[속보] 기사",
+   "related": []
   },
   {
    "kind": "news",
-   "title": "[속보] '박상용 면직'에 반발하는 검사들 \"대체 무슨 사유 짜 맞춰 갖다 붙인 건지 너무 궁금해\"",
-   "url": "https://n.news.naver.com/article/002/0002470838",
+   "title": "[속보] 국힘 이진숙 \"한준호가 장관? 그럼 난 국방장관, 문체부장관, 총리도 해야 하나?\"",
+   "url": "https://n.news.naver.com/article/002/0002470907",
    "press": "프레시안",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보]‘대법원장 탄핵 반대’ 49.9%→60.1%로 급증 -미디어토마토",
+   "url": "https://n.news.naver.com/article/021/0002840649",
+   "press": "문화일보",
    "why": "[속보] 기사",
    "related": []
   }
