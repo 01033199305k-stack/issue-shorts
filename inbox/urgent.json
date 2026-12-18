@@ -1,142 +1,35 @@
 {
- "detected_at": "2026-12-18T14:53+09:00",
+ "detected_at": "2026-12-18T21:32+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "李지지율 31% 취임 후 최저…탄핵 반대 54%[한국갤럽]",
-   "url": "https://n.news.naver.com/article/005/0001892090",
-   "press": "국민일보",
+   "title": "임은정 “한준호, 헌혈·골수 구별 못하는데 경찰청·중수청 구별하시겠나”",
+   "url": "https://n.news.naver.com/article/023/0004016218",
+   "press": "조선일보",
    "why": "언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
-    {
-     "press": "머니투데이",
-     "title": "李대통령 지지율 31% 또 최저…부정평가 취임 후 첫 60%대",
-     "url": "https://n.news.naver.com/article/008/0005457282"
-    },
-    {
-     "press": "노컷뉴스",
-     "title": "[속보] 李대통령 지지율 31% 또 최저…다음 총선 '정부 견제론' 54%",
-     "url": "https://n.news.naver.com/article/079/0004221691"
-    },
-    {
-     "press": "조선일보",
-     "title": "李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]",
-     "url": "https://n.news.naver.com/article/023/0004016146"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "장동혁 “제3자 명의 계정, 한동훈 가족명의 계정과 같은 IP 사용”",
-   "url": "https://n.news.naver.com/article/021/0002840997",
-   "press": "문화일보",
-   "why": "언론사 6곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "연합뉴스TV",
-     "title": "장동혁, '당원게시판 사태' 추가 자료 공개…\"한동훈 가족 외 제3자 계정 확인\"",
-     "url": "https://n.news.naver.com/article/422/0000937582"
-    },
-    {
-     "press": "TV조선",
-     "title": "장동혁 \"동일 IP에 한동훈 가족 외 3개 계정 더 있어…팀으로 움직인 정황\"",
-     "url": "https://n.news.naver.com/article/448/0000658197"
-    },
-    {
-     "press": "뉴시스",
-     "title": "장동혁 \"한동훈 당게, 동일 IP서 가족 외 계정 3개 더 있어…여론조작\"",
-     "url": "https://n.news.naver.com/article/003/0014392005"
-    },
-    {
-     "press": "매일신문",
-     "title": "[단독] 장동혁, '당게' 추가 폭로…\"한동훈 가족 외 아이디 3개 더, IP는 단 하나\"",
-     "url": "https://n.news.naver.com/article/088/0001046647"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "임성근 국회 위증 혐의 뒤집혔다…대법, 유죄 부분 파기환송",
-   "url": "https://n.news.naver.com/article/437/0000526211",
-   "press": "JTBC",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "MBC",
-     "title": "대법, '국회 위증' 임성근 사건 무죄 취지 파기환송",
-     "url": "https://n.news.naver.com/article/214/0001543019"
-    },
     {
      "press": "경향신문",
-     "title": "[속보] 대법, ‘국회 위증’ 임성근 전 사단장 무죄 취지 파기환송",
-     "url": "https://n.news.naver.com/article/032/0003489842"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] “옆자리 승객과 팔 닿아”…퇴근길 2호선 열차서 흉기 꺼낸 20대",
-   "url": "https://n.news.naver.com/article/666/0000137287",
-   "press": "경기일보",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "“한동훈 가족 말고 3명 더 있다”…장동혁 ‘당게 사건’ 새 의혹 제기",
-   "url": "https://n.news.naver.com/article/009/0005779739",
-   "press": "매일경제",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "뉴시스",
-     "title": "장동혁 \"한동훈 당게, 동일 IP서 가족 외 계정 3개 더 있어…여론조작\"",
-     "url": "https://n.news.naver.com/article/003/0014392005"
+     "title": "임은정 “한준호가 경찰청·중수청 구별하겠냐 걱정하는 시민·공직자 많아”",
+     "url": "https://n.news.naver.com/article/032/0003489909"
     },
     {
      "press": "매일신문",
-     "title": "[단독] 장동혁, '당게' 추가 폭로…\"한동훈 가족 외 아이디 3개 더, IP는 단 하나\"",
-     "url": "https://n.news.naver.com/article/088/0001046647"
+     "title": "임은정 \"한준호, 헌혈을 골수 기증과도 구별 못하는데…경찰청·중수청 구별하겠나\"",
+     "url": "https://n.news.naver.com/article/088/0001046704"
     },
     {
      "press": "뉴스1",
-     "title": "장동혁, 한동훈 '당게 전담팀' 의혹 제기…가족 외 제3자 3명",
-     "url": "https://n.news.naver.com/article/421/0009352728"
+     "title": "임은정 \"헌혈·골수 기증 구별 못하는 한준호, 경찰청·중수청 구별하겠냐\"",
+     "url": "https://n.news.naver.com/article/421/0009353453"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 李 대통령, 다시 미국행… \"한미동맹 황금기 여는 전기 되길\"",
-   "url": "https://n.news.naver.com/article/469/0000972261",
-   "press": "한국일보",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "李대통령 지지율, 31%로 또 최저치... 민주 32% vs 국힘 33% '첫 역전'",
-   "url": "https://n.news.naver.com/article/660/0000123903",
-   "press": "kbc광주방송",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "머니투데이",
-     "title": "李대통령 지지율 31% 또 최저…부정평가 취임 후 첫 60%대",
-     "url": "https://n.news.naver.com/article/008/0005457282"
-    },
-    {
-     "press": "조선일보",
-     "title": "李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]",
-     "url": "https://n.news.naver.com/article/023/0004016146"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 한은 지방 이전 반발 확산…직원들 연차 내고 청와대 앞 집회 예고",
-   "url": "https://n.news.naver.com/article/654/0000217923",
-   "press": "강원도민일보",
+   "title": "[속보] '투표지분류기 입찰비리' 선관위 전현직 공무원 2명 구속영장",
+   "url": "https://n.news.naver.com/article/277/0005858488",
+   "press": "아시아경제",
    "why": "[속보] 기사",
    "related": []
   }
