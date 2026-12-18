@@ -329,11 +329,90 @@ def _clip_seconds(src: Path) -> float | None:
         return None
 
 
+# 2026-12-19: the 12/18 clips came 720x1280 (the routine asked Muse for "vertical 9:16") and the panel showed
+# their middle half - every head met the top edge, the hair was cut in the 12시 clip, and the 12/17 18시 still
+# lost a face above the mouth. A waist-up shot keeps the face in the upper third, so a picture taller than the
+# panel is cropped higher: 35% of the spare height stays above the window. Compared on the three clips at
+# 50 / 35 / 25%: 35% shows the whole head and still the boxes, the pen and the car; 25% loses the hands.
+# Where faces are found the window moves so that no head is cut. cv2 comes with rapidocr_onnxruntime
+# (requirements.txt); without it, or without a face, the 35% rule stands alone.
+TALL_BIAS = 0.35
+_cascades: list | None = None
+
+
+def _picture_size(src: Path) -> tuple[int, int] | None:
+    try:
+        out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                              "stream=width,height", "-of", "csv=p=0:s=x", str(src)],
+                             capture_output=True, text=True, timeout=10).stdout.strip().splitlines()[0]
+        sw, sh = (int(x) for x in out.split("x")[:2])
+        return (sw, sh) if sw > 0 and sh > 0 else None
+    except Exception:
+        return None
+
+
+def _face_boxes(src: Path, times: list[float], width: int = 540) -> list[tuple[float, float]]:
+    """Faces in a few frames as (top, height) in shares of the picture's height. OpenCV's own cascades
+    (frontal and profile); no faces, no OpenCV or an unreadable frame all give []."""
+    global _cascades
+    try:
+        import cv2
+        import numpy as np
+        if _cascades is None:
+            _cascades = []
+            for name in ("haarcascade_frontalface_default.xml", "haarcascade_profileface.xml"):
+                # read through memory: OpenCV cannot open a file under a non-ASCII folder on Windows
+                fs = cv2.FileStorage((Path(cv2.data.haarcascades) / name).read_text(encoding="utf-8"),
+                                     cv2.FILE_STORAGE_READ | cv2.FILE_STORAGE_MEMORY)
+                c = cv2.CascadeClassifier()
+                if c.read(fs.getFirstTopLevelNode()) and not c.empty():
+                    _cascades.append(c)
+        found = []
+        for t in times:
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(0.0, t):.2f}", "-i", str(src),
+                                  "-frames:v", "1", "-vf", f"scale={width}:-2", "-f", "image2pipe",
+                                  "-vcodec", "png", "-"], capture_output=True, timeout=15).stdout
+            img = cv2.imdecode(np.frombuffer(raw, np.uint8), cv2.IMREAD_GRAYSCALE) if raw else None
+            if img is None:
+                continue
+            ih, iw = img.shape
+            for c in _cascades:
+                for (_, y, _, bh) in c.detectMultiScale(img, scaleFactor=1.1, minNeighbors=5,
+                                                        minSize=(int(iw * 0.06), int(iw * 0.06))):
+                    found.append((y / ih, bh / ih))
+        big = max((b for _, b in found), default=0.0)
+        return [f for f in found if f[1] >= 0.6 * big]     # a much smaller "face" is a false hit
+    except Exception:
+        return []
+
+
+def crop_top(size: tuple[int, int] | None, faces: list[tuple[float, float]]) -> int | None:
+    """Rows to drop above the panel window once a picture is scaled to the panel's width.
+    None: the picture is not taller than the panel (its sides are cropped, centred, as before)."""
+    w, h = PANEL
+    if not size or size[0] * h >= size[1] * w:
+        return None
+    full = size[1] * w / size[0]
+    spare = full - h
+    top = TALL_BIAS * spare
+    if faces:
+        # A cascade's box runs from the brow to the chin and its size wanders (the profile cascade draws the
+        # same face a third larger), so the hair is taken to end one box above it. On the 12/18 clips that
+        # leaves the 35% window alone or lifts it a little; it is there for a head nearer the top than usual.
+        head = min(y - 1.0 * b for y, b in faces) * full - 0.04 * h
+        chin = max(y + 1.4 * b for y, b in faces) * full
+        top = min(top, max(0.0, head))
+        if chin > top + h:                  # a face low in the picture: down, but never into a head
+            top = max(top, min(chin - h, max(0.0, head)))
+    return int(round(max(0.0, min(spare, top))))
+
+
 def scene_frames(src: Path, seconds: float, out_dir: Path, fps: int = 30) -> dict | None:
     """A Muse image/video as panel-sized frames.
 
     Images are held for the whole line.  Videos are cut to the line (see clip_window):
     the middle of a longer clip, or a slightly slowed short clip held on its last frame.
+    A picture taller than the panel is cropped above its middle so heads stay whole (crop_top).
     The clip's own sound is dropped - the narration and sfx carry the audio.
     """
     if not _decodable(src):
@@ -344,15 +423,22 @@ def scene_frames(src: Path, seconds: float, out_dir: Path, fps: int = 30) -> dic
         old.unlink()
     w, h = PANEL
     duration = max(0.1, seconds + 0.3)
-    vf = (f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={fps}")
-    if src.suffix.lower() in (".jpg", ".jpeg", ".png"):
+    still = src.suffix.lower() in (".jpg", ".jpeg", ".png")
+    start, slow = (0.0, 1.0) if still else clip_window(_clip_seconds(src), duration)
+    size = _picture_size(src)
+    tall = bool(size) and size[0] * h < size[1] * w
+    used = duration / slow
+    top = crop_top(size, _face_boxes(src, [0.0] if still else [start + used * f for f in (0.15, 0.5, 0.85)])
+                   if tall else [])
+    crop = f"crop={w}:{h}" if top is None else f"crop={w}:{h}:(iw-{w})/2:{top}"
+    vf = (f"scale={w}:{h}:force_original_aspect_ratio=increase,{crop},fps={fps}")
+    if still:
         # -t belongs to the looped input as well as the output: a corrupt image
         # otherwise makes ffmpeg retry the same packet forever.
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", str(fps),
                "-t", f"{duration:.2f}", "-i", str(src), "-vf", vf,
                "-q:v", "4", str(out_dir / "f_%04d.jpg")]
     else:
-        start, slow = clip_window(_clip_seconds(src), duration)
         speed = f"setpts={slow:.3f}*PTS," if slow > 1.0 else ""
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-i", str(src), "-an",
                "-vf", speed + vf + f",tpad=stop_mode=clone:stop_duration={duration:.2f}",

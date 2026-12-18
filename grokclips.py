@@ -92,9 +92,16 @@ def clip_frames(src: Path, seconds: float, out_dir: Path, fps: int = 30) -> dict
     """The clip as panel-sized frames, held on its last frame when the line is longer than 6 s."""
     out_dir.mkdir(parents=True, exist_ok=True)
     w, h = PANEL
+    # 2026-12-19 a 9:16 clip is cropped above its middle so heads stay whole (see musescenes.crop_top)
+    import musescenes
+    size = musescenes._picture_size(src)
+    tall = bool(size) and size[0] * h < size[1] * w
+    top = musescenes.crop_top(size, musescenes._face_boxes(src, [(seconds + 0.3) * f for f in (0.15, 0.5, 0.85)])
+                              if tall else [])
+    crop = f"crop={w}:{h}" if top is None else f"crop={w}:{h}:(iw-{w})/2:{top}"
     try:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-t", f"{seconds + 0.3:.2f}",
-                        "-vf", f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={fps},"
+                        "-vf", f"scale={w}:{h}:force_original_aspect_ratio=increase,{crop},fps={fps},"
                                f"tpad=stop_mode=clone:stop_duration={max(0.0, seconds - 5.5):.2f}",
                         "-q:v", "4", str(out_dir / "f_%04d.jpg")], check=True)
     except Exception as ex:

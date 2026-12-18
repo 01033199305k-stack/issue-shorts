@@ -217,6 +217,69 @@ class MuseScenesTest(unittest.TestCase):
                 self.assertGreaterEqual(clip["n"], 10)
 
 
+class TallPictureCropTest(unittest.TestCase):
+    """2026-12-19: Muse's 9:16 clips lost the top of every head to the centre crop."""
+
+    def test_wide_pictures_keep_the_centre_crop(self):
+        self.assertIsNone(musescenes.crop_top((1920, 1080), []))
+        self.assertIsNone(musescenes.crop_top((1080, 960), []))
+        self.assertIsNone(musescenes.crop_top(None, []))
+
+    def test_tall_picture_without_faces_sits_above_the_middle(self):
+        top = musescenes.crop_top((720, 1280), [])          # scaled to 1080x1920: 960 rows to spare
+        self.assertEqual(336, top)                           # 35% of them above the window, not 480
+        self.assertEqual(42, musescenes.crop_top((640, 640), []))
+
+    def test_window_rises_for_a_head_near_the_top(self):
+        # a face box whose top is 20% down and 8% high: its hair ends near 12% (230 px of 1920)
+        top = musescenes.crop_top((720, 1280), [(0.20, 0.08)])
+        self.assertLess(top, 230)
+        self.assertGreaterEqual(top, 0)
+        # a face where a waist-up shot usually has it leaves the window where it is
+        self.assertEqual(336, musescenes.crop_top((720, 1280), [(0.35, 0.095)]))
+
+    def test_window_never_leaves_the_picture_and_keeps_a_low_face(self):
+        low = musescenes.crop_top((720, 1280), [(0.70, 0.10)])     # chin near 84% = 1613 px
+        self.assertGreaterEqual(low + 960, 1613)
+        self.assertLessEqual(low, 960)
+        self.assertEqual(0, musescenes.crop_top((720, 1280), [(0.02, 0.10)]))
+
+    def test_a_tall_head_wins_over_a_low_chin(self):
+        top = musescenes.crop_top((720, 1280), [(0.15, 0.08), (0.75, 0.10)])
+        self.assertLessEqual(top, int((0.15 - 0.08) * 1920))
+
+    @unittest.skipUnless(shutil.which("ffmpeg"), "ffmpeg is required for frame extraction")
+    def test_tall_clip_frames_show_the_upper_part(self):
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as td:
+            td = Path(td)
+            for name, extra in (("scene_01.mp4", ["-t", "0.5"]), ("scene_02.png", ["-frames:v", "1"])):
+                src = td / name
+                # the top quarter is red, the rest blue: the old centre crop (25-75%) showed no red at all
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                                "color=c=blue:s=360x640:r=30,drawbox=x=0:y=0:w=360:h=160:color=red:t=fill",
+                                *extra, str(src)], check=True)
+                with mock.patch.object(musescenes, "_face_boxes", return_value=[]):
+                    clip = musescenes.scene_frames(src, 0.5, td / src.stem, fps=10)
+                self.assertIsNotNone(clip)
+                frame = Image.open(sorted(Path(clip["dir"]).glob("f_*.jpg"))[0]).convert("RGB")
+                self.assertEqual(musescenes.PANEL, frame.size)
+                r, g, b = frame.getpixel((540, 60))          # window = 17.5%..67.5% of the picture
+                self.assertGreater(r, 150)
+                self.assertLess(b, 100)
+                r, g, b = frame.getpixel((540, 500))
+                self.assertGreater(b, 150)
+                self.assertLess(r, 100)
+
+    @unittest.skipUnless(shutil.which("ffmpeg"), "ffmpeg is required for frame extraction")
+    def test_face_search_survives_a_picture_without_faces(self):
+        with tempfile.TemporaryDirectory() as td:
+            src = Path(td) / "scene_01.png"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=gray:s=360x640",
+                            "-frames:v", "1", str(src)], check=True)
+            self.assertEqual([], musescenes._face_boxes(src, [0.0]))
+
+
 class BranchPathTest(unittest.TestCase):
     def _branch(self, files):
         def get(key, name):
