@@ -1,30 +1,82 @@
 {
- "detected_at": "2026-12-17T18:39+09:00",
+ "detected_at": "2026-12-18T09:11+09:00",
  "candidates": [
   {
-   "kind": "news",
-   "title": "[단독] \"조희대 탄핵 반대\"…국회 앞 차량 분신 50대 남성 사망",
-   "url": "https://n.news.naver.com/article/057/0001983103",
-   "press": "MBN",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
+   "kind": "community",
+   "title": "[야갤] 고려대 학생총회, 대법원장 탄핵소추 규탄 결의 가결",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490563&_dcbest=1&page=1",
+   "board": "디시 실베",
+   "why": "커뮤니티 2곳 동시 화제 + 기사화(KBS)",
+   "news": [
     {
-     "press": "프레시안",
-     "title": "[속보] \"曺탄핵 반대\" 국회서 분신 시도 50대, 끝내 사망…분신 전 \"윤석열 석방\" 주장 영상도",
-     "url": "https://n.news.naver.com/article/002/0002471031"
-    },
-    {
-     "press": "kbc광주방송",
-     "title": "국회 앞서 분신한 '민주당원 출신' 尹 지지자 숨져…SNS에 '조희대 탄핵 반대·尹 석방' 요구",
-     "url": "https://n.news.naver.com/article/660/0000123847"
+     "url": "https://n.news.naver.com/article/056/0012315770",
+     "headline": "고려대 학생총회, ‘조희대 탄핵소추 규탄안’ 가결"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] “정말 잘못했습니다” 장윤정母 눈물 흘렸지만… 또 징역 10개월 선고되자 ‘한숨’",
-   "url": "https://n.news.naver.com/article/081/0003709958",
-   "press": "서울신문",
+   "title": "고대 학생총회 새벽 종료…‘曺탄핵 규탄’ 98.4% 찬성으로 의결",
+   "url": "https://n.news.naver.com/article/020/0003770747",
+   "press": "동아일보",
+   "why": "언론사 10곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "KBS",
+     "title": "고려대 학생총회, ‘조희대 탄핵소추 규탄안’ 가결",
+     "url": "https://n.news.naver.com/article/056/0012315770"
+    },
+    {
+     "press": "연합뉴스TV",
+     "title": "고려대 학생총회서 '曺 탄핵 규탄' 결의안 의결",
+     "url": "https://n.news.naver.com/article/422/0000937487"
+    },
+    {
+     "press": "YTN",
+     "title": "고려대 학생총회 2년 만에 개의...'조희대 탄핵 규탄' 결의",
+     "url": "https://n.news.naver.com/article/052/0002448476"
+    },
+    {
+     "press": "SBS",
+     "title": "2년 만에 학생총회…'탄핵 규탄 결의' 채택",
+     "url": "https://n.news.naver.com/article/055/0001411382"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "고대생 2201명 철야 광장 총회... 2166명 찬성 ‘대법원장 탄핵 규탄 결의’",
+   "url": "https://n.news.naver.com/article/023/0004016118",
+   "press": "조선일보",
+   "why": "언론사 5곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "SBS",
+     "title": "2년 만에 학생총회…'탄핵 규탄 결의' 채택",
+     "url": "https://n.news.naver.com/article/055/0001411382"
+    },
+    {
+     "press": "헤럴드경제",
+     "title": "고대생 2201명 새벽 3시 학생총회…‘曺탄핵 규탄’ 채택",
+     "url": "https://n.news.naver.com/article/016/0002738672"
+    },
+    {
+     "press": "파이낸셜뉴스",
+     "title": "\"대법원장 탄핵 규탄\" 고대, 학생총회서 공식 결의[초유의 대법원장 탄핵]",
+     "url": "https://n.news.naver.com/article/014/0005621169"
+    },
+    {
+     "press": "서울신문",
+     "title": "겨울밤 꼬박 새운 고려대생 2166명 “대법원장 탄핵 규탄”… ‘반대’는 고작 9표",
+     "url": "https://n.news.naver.com/article/081/0003710135"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 한동훈 “고대생들 존경… 나라 어려울 때 민주주의 위해 나섰다”",
+   "url": "https://n.news.naver.com/article/022/0004184032",
+   "press": "세계일보",
    "why": "[속보] 기사",
    "related": []
   }
