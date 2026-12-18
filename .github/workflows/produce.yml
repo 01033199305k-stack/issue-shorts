@@ -119,13 +119,16 @@ jobs:
 
       # 2026-11-17 소리 검수 earshot (MIT, CPU). 렌더 파이썬과 따로 venv 에 깔아 패키지 버전이 안 섞이게 한다.
       # 실패해도 제작은 그대로 진행 (pipeline/sound_qa.py 가 earshot 없으면 건너뜀)
+      # 2026-12-19: 11/20 에 earshot 1.0.0 이 듣는 기능(timeline)과 그림(sheet)을 선택 설치(extras)로 옮겼는데
+      # 여기는 기본 설치만 받아 와서 11/21 12시 편부터 4주 동안 모든 영상의 소리 검수가 오류로 끝났다
+      # (record.json 의 sound_qa.error). listen·images 를 함께 깔고, 다시 조용히 깨지지 않게 버전을 고정한다.
       - name: 소리 검수 도구 (earshot)
         if: steps.find.outputs.files != ''
         continue-on-error: true
         run: |
           python -m venv ~/earshot-venv
           ~/earshot-venv/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          ~/earshot-venv/bin/pip install -q "earshot @ git+https://github.com/Leonxlnx/earshot"
+          ~/earshot-venv/bin/pip install -q "earshot[listen,images] @ git+https://github.com/Leonxlnx/earshot@v1.0.0"
           mkdir -p ~/.local/bin && ln -sf ~/earshot-venv/bin/earshot ~/.local/bin/earshot
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 

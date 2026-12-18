@@ -38,6 +38,11 @@ def check(video: Path, out_dir: Path, timeout: int = 600) -> dict:
         data = json.loads(js.read_text(encoding="utf-8"))
         # Loudness and true peak by the same meter loudnorm uses (ffmpeg ebur128), on the real mono file.
         data.setdefault("loudness", {}).update(ffmpeg_loudness(video))
+    except subprocess.CalledProcessError as ex:
+        # the command line says nothing; what earshot wrote does (2026-11-21..12-18: "needs the listen extra",
+        # cut off by the 300 characters of the command itself, so four weeks of failures looked alike)
+        said = (ex.stderr or b"").decode("utf-8", "replace").strip().splitlines()
+        return {"error": f"{Path(str(ex.cmd[0])).name} {ex.cmd[1]}: " + " / ".join(said[-3:])[:400]}
     except Exception as ex:     # never let the ear break a render
         return {"error": str(ex)[:300]}
     finally:
