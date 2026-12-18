@@ -14350,5 +14350,78 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-18_0700_two-samsung-engineers-sentences/video.mp4"
   },
   "seconds": 1459
+ },
+ {
+  "key": "2026-12-18-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-18T12:00:00+09:00",
+  "started": "2026-12-18T09:18:37.378188+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-18_1200_gimpo-apartment-41-billion-bid/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-18_1200_gimpo-apartment-41-billion-bid/video.mp4', "
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   3
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-222365/",
+   "",
+   "https://pixabay.com/videos/id-198751/",
+   "https://pixabay.com/videos/id-72883/",
+   "https://pixabay.com/photos/city-buildings-night-view-seoul-7459162/"
+  ],
+  "cc_clips": [],
+  "duration": 24.07,
+  "matches": [
+   0.9,
+   0.95,
+   0.95,
+   0.97,
+   0.97,
+   1.0,
+   0.99,
+   0.99,
+   0.99,
+   0.92,
+   0.92,
+   0.91,
+   0.94
+  ],
+  "sfx": 12,
+  "illustrations": 9,
+  "cuts": 13,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "9200만 / 원인 (100)",
+   "서울선 / 172억 (55)"
+  ],
+  "title": "41억에 낙찰된 6억대 아파트의 입찰표 #shorts",
+  "source_post": "https://theqoo.net/hot/4438465983",
+  "facts_used": [
+   "위키트리 2026-12-17 '4억1000만원 적으려다 41억원을 적었다... 오늘 아파트 경매서 벌어진 일'(채석원): 인천지법 부천지원 경매3계 12/17 오전 10시, 김포 걸포동 아파트 14층 건물 136.93㎡, 감정가 6억9200만, 최저 3억3908만(49%), 낙찰 41억11만1000원(593%), 보증금 3390만8000원(최저가 10%), 4억1001만1100원 오기 추정, 2010년 2월 대법원 착오만으로 매각불허 근거 없음(53억2000만 오기·보증금 4864만), 2026년 6월 영등포 도림동 172억9600만·5월 구로 66억6000만, 누리꾼 '경매가 이래서 무섭다' — https://www.wikitree.co.kr/articles/1184196",
+   "중부데일리 2026-12-17 '김포 6억 원대 아파트, 경매에서 41억 원에 낙찰… 입찰가에 0 하나 더 썼나': 부천 경매3계 2026타경31353, 감정가 6억9200만, 최저 3억3908만, 낙찰 41억1000만1000원(593%), 낙찰자 의도 확인 안 됨, 대금 미납 시 재매각 — https://www.joongboodaily.com/news/articleView.html?idxno=33377",
+   "보배드림 베스트 '오늘자 41억에 낙찰된 김포 아파트'(포기 금액 3390만8천원, 댓글 '저런 경매는 그냥 한글로 적는걸로 바꾸는 게...') — https://www.bobaedream.co.kr/view?code=best&No=1056075",
+   "대법원 2010.2.16 2009마2252 결정(입찰가 착오는 민사집행법 121조 매각불허 사유 아님) — 한경 밸류업 '법원경매 입찰가 0 하나 잘못 쓰면 보증금 몰수?' https://landvalueup.hankyung.com/value-up-auction-20260904-0700/ , 로톡 https://www.lawtalk.co.kr/posts/198101",
+   "한국경제 2026-06-17 '숫자 0 하나 더 적었다가…아파트 경매서 일어난 대참사'(영등포 172억 낙찰) — https://www.hankyung.com/article/2026061726051",
+   "inbox 2026-12-18 09:11 더쿠 HOT '41억에 낙찰된 김포 아파트' 댓글 400(보배드림 동시)"
+  ],
+  "slug": "2026-12-18_1200_gimpo-apartment-41-billion-bid",
+  "late": false,
+  "video_id": "O4_16qCyQ6Y",
+  "url": "https://youtube.com/shorts/O4_16qCyQ6Y",
+  "privacy": "private",
+  "scheduled_for": "2026-12-18T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2481659ad967ec1edf7375",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-18T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-18_1200_gimpo-apartment-41-billion-bid/video.mp4"
+  },
+  "seconds": 1417
  }
 ]
