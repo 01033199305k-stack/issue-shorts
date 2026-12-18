@@ -14423,5 +14423,80 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-18_1200_gimpo-apartment-41-billion-bid/video.mp4"
   },
   "seconds": 1417
+ },
+ {
+  "key": "2026-12-18-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-18T18:00:00+09:00",
+  "started": "2026-12-18T15:19:03.313293+09:00",
+  "sound_qa": {
+   "error": "Command '['/home/runner/.local/bin/earshot', 'timeline', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-18_1800_santa-fe-facelift-rear-lamp/sound_qa_stereo.wav', '--video', '/home/runner/work/issue-shorts/issue-shorts/output/2026-12-18_1800_santa-fe-facelift-rear-lamp/video.mp4', '--det"
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "muse_scenes": [
+   6
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-63621/",
+   "https://pixabay.com/photos/mercedes-benz-car-white-white-car-841465/",
+   "https://pixabay.com/photos/pizza-food-takeout-box-pepperoni-1702652/",
+   "https://pixabay.com/videos/id-2165/",
+   "",
+   "https://pixabay.com/videos/id-217277/",
+   "https://pixabay.com/videos/id-40811/"
+  ],
+  "cc_clips": [],
+  "duration": 24.99,
+  "matches": [
+   0.93,
+   0.93,
+   0.96,
+   0.96,
+   0.95,
+   0.92,
+   1.0,
+   0.97,
+   0.92,
+   0.97,
+   0.97,
+   0.92,
+   0.92
+  ],
+  "sfx": 12,
+  "illustrations": 6,
+  "cuts": 13,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "'한솥 / 도시락'이었다고. (55)"
+  ],
+  "title": "결국 3년 만에 바뀐 싼타페 한솥 도시락 램프 #shorts",
+  "source_post": "https://n.news.naver.com/article/011/0004694253",
+  "facts_used": [
+   "위키트리 2026-12-09 '\"드디어 뒷모습 바꿨다\" 3년 만에 확 달라진 더 뉴 싼타페 디자인 공개'(허주영): 9일 내·외장 디자인 첫 공개, 이전 모델 2023년 8월 출시 '디 올 뉴 싼타페', 3년여 만의 부분변경, 수직형 H-엣지 라이팅 — https://www.wikitree.co.kr/articles/1181661",
+   "오토트리뷴 2026-12-10 '\"한솥·바벨 드디어 탈출\"… 더 뉴 싼타페 공개에 쏟아진 실제 반응은': 기존 별명 '한솥 도시락 에디션'·'바벨 H', 범퍼 하단 수평형 H 테일램프를 세로형 리어 램프로, 누리꾼 '작년에 현행 모델을 괜히 샀다'·'200만 원 인상은 수긍할 만하고 300만 원이 마지노선이다' — https://www.autotribune.co.kr/news/articleView.html?idxno=48151",
+   "오토트리뷴 2026-12-17 '\"드디어 정상화됐다\"... 실차 공개된 더 뉴 싼타페': 초기형 테일램프가 낮고 방향지시등이 범퍼 하단, '한솥 도시락'·'항아리' 별명, 가격 인상폭 미공개, 누리꾼 '깜빡이 위로 올린 건 진짜 잘했다' — https://www.autotribune.co.kr/news/articleView.html?idxno=48257",
+   "카가이 2026-12-16 '더 뉴 싼타페 공개..디자인 좋아졌는데 가격 인상이 관건': 국내 후면 디자인 혹평으로 3년여 만에 개선 — https://www.carguy.kr/news/articleView.html?idxno=62564",
+   "뉴스와 2026-12-11 '멋은 더했는데 부담도 커졌다': 9일 공개, 신형 가격 미공개, 디 올 뉴 투싼 시작가 가솔린 296만 원·하이브리드 297만 원 인상 — https://www.news-wa.com/article/automobiles/new-car/2026/12/11/20261211500044",
+   "위키트리 '기다리던 신형 투싼 가격 나왔다' (2026-10-21 가격 공개, 가솔린 시작가 2844만→3140만 원, 296만 원 인상) — https://wikitree.co.kr/articles/1167880",
+   "inbox 2026-12-18 15:11 news_hot 서울경제 '\"너무 못생겼다\" 혹평받던 아빠차의 변신…확 바뀐 싼타페 가격은 얼마?' — https://n.news.naver.com/article/011/0004694253"
+  ],
+  "slug": "2026-12-18_1800_santa-fe-facelift-rear-lamp",
+  "late": false,
+  "video_id": "Ep4zCmPw9XY",
+  "url": "https://youtube.com/shorts/Ep4zCmPw9XY",
+  "privacy": "private",
+  "scheduled_for": "2026-12-18T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b24d5ae4242b7afb631b02b",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-18T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-18_1800_santa-fe-facelift-rear-lamp/video.mp4"
+  },
+  "seconds": 1369
  }
 ]
