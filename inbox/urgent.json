@@ -1,82 +1,142 @@
 {
- "detected_at": "2026-12-18T09:11+09:00",
+ "detected_at": "2026-12-18T14:53+09:00",
  "candidates": [
   {
-   "kind": "community",
-   "title": "[야갤] 고려대 학생총회, 대법원장 탄핵소추 규탄 결의 가결",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490563&_dcbest=1&page=1",
-   "board": "디시 실베",
-   "why": "커뮤니티 2곳 동시 화제 + 기사화(KBS)",
-   "news": [
+   "kind": "news",
+   "title": "李지지율 31% 취임 후 최저…탄핵 반대 54%[한국갤럽]",
+   "url": "https://n.news.naver.com/article/005/0001892090",
+   "press": "국민일보",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "related": [
     {
-     "url": "https://n.news.naver.com/article/056/0012315770",
-     "headline": "고려대 학생총회, ‘조희대 탄핵소추 규탄안’ 가결"
+     "press": "머니투데이",
+     "title": "李대통령 지지율 31% 또 최저…부정평가 취임 후 첫 60%대",
+     "url": "https://n.news.naver.com/article/008/0005457282"
+    },
+    {
+     "press": "노컷뉴스",
+     "title": "[속보] 李대통령 지지율 31% 또 최저…다음 총선 '정부 견제론' 54%",
+     "url": "https://n.news.naver.com/article/079/0004221691"
+    },
+    {
+     "press": "조선일보",
+     "title": "李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]",
+     "url": "https://n.news.naver.com/article/023/0004016146"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "고대 학생총회 새벽 종료…‘曺탄핵 규탄’ 98.4% 찬성으로 의결",
-   "url": "https://n.news.naver.com/article/020/0003770747",
-   "press": "동아일보",
-   "why": "언론사 10곳이 댓글 많은 기사 1위로",
+   "title": "장동혁 “제3자 명의 계정, 한동훈 가족명의 계정과 같은 IP 사용”",
+   "url": "https://n.news.naver.com/article/021/0002840997",
+   "press": "문화일보",
+   "why": "언론사 6곳이 댓글 많은 기사 1위로",
    "related": [
-    {
-     "press": "KBS",
-     "title": "고려대 학생총회, ‘조희대 탄핵소추 규탄안’ 가결",
-     "url": "https://n.news.naver.com/article/056/0012315770"
-    },
     {
      "press": "연합뉴스TV",
-     "title": "고려대 학생총회서 '曺 탄핵 규탄' 결의안 의결",
-     "url": "https://n.news.naver.com/article/422/0000937487"
+     "title": "장동혁, '당원게시판 사태' 추가 자료 공개…\"한동훈 가족 외 제3자 계정 확인\"",
+     "url": "https://n.news.naver.com/article/422/0000937582"
     },
     {
-     "press": "YTN",
-     "title": "고려대 학생총회 2년 만에 개의...'조희대 탄핵 규탄' 결의",
-     "url": "https://n.news.naver.com/article/052/0002448476"
+     "press": "TV조선",
+     "title": "장동혁 \"동일 IP에 한동훈 가족 외 3개 계정 더 있어…팀으로 움직인 정황\"",
+     "url": "https://n.news.naver.com/article/448/0000658197"
     },
     {
-     "press": "SBS",
-     "title": "2년 만에 학생총회…'탄핵 규탄 결의' 채택",
-     "url": "https://n.news.naver.com/article/055/0001411382"
+     "press": "뉴시스",
+     "title": "장동혁 \"한동훈 당게, 동일 IP서 가족 외 계정 3개 더 있어…여론조작\"",
+     "url": "https://n.news.naver.com/article/003/0014392005"
+    },
+    {
+     "press": "매일신문",
+     "title": "[단독] 장동혁, '당게' 추가 폭로…\"한동훈 가족 외 아이디 3개 더, IP는 단 하나\"",
+     "url": "https://n.news.naver.com/article/088/0001046647"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "고대생 2201명 철야 광장 총회... 2166명 찬성 ‘대법원장 탄핵 규탄 결의’",
-   "url": "https://n.news.naver.com/article/023/0004016118",
-   "press": "조선일보",
-   "why": "언론사 5곳이 댓글 많은 기사 1위로",
+   "title": "임성근 국회 위증 혐의 뒤집혔다…대법, 유죄 부분 파기환송",
+   "url": "https://n.news.naver.com/article/437/0000526211",
+   "press": "JTBC",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "SBS",
-     "title": "2년 만에 학생총회…'탄핵 규탄 결의' 채택",
-     "url": "https://n.news.naver.com/article/055/0001411382"
+     "press": "MBC",
+     "title": "대법, '국회 위증' 임성근 사건 무죄 취지 파기환송",
+     "url": "https://n.news.naver.com/article/214/0001543019"
     },
     {
-     "press": "헤럴드경제",
-     "title": "고대생 2201명 새벽 3시 학생총회…‘曺탄핵 규탄’ 채택",
-     "url": "https://n.news.naver.com/article/016/0002738672"
-    },
-    {
-     "press": "파이낸셜뉴스",
-     "title": "\"대법원장 탄핵 규탄\" 고대, 학생총회서 공식 결의[초유의 대법원장 탄핵]",
-     "url": "https://n.news.naver.com/article/014/0005621169"
-    },
-    {
-     "press": "서울신문",
-     "title": "겨울밤 꼬박 새운 고려대생 2166명 “대법원장 탄핵 규탄”… ‘반대’는 고작 9표",
-     "url": "https://n.news.naver.com/article/081/0003710135"
+     "press": "경향신문",
+     "title": "[속보] 대법, ‘국회 위증’ 임성근 전 사단장 무죄 취지 파기환송",
+     "url": "https://n.news.naver.com/article/032/0003489842"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 한동훈 “고대생들 존경… 나라 어려울 때 민주주의 위해 나섰다”",
-   "url": "https://n.news.naver.com/article/022/0004184032",
-   "press": "세계일보",
+   "title": "[속보] “옆자리 승객과 팔 닿아”…퇴근길 2호선 열차서 흉기 꺼낸 20대",
+   "url": "https://n.news.naver.com/article/666/0000137287",
+   "press": "경기일보",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "“한동훈 가족 말고 3명 더 있다”…장동혁 ‘당게 사건’ 새 의혹 제기",
+   "url": "https://n.news.naver.com/article/009/0005779739",
+   "press": "매일경제",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "뉴시스",
+     "title": "장동혁 \"한동훈 당게, 동일 IP서 가족 외 계정 3개 더 있어…여론조작\"",
+     "url": "https://n.news.naver.com/article/003/0014392005"
+    },
+    {
+     "press": "매일신문",
+     "title": "[단독] 장동혁, '당게' 추가 폭로…\"한동훈 가족 외 아이디 3개 더, IP는 단 하나\"",
+     "url": "https://n.news.naver.com/article/088/0001046647"
+    },
+    {
+     "press": "뉴스1",
+     "title": "장동혁, 한동훈 '당게 전담팀' 의혹 제기…가족 외 제3자 3명",
+     "url": "https://n.news.naver.com/article/421/0009352728"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 李 대통령, 다시 미국행… \"한미동맹 황금기 여는 전기 되길\"",
+   "url": "https://n.news.naver.com/article/469/0000972261",
+   "press": "한국일보",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "李대통령 지지율, 31%로 또 최저치... 민주 32% vs 국힘 33% '첫 역전'",
+   "url": "https://n.news.naver.com/article/660/0000123903",
+   "press": "kbc광주방송",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "머니투데이",
+     "title": "李대통령 지지율 31% 또 최저…부정평가 취임 후 첫 60%대",
+     "url": "https://n.news.naver.com/article/008/0005457282"
+    },
+    {
+     "press": "조선일보",
+     "title": "李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]",
+     "url": "https://n.news.naver.com/article/023/0004016146"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 한은 지방 이전 반발 확산…직원들 연차 내고 청와대 앞 집회 예고",
+   "url": "https://n.news.naver.com/article/654/0000217923",
+   "press": "강원도민일보",
    "why": "[속보] 기사",
    "related": []
   }
