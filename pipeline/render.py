@@ -203,7 +203,7 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
     if egg in motion.EGGS and like.get("enabled", True) and egg in (like.get("eggs") or []):
         segments.append(motion.egg_segment(egg, egg_q))   # spoken "좋아요 누르면 좋아요가 … 변해요~" over its drawing
 
-    wavs, results = [], []
+    wavs, results, voice_notes = [], [], []
     n_takes = int(cfg.get("tts_takes", 1))
     quote_voices = [float(x) for x in (cfg.get("quote_voices") or []) if 0.6 <= float(x) <= 1.4]
     speaker, prev_quote, n_voiced = -1, None, 0
@@ -219,6 +219,7 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
             # the title (screen 0) is picked from more takes, by pitch band (config title_pitch / title_takes)
             takes=max(n_takes, int(cfg.get("title_takes", n_takes))) if i0 == 0 and n_takes > 1 else n_takes,
             pitch_band=tuple(cfg["title_pitch"]) if i0 == 0 and cfg.get("title_pitch") else None)
+        voice_notes.append(dict(getattr(res, "notes", None) or {}, i=i0))
         parts = [res] if len(run) == 1 else split_take(res, segs, [work_dir / f"seg_{i:02d}.wav" for i in run])
         for i, part in zip(run, parts):
             if quote_voices and pure_quote(segments[i]):   # a quoted comment is read by somebody else
@@ -233,6 +234,15 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
             wavs.append(part.audio_path)
             results.append(part)
     tts.release_models()
+    # 2026-12-19 what the take cleaner did (tts._clean_take), for the log and record.json: a take that still
+    # carries a flaw after the pick is worth a look in the artifact.
+    flawed = [(n["i"], f) for n in voice_notes for f in n.get("flags", []) if f in tts.FLAWS]
+    for i, f in flawed:
+        print(f"  ::warning::목소리 {i + 1}번 문장: 고른 take 에 '{f}' 표시 (뜻은 tools/TTS_NOISE.md)")
+    voice = {"after_s": round(sum(n.get("after", 0) for n in voice_notes), 2),
+             "air_s": round(sum(n.get("air", 0) for n in voice_notes), 2),
+             "flaws": sorted(f"{i}:{f}" for i, f in flawed)}
+    print(f"  voice cleaned: {voice['after_s']}s after sentences, {voice['air_s']}s of air, {len(flawed)} flaws left")
     if n_voiced:
         print(f"  quoted comments in another voice: {n_voiced} screens, {speaker + 1} speakers")
 
@@ -371,7 +381,7 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
         print(f"  소리 없는 컷 전환: {sound['cuts_without_sound']}")
     if sound.get("skipped") or sound.get("error"):
         print(f"  소리 검수 건너뜀: {sound.get('skipped') or sound.get('error')}")
-    return {"sound_qa": sound, "open_bg": open_bg, "quote_voices": n_voiced,
+    return {"sound_qa": sound, "voice": voice, "open_bg": open_bg, "quote_voices": n_voiced,
             "muse_scenes": sorted(muse_used), "grok_scenes": sorted(grok_used),
             # a photoreal AI re-enactment that actually rendered -> YouTube synthetic disclosure
             "contains_synthetic_media": bool(muse_used or grok_used),
