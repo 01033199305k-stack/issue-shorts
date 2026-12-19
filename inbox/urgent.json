@@ -1,40 +1,22 @@
 {
- "detected_at": "2026-12-19T22:09+09:00",
+ "detected_at": "2026-12-20T08:59+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 로또 1255회 1등 14명 각 20억3866만원…영월·평창서 2등",
-   "url": "https://n.news.naver.com/article/654/0000218021",
-   "press": "강원도민일보",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "조국 “100만원 준다고 민주당 안 찍는다”…‘김민석 국민배당’ 비판",
-   "url": "https://n.news.naver.com/article/028/0002837630",
-   "press": "한겨레",
-   "why": "언론사 7곳이 댓글 많은 기사 1위로",
+   "title": "한준호, 유튜브에 페북·인스타까지…SNS 줄줄이 비공개",
+   "url": "https://n.news.naver.com/article/422/0000937977",
+   "press": "연합뉴스TV",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "디지털타임스",
-     "title": "조국, 김민석 ‘100만원 국민배당’ 또 직격… “돈 받고 욕하며 다른 당 찍는다”",
-     "url": "https://n.news.naver.com/article/029/0003065290"
+     "press": "SBS Biz",
+     "title": "한준호, 블로그·유튜브 이어 페이스북·인스타 비공개 전환",
+     "url": "https://n.news.naver.com/article/374/0000550327"
     },
     {
-     "press": "TV조선",
-     "title": "조국 \"국민배당 100만원 준다고 민주당 안 찍는다\"",
-     "url": "https://n.news.naver.com/article/448/0000658470"
-    },
-    {
-     "press": "연합뉴스",
-     "title": "조국 \"국민에 배당 100만원 준다고 민주당 안 찍는다\"",
-     "url": "https://n.news.naver.com/article/001/0016509195"
-    },
-    {
-     "press": "한국경제TV",
-     "title": "\"100만원 준다고 민주당 찍겠나\"...조국 \"돈 받고 욕한다\"",
-     "url": "https://n.news.naver.com/article/215/0001276819"
+     "press": "조선비즈",
+     "title": "한준호, 유튜브 폐쇄 이어 페이스북·인스타도 비공개로 전환",
+     "url": "https://n.news.naver.com/article/366/0001212726"
     }
    ]
   }
