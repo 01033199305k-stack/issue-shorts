@@ -1,98 +1,24 @@
 {
- "detected_at": "2026-12-19T09:11+09:00",
+ "detected_at": "2026-12-19T10:14+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "트럼프 \"한국, 공짜 군 지원 받고 적자 안겨\"…주한미군 철수 거론",
-   "url": "https://n.news.naver.com/article/055/0001411620",
-   "press": "SBS",
-   "why": "언론사 5곳이 댓글 많은 기사 1위로",
+   "title": "이 대통령, 전작권 질문에 \"국방비 증액 중...스스로 방어할 것\"",
+   "url": "https://n.news.naver.com/article/052/0002449027",
+   "press": "YTN",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "머니투데이",
-     "title": "[속보]트럼프 '주한미군 철수' 가능성 거론…\"공짜 군사지원 비용받아야\"",
-     "url": "https://n.news.naver.com/article/008/0005457573"
+     "press": "강원도민일보",
+     "title": "[속보] 이 대통령, 전작권 전환 의지 강조…\"우리 스스로 대한민국 방어\"",
+     "url": "https://n.news.naver.com/article/654/0000217993"
     },
     {
-     "press": "KBS",
-     "title": "한미 정상회담…트럼프 “한국, 공짜 군사지원 받고 적자 안겨”…주한미군 철수 거론",
-     "url": "https://n.news.naver.com/article/056/0012316527"
-    },
-    {
-     "press": "MBC",
-     "title": "트럼프 \"韓, 공짜 軍지원 받고 적자 안겨\"‥주한미군 철수 거론",
-     "url": "https://n.news.naver.com/article/214/0001543181"
-    },
-    {
-     "press": "헤럴드경제",
-     "title": "[속보]트럼프 “한국, 공짜 군사지원 받곤 美에 막대한 적자 안겼다”",
-     "url": "https://n.news.naver.com/article/016/0002739163"
+     "press": "연합뉴스",
+     "title": "李대통령, 전작권 \"스스로 방어\"…트럼프 \"적자지속되면 미군철수\"(종합2보)",
+     "url": "https://n.news.naver.com/article/001/0016508788"
     }
    ]
-  },
-  {
-   "kind": "news",
-   "title": "트럼프 “무역적자 계속 땐 미군 철수”…李 “우리 스스로 방어”",
-   "url": "https://n.news.naver.com/article/020/0003770974",
-   "press": "동아일보",
-   "why": "언론사 5곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "뉴스1",
-     "title": "트럼프 \"미군 떠날수도\" 李 \"한국 스스로 방어\"…한미회담 날선 신경전(종합)",
-     "url": "https://n.news.naver.com/article/421/0009354072"
-    },
-    {
-     "press": "국민일보",
-     "title": "[속보] 李, 트럼프와 정상회담서 “우리 스스로 방어하겠다”",
-     "url": "https://n.news.naver.com/article/005/0001892218"
-    },
-    {
-     "press": "한국경제",
-     "title": "트럼프 \"무역적자 해결 안 되면 주한미군 철수\"…노골적 압박",
-     "url": "https://n.news.naver.com/article/015/0005367569"
-    },
-    {
-     "press": "세계일보",
-     "title": "[속보] 李대통령, 트럼프 만나 “모든 국가, 방어 스스로 책임져야”",
-     "url": "https://n.news.naver.com/article/022/0004184221"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보]트럼프 “한국, 막대한 대미 무역흑자···시정 안 되면 주한미군 떠날 수밖에”",
-   "url": "https://n.news.naver.com/article/032/0003489940",
-   "press": "경향신문",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "[속보]트럼프 “韓무역흑자에 美는 군사적 퍼주기만”…주한미군 철수 거론하며 투자압박",
-   "url": "https://n.news.naver.com/article/021/0002841164",
-   "press": "문화일보",
-   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "KBS",
-     "title": "한미 정상회담…트럼프 “한국, 공짜 군사지원 받고 적자 안겨”…주한미군 철수 거론",
-     "url": "https://n.news.naver.com/article/056/0012316527"
-    },
-    {
-     "press": "한국경제",
-     "title": "트럼프 \"무역적자 해결 안 되면 주한미군 철수\"…노골적 압박",
-     "url": "https://n.news.naver.com/article/015/0005367569"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 아버지 망치 빼앗아 때려 숨지게 한 아들…항소심도 징역 4년",
-   "url": "https://n.news.naver.com/article/087/0001239010",
-   "press": "강원일보",
-   "why": "[속보] 기사",
-   "related": []
   }
  ]
 }
