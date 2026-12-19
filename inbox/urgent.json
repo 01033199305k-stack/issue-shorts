@@ -1,22 +1,76 @@
 {
- "detected_at": "2026-12-19T10:14+09:00",
+ "detected_at": "2026-12-19T15:11+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "이 대통령, 전작권 질문에 \"국방비 증액 중...스스로 방어할 것\"",
-   "url": "https://n.news.naver.com/article/052/0002449027",
-   "press": "YTN",
+   "title": "김남희 \"탄핵, 국민 설득 부족했다\" 사과‥쇄신 요구 분출",
+   "url": "https://n.news.naver.com/article/214/0001543198",
+   "press": "MBC",
    "why": "언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "강원도민일보",
-     "title": "[속보] 이 대통령, 전작권 전환 의지 강조…\"우리 스스로 대한민국 방어\"",
-     "url": "https://n.news.naver.com/article/654/0000217993"
+     "press": "조선비즈",
+     "title": "“曺 탄핵 추진 송구하다”…與김남희, 공개 사과",
+     "url": "https://n.news.naver.com/article/366/0001212718"
     },
     {
-     "press": "연합뉴스",
-     "title": "李대통령, 전작권 \"스스로 방어\"…트럼프 \"적자지속되면 미군철수\"(종합2보)",
-     "url": "https://n.news.naver.com/article/001/0016508788"
+     "press": "TV조선",
+     "title": "與법사위원, 한밤중 '조희대 탄핵' 사과…\"숙의·국민 설득 부족\"",
+     "url": "https://n.news.naver.com/article/448/0000658402"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "민주 법사위원 작심 사과...“대법원장 탄핵, 숙의·국민 설득 부족...제 의견 관철 못해 죄송”",
+   "url": "https://n.news.naver.com/article/666/0000137390",
+   "press": "경기일보",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "한국일보",
+     "title": "'조희대 탄핵'에 고개 숙인 與 법사위원… \"추진 과정서 국민 설득 부족\"",
+     "url": "https://n.news.naver.com/article/469/0000972430"
+    },
+    {
+     "press": "TV조선",
+     "title": "與법사위원, 한밤중 '조희대 탄핵' 사과…\"숙의·국민 설득 부족\"",
+     "url": "https://n.news.naver.com/article/448/0000658402"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 靑 \"李대통령·트럼프, 마러라고 '라이브러리 바'서 1시간 비공개 회담\"",
+   "url": "https://n.news.naver.com/article/277/0005858591",
+   "press": "아시아경제",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보]靑, 트럼프 무역적자 주장에 \"반도체 이미 투자했고 신규 계획도…협의 지속\"",
+   "url": "https://n.news.naver.com/article/008/0005457639",
+   "press": "머니투데이",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "한미정상, 조선 협력 공감대…李대통령 핵잠·원자력 논의 가속 당부",
+   "url": "https://n.news.naver.com/article/660/0000123963",
+   "press": "kbc광주방송",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "KBS",
+     "title": "이 대통령, 트럼프에 ‘핵잠·원자력 협의’ 가속 당부…‘조선 협력 의지’ 재확인",
+     "url": "https://n.news.naver.com/article/056/0012316610"
+    },
+    {
+     "press": "채널A",
+     "title": "이 대통령, ‘핵잠·원자력’ 협의 가속 요청…트럼프, 무역적자 압박하며 ‘절친 공간’에 초대",
+     "url": "https://n.news.naver.com/article/449/0000371285"
     }
    ]
   }
