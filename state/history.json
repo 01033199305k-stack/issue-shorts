@@ -14498,5 +14498,91 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-18_1800_santa-fe-facelift-rear-lamp/video.mp4"
   },
   "seconds": 1369
+ },
+ {
+  "key": "2026-12-19-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-19T12:00:00+09:00",
+  "started": "2026-12-19T09:19:35.635822+09:00",
+  "sound_qa": {
+   "lufs": -14.4,
+   "true_peak": -1.3,
+   "lra": 1.8,
+   "cuts": 21,
+   "cut_hit_100ms": 0.905,
+   "cuts_without_sound": [
+    17.667
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 4.31,
+   "air_s": 0.18,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   4,
+   6
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-120417/",
+   "https://pixabay.com/photos/federal-chancellery-637999/",
+   "",
+   "https://pixabay.com/videos/id-144000/",
+   "",
+   "https://pixabay.com/photos/calendar-pay-number-year-date-2428560/",
+   "https://pixabay.com/videos/id-72883/"
+  ],
+  "cc_clips": [],
+  "duration": 24.52,
+  "matches": [
+   1.0,
+   0.91,
+   0.91,
+   0.91,
+   0.94,
+   0.97,
+   0.97,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.92
+  ],
+  "sfx": 11,
+  "illustrations": 7,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "사회복무요원 / 대상이었음. (55)"
+  ],
+  "title": "전역 한 달 전 바뀐 IQ 54 병사 등급 #shorts",
+  "source_post": "https://www.dogdrip.net/dogdrip/740305962",
+  "facts_used": [
+   "SBS 2026-12-18 (news_id N1008900281): 2024년 당시 21세, 위탁병원 지능검사 IQ 54, 4급 사회복무요원 대상인데 판정 전담 의사가 전산에 입력하지 않아 2급 현역, 육군 1년 3개월 이상 복무, 전역 약 한 달 앞두고 4급 보충역 재처분, 병무청 '병역 처분이 변경된 병역의무자와 가족분들에게 진심으로 사과드린다', 시스템 개선, 판정 무효 행정소송 진행 중 — https://news.sbs.co.kr/news/endPage.do?news_id=N1008900281",
+   "서울신문(트윅24) 2026-12-19 'IQ 54 남성 현역 보내놓고…전역 한 달 전에야 4급 판정': 같은 경위, 착오 판정 예방 교육·전산 시스템 개선 — https://www.twig24.com/news/world/2026/12/19/20261219500002",
+   "매일경제(네이트) 2026-12-18 'IQ 54 청년인데, 1년 넘게 현역 복무했다' — https://m.news.nate.com/view/20261218n30100",
+   "kbc 2026-12-18 'IQ 54인데 현역 판정…병무청 실수로 1년 3개월 군 복무' — https://news.ikbc.co.kr/article/view/kbc202612180075",
+   "개드립 원글 댓글 146개(inbox 2026-12-19 09:11), 댓글 '뭐만하면 실수로 다보내네' — https://www.dogdrip.net/dogdrip/740305962"
+  ],
+  "slug": "2026-12-19_1200_iq54-soldier-wrong-grade",
+  "late": false,
+  "video_id": "-nIbM1uJTLk",
+  "url": "https://youtube.com/shorts/-nIbM1uJTLk",
+  "privacy": "private",
+  "scheduled_for": "2026-12-19T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b25d2049707a66600590015",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-19T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-19_1200_iq54-soldier-wrong-grade/video.mp4"
+  },
+  "seconds": 1136
  }
 ]
