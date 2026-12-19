@@ -14670,5 +14670,88 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-19_1800_dual-citizen-senior-basic-pension/video.mp4"
   },
   "seconds": 1515
+ },
+ {
+  "key": "2026-12-20-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-20T07:00:00+09:00",
+  "started": "2026-12-20T04:19:46.210275+09:00",
+  "sound_qa": {
+   "lufs": -14.7,
+   "true_peak": -1.4,
+   "lra": 2.7,
+   "cuts": 21,
+   "cut_hit_100ms": 0.952,
+   "cuts_without_sound": [
+    8.833
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.44,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "muse_scenes": [
+   3,
+   8
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-242/",
+   "",
+   "https://pixabay.com/videos/id-131432/",
+   "https://pixabay.com/photos/cockpit-airplane-jet-aviation-6381367/",
+   "",
+   "https://pixabay.com/videos/id-182719/"
+  ],
+  "cc_clips": [],
+  "duration": 26.48,
+  "matches": [
+   0.97,
+   0.97,
+   0.92,
+   0.92,
+   0.99,
+   0.85,
+   0.96,
+   0.96,
+   0.95,
+   0.96,
+   0.98,
+   0.98
+  ],
+  "sfx": 10,
+  "illustrations": 8,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "38년 마지막 비행 아시아나 기장의 한마디 #shorts",
+  "source_post": "https://theqoo.net/hot/4439759132",
+  "facts_used": [
+   "연합뉴스(한국센터 재게재·서플) 2026-12-16~17: OZ1073편(나리타발) 16일 오후 10시 33분께 인천 착륙, 아시아나 명의 마지막 항공편·38년 독자 운항 종료, 인성호 기장 기내방송 '아시아나항공과 함께한 지난 38년간 아름답고 소중했던 인연을 내일부터는 대한항공에서 계속 이어가겠다', 김포 고별 행사·꽃다발, OZ562편 승무원 작별 영상 좋아요 3만3천 건 이상, 임시 도장 내년 1월·전면 재도장 내년 상반기 목표 — https://www.koreancenter.or.kr/news/articleView.html?idxno=1455228 , https://supple.kr/news/cmxq9blo4qm47d36i42ccnf79",
+   "미주중앙일보 2026-12-17 '찐댄인 척 역겹다': 통합 출범 뒤 블라인드에 아시아나 출신 조롱 글('망시'=망한 아시아나, '찐댄'), 대한항공 직원 내부 비판 '순수혈통 주장? 안 부끄럽나', 1988년 설립·38년, 항공기 230여 대·임직원 2만8100여 명 — https://www.koreadaily.com/article/20261217025057908",
+   "스페셜타임스 2026-12-17 '같이 일하기 역겹다': '망시'·'찐댄' 호칭, OZ1073 전날 오후 8시 나리타 출발·10시 30분 인천 도착 — https://www.specialtimes.co.kr/news/articleView.html?idxno=499692",
+   "헤럴드경제(영문) 'Posts on Blind app draw backlash as some Korean Air users deride former Asiana staff' — https://biz.heraldcorp.com/article/10972603",
+   "더쿠 HOT 원글 '블라인드) 망한 아시아나 경력은 왜 적어 보내는 거예요? 안 궁금해요' 댓글 920 (inbox 2026-12-20 04:11 3위) — https://theqoo.net/hot/4439759132"
+  ],
+  "slug": "2026-12-20_0700_asiana-last-flight-announcement",
+  "late": false,
+  "video_id": "cC9PlM1JODQ",
+  "url": "https://youtube.com/shorts/cC9PlM1JODQ",
+  "privacy": "private",
+  "scheduled_for": "2026-12-19T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b26df1e8853afb10be256ea",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-19T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-20_0700_asiana-last-flight-announcement/video.mp4"
+  },
+  "seconds": 1614
  }
 ]
