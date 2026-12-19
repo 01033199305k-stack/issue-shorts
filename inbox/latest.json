@@ -1,40 +1,15 @@
 {
- "generated_at": "2026-12-19T15:11+09:00",
+ "generated_at": "2026-12-19T15:57+09:00",
  "warnings": [
-  "에펨 포텐: HTTPError HTTP Error 430: Unknown"
+  "에펨 포텐: HTTPError HTTP Error 430: Unknown",
+  "엠팍 불펜: RemoteDisconnected Remote end closed connection without response"
  ],
  "posts": [
   {
-   "title": "65세에 국적 회복 신청했다는 미국인 아재 댓글 상태",
-   "url": "https://theqoo.net/hot/4439391078",
-   "views": 64260,
-   "comments": 606,
-   "board": "더쿠 HOT",
-   "heat": 0.9,
-   "also_on": [
-    "개드립"
-   ],
-   "score": 1.4,
-   "news": []
-  },
-  {
-   "title": "이삭토스트 리얼양념치킨의 충격적인 진실",
-   "url": "https://www.dogdrip.net/dogdrip/740341265",
-   "votes": 231,
-   "comments": 106,
-   "board": "개드립",
-   "heat": 0.85,
-   "also_on": [
-    "보배드림"
-   ],
-   "score": 1.35,
-   "news": []
-  },
-  {
    "title": "이명박 \"지금은 싸울 때…이재명 정부 맞서 총공격 나서달라\"",
    "url": "https://theqoo.net/hot/4439380174",
-   "views": 35337,
-   "comments": 811,
+   "views": 36606,
+   "comments": 824,
    "board": "더쿠 HOT",
    "heat": 0.95,
    "also_on": [],
@@ -50,8 +25,8 @@
   {
    "title": "65세에 국적 회복 신청했다는 미국인 아재 댓글 상태",
    "url": "https://www.dogdrip.net/dogdrip/740345862",
-   "votes": 97,
-   "comments": 56,
+   "votes": 98,
+   "comments": 57,
    "board": "개드립",
    "heat": 0.55,
    "also_on": [
@@ -61,23 +36,10 @@
    "news": []
   },
   {
-   "title": "이삭토스트 리얼양념치킨의 충격적인 진실",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056481",
-   "views": 4649,
-   "comments": 11,
-   "board": "보배드림 베스트",
-   "heat": 0.5263157894736842,
-   "also_on": [
-    "개드립"
-   ],
-   "score": 1.026,
-   "news": []
-  },
-  {
-   "title": "[싱갤] 싱글벙글 키보드질 하다 인생 좆된 사례 TOP 3...jpg",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491287&_dcbest=1&page=1",
-   "views": 11895,
-   "comments": 396,
+   "title": "[싱갤] 서울사람은 이해 못 하는 지방 집값",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491319&_dcbest=1&page=1",
+   "views": 11360,
+   "comments": 329,
    "board": "디시 실베",
    "heat": 1.0,
    "also_on": [],
@@ -87,7 +49,7 @@
   {
    "title": "그 시절, 우리가 사랑했던 디시인사이드...manhwa",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17806&page=1",
-   "views": 150116,
+   "views": 150121,
    "comments": 925,
    "board": "디시 HIT",
    "heat": 1.0,
@@ -98,8 +60,8 @@
   {
    "title": "칼같이 모든걸 1/N로 분담하는 반반결혼 엑셀 부부의 정산표",
    "url": "https://theqoo.net/hot/4439343687",
-   "views": 80710,
-   "comments": 893,
+   "views": 83784,
+   "comments": 908,
    "board": "더쿠 HOT",
    "heat": 1.0,
    "also_on": [],
@@ -109,8 +71,8 @@
   {
    "title": "빌게이츠 “블루칼라 직종도 4년 남았다, 대중들은 AI 위험성을 이해 못 하고있어”",
    "url": "https://www.dogdrip.net/dogdrip/740340058",
-   "votes": 147,
-   "comments": 376,
+   "votes": 150,
+   "comments": 383,
    "board": "개드립",
    "heat": 1.0,
    "also_on": [],
@@ -118,10 +80,10 @@
    "news": []
   },
   {
-   "title": "사마리아인] \"착한 조선족이 어딨냐\"를 알아보자",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77788337",
-   "views": 10403,
-   "comments": 87,
+   "title": "'IQ 54' 황당입대, 뒤늦게 '착오'",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77789673",
+   "views": 10515,
+   "comments": 93,
    "board": "루리웹 베스트",
    "heat": 1.0,
    "also_on": [],
@@ -131,8 +93,8 @@
   {
    "title": "올해 화제 된 아이돌 총.정.리 보고 2026년 되짚어보...",
    "url": "https://pann.nate.com/talk/375779648",
-   "views": 16735,
-   "comments": 93,
+   "views": 17807,
+   "comments": 95,
    "board": "네이트판",
    "heat": 1.0,
    "also_on": [],
@@ -141,11 +103,15 @@
    "best_comments": [
     {
      "text": "글쓴이 올해 진짜 잘 정리했다ㅋㅋ 하나하나 다 공감됨 관찰력 좋네",
-     "likes": 14
+     "likes": 15
     },
     {
      "text": "박지훈 너무 잘했고 베스티 역주행 너무 좋아 카리나는 진짜 예쁘다 ㅎㅎ",
-     "likes": 14
+     "likes": 15
+    },
+    {
+     "text": "잘내리다가 갑자기 투어스 뭥미? 함",
+     "likes": 10
     }
    ]
   },
@@ -153,7 +119,7 @@
    "title": "미국 시민권자, 65세에 대한민국 국적 회복",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056478",
    "views": 0,
-   "comments": 60,
+   "comments": 67,
    "board": "보배드림 베스트",
    "heat": 1.0,
    "also_on": [],
@@ -161,10 +127,10 @@
    "news": []
   },
   {
-   "title": "[싱갤] 서울사람은 이해 못 하는 지방 집값",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491319&_dcbest=1&page=1",
-   "views": 9957,
-   "comments": 310,
+   "title": "[주갤] 출생율 1 회복 ㅋㅋㅋㅋㅋ 주갤 대멸망 ㅋㅋㅋㅋㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491358&_dcbest=1&page=1",
+   "views": 8086,
+   "comments": 315,
    "board": "디시 실베",
    "heat": 0.9795918367346939,
    "also_on": [],
@@ -172,10 +138,10 @@
    "news": []
   },
   {
-   "title": "소개팅에서 선 넘은 질문 받음",
-   "url": "https://pann.nate.com/talk/375778927",
-   "views": 13782,
-   "comments": 36,
+   "title": "전남친이 결혼한다고 하는데요 이게맞나요",
+   "url": "https://pann.nate.com/talk/375779292",
+   "views": 13254,
+   "comments": 35,
    "board": "네이트판",
    "heat": 0.98,
    "also_on": [],
@@ -183,27 +149,23 @@
    "news": [],
    "best_comments": [
     {
-     "text": "30대 소개팅이면 저런거 빨리까고 시작하는게 낫지않나",
+     "text": "니가 헤어지자고 했을때 아싸 하고 쾌재를 불렀겠지 어떻게 떼어내야 하나 고민하고 있었는데 말이야",
+     "likes": 25
+    },
+    {
+     "text": "왜 억울하지? 본인이 잘못했음에도 적반하장으로 먼저 헤어지자는데 상대가 널 왜 붙잡아야 하는거지? 거기다 상대는 정 떨어진다고…",
      "likes": 19
     },
     {
-     "text": "저게 왜 선 넘은 질문임?? 결혼전제로 소개팅하는 자리면 충분히 물어볼만한 질문인데?????",
-     "likes": 18
-    },
-    {
-     "text": "쓰니도 남자부모 노후쥰비됐는지 결혼할때 얼마 보태줄지 물어봐",
-     "likes": 12
-    },
-    {
-     "text": "여자들 맨날 하는 질문 아녀?",
-     "likes": 11
+     "text": "? 뭔 배신감? 그러게 왜 헤어지지도 못할거 가볍게 입에 담아? 잡아주길 바라면서 무기마냥 쉽게 헤어지자하는거 정말 정 다 떨…",
+     "likes": 13
     }
    ]
   },
   {
    "title": "메피스토펠레스 완성 + 제작 과정",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17809&page=1",
-   "views": 138483,
+   "views": 138489,
    "comments": 858,
    "board": "디시 HIT",
    "heat": 0.9787234042553191,
@@ -212,21 +174,21 @@
    "news": []
   },
   {
-   "title": "스트레인저 댄 헤븐 데모, 혹평 쇄도 RGG 스튜디오 대표도 맹비난을 받다",
-   "url": "https://bbs.ruliweb.com/best/board/300001/read/2368790",
-   "views": 23111,
-   "comments": 79,
+   "title": "일본 트위터에서 난리난 자위대 폭행 사망 사고 주범들",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77789903",
+   "views": 14303,
+   "comments": 61,
    "board": "루리웹 베스트",
-   "heat": 0.9666666666666667,
+   "heat": 0.967741935483871,
    "also_on": [],
-   "score": 0.967,
+   "score": 0.968,
    "news": []
   },
   {
-   "title": "전남친이 결혼한다고 하는데요 이게맞나요",
-   "url": "https://pann.nate.com/talk/375779292",
-   "views": 11932,
-   "comments": 34,
+   "title": "데뷔초 전지현 + 보아 닮았다는 에투라 아이찡",
+   "url": "https://pann.nate.com/talk/375779473",
+   "views": 16134,
+   "comments": 35,
    "board": "네이트판",
    "heat": 0.96,
    "also_on": [],
@@ -234,24 +196,16 @@
    "news": [],
    "best_comments": [
     {
-     "text": "니가 헤어지자고 했을때 아싸 하고 쾌재를 불렀겠지 어떻게 떼어내야 하나 고민하고 있었는데 말이야",
-     "likes": 22
-    },
-    {
-     "text": "왜 억울하지? 본인이 잘못했음에도 적반하장으로 먼저 헤어지자는데 상대가 널 왜 붙잡아야 하는거지? 거기다 상대는 정 떨어진다고…",
-     "likes": 18
-    },
-    {
-     "text": "? 뭔 배신감? 그러게 왜 헤어지지도 못할거 가볍게 입에 담아? 잡아주길 바라면서 무기마냥 쉽게 헤어지자하는거 정말 정 다 떨…",
-     "likes": 12
+     "text": "전지현이 어떻게 생겼는지 모름?",
+     "likes": 43
     }
    ]
   },
   {
-   "title": "[더갤] 난 지지율 5프로 나와도 이재명 믿을듯",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491281&_dcbest=1&page=1",
-   "views": 8680,
-   "comments": 277,
+   "title": "[부갤] 전세값 폭등으로 난리난 동네",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491289&_dcbest=1&page=1",
+   "views": 8752,
+   "comments": 139,
    "board": "디시 실베",
    "heat": 0.9591836734693877,
    "also_on": [],
@@ -261,7 +215,7 @@
   {
    "title": "전에 주워서 키웠던 응애참새",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17763&page=1",
-   "views": 100410,
+   "views": 100412,
    "comments": 761,
    "board": "디시 HIT",
    "heat": 0.9574468085106383,
@@ -272,8 +226,8 @@
   {
    "title": "ㅇㅂ) 현재 로스트아크 상황",
    "url": "https://www.dogdrip.net/dogdrip/740358306",
-   "votes": 152,
-   "comments": 194,
+   "votes": 153,
+   "comments": 196,
    "board": "개드립",
    "heat": 0.95,
    "also_on": [],
@@ -283,43 +237,40 @@
   {
    "title": "김어준 유시민 추종자들은 왜이리 지능이 낮냐....",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056458",
-   "views": 3117,
-   "comments": 45,
+   "views": 3346,
+   "comments": 47,
    "board": "보배드림 베스트",
-   "heat": 0.9473684210526315,
+   "heat": 0.95,
    "also_on": [],
-   "score": 0.947
+   "score": 0.95,
+   "news": []
   },
   {
-   "title": "데뷔초 전지현 + 보아 닮았다는 에투라 아이찡",
-   "url": "https://pann.nate.com/talk/375779473",
-   "views": 14603,
-   "comments": 33,
+   "title": "좋아하는 사람 성이 뭐야?",
+   "url": "https://pann.nate.com/talk/375779727",
+   "views": 2114,
+   "comments": 24,
    "board": "네이트판",
    "heat": 0.94,
    "also_on": [],
    "score": 0.94,
-   "best_comments": [
-    {
-     "text": "전지현이 어떻게 생겼는지 모름?",
-     "likes": 37
-    }
-   ]
+   "news": []
   },
   {
-   "title": "[주갤] 출생율 1 회복 ㅋㅋㅋㅋㅋ 주갤 대멸망 ㅋㅋㅋㅋㅋㅋ",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491358&_dcbest=1&page=1",
-   "views": 5015,
-   "comments": 210,
+   "title": "[주갤] 스럴) \"월세도 괜찮아. 빌라도 괜찮아. 맞벌이도 괜찮아.\"",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491296&_dcbest=1&page=1",
+   "views": 8222,
+   "comments": 129,
    "board": "디시 실베",
    "heat": 0.9387755102040817,
    "also_on": [],
-   "score": 0.939
+   "score": 0.939,
+   "news": []
   },
   {
    "title": "야쿠르트 아줌마의 비밀병기",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17808&page=1",
-   "views": 132141,
+   "views": 132144,
    "comments": 544,
    "board": "디시 HIT",
    "heat": 0.9361702127659575,
@@ -327,30 +278,48 @@
    "score": 0.936
   },
   {
-   "title": "요즘 공무원들 충격 근황.jpg",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77787919",
-   "views": 39726,
-   "comments": 66,
+   "title": "오늘자 공항 스마트패스 근황.jpg",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77789513",
+   "views": 17151,
+   "comments": 60,
    "board": "루리웹 베스트",
-   "heat": 0.9333333333333333,
+   "heat": 0.9354838709677419,
    "also_on": [],
-   "score": 0.933
+   "score": 0.935
   },
   {
-   "title": "좋아하는 사람 성이 뭐야?",
-   "url": "https://pann.nate.com/talk/375779727",
-   "views": 1899,
-   "comments": 23,
+   "title": "[전국품절] 요즘 반응 터진 다이소 신제품 근황",
+   "url": "https://pann.nate.com/talk/375780606",
+   "views": 957,
+   "comments": 14,
    "board": "네이트판",
    "heat": 0.92,
    "also_on": [],
-   "score": 0.92
+   "score": 0.92,
+   "best_comments": [
+    {
+     "text": "이게 찐이다",
+     "likes": 15
+    },
+    {
+     "text": "믿음직스럽다 진짜 고마워!! 도움받아가",
+     "likes": 15
+    },
+    {
+     "text": "베러핏저거 말고도 맛 여러가진데 흑임자맛이 제일 맛있어!!!",
+     "likes": 15
+    },
+    {
+     "text": "스킨팩 진짜 좋음 벌써 3통넘게 비움",
+     "likes": 14
+    }
+   ]
   },
   {
-   "title": "[주갤] 스럴) \"월세도 괜찮아. 빌라도 괜찮아. 맞벌이도 괜찮아.\"",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491296&_dcbest=1&page=1",
-   "views": 7607,
-   "comments": 127,
+   "title": "[국갤] 오늘자 청소년시국선언",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491338&_dcbest=1&page=1",
+   "views": 4247,
+   "comments": 123,
    "board": "디시 실베",
    "heat": 0.9183673469387755,
    "also_on": [],
@@ -359,7 +328,7 @@
   {
    "title": "하와이안 미트 피자",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17776&page=1",
-   "views": 77447,
+   "views": 77448,
    "comments": 460,
    "board": "디시 HIT",
    "heat": 0.9148936170212766,
@@ -367,71 +336,64 @@
    "score": 0.915
   },
   {
-   "title": "현 대한민국 차량 가격 방어선 떡벽",
-   "url": "https://www.dogdrip.net/dogdrip/740329983",
-   "votes": 91,
-   "comments": 166,
+   "title": "실버팰리스)개선안 올라옴",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77790894",
+   "views": 2927,
+   "comments": 34,
+   "board": "루리웹 베스트",
+   "heat": 0.9032258064516129,
+   "also_on": [],
+   "score": 0.903
+  },
+  {
+   "title": "국민의힘 서울시의원들, '욱일기 제한 조례' 폐지 추진",
+   "url": "https://theqoo.net/hot/4439452136",
+   "views": 24363,
+   "comments": 656,
+   "board": "더쿠 HOT",
+   "heat": 0.9,
+   "also_on": [],
+   "score": 0.9
+  },
+  {
+   "title": "대한항공 아시아나 왜 기싸움하는지 이해 안됨.JPG",
+   "url": "https://www.dogdrip.net/dogdrip/740368781",
+   "votes": 169,
+   "comments": 115,
    "board": "개드립",
    "heat": 0.9,
    "also_on": [],
    "score": 0.9
   },
   {
-   "title": "\"힐러, 너는 '추방'이다.\"\"진짜? 추방으로 끝내줘서 고마워!\"",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77790401",
-   "views": 7447,
-   "comments": 29,
-   "board": "루리웹 베스트",
-   "heat": 0.9,
-   "also_on": [],
-   "score": 0.9
-  },
-  {
-   "title": "지킬거야",
-   "url": "https://pann.nate.com/talk/375779444",
-   "views": 2733,
-   "comments": 17,
+   "title": "라면 유통기한 6개월 지난거",
+   "url": "https://pann.nate.com/talk/375779658",
+   "views": 2452,
+   "comments": 13,
    "board": "네이트판",
    "heat": 0.9,
    "also_on": [],
    "score": 0.9
   },
   {
-   "title": "[속보]트럼프 '주한미군 철수' 가능성 거론…\"공짜 군사지원 비용받아야\"",
-   "url": "https://theqoo.net/hot/4439341745",
-   "views": 40449,
-   "comments": 399,
-   "board": "더쿠 HOT",
-   "heat": 0.6,
+   "title": "전국 소득 꼴찌 달성했다는 대구광역시 근황",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056455",
+   "views": 0,
+   "comments": 45,
+   "board": "보배드림 베스트",
+   "heat": 0.9,
    "also_on": [],
-   "score": 0.9,
-   "in_news": "아이뉴스24",
-   "news": [
-    {
-     "url": "https://n.news.naver.com/article/031/0001085479",
-     "headline": "트럼프, '주한미군 철수 가능성' 압박…李 \"우리 스스로 방어\""
-    }
-   ]
+   "score": 0.9
   },
   {
-   "title": "[부갤] 전세값 폭등으로 난리난 동네",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491289&_dcbest=1&page=1",
-   "views": 8094,
-   "comments": 125,
+   "title": "[싱갤] 싱글벙글 옛날 좌파와 요즘 좌파 차이점",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491309&_dcbest=1&page=1",
+   "views": 11552,
+   "comments": 122,
    "board": "디시 실베",
    "heat": 0.8979591836734694,
    "also_on": [],
    "score": 0.898
-  },
-  {
-   "title": "전국 소득 꼴찌 달성했다는 대구광역시 근황",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056455",
-   "views": 0,
-   "comments": 43,
-   "board": "보배드림 베스트",
-   "heat": 0.8947368421052632,
-   "also_on": [],
-   "score": 0.895
   },
   {
    "title": "전 특수부대 저격수 예비군 갔다 온 만화",
@@ -446,7 +408,7 @@
   {
    "title": "98년도에 김혜수가 한 인터뷰 내용 충격이다",
    "url": "https://pann.nate.com/talk/375779675",
-   "views": 11151,
+   "views": 12760,
    "comments": 13,
    "board": "네이트판",
    "heat": 0.88,
@@ -454,10 +416,10 @@
    "score": 0.88
   },
   {
-   "title": "[싱갤] 싱글벙글 옛날 좌파와 요즘 좌파 차이점",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491309&_dcbest=1&page=1",
-   "views": 10501,
-   "comments": 113,
+   "title": "[국갤] 트럼프가 찢재명 잘 멕이네",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491372&_dcbest=1&page=1",
+   "views": 4110,
+   "comments": 106,
    "board": "디시 실베",
    "heat": 0.8775510204081632,
    "also_on": [],
@@ -466,7 +428,7 @@
   {
    "title": "추석 .MANHWA",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17802&page=1",
-   "views": 161994,
+   "views": 161996,
    "comments": 441,
    "board": "디시 HIT",
    "heat": 0.8723404255319149,
@@ -474,73 +436,61 @@
    "score": 0.872
   },
   {
-   "title": "사귀면 원래 이렇게 떡만 치나요",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77790449",
-   "views": 7254,
-   "comments": 29,
+   "title": "갓오브워 라우페이 내년 PS5 출시 게임 사전 예약 판매량 가장 많다",
+   "url": "https://bbs.ruliweb.com/best/board/300001/read/2368799",
+   "views": 3353,
+   "comments": 25,
    "board": "루리웹 베스트",
-   "heat": 0.8666666666666667,
+   "heat": 0.8709677419354839,
    "also_on": [],
-   "score": 0.867
+   "score": 0.871
   },
   {
    "title": "인연끊은 시어머니의 연락",
    "url": "https://pann.nate.com/talk/375779701",
-   "views": 3221,
+   "views": 3744,
    "comments": 12,
    "board": "네이트판",
    "heat": 0.86,
    "also_on": [],
    "score": 0.86
+  },
+  {
+   "title": "[군갤] 2차대전 미군은 보급, 물량빨로 싸웠을까?",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491324&_dcbest=1&page=1",
+   "views": 4308,
+   "comments": 105,
+   "board": "디시 실베",
+   "heat": 0.8571428571428571,
+   "also_on": [],
+   "score": 0.857
+  },
+  {
+   "title": "세트병) 프리큐어 20년 즈언통의 굿즈모음",
+   "url": "https://gall.dcinside.com/board/view/?id=hit&no=17768&page=1",
+   "views": 52703,
+   "comments": 403,
+   "board": "디시 HIT",
+   "heat": 0.851063829787234,
+   "also_on": [],
+   "score": 0.851
+  },
+  {
+   "title": "동학농민혁명 참여자 유족 37명에 첫 수당..1인당 120만원",
+   "url": "https://www.dogdrip.net/dogdrip/740378666",
+   "votes": 110,
+   "comments": 110,
+   "board": "개드립",
+   "heat": 0.85,
+   "also_on": [],
+   "score": 0.85
   }
  ],
  "news_hot": [
   {
-   "title": "“지금이 삼전닉스 팔 수 있는 가장 비싼 가격…회복까지 30년” 전문가 경고 [내가샀다]",
-   "url": "https://n.news.naver.com/article/081/0003710471",
-   "press": "서울신문",
-   "rank": 1
-  },
-  {
-   "title": "[한미정상회담] 트럼프 '주한미군 철수' 공개언급…韓, 전작권 전환 부담 커지나",
-   "url": "https://n.news.naver.com/article/001/0016508943",
-   "press": "연합뉴스",
-   "rank": 1
-  },
-  {
-   "title": "이 대통령 \"불편해도 협조\"...한은, 지방이전 반발 확산",
-   "url": "https://n.news.naver.com/article/052/0002449079",
-   "press": "YTN",
-   "rank": 1
-  },
-  {
-   "title": "고려대·서울대 이어 연세대도 학생총회…대법원장 탄핵 규탄 논의",
-   "url": "https://n.news.naver.com/article/437/0000526384",
-   "press": "JTBC",
-   "rank": 1
-  },
-  {
-   "title": "트럼프 “적자 지속 땐 미군 철수”... 李 “우리 스스로 대한민국 방어”",
-   "url": "https://n.news.naver.com/article/023/0004016332",
-   "press": "조선일보",
-   "rank": 1
-  },
-  {
-   "title": "김남희 \"탄핵, 국민 설득 부족했다\" 사과‥쇄신 요구 분출",
-   "url": "https://n.news.naver.com/article/214/0001543198",
-   "press": "MBC",
-   "rank": 1
-  },
-  {
-   "title": "\"당게 본질은 패륜\" 또 한동훈 겨누는 장동혁…친한계 \"제정신인가\" \"물러나라\"",
-   "url": "https://n.news.naver.com/article/586/0000144700",
-   "press": "시사저널",
-   "rank": 1
-  },
-  {
-   "title": "장동혁, 360㎞ ‘조희대 탄핵 반대 대장정’ 출정식 참석",
-   "url": "https://n.news.naver.com/article/021/0002841195",
-   "press": "문화일보",
+   "title": "이 대통령, 트럼프에 ‘핵잠·원자력 협의’ 가속 당부…‘조선 협력 의지’ 재확인",
+   "url": "https://n.news.naver.com/article/056/0012316610",
+   "press": "KBS",
    "rank": 1
   },
   {
@@ -550,39 +500,27 @@
    "rank": 1
   },
   {
-   "title": "트럼프 “미군 떠날 수밖에”…李 “요청대로 GDP 3.5% 목표로 국방비 증액”",
-   "url": "https://n.news.naver.com/article/011/0004694510",
-   "press": "서울경제",
+   "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명 재가",
+   "url": "https://n.news.naver.com/article/009/0005780055",
+   "press": "매일경제",
    "rank": 1
   },
   {
-   "title": "대전 숙박 화재 잡았지만 1명 심정지…한준호 장관 “인명 수색 등 총동원” 지시",
-   "url": "https://n.news.naver.com/article/029/0003065264",
-   "press": "디지털타임스",
+   "title": "함께 웃던 ‘팀 한동훈’… 한 명은 당대표, 세 명은 당과 법정싸움",
+   "url": "https://n.news.naver.com/article/022/0004184252",
+   "press": "세계일보",
    "rank": 1
   },
   {
-   "title": "트럼프 “주한미군 떠날 수도”…李 “우리 스스로 방어”",
-   "url": "https://n.news.naver.com/article/005/0001892217",
-   "press": "국민일보",
+   "title": "고려대·서울대 이어 연세대도 학생총회…대법원장 탄핵 규탄 논의",
+   "url": "https://n.news.naver.com/article/437/0000526384",
+   "press": "JTBC",
    "rank": 1
   },
   {
-   "title": "조희대 탄핵에 이순신까지 소환한 장동혁···“열두 척의 배로 전장에” 탄핵 반대 국토대장정 참석 등 장외 여론전 계속",
-   "url": "https://n.news.naver.com/article/032/0003489964",
-   "press": "경향신문",
-   "rank": 1
-  },
-  {
-   "title": "외신 “트럼프, 李 노골적 압박…미군 철수 협박을 무역협상에 사용”",
-   "url": "https://n.news.naver.com/article/020/0003770998",
-   "press": "동아일보",
-   "rank": 1
-  },
-  {
-   "title": "민주 법사위원 작심 사과...“대법원장 탄핵, 숙의·국민 설득 부족...제 의견 관철 못해 죄송”",
-   "url": "https://n.news.naver.com/article/666/0000137390",
-   "press": "경기일보",
+   "title": "[한미정상회담] 트럼프 '주한미군 철수' 공개언급…韓, 전작권 전환 부담 커지나",
+   "url": "https://n.news.naver.com/article/001/0016508943",
+   "press": "연합뉴스",
    "rank": 1
   },
   {
@@ -592,105 +530,9 @@
    "rank": 1
   },
   {
-   "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명 재가",
-   "url": "https://n.news.naver.com/article/009/0005780055",
-   "press": "매일경제",
-   "rank": 1
-  },
-  {
-   "title": "트럼프 \"대한민국, 사실상 공짜로 안보 누려\" 압박",
-   "url": "https://n.news.naver.com/article/006/0000139333",
-   "press": "미디어오늘",
-   "rank": 1
-  },
-  {
-   "title": "“曺 탄핵 추진 송구하다”…與김남희, 공개 사과",
-   "url": "https://n.news.naver.com/article/366/0001212718",
-   "press": "조선비즈",
-   "rank": 1
-  },
-  {
-   "title": "李대통령 면전에 “받은 만큼 갚아야” 따진 트럼프…주한미군 철수도 언급",
-   "url": "https://n.news.naver.com/article/016/0002739162",
-   "press": "헤럴드경제",
-   "rank": 1
-  },
-  {
-   "title": "알바생에 약물 먹여 성폭행한 카페 업주…6년 전 범행까지 드러나 징역 15년",
-   "url": "https://n.news.naver.com/article/087/0001239014",
-   "press": "강원일보",
-   "rank": 1
-  },
-  {
-   "title": "앤트로픽, AI 발굴 생물학 '추측' 270개 공개…최대 1억 달러 지원",
-   "url": "https://n.news.naver.com/article/584/0000040658",
-   "press": "동아사이언스",
-   "rank": 1
-  },
-  {
-   "title": "\"당연한 얘기를 MBC는 못하나요?\"…김정현 아나, 자사 뉴스 비판",
-   "url": "https://n.news.naver.com/article/018/0006427940",
-   "press": "이데일리",
-   "rank": 1
-  },
-  {
-   "title": "조희대 탄핵·한준호 임명 후폭풍 일자 與 내부 공개 사과",
-   "url": "https://n.news.naver.com/article/015/0005367577",
-   "press": "한국경제",
-   "rank": 1
-  },
-  {
-   "title": "[뉴스 즉설]민주당 국힘에 8대 0 완패, 이러면 총선 100석도 언감생심",
-   "url": "https://n.news.naver.com/article/656/0000195957",
-   "press": "대전일보",
-   "rank": 1
-  },
-  {
    "title": "김어준 “고대생 98%? 속지마라…모인 학생 98%가 찬성한 것”",
    "url": "https://n.news.naver.com/article/025/0003573680",
    "press": "중앙일보",
-   "rank": 1
-  },
-  {
-   "title": "'조희대 탄핵'에 고개 숙인 與 법사위원… \"추진 과정서 국민 설득 부족\"",
-   "url": "https://n.news.naver.com/article/469/0000972430",
-   "press": "한국일보",
-   "rank": 1
-  },
-  {
-   "title": "김상환 헌재소장 \"헌법은 주춧돌\"…'조희대 탄핵' 돌직구 질문엔 말 아껴(종합)",
-   "url": "https://n.news.naver.com/article/421/0009354281",
-   "press": "뉴스1",
-   "rank": 1
-  },
-  {
-   "title": "SBS 뉴스 공유한 MBC 아나운서 \"이 당연한 얘기를 MBC는 못하나요?\"",
-   "url": "https://n.news.naver.com/article/088/0001046742",
-   "press": "매일신문",
-   "rank": 1
-  },
-  {
-   "title": "돈 안 주면 ‘미군 철수’ 도돌이표…작심하고 나온 트럼프",
-   "url": "https://n.news.naver.com/article/028/0002837603",
-   "press": "한겨레",
-   "rank": 1
-  },
-  {
-   "title": "이 대통령, 전작권 질문에 \"국방비 증액 중…우리 스스로 방어\"",
-   "url": "https://n.news.naver.com/article/082/0001412503",
-   "press": "부산일보",
-   "rank": 1
-  },
-  {
-   "title": "이명박, 생일 만찬서 \"지금은 싸울 때…이재명 정부 맞서 힘모아 총공격\"",
-   "url": "https://n.news.naver.com/article/057/0001983355",
-   "press": "MBN",
-   "rank": 1
-  },
-  {
-   "title": "[속보]靑, 트럼프 무역적자 주장에 \"반도체 이미 투자했고 신규 계획도…협의 지속\"",
-   "url": "https://n.news.naver.com/article/008/0005457639",
-   "press": "머니투데이",
    "rank": 1
   },
   {
@@ -700,15 +542,159 @@
    "rank": 1
   },
   {
+   "title": "[속보]靑, 트럼프 무역적자 주장에 \"반도체 이미 투자했고 신규 계획도…협의 지속\"",
+   "url": "https://n.news.naver.com/article/008/0005457639",
+   "press": "머니투데이",
+   "rank": 1
+  },
+  {
+   "title": "돈 안 주면 ‘미군 철수’ 도돌이표…작심하고 나온 트럼프",
+   "url": "https://n.news.naver.com/article/028/0002837603",
+   "press": "한겨레",
+   "rank": 1
+  },
+  {
+   "title": "트럼프 “적자 지속 땐 미군 철수”... 李 “우리 스스로 대한민국 방어”",
+   "url": "https://n.news.naver.com/article/023/0004016332",
+   "press": "조선일보",
+   "rank": 1
+  },
+  {
+   "title": "\"간식으로 매수\", \"고무신 선거\"…고려대 학생총회 비아냥 댄 민주당",
+   "url": "https://n.news.naver.com/article/014/0005621676",
+   "press": "파이낸셜뉴스",
+   "rank": 1
+  },
+  {
+   "title": "조희대 탄핵·한준호 임명 후폭풍 일자 與 내부 공개 사과",
+   "url": "https://n.news.naver.com/article/015/0005367577",
+   "press": "한국경제",
+   "rank": 1
+  },
+  {
+   "title": "트럼프 “주한미군 떠날 수도”…李 “우리 스스로 방어”",
+   "url": "https://n.news.naver.com/article/005/0001892217",
+   "press": "국민일보",
+   "rank": 1
+  },
+  {
    "title": "한미정상, 조선 협력 공감대…李대통령 핵잠·원자력 논의 가속 당부",
    "url": "https://n.news.naver.com/article/660/0000123963",
    "press": "kbc광주방송",
    "rank": 1
   },
   {
-   "title": "이 대통령, 트럼프에 ‘핵잠·원자력 협의’ 가속 당부…‘조선 협력 의지’ 재확인",
-   "url": "https://n.news.naver.com/article/056/0012316610",
-   "press": "KBS",
+   "title": "\"당연한 얘기를 MBC는 못하나요?\"…김정현 아나, 자사 뉴스 비판",
+   "url": "https://n.news.naver.com/article/018/0006427940",
+   "press": "이데일리",
+   "rank": 1
+  },
+  {
+   "title": "'조희대 탄핵'에 고개 숙인 與 법사위원… \"추진 과정서 국민 설득 부족\"",
+   "url": "https://n.news.naver.com/article/469/0000972430",
+   "press": "한국일보",
+   "rank": 1
+  },
+  {
+   "title": "“지금이 삼전닉스 팔 수 있는 가장 비싼 가격…회복까지 30년” 전문가 경고 [내가샀다]",
+   "url": "https://n.news.naver.com/article/081/0003710471",
+   "press": "서울신문",
+   "rank": 1
+  },
+  {
+   "title": "\"당게 본질은 패륜\" 또 한동훈 겨누는 장동혁…친한계 \"제정신인가\" \"물러나라\"",
+   "url": "https://n.news.naver.com/article/586/0000144700",
+   "press": "시사저널",
+   "rank": 1
+  },
+  {
+   "title": "트럼프 “미군 떠날 수밖에”…李 “요청대로 GDP 3.5% 목표로 국방비 증액”",
+   "url": "https://n.news.naver.com/article/011/0004694510",
+   "press": "서울경제",
+   "rank": 1
+  },
+  {
+   "title": "민주 법사위원 작심 사과...“대법원장 탄핵, 숙의·국민 설득 부족...제 의견 관철 못해 죄송”",
+   "url": "https://n.news.naver.com/article/666/0000137390",
+   "press": "경기일보",
+   "rank": 1
+  },
+  {
+   "title": "올해 60% 폭락…내년 코인 시장은",
+   "url": "https://n.news.naver.com/article/648/0000053653",
+   "press": "비즈워치",
+   "rank": 1
+  },
+  {
+   "title": "김남희 \"탄핵, 국민 설득 부족했다\" 사과‥쇄신 요구 분출",
+   "url": "https://n.news.naver.com/article/214/0001543198",
+   "press": "MBC",
+   "rank": 1
+  },
+  {
+   "title": "이 대통령, 전작권 질문에 \"국방비 증액 중…우리 스스로 방어\"",
+   "url": "https://n.news.naver.com/article/082/0001412503",
+   "press": "부산일보",
+   "rank": 1
+  },
+  {
+   "title": "트럼프 \"대한민국, 사실상 공짜로 안보 누려\" 압박",
+   "url": "https://n.news.naver.com/article/006/0000139333",
+   "press": "미디어오늘",
+   "rank": 1
+  },
+  {
+   "title": "트럼프 \"韓, 공짜 軍지원 받고 무역 적자 안겨\"…주한미군 철수 거론",
+   "url": "https://n.news.naver.com/article/422/0000937847",
+   "press": "연합뉴스TV",
+   "rank": 1
+  },
+  {
+   "title": "김어준 \"고대생 98%? 이 숫자 속으면 안돼…반대 9표? 이건 잘 못 누른 것\"",
+   "url": "https://n.news.naver.com/article/002/0002471239",
+   "press": "프레시안",
+   "rank": 1
+  },
+  {
+   "title": "장동혁, 360㎞ ‘조희대 탄핵 반대 대장정’ 출정식 참석",
+   "url": "https://n.news.naver.com/article/021/0002841195",
+   "press": "문화일보",
+   "rank": 1
+  },
+  {
+   "title": "국민의힘, 이태원 참사 특조위원에 '윤석열 대통령실 고위인사' 추천",
+   "url": "https://n.news.naver.com/article/607/0000003648",
+   "press": "뉴스타파",
+   "rank": 1
+  },
+  {
+   "title": "이 대통령 \"불편해도 협조\"...한은, 지방이전 반발 확산",
+   "url": "https://n.news.naver.com/article/052/0002449079",
+   "press": "YTN",
+   "rank": 1
+  },
+  {
+   "title": "햄버거로 민주주의 매수?…고대 학생총회 비판한 여권 인사들 논란",
+   "url": "https://n.news.naver.com/article/003/0014393741",
+   "press": "뉴시스",
+   "rank": 1
+  },
+  {
+   "title": "알바생에 약물 먹여 성폭행한 카페 업주…6년 전 범행까지 드러나 징역 15년",
+   "url": "https://n.news.naver.com/article/087/0001239014",
+   "press": "강원일보",
+   "rank": 1
+  },
+  {
+   "title": "김상환 헌재소장 \"헌법은 주춧돌\"…'조희대 탄핵' 돌직구 질문엔 말 아껴(종합)",
+   "url": "https://n.news.naver.com/article/421/0009354281",
+   "press": "뉴스1",
+   "rank": 1
+  },
+  {
+   "title": "조희대 탄핵에 이순신까지 소환한 장동혁···“열두 척의 배로 전장에” 탄핵 반대 국토대장정 참석 등 장외 여론전 계속",
+   "url": "https://n.news.naver.com/article/032/0003489964",
+   "press": "경향신문",
    "rank": 1
   },
   {
@@ -718,37 +704,118 @@
    "rank": 1
   },
   {
-   "title": "트럼프, '주한미군 철수 가능성' 압박…李 \"우리 스스로 방어\"",
-   "url": "https://n.news.naver.com/article/031/0001085479",
-   "press": "아이뉴스24",
+   "title": "대전 숙박 화재 잡았지만 1명 심정지…한준호 장관 “인명 수색 등 총동원” 지시",
+   "url": "https://n.news.naver.com/article/029/0003065264",
+   "press": "디지털타임스",
    "rank": 1
   },
   {
-   "title": "이 대통령, ‘핵잠·원자력’ 협의 가속 요청…트럼프, 무역적자 압박하며 ‘절친 공간’에 초대",
-   "url": "https://n.news.naver.com/article/449/0000371285",
-   "press": "채널A",
+   "title": "李대통령 면전에 “받은 만큼 갚아야” 따진 트럼프…주한미군 철수도 언급",
+   "url": "https://n.news.naver.com/article/016/0002739162",
+   "press": "헤럴드경제",
    "rank": 1
   },
   {
-   "title": "함께 웃던 ‘팀 한동훈’… 한 명은 당대표, 세 명은 당과 법정싸움",
-   "url": "https://n.news.naver.com/article/022/0004184252",
-   "press": "세계일보",
+   "title": "안철수 '함박 웃음'…해킹사태 수혜주, 안랩 주식가치 1118억→6299억 [증시 레이더]",
+   "url": "https://n.news.naver.com/article/138/0002252685",
+   "press": "디지털데일리",
+   "rank": 1
+  },
+  {
+   "title": "“曺 탄핵 추진 송구하다”…與김남희, 첫 공개 사과",
+   "url": "https://n.news.naver.com/article/366/0001212718",
+   "press": "조선비즈",
    "rank": 1
   }
  ],
  "trends": {
   "google": [
    {
+    "keyword": "정년",
+    "traffic": "1000+",
+    "news": [
+     {
+      "title": "정년, 그때는 맞고 지금은 틀리다 [논설위원의 뉴스 요리]",
+      "url": "https://www.busan.com/view/busan/view.php?code=2026121610341002607"
+     },
+     {
+      "title": "더 일하고 싶은 부모·취업 걱정되는 자녀…정년 연장의 딜레마",
+      "url": "https://www.mt.co.kr/society/2026/12/19/2026121709100044570"
+     }
+    ]
+   },
+   {
+    "keyword": "kbl",
+    "traffic": "100+",
+    "news": []
+   },
+   {
+    "keyword": "헌법재판소",
+    "traffic": "200+",
+    "news": [
+     {
+      "title": "김상환 헌재소장, ‘무분별한 탄핵소추 방지책’ 묻는 고교생에 “답변할 수 없는 상황”",
+      "url": "https://www.khan.co.kr/article/202612191410001"
+     },
+     {
+      "title": "김상환 헌재소장 “헌법은 민주공화국 받치는 주춧돌”",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8743252"
+     }
+    ]
+   },
+   {
+    "keyword": "양산 도시철도",
+    "traffic": "100+",
+    "news": [
+     {
+      "title": "양산시, 도시철도 개통 맞춰 사송신도시 시내버스 노선 개편",
+      "url": "https://www.yna.co.kr/view/AKR20261218100700052"
+     },
+     {
+      "title": "양산선 개통 맞춰 사송 버스 5개 노선 개편…순환버스 운행 중단",
+      "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261218.99099006192"
+     }
+    ]
+   },
+   {
+    "keyword": "두산 베어스",
+    "traffic": "500+",
+    "news": [
+     {
+      "title": "프로야구 두산, 프랜차이즈 정수빈과 재계약…4년 최대 44억원",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8742703"
+     },
+     {
+      "title": "한화 제안 거절! 또 의리 지켰더니 56억+44억 대박 터졌다…'22년' 종신 베어스맨의 진심 \"남은 인생 갈아넣어 우승하겠다\"",
+      "url": "https://www.chosun.com/sports/baseball/2026/12/19/HA2TMYRVMIYDOMRVHEYTGYRXMY/"
+     }
+    ]
+   },
+   {
+    "keyword": "오은영",
+    "traffic": "1000+",
+    "news": [
+     {
+      "title": "오은영, 19㎏ 감량 성공…운동 싫어하는 그가 바꾼 식습관은?[셀럽웰빙]",
+      "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121911141689578"
+     },
+     {
+      "title": "오은영 맞아? 19kg 빼고 확 달라졌다…\"부한 옷 입었는데도 확 날씬\"",
+      "url": "https://www.sportschosun.com/entertainment/2026-12-18/202612180100109430008404"
+     }
+    ]
+   },
+   {
     "keyword": "부산 kcc 대 울산 현대모비스",
     "traffic": "1000+",
     "news": [
      {
-      "title": "[사진] 이우석, 우리 잘 하고 있어",
-      "url": "https://biz.chosun.com/sports/sports_photo/2026/12/19/HA2DGYZXGUYTONRQGNQWGMZUMM/"
+      "title": "[프로농구 부산전적] 현대모비스 96-80 KCC",
+      "url": "https://www.yna.co.kr/view/AKR20261219048200007"
      },
      {
-      "title": "[AI프리뷰] 19일 KBL KCC-현대모비스전, 베즐리 합류 모비스와 롱·킹의 KCC 화력전",
-      "url": "https://www.newspim.com/news/view/20261218001077"
+      "title": "미중 담판 앞둔 시진핑…다자 경제외교로 탈중국 견제",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215211617aYW"
      }
     ]
    },
@@ -775,28 +842,14 @@
       "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
      },
      {
-      "title": "Psaki: The obvious reason for Trump's Epstein Files veto seems most likely",
-      "url": "https://www.yahoo.com/news/videos/psaki-obvious-reason-trumps-epstein-044628406.html"
-     }
-    ]
-   },
-   {
-    "keyword": "칼 루이스",
-    "traffic": "500+",
-    "news": [
-     {
-      "title": "금메달 9개 딴 칼 루이스 “올림픽 상금 안 주는 건 한심하고 시대착오적”",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01918806645680160&mediaCodeNo=257"
-     },
-     {
-      "title": "'육상 전설' 칼 루이스 \"IOC의 무상금 원칙, 시대착오적\"",
-      "url": "https://www.yna.co.kr/view/AKR20261219026700007"
+      "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
      }
     ]
    },
    {
     "keyword": "임영웅",
-    "traffic": "500+",
+    "traffic": "1000+",
     "news": [
      {
       "title": "'사랑은 늘 도망가'로 문 연다…임영웅, '킬링보이스' 예고",
@@ -805,76 +858,6 @@
      {
       "title": "임영웅, 남친룩 입고 '사랑은 늘 도망가' 열창...'킬링보이스' 역대급 귀호강",
       "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/GUYTEY3CGY4TOYLDGA4TQYTFMU/"
-     }
-    ]
-   },
-   {
-    "keyword": "테라 노스",
-    "traffic": "500+",
-    "news": [
-     {
-      "title": "\"테라노스 사기 아녔다\" 엘리자베스 홈스, 유죄판결 취소 신청",
-      "url": "https://www.yna.co.kr/view/AKR20261219013100075"
-     },
-     {
-      "title": "다큐로 돌아온 '피 몇 방울' 사기극...왜 속았을까?",
-      "url": "https://www.ytn.co.kr/_ln/0105_202612191312118611"
-     }
-    ]
-   },
-   {
-    "keyword": "이언주",
-    "traffic": "100+",
-    "news": [
-     {
-      "title": "김민석 \"대표는 모든 일에 책임‥문제점 바로잡으란 요구 높아져\"",
-      "url": "https://imnews.imbc.com/news/2026/politics/article/10001617_36911.html"
-     },
-     {
-      "title": "정성호, '曺탄핵 기각시 김민석 거취' 질문에 \"정치적 책임 당연\"",
-      "url": "https://www.yna.co.kr/view/AKR20261218057000001"
-     }
-    ]
-   },
-   {
-    "keyword": "포로",
-    "traffic": "200+",
-    "news": [
-     {
-      "title": "젤렌스키, 트럼프 '우크라 종전 안 원해' 주장에 \"터무니없다\"",
-      "url": "https://www.yna.co.kr/view/AKR20261218033600009"
-     },
-     {
-      "title": "러 \"임시 휴전, 흑해에도 적용…위반시 즉각 대응\"",
-      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218060538Yxm"
-     }
-    ]
-   },
-   {
-    "keyword": "경기남부",
-    "traffic": "200+",
-    "news": [
-     {
-      "title": "서울보다 오른 경기남부, 집값 급등 후유증 없을까[손바닥부동산]",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01466166645680160&mediaCodeNo=257"
-     },
-     {
-      "title": "10·15 대책 후 1년, 서울 규제 묶이자 서울 사람들이 선택한 '서울 턱밑' 아파트는?",
-      "url": "https://story.pay.naver.com/content/4184"
-     }
-    ]
-   },
-   {
-    "keyword": "나성범",
-    "traffic": "200+",
-    "news": [
-     {
-      "title": "'6년 계약 길어보였는데' 벌써 1년 뒤 또 FA…'100억 돌파' 나성범-박건우 여전한 실력→또 '대박계약' 터트릴까",
-      "url": "https://www.xportsnews.com/article/2229841"
-     },
-     {
-      "title": "“(1년 뒤 FA)골치 아플 필요 없죠, 챙겨 주시면 되니까요” 나성범이 KIA에 뼈 있는 한마디…120타점 못한 건 반성",
-      "url": "https://mydaily.co.kr/page/view/2026121910131719039"
      }
     ]
    }
@@ -895,29 +878,16 @@
     ]
    },
    {
-    "word": "AI",
+    "word": "국적",
     "boards": [
      "개드립",
-     "디시",
-     "엠팍"
-    ],
-    "titles": [
-     "[특갤] 앤트로픽, 차세대 클로드부터 AI 사전학습 연구 차단",
-     "빌게이츠 “블루칼라 직종도 4년 남았다, 대중들은 AI 위험성을 이해 못 하고있어”",
-     "알파고 이후 AI랑 바둑 둔 이세돌.jpg"
-    ]
-   },
-   {
-    "word": "보고",
-    "boards": [
-     "네이트판",
      "더쿠",
-     "디시"
+     "보배드림"
     ],
     "titles": [
-     "[싱갤] 싱붕이 음식한것들 보고가",
-     "문장만 보고 젊세훈(EXO)인지 늙세훈(서울시장)인지 찍어서 맞춰보자",
-     "올해 화제 된 아이돌 총.정.리 보고 2026년 되짚어보..."
+     "65세 이상 검머외들이 복수 국적 신청하는 이유",
+     "65세에 국적 회복 신청했다는 미국인 아재 댓글 상태",
+     "65세에 국적 회복 신청했다는 미국인 아재 댓글 상태"
     ]
    },
    {
@@ -934,41 +904,27 @@
     ]
    },
    {
-    "word": "국적",
-    "boards": [
-     "개드립",
-     "더쿠",
-     "보배드림"
-    ],
-    "titles": [
-     "65세 이상 검머외들이 복수 국적 신청하는 이유",
-     "65세에 국적 회복 신청했다는 미국인 아재 댓글 상태",
-     "65세에 국적 회복 신청했다는 미국인 아재 댓글 상태"
-    ]
-   },
-   {
-    "word": "상태",
-    "boards": [
-     "개드립",
-     "더쿠",
-     "루리웹"
-    ],
-    "titles": [
-     "65세에 국적 회복 신청했다는 미국인 아재 댓글 상태",
-     "65세에 국적 회복 신청했다는 미국인 아재 댓글 상태",
-     "(소전2,스포)지휘관 심리 상태 기반 그자체"
-    ]
-   },
-   {
     "word": "싱글벙글",
     "boards": [
      "개드립",
      "디시"
     ],
     "titles": [
+     "[싱갤] 싱글벙글 예수 실제 예상도",
      "[싱갤] 싱글벙글 일본에서 논란 외교참사",
-     "[싱갤] 싱글벙글 4년전 ai 이미지 생성......jpg",
-     "[싱갤] 싱글벙글 옛날 좌파와 요즘 좌파 차이점"
+     "[싱갤] 싱글벙글 4년전 ai 이미지 생성......jpg"
+    ]
+   },
+   {
+    "word": "트럼프",
+    "boards": [
+     "더쿠",
+     "디시"
+    ],
+    "titles": [
+     "[국갤] 트럼프가 찢재명 잘 멕이네",
+     "멜라니아 트럼프 계정에 올라온 사진에 충격받은 일본인들.jpg",
+     "[속보]트럼프 '주한미군 철수' 가능성 거론…\"공짜 군사지원 비용받아야\""
     ]
    },
    {
@@ -996,15 +952,38 @@
     ]
    },
    {
-    "word": "대한민국",
+    "word": "보고",
     "boards": [
-     "개드립",
-     "보배드림"
+     "네이트판",
+     "더쿠"
     ],
     "titles": [
-     "싱글벙글 대한민국 국적 회복하기.JPG",
-     "현 대한민국 차량 가격 방어선 떡벽",
-     "미국 시민권자, 65세에 대한민국 국적 회복"
+     "문장만 보고 젊세훈(EXO)인지 늙세훈(서울시장)인지 찍어서 맞춰보자",
+     "올해 화제 된 아이돌 총.정.리 보고 2026년 되짚어보...",
+     "보고 싶어 미칠 것 같아도"
+    ]
+   },
+   {
+    "word": "아이돌",
+    "boards": [
+     "네이트판",
+     "루리웹"
+    ],
+    "titles": [
+     "웹툰) 한요일(아이돌)/논란 및 사건사고",
+     "올해 화제 된 아이돌 총.정.리 보고 2026년 되짚어보...",
+     "역대 최악의 아이돌 적고가자"
+    ]
+   },
+   {
+    "word": "떴다",
+    "boards": [
+     "네이트판",
+     "디시"
+    ],
+    "titles": [
+     "[더갤] 김민석 표정 떴다....ㅠ",
+     "방탄 정국 x 코쿤 노래 이즘 평론가 평 떴다"
     ]
    },
    {
@@ -1019,17 +998,6 @@
     ]
    },
    {
-    "word": "나는",
-    "boards": [
-     "디시",
-     "엠팍"
-    ],
-    "titles": [
-     "[중갤] 김정철 페북업) 나는 오늘 고려대학교 후배들이 한없이 자랑스럽고, 당신이 한없이 부끄럽습니다.",
-     "실시간으로 민심 개발살 나는 중인 챗지피티 근황"
-    ]
-   },
-   {
     "word": "이미지",
     "boards": [
      "더쿠",
@@ -1041,25 +1009,36 @@
     ]
    },
    {
-    "word": "어벤져스",
+    "word": "닉퓨리",
     "boards": [
-     "디시",
-     "엠팍"
-    ],
-    "titles": [
-     "[상갤] 사무엘 잭슨) 씨발 요즘 어벤져스에 왜 닉퓨리 안나옴?",
-     "어벤져스 타노스는 닥터둠한테 아무것도아니죠?"
-    ]
-   },
-   {
-    "word": "이재명",
-    "boards": [
-     "더쿠",
+     "개드립",
      "디시"
     ],
     "titles": [
-     "[더갤] 난 지지율 5프로 나와도 이재명 믿을듯",
-     "이명박 \"지금은 싸울 때…이재명 정부 맞서 총공격 나서달라\""
+     "[상갤] 사무엘 잭슨) 씨발 요즘 어벤져스에 왜 닉퓨리 안나옴?",
+     "화가 난 닉퓨리 국장.jpg"
+    ]
+   },
+   {
+    "word": "AI",
+    "boards": [
+     "개드립",
+     "디시"
+    ],
+    "titles": [
+     "[특갤] 앤트로픽, 차세대 클로드부터 AI 사전학습 연구 차단",
+     "빌게이츠 “블루칼라 직종도 4년 남았다, 대중들은 AI 위험성을 이해 못 하고있어”"
+    ]
+   },
+   {
+    "word": "난리난",
+    "boards": [
+     "디시",
+     "루리웹"
+    ],
+    "titles": [
+     "[부갤] 전세값 폭등으로 난리난 동네",
+     "일본 트위터에서 난리난 자위대 폭행 사망 사고 주범들"
     ]
    }
   ]
