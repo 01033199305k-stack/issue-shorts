@@ -14831,5 +14831,92 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-20_1200_ssm-franchise-sunday-closing-loss/video.mp4"
   },
   "seconds": 3901
+ },
+ {
+  "key": "2026-12-20-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-20T18:00:00+09:00",
+  "started": "2026-12-20T15:20:57.907553+09:00",
+  "sound_qa": {
+   "lufs": -14.5,
+   "true_peak": 0.6,
+   "lra": 2.6,
+   "cuts": 20,
+   "cut_hit_100ms": 0.9,
+   "cuts_without_sound": [
+    12.1,
+    15.667
+   ],
+   "issues": [
+    "순간 최대 0.6 dBTP (기준 -1 이하)"
+   ]
+  },
+  "voice": {
+   "after_s": 2.79,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "muse_scenes": [
+   1
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "https://pixabay.com/videos/id-232538/",
+   "https://pixabay.com/photos/warehouse-shelves-high-level-rack-3816197/",
+   "https://pixabay.com/videos/id-38918/",
+   "https://pixabay.com/videos/id-3609/",
+   "https://pixabay.com/photos/shopping-carts-grocery-shopping-1275480/"
+  ],
+  "cc_clips": [],
+  "duration": 23.86,
+  "matches": [
+   1.0,
+   1.0,
+   1.0,
+   0.96,
+   0.96,
+   0.94,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.89,
+   1.0
+  ],
+  "sfx": 11,
+  "illustrations": 8,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "전자상가 / 3시간 (55)"
+  ],
+  "title": "결국 마트가 노렸다는 3시간 장보기 #shorts",
+  "source_post": "https://bbs.ruliweb.com/best/board/300143/read/77802490",
+  "facts_used": [
+   "루리웹 베스트 2026-12-20 '남편이랑 마트 가는게 너무 힘들다는 여자'(댓글 51·추천 76) 댓글 원문: '1시간도 아니고 3시간 ㅁㅊ'(추천 35), '역지사지로 주말에 전자상가 3시간 쇼핑하고 집에 와서 컴퓨터 조립 ㄱㄱ'(추천 7), '점심먹고 2시쯤 출발해서 5시 오고 짐정리하고 밥먹고 좀 쉬다 자면 하루 증발인데'(추천 3) — https://bbs.ruliweb.com/best/board/300143/read/77802490",
+   "개드립 2026-12-20 '남편이 마트 가는걸 너무 싫어한다는 익붕이'(댓글 79) 댓글 '코스트코가면 3시간 뚝딱인데' — https://www.dogdrip.net/dogdrip/740510878",
+   "비즈워치 2026-08-27: 스타필드 마켓으로 바꾼 일산·동탄·경산점 2분기 매출 평균 79.5%↑, 방문 고객 42.4%↑, 3시간 이상 장기 체류 고객 비중 평균 90.8%↑ — https://news.bizwatch.co.kr/article/consumer/2026/08/27/0032",
+   "머니투데이 2026-08-28 '장보기는 기본, 쉬고 놀고먹고…이마트가 만든 머무는 대형마트': 일산·동탄·경산점 재단장 뒤 매출 79.5%·고객 42.4%·3시간 이상 장기 체류 고객 비중 90.8% 증가, 월계점 북 그라운드 157평 — https://www.mt.co.kr/living/2026/08/28/2026082715430513659",
+   "SBS Biz 2026-08-27 '마트야, 도서관이야?…장보러 갔다가 3시간 머문다': 월계점 2층 입구 180평에 매대 대신 문화시설, 1층도 매대 줄임 — https://biz.sbs.co.kr/amp/article/20000331234"
+  ],
+  "slug": "2026-12-20_1800_hypermarket-three-hour-shopping-plan",
+  "late": false,
+  "video_id": "ODdT0dMdCPQ",
+  "url": "https://youtube.com/shorts/ODdT0dMdCPQ",
+  "privacy": "private",
+  "scheduled_for": "2026-12-20T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b27799e544619e160eb2d24",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-20T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-20_1800_hypermarket-three-hour-shopping-plan/video.mp4"
+  },
+  "seconds": 1494
  }
 ]
