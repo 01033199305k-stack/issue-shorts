@@ -1,0 +1,369 @@
+{
+ "skip": false,
+ "skip_reason": "",
+ "slug": "ssm-franchise-sunday-closing-loss",
+ "title_lines": [
+  "매달 천만 원 날린다는",
+  "동네 슈퍼의 휴무일"
+ ],
+ "credit": "",
+ "segments": [
+  {
+   "text": "매달 천만 원 날린다는 동네 슈퍼의 휴무일",
+   "say": "매달 천만 원 날린다는 동네 슈퍼의 휴무일",
+   "sfx": "punch",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "매달 천만 원 날린다는\n동네 슈퍼의 휴무일",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "122평 동네 슈퍼가 한 달에 두 번,",
+   "say": "백이십이 평 동네 슈퍼가 한 달에 두 번,",
+   "join": true,
+   "sfx": "whoosh",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서",
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "スーパー 店長",
+       "店長",
+       "エプロン 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🏪",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a fictional Korean man in his late forties with short black hair and a neat beard wearing a dark green store apron over a gray fleece jacket",
+     "prompt": "Photorealistic waist-up shot, a fictional Korean man in his late forties with short black hair and a neat beard wearing a dark green store apron over a gray fleece jacket, pulls down a metal shutter halfway at the entrance of a small neighborhood supermarket and sighs, inside a small Korean neighborhood supermarket entrance on a quiet Sunday morning, face in the upper third of the frame, hands and the key prop at chest height, slow push-in camera, no text, no logo"
+    }
+   }
+  },
+  {
+   "text": "강제로 쉬고 천만 원 넘게 손해 봄.",
+   "say": "강제로 쉬고 천만 원 넘게 손해 봄.",
+   "cap": "hit",
+   "sfx": "punch",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "price",
+      "label": "한 달 손실",
+      "new": "1000만+"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "落ち込む 男性",
+       "がっかり 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "대기업 간판 달았다는 이유로",
+   "say": "대기업 간판 달았다는 이유로",
+   "join": true,
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "看板",
+       "看板 店"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🏢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "supermarket sign",
+     "shop signboard",
+     "store front"
+    ]
+   }
+  },
+  {
+   "text": "대형마트랑 똑같이 14년째 묶였다고.",
+   "say": "대형마트랑 똑같이 십사 년째 묶였다고.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "유통산업발전법",
+      "lines": [
+       "2012년부터",
+       "월 2회 의무휴업",
+       "0시~10시 영업 금지"
+      ],
+      "mark": 1
+     },
+     {
+      "type": "illust",
+      "q": [
+       "役所 窓口",
+       "公務員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "알고 보니 사장님은 개인 사업자임.",
+   "say": "알고 보니 사장님은 개인 사업자임.",
+   "sfx": "whoosh",
+   "tone": "소곤소곤 비밀 털어놓듯 낮게, 발음은 또박또박",
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "レジ 店員 男性",
+       "レジ 男性",
+       "店員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🧾",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "convenience store shelf",
+     "grocery store aisle",
+     "supermarket shelves"
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a fictional Korean man in his late forties with short black hair and a neat beard wearing a dark green store apron over a gray fleece jacket",
+     "prompt": "Photorealistic waist-up shot, a fictional Korean man in his late forties with short black hair and a neat beard wearing a dark green store apron over a gray fleece jacket, stands behind a small checkout counter counting a thin stack of receipts with a tired expression, inside a small Korean neighborhood supermarket with packed snack shelves, face in the upper third of the frame, hands and the key prop at chest height, gentle handheld camera, no text, no logo"
+    }
+   }
+  },
+  {
+   "text": "10시 전엔 손님이 기다려도 못 팖.",
+   "say": "열 시 전엔 손님이 기다려도 못 팖.",
+   "sfx": "exclaim",
+   "tone": "기가 막혀 피식 헛웃음 섞인 어이없는 말투로",
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "待つ 女性",
+       "並ぶ 人"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "⏰",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "근데 여기서 반전,",
+   "say": "근데 여기서 반전,",
+   "join": true,
+   "sfx": "question",
+   "tone": "긴장감 있게 낮은 목소리로",
+   "visual": {
+    "bg": "night",
+    "cam": "push",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "👀",
+      "pos": "center",
+      "size": "l",
+      "at": 0.0,
+      "fx": "fade"
+     }
+    ],
+    "video": [
+     "warehouse store aisle",
+     "wholesale market boxes",
+     "grocery warehouse"
+    ]
+   }
+  },
+  {
+   "text": "더 큰 식자재마트는 연중무휴임.",
+   "say": "더 큰 식자재마트는 연중무휴임.",
+   "cap": "hit",
+   "sfx": "stamp",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게",
+   "visual": {
+    "bg": "market",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "倉庫",
+       "段ボール 積む"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "wholesale warehouse",
+     "grocery warehouse",
+     "warehouse shelves"
+    ]
+   }
+  },
+  {
+   "text": "마트 쉬는 날 36.6%는 온라인으로 장 봄.",
+   "say": "마트 쉬는 날 삼십육 점 육 퍼센트는 온라인으로 장 봄.",
+   "sfx": "whoosh",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "スマートフォン 買い物",
+       "ネットショッピング"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📦",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "delivery boxes doorstep",
+     "cardboard boxes delivery",
+     "package delivery door"
+    ]
+   }
+  },
+  {
+   "text": "골목 슈퍼가 골목 규제에 묶임.",
+   "say": "골목 슈퍼가 골목 규제에 묶임.",
+   "cap": "react",
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게",
+   "visual": {
+    "bg": "street",
+    "cam": "pull",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "🔒",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "stamp"
+     }
+    ],
+    "pic": [
+     "closed shop shutter",
+     "shop shutter",
+     "alley shop"
+    ]
+   }
+  }
+ ],
+ "youtube": {
+  "title": "매달 천만 원 날린다는 동네 슈퍼의 휴무일 #shorts",
+  "description": "대기업 간판을 단 기업형 슈퍼마켓(SSM)은 2012년부터 유통산업발전법에 따라 대형마트와 같이 월 2회 의무휴업과 0~10시 영업 금지를 지킨다. 경기도에서 6년째 403㎡(약 122평) 가맹점을 운영하는 개인 점주는 의무휴업으로 매달 1,000만 원 넘게 손해를 본다고 호소했다.\n매장 면적 3,000㎡ 미만인 식자재마트는 이 규제를 받지 않아 연중무휴 영업이 가능하다. 한 설문에서 의무휴업 반대는 50.1%, 찬성은 33.1%였고, 휴업일에 36.6%는 온라인으로 장을 본다고 답했다.\n\n※ AI 음성으로 제작했습니다.\n#의무휴업 #마트휴무 #동네슈퍼 #자영업 #식자재마트 #shorts",
+  "tags": [
+   "의무휴업",
+   "마트 휴무일",
+   "SSM",
+   "동네 슈퍼",
+   "식자재마트",
+   "자영업",
+   "유통산업발전법",
+   "썰"
+  ]
+ },
+ "source_post": "https://m.news.nate.com/view/20261220n01078",
+ "brief": "점수(우리얘기 30): 내 얘기 5×2=10(누구나 헛걸음해 본 '마트 쉬는 일요일', 30~50대 남성 자영업·장보기 — 12/8 규칙 2 자영업·가게) / 갈림 4(대기업 간판 vs 개인 사장, 더 큰 식자재마트는 예외 — 설문 반대 50.1%·찬성 33.1%는 길이 때문에 대본에선 뺌) / 몰랐던 이유 5(2012년부터 14년째 월 2회·0~10시 금지, 403㎡ 가맹점 월 1천만 원+ 손실, 3,000㎡ 미만 식자재마트 규제 제외·연중무휴) / 한 장면 4(손님이 문 앞에서 기다려도 10시 전엔 못 파는 가게) / 누구나 아는 대상 5(동네 슈퍼·마트 휴무) + 화제 +5 = 33\n지금 가장 뜨거운 5개 (inbox 2026-12-20 09:11, gather 수동 실행 success, 에펨 430): ①고려대 조희대 탄핵 규탄·트럼프 주한미군·한준호(news_hot 대부분·디시 — 정치 제외) ②'아내가 차린 딸기 접시를 보고 실망한 남편'(더쿠 HOT 818, buzz '아내' 3곳 — 원글 이미지뿐, 국내 보도 없음, 검색하면 해외 밈만 나와 사실 확인 불가·부부 대결 각도) ③'34살 알바생 호칭 논란'(buzz '알바생' 3곳 — 검색 2번에 원글·보도 못 찾음, 본문 확인 불가) ④'영포티 이긴 뉴86'(디시 실베 455 — 세대 깎아내리기 각도) ⑤'유당불내증을 극복해낸 친구'(개드립 92+보배 동시, inbox 1위 — 유머 이미지 글, 확인할 사실 없음). 그 밖: 지역혐오 릴스(개드립 369·더쿠 618 — 지역 갈등 제외), 청담르엘 배달 오토바이(비즈워치 news_hot — 12/15 배달기사 분신 시도 사건이 얽혀 위급으로 번짐), 현역 군인 가방 키링(디시 134 — 보도 없음), 오레오 새 로고(buzz '현재' — 해외 유출 로고, 30~50대 남성 거리 멂)\n화제: SSM 의무휴업 '동네 슈퍼인데 의무휴업, 매달 -1000만 원'(네이버 댓글 많은 기사 news_hot 머니투데이 1위, 2026-12-20 06시 게재 — 위 5개를 어떤 각도로도 사실로 못 채워 news_hot 에서 고름, 12/8 규칙 2 자영업)\n레인: 우리얘기 — 한 사장님 사건이 아니라 '둘째·넷째 일요일 마트 헛걸음'이라는 모두의 경험과 그 진짜 이유(대기업 간판 규제·식자재마트는 예외)\n유행: 없음 (아내·알바생·현재·릴스·JPG 확인 — 썰 될 유행 단어 없음, 구글 급상승은 축구·엔비디아·나솔)\n댓글: 0개 (머니투데이 원문은 네이트·서플 재게재만 읽힘 — 서플 본문은 따옴표 인용 없이 요약형, 네이트 인코딩 깨짐, 네이버 WebFetch 막힘. '누리꾼 반응' 검색은 설문만 나옴. 그래서 반응 칸을 이코노미스트 설문 수치로 채움, 인용 화면 0개)\n구조: 발단=122평 동네 슈퍼가 월 2회 강제로 문 닫고 천만 원 넘게 손해 / 반응=10시 전 손님이 기다려도 못 팖→쉬는 날 36.6%는 온라인으로 장 봄(이코노미스트 설문) / 이유=대기업 간판이라 2012년부터 14년째 대형마트와 같은 규제(월 2회·0~10시 금지), 실제 사장은 개인 사업자 / 갈림=더 큰 식자재마트는 3,000㎡ 미만이면 규제 밖이라 연중무휴 / 한 방=골목 슈퍼가 골목 규제에 묶임\n댓글거리: 마트 쉬는 일요일 헛걸음한 경험, 우리 동네는 평일 휴무로 바꿨다, 동네 슈퍼·식자재마트 사장 경험, 10시 전 문 앞 대기\n첫장면: 손해 (월 천만 원 넘는 손실, price 소품. 0·1번 sfx punch→whoosh — 앞 대본 exclaim→whoosh·punch→whoosh, dudung→question 아님. warn 은 안 씀 — 반전은 night+👀 → flash)\n훅 3안: ①'122평 동네 슈퍼가 한 달에 두 번, 강제로 쉬고 천만 원 넘게 손해 봄.'(채택 — 숫자로 시작, 사람+돈) ②'대기업 간판 단 동네 슈퍼 사장님은 개인 사업자임.'(반전을 먼저 씀) ③'마트 쉬는 일요일에 동네 슈퍼도 같이 쉼.'(숫자 없음). 글 카드·제목 3안: '매달 천만 원 날린다는 동네 슈퍼의 휴무일'(채택 — 돈+물건(휴무일)으로 끝 — 이 점주의 휴무 요일은 보도에 없어 '일요일' 대신 '휴무일', 앞 대본 앞머리와 다름) · '결국 식자재마트보다 작은 슈퍼의 휴무일'(돈이 없음) · '대기업 간판 단 동네 사장님의 일요일'(사람으로 끝남 쪽에 가까움)\n이해검사: 대기업 간판을 단 122평 동네 슈퍼는 사장이 개인 사업자인데도 14년째 대형마트와 똑같이 한 달에 두 번 강제로 쉬고 10시 전엔 손님이 기다려도 못 팔아서 매달 천만 원 넘게 손해를 보는데, 더 큰 식자재마트는 연중무휴이고 쉬는 날 사람들 36.6%는 온라인으로 장을 본다는 이야기.\n그림대조: 완료 (글 카드 · 점장 그림+🏪+편의점 진열대 bg(muse 셔터 내리는 사장) · 가격표 1,000만 원+침울한 남성 · 간판 그림+🏢+간판 사진(거리) · 유통산업발전법 doc+관공서 창구 · 계산대 점원+🧾+진열대 영상(muse 영수증 세는 사장) · 기다리는 사람+⏰(그림 장면) · 👀+창고형 매장 영상(night) · 창고 그림+💥+창고 사진(market) · 스마트폰 쇼핑+📦+택배 상자 영상(거실) · 🔒+셔터 사진(사진만 장면). 일본 지도·국기·엔화 없음, video/pic 에 사람 검색어 없음)\n화면점검: 1번(동네 슈퍼 사장이 셔터 내림)·5번(개인 사업자 사장) muse video — 폴백이 いらすとや 일본 점장 그림이라 '한국 동네 슈퍼의 40대 사장'이 안 보임, 같은 인물 character 문구 반복 / 나머지는 price·doc 소품이 주인공이거나 스톡·사진이 문장 그대로(닫힌 가게·간판·진열대·시계·창고·택배 상자·셔터)라 맞음\n주의: 점주는 가명 보도라 이름 안 씀, 특정 SSM 브랜드 이름 안 씀(대기업 이름 = 일반어). '식자재마트가 더 큼'은 점주 말(인근 식자재마트보다 403㎡ 매장이 작다) + 3,000㎡ 미만이면 의무휴업·영업시간 규제 제외(머니투데이 2/5)로 확인. SSM 약 60%만 일요일 휴무(평일로 바꾼 지자체 있음)라 대본·제목에 '일요일'을 안 씀. 정치인 발언(박용진 등)·정당 공방 안 씀. 기관 제공 사진 없음\nWebFetch: 서플(머니투데이 재게재)·머니투데이 2026-02-05·2026-06-25·이코노미스트 2026-09-07 읽음, 네이트 인코딩 깨짐, 네이버 막힘\n증거: price 1(한 달 손실 1,000만 원+) · doc 1(유통산업발전법 2012·월 2회·0~10시)",
+ "facts_used": [
+  "머니투데이 2026-12-20 '\"동네 슈퍼인데 의무휴업\" 매달 -1000만원...SSM 사장님의 눈물'(서플 재게재): 경기도 6년째 SSM 가맹점 점주(가명), 매장 403㎡(약 122평)로 인근 식자재마트보다 작음, 직원 8명, 의무휴업으로 월 1,000만 원 이상 손실·신선식품 폐기, 영업시간 전엔 손님이 기다려도 판매 못 함, SSM 은 월 2회 의무휴업·0~10시 영업 제한 — https://supple.kr/news/cmxuwuy8kai2msz9uth9fbzs8 , https://m.news.nate.com/view/20261220n01078",
+  "머니투데이 2026-02-05 '연중무휴 식자재마트에 밀리는 SSM 가맹점': 매장 면적 3,000㎡ 미만이면 의무휴업·영업시간 제한 미적용 → 식자재마트 연중무휴·24시간 가능, 전국 SSM 1,464곳 중 가맹점 49%, GS더프레시 81% 가맹점 — https://www.mt.co.kr/living/2026/02/05/2026020513574827105",
+  "머니투데이 2026-06-25 '대형마트·슈퍼 의무휴업일 족쇄 14년 만에 풀리나': 2012년부터 14년째, SSM 1,600여 곳 중 약 60%가 월 2회 일요일 휴업, 0~10시 운영 금지, GS더프레시 약 80%가 개인사업자 가맹점 — https://www.mt.co.kr/article/2026062515470240954",
+  "이코노미스트 2026-09-07 설문(나우앤서베이, 성인 347명): 의무휴업 반대 50.1%·찬성 33.1%, 휴업일 36.6%는 쿠팡 등 온라인 쇼핑 — https://economist.co.kr/article/view/ecn202609020022"
+ ]
+}
