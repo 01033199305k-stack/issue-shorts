@@ -14753,5 +14753,83 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-20_0700_asiana-last-flight-announcement/video.mp4"
   },
   "seconds": 1614
+ },
+ {
+  "key": "2026-12-20-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-20T12:00:00+09:00",
+  "started": "2026-12-20T09:20:52.920965+09:00",
+  "sound_qa": {
+   "lufs": -14.5,
+   "true_peak": -1.4,
+   "lra": 1.6,
+   "cuts": 20,
+   "cut_hit_100ms": 0.85,
+   "cuts_without_sound": [
+    2.567
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.36,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/photos/supermarket-cola-soft-drink-soda-1229744/",
+   "https://pixabay.com/videos/id-47600/",
+   "https://pixabay.com/videos/id-209883/",
+   "https://pixabay.com/photos/holland-flowers-business-warehouse-89589/",
+   "https://pixabay.com/videos/id-149582/",
+   "https://pixabay.com/photos/urban-city-establishment-building-2587976/"
+  ],
+  "cc_clips": [],
+  "duration": 23.84,
+  "matches": [
+   1.0,
+   0.98,
+   0.98,
+   1.0,
+   1.0,
+   1.0,
+   0.95,
+   0.98,
+   0.98,
+   0.97,
+   0.91
+  ],
+  "sfx": 10,
+  "illustrations": 7,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "매달 천만 원 날린다는 동네 슈퍼의 휴무일 #shorts",
+  "source_post": "https://m.news.nate.com/view/20261220n01078",
+  "facts_used": [
+   "머니투데이 2026-12-20 '\"동네 슈퍼인데 의무휴업\" 매달 -1000만원...SSM 사장님의 눈물'(서플 재게재): 경기도 6년째 SSM 가맹점 점주(가명), 매장 403㎡(약 122평)로 인근 식자재마트보다 작음, 직원 8명, 의무휴업으로 월 1,000만 원 이상 손실·신선식품 폐기, 영업시간 전엔 손님이 기다려도 판매 못 함, SSM 은 월 2회 의무휴업·0~10시 영업 제한 — https://supple.kr/news/cmxuwuy8kai2msz9uth9fbzs8 , https://m.news.nate.com/view/20261220n01078",
+   "머니투데이 2026-02-05 '연중무휴 식자재마트에 밀리는 SSM 가맹점': 매장 면적 3,000㎡ 미만이면 의무휴업·영업시간 제한 미적용 → 식자재마트 연중무휴·24시간 가능, 전국 SSM 1,464곳 중 가맹점 49%, GS더프레시 81% 가맹점 — https://www.mt.co.kr/living/2026/02/05/2026020513574827105",
+   "머니투데이 2026-06-25 '대형마트·슈퍼 의무휴업일 족쇄 14년 만에 풀리나': 2012년부터 14년째, SSM 1,600여 곳 중 약 60%가 월 2회 일요일 휴업, 0~10시 운영 금지, GS더프레시 약 80%가 개인사업자 가맹점 — https://www.mt.co.kr/article/2026062515470240954",
+   "이코노미스트 2026-09-07 설문(나우앤서베이, 성인 347명): 의무휴업 반대 50.1%·찬성 33.1%, 휴업일 36.6%는 쿠팡 등 온라인 쇼핑 — https://economist.co.kr/article/view/ecn202609020022"
+  ],
+  "slug": "2026-12-20_1200_ssm-franchise-sunday-closing-loss",
+  "late": false,
+  "video_id": "B6pgurk5hCI",
+  "url": "https://youtube.com/shorts/B6pgurk5hCI",
+  "privacy": "private",
+  "scheduled_for": "2026-12-20T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b272e9fba690c34a1109a0d",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-20T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-20_1200_ssm-franchise-sunday-closing-loss/video.mp4"
+  },
+  "seconds": 3901
  }
 ]
