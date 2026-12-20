@@ -14918,5 +14918,85 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-20_1800_hypermarket-three-hour-shopping-plan/video.mp4"
   },
   "seconds": 1494
+ },
+ {
+  "key": "2026-12-21-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-21T07:00:00+09:00",
+  "started": "2026-12-21T04:19:39.313567+09:00",
+  "sound_qa": {
+   "lufs": -14.2,
+   "true_peak": -1.4,
+   "lra": 2.9,
+   "cuts": 23,
+   "cut_hit_100ms": 0.783,
+   "cuts_without_sound": [
+    2.367,
+    5.667
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.25,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   2
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "https://pixabay.com/videos/id-304045/",
+   "https://pixabay.com/photos/teamwork-cooperation-brainstorming-3213924/",
+   "https://pixabay.com/photos/don-saved-payment-money-tax-gold-1264856/",
+   "https://pixabay.com/videos/id-172894/",
+   "https://pixabay.com/videos/id-210245/"
+  ],
+  "cc_clips": [],
+  "duration": 23.73,
+  "matches": [
+   0.97,
+   1.0,
+   1.0,
+   0.96,
+   0.98,
+   0.98,
+   1.0,
+   0.98,
+   0.98,
+   0.94,
+   0.94,
+   1.0
+  ],
+  "sfx": 11,
+  "illustrations": 6,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "외벌이 남편이 꺼낸 양가 용돈 계산법 #shorts",
+  "source_post": "https://pann.nate.com/talk/375782252",
+  "facts_used": [
+   "원글(네이트판 랭킹, 2026-12-20, WebFetch 로 본문 읽음): 결혼 9년 차, 출산 후 5년째 일 쉼, 남편 외벌이, 친정엄마는 아버지 병원비로 모은 돈 다 씀, 친정에 매달 30, 시댁엔 설·추석 각 20, 아버님이 '물가가 너무 올랐다'고 전화한 뒤 남편이 양가 똑같이 — 친정30·시댁30 또는 둘 다 20 제안, \"당신 지금 수입이 없잖아 다 내 월급에서 나가는거다\", 사흘째 냉전 https://pann.nate.com/talk/375782252",
+   "계산(대본이 함): 시댁 현재 20만×2 = 연 40만 원, 매달 30만 원이면 30만×12 = 연 360만 원"
+  ],
+  "slug": "2026-12-21_0700_single-income-husband-parents-allowance",
+  "late": false,
+  "video_id": "-2QPVUEGDRU",
+  "url": "https://youtube.com/shorts/-2QPVUEGDRU",
+  "privacy": "private",
+  "scheduled_for": "2026-12-20T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b282e71f2c012c1b778201f",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-20T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-21_0700_single-income-husband-parents-allowance/video.mp4"
+  },
+  "seconds": 1064
  }
 ]
