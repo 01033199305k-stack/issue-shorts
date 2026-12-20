@@ -1,0 +1,421 @@
+{
+ "segments": [
+  {
+   "text": "외벌이 남편이 꺼낸 양가 용돈 계산법",
+   "say": "외벌이 남편이 꺼낸 양가 용돈 계산법",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "외벌이 남편이 꺼낸\n양가 용돈 계산법",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "dudung",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "9년째 친정엄마한테 매달",
+   "say": "구 년째 친정엄마한테 매달",
+   "join": true,
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "친정 용돈",
+      "lines": [
+       "매달 30만 원",
+       "결혼 9년째"
+      ],
+      "mark": 0
+     },
+     {
+      "type": "illust",
+      "q": [
+       "スマートフォン 女性",
+       "スマホ 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서"
+  },
+  {
+   "text": "30만 원 보내 온 아내의 글이 올라옴.",
+   "say": "삼십만 원 보내 온 아내의 글이 올라옴.",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "パソコン 主婦",
+       "スマホ 主婦",
+       "主婦"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📝",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "typing laptop home",
+     "laptop keyboard",
+     "smartphone typing"
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a fictional Korean woman in her late thirties with shoulder-length black hair wearing a beige knit cardigan",
+     "prompt": "Photorealistic waist-up shot, a fictional Korean woman in her late thirties with shoulder-length black hair wearing a beige knit cardigan, sits on a sofa at night holding a smartphone at chest height and slowly types a long post with a worried look, inside a modest Korean apartment living room with warm lamp light, face in the upper third of the frame, hands and the key prop at chest height, slow push-in camera, no text, no logo"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "시댁엔 설·추석 두 번만 20만 원씩 드렸음.",
+   "say": "시댁엔 설 추석 두 번만 이십만 원씩 드렸음.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "시댁 용돈",
+      "lines": [
+       "설 20만 원",
+       "추석 20만 원",
+       "1년 40만 원"
+      ],
+      "mark": 2
+     },
+     {
+      "type": "illust",
+      "q": [
+       "お正月 家族",
+       "お盆 帰省"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "근데 시아버지가 물가 너무 올랐다고 전화하자",
+   "say": "근데 시아버지가 물가 너무 올랐다고 전화하자",
+   "join": true,
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "電話 おじいさん",
+       "電話 老人"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "☎️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "telephone ringing",
+     "old telephone",
+     "phone call"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "남편이 양가를 똑같이 하자며 한 말.",
+   "say": "남편이 양가를 똑같이 하자며 한 말.",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "会社員 男性 考える",
+       "考える 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🧮",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "calculator desk",
+     "calculator",
+     "household budget"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "“다 내 월급에서 나가는 거다”",
+   "say": "다 내 월급에서 나가는 거다",
+   "cap": "quote",
+   "visual": {
+    "bg": "red",
+    "cam": "punch",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "怒る 男性",
+       "怒る 夫"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "shake"
+     }
+    ]
+   },
+   "sfx": "exclaim",
+   "tone": "어이없다는 듯 또박또박 힘주어"
+  },
+  {
+   "text": "친정을 20으로 깎든가,",
+   "say": "친정을 이십으로 깎든가,",
+   "join": true,
+   "visual": {
+    "items": [
+     {
+      "type": "emoji",
+      "text": "✂️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "coins stack",
+     "korean won",
+     "money envelope"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "시댁에도 매달 30을 드리자는 거임.",
+   "say": "시댁에도 매달 삼십을 드리자는 거임.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "price",
+      "label": "시댁 용돈",
+      "old": "명절에만",
+      "new": "매달 30만 원"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "おじいさん おばあさん",
+       "老夫婦"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "근데 여기서 반전, 매달 30이면",
+   "say": "근데 여기서 반전, 매달 삼십이면",
+   "join": true,
+   "visual": {
+    "bg": "night",
+    "cam": "push",
+    "items": [
+     {
+      "type": "emoji",
+      "text": "👀",
+      "pos": "center",
+      "size": "l",
+      "at": 0.0,
+      "fx": "fade"
+     }
+    ]
+   },
+   "sfx": "question",
+   "tone": "긴장감 있게 낮은 목소리로"
+  },
+  {
+   "text": "1년에 40만 원이던 시댁 몫이 360만 원이 됨.",
+   "say": "일 년에 사십만 원이던 시댁 몫이 삼백육십만 원이 됨.",
+   "cap": "hit",
+   "visual": {
+    "bg": "desk",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "price",
+      "label": "시댁 1년 몫",
+      "old": "40만 원",
+      "new": "360만 원"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "驚く 男性",
+       "びっくり 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "cash money counting",
+     "money counting",
+     "banknotes counting"
+    ]
+   },
+   "sfx": "stamp",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "둘은 사흘째 말을 안 한다고.",
+   "say": "둘은 사흘째 말을 안 한다고.",
+   "cap": "react",
+   "visual": {
+    "bg": "bedroom",
+    "cam": "pull",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "夫婦喧嘩 無視",
+       "夫婦 喧嘩",
+       "無視 夫婦"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🧊",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "stamp"
+     }
+    ],
+    "video": [
+     "empty dining table",
+     "dinner table",
+     "dining table home"
+    ]
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 7.0,
+  "story": "9년째 친정엄마에게 매달 30만 원을 보내던 아내가 글을 올렸는데, 시댁에는 명절 두 번 20만 원씩만 드리다가 시아버지가 물가 얘기로 전화하자, 남편이 \"다 내 월급에서 나간다\"며 친정을 20으로 줄이든가 시댁에도 매달 30을 드리자고 했다. 그러면 시댁 몫이 1년 40만 원에서 360만 원이 되고, 부부는 사흘째 말을 안 한다. 아내가 어떻게 답했는지는 안 나옴.",
+  "lost": [
+   {
+    "line": 4,
+    "why": "앞줄과 안 이어짐 (시아버지 전화가 돈을 더 달라는 건지 분명하지 않고 남편 제안으로 바로 넘어감)"
+   },
+   {
+    "line": 7,
+    "why": "무엇을 센 숫자인지 모름 (20이 매달 20만 원인지 한 번 듣고는 바로 안 잡힘)"
+   },
+   {
+    "line": 10,
+    "why": "계산해야 함 (40만 원이 20만 원 두 번이고 360만 원이 30만 원 열두 달이라는 걸 머릿속으로 맞춰야 함)"
+   }
+  ],
+  "words": "22b9b4917d",
+  "scores": [
+   5.0,
+   6.0,
+   7.0
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "single-income-husband-parents-allowance",
+ "title_lines": [
+  "외벌이 남편이 꺼낸",
+  "양가 용돈 계산법"
+ ],
+ "credit": "",
+ "youtube": {
+  "title": "외벌이 남편이 꺼낸 양가 용돈 계산법 #shorts",
+  "description": "9년째 친정엄마에게 매달 30만 원을 보내 온 아내의 글. 시댁에는 설·추석에 20만 원씩 드려 왔는데, 시아버지가 물가가 너무 올랐다고 전화하자 외벌이 남편이 \"다 내 월급에서 나가는 거다\"라며 양가를 똑같이 하자고 했다.\n친정을 20으로 줄이거나 시댁에도 매달 30을 드리자는 것 — 매달 30이면 시댁 몫은 1년 40만 원에서 360만 원이 된다. 부부는 사흘째 말을 안 한다고.\n\n※ AI 음성으로 제작했습니다.\n#양가용돈 #친정용돈 #외벌이 #부부 #썰 #shorts",
+  "tags": [
+   "양가 용돈",
+   "친정 용돈",
+   "시댁 용돈",
+   "외벌이",
+   "부부 갈등",
+   "명절 용돈",
+   "썰"
+  ]
+ },
+ "source_post": "https://pann.nate.com/talk/375782252",
+ "facts_used": [
+  "원글(네이트판 랭킹, 2026-12-20, WebFetch 로 본문 읽음): 결혼 9년 차, 출산 후 5년째 일 쉼, 남편 외벌이, 친정엄마는 아버지 병원비로 모은 돈 다 씀, 친정에 매달 30, 시댁엔 설·추석 각 20, 아버님이 '물가가 너무 올랐다'고 전화한 뒤 남편이 양가 똑같이 — 친정30·시댁30 또는 둘 다 20 제안, \"당신 지금 수입이 없잖아 다 내 월급에서 나가는거다\", 사흘째 냉전 https://pann.nate.com/talk/375782252",
+  "계산(대본이 함): 시댁 현재 20만×2 = 연 40만 원, 매달 30만 원이면 30만×12 = 연 360만 원"
+ ],
+ "brief": "점수(사건 30+화제): 이게됨 4(용돈 줄이자는 줄 알았는데 맞추면 시댁 몫이 9배) / 궁금증 4(남편 계산법이 뭔지 → 360만 원) / 감정 8(친정엄마 형편·외벌이 월급, 양쪽 다 이해되는 억울함) / 대상 5(양가 용돈 — 30~50대 기혼 누구나) / 판정 5(누가 맞나 갈림) + 화제 +5 = 31\n지금 가장 뜨거운 5개 (inbox 2026-12-21 04:11 gather 수동 실행 success, 에펨 430): ①리센느 장기휴방(디시·더쿠·개드립·네이트판·엠팍 동시, buzz 1위 — 10~20대 아이돌·유튜브라 12/08 규칙 2로 안 고름) ②인플루언서 공구 의문(더쿠 577+개드립 동시 — 더쿠 WebFetch 403, 본문 못 읽음) ③롯데리아 탈의실 불법 촬영(더쿠 653 — 성범죄 중심이라 안 씀) ④대한항공 내 아시아나 승무원 취급(개드립 151 — 본문 사진 두 장·기사 없음, 어제 07시가 아시아나) ⑤친정 용돈 줄이자는 남편(네이트판 랭킹 inbox 11위 댓글 35·베스트 댓글 3 — 채택, 12/08 규칙 2 '월급·아이 키우는 집·돈'). 그 밖: 119 구급대원 협박 경찰관(본문 사진뿐·폭언으로 열게 됨), news_hot 은 탄핵·한은 이전 등 정치 대부분, 장나라 아파트(검색으로 보도 확인 못 함), 나이키 몰락(헤럴드 본문 네이버라 WebFetch 불가)\n화제: 친정 용돈 줄이자는 남편 때문에 사흘째 냉전이라는 글 (inbox 11위 점수 0.98, 네이트판 랭킹 댓글 35, 베스트 댓글 추천 19·13·11)\n레인: 사건 (07시 사건 레인 — 판정 썰: 외벌이 남편 vs 친정 사정, 판정은 시청자 몫)\n유행: 없음 (buzz 리센느·안원잘부·장기휴방은 아이돌 유튜브, 원신·클로드·2027년은 게임·IT 단발, 구글 급상승은 해외 축구·'숲'·대진연(정치))\n댓글: 0개 인용 (베스트 댓글 3개 있음 — '님이 일하시는게 맞는것 같아요'·'두집다 30씩 보내면 되지 니돈도 아니잖아'·'여잔데 편을 못들어주겠다' — 한쪽 편 들기·성별 말이 섞여 화면엔 안 씀. 인용 화면은 원글 속 남편의 말 1개)\n구조: 시작=9년째 친정에 매달 30만 원 / 커짐=시댁엔 명절 20만 원씩 → 시아버지 '물가 올랐다' 전화 → 남편 \"다 내 월급에서 나가는 거다\" / 뒤집힘=친정을 깎든가 시댁도 매달 30 / 정체=매달 30이면 시댁 몫 1년 40만→360만 원(9배) / 그 뒤=사흘째 말 안 함\n첫장면: 사람 (친정 용돈 매달 30만 원 doc 소품 + 아내. 0·1번 sfx dudung→whoosh — 앞 대본 exclaim→punch, 12시 punch→whoosh와 다름, dudung→question 아님. warn 안 씀 — 반전은 night+👀 → flash)\n훅 3안: ①'9년째 친정엄마한테 매달 30만 원 보내 온 아내의 글'(채택 — 사람+돈으로 엶, 12/20 절 2번) ②'매달 친정에 보내던 30만 원이 20만 원으로 줄 판'(낯선 독자 1차 5점 — 뒤의 '둘 다 30'과 헷갈림) ③'사흘째 말 안 하는 부부의 용돈 계산'(결말을 먼저 말함). 제목 3안: '외벌이 남편이 꺼낸 양가 용돈 계산법'(채택 — 사람+돈, 앞머리 결국·매달과 다름) · '친정 30 시댁 20이던 집의 계산서'(숫자 둘이라 계산 부담) · '결국 사흘째 냉전이라는 양가 용돈'(앞 대본도 '결국')\n이해검사: 9년째 친정엄마에게 매달 30만 원을 보내고 시댁엔 명절에 20만 원씩만 드리던 아내에게, 시아버지가 물가 얘기를 하자 외벌이 남편이 '다 내 월급에서 나간다'며 친정을 20으로 깎든가 시댁에도 매달 30을 드리자고 했는데, 매달 30이면 시댁 몫이 1년 40만 원에서 360만 원이 되고 부부는 사흘째 말을 안 한다는 이야기.\n낯선독자: 원고 3개 — 5점(20/30 헷갈림·누구 얘긴지), 6점(남편 안이 깎는 건지 올리는 건지), 7점 통과(줄거리 이해검사와 일치; 남은 모른 줄: 전화 뜻·20 단위·40/360 계산)\n그림대조: 완료 (글 카드 · doc 소품 친정 용돈 매달 30만 원·결혼 9년째(원글 사실)+휴대폰 여성 · 거실에서 글 쓰는 아내+📝+노트북 타이핑 영상(muse) · doc 시댁 용돈 설·추석 20만 원·1년 40만 원+명절 가족 · 전화 할아버지+☎️+전화 영상 · 생각하는 남성+🧮+계산기 사진 · 화난 남성+💢(red, 남편 말) · ✂️+동전 사진(사진만 장면) · price 시댁 용돈 매달 30만 원+노부부 · 👀(night) · price 40만→360만 원+놀란 남성+💥+돈 세는 영상(flash) · 부부 싸움 무시 그림+🧊+빈 식탁 영상(침실). 일본 지도·국기·엔화 없음, video/pic 에 사람 검색어 없음)\n화면점검: 2번(한국 거실에서 휴대폰으로 글 쓰는 30대 후반 아내) muse video — 폴백 いらすとや 주부 그림은 일본 그림이라 '한국 집에서 사연 글을 올리는 아내'가 안 보임 / 나머지는 문자·doc·price 소품이 주인공인 돈 장면이거나 이모지 리액션·스톡(전화·계산기·동전·돈 세기·식탁)이 문장 그대로라 맞음\n주의: 커뮤니티 글 속 주장이라 '~라는 글'로 전함, 성별 대결 표현·'여자/남자' 말 없음, 누가 옳다고 판정하지 않음. 남편 말은 원글 문장(\"당신 지금 수입이 없잖아 다 내 월급에서 나가는거다\")의 뒷부분만 뜻 바꾸지 않고 인용. 30·20 단위는 원글에 없지만 '월 250은 벌었을' 문맥상 만 원."
+}
