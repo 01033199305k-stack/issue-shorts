@@ -78,6 +78,8 @@ API 키로 돌리는 예전 방식(`python run.py`, editor.py)도 남아 있다.
 | `.github/workflows/gather.yml` | 02:30·12:30 KST 수집 |
 | `ROUTINE.md` | 클라우드 예약 작업이 매번 따르는 지침 (소재 기준·취재·음슴체·카드·검사·푸시) |
 | `rules.py` | 대본 JSON 형식과 검사 (`python rules.py <파일>`) |
+| `reader.py`, `.claude/agents/stranger.md` | 낯선 독자 검사: 그림을 붙이기 전에, 취재를 모르는 하위 에이전트가 들리는 말만 읽고 점수·줄거리·모른 줄을 대본의 `reader` 칸에 적는다 (7점 미만이거나 읽힌 뒤 말이 바뀌면 `rules.py` 가 잡음) |
+| `tools/read_post.py` | 본문이 사진인 커뮤니티 글을 읽을 수 있게 임시 폴더에 내려받는다 (읽기만, 저장소·영상에는 안 씀) |
 | `editor.py` | (선택) Claude API 로 취재·대본 - API 키가 있을 때만 |
 | `make_cards.py` | 군림보식 카드 (제목 2줄 + 그림 패널), 넘침 검사 |
 | `pipeline/tts.py` | 소희 음성 + whisper 타이밍 + 발음 검사(어긋나면 다시 생성) |

@@ -10,6 +10,8 @@ import re
 from pathlib import Path
 import sys
 
+import reader
+
 SFX = ["none", "whoosh", "dudung", "punch", "exclaim", "stamp", "question", "absurd"]
 KINDS = ["scene", "number", "quote", "stamp", "list"]
 THEMES = ["night", "alert", "money", "cold", "warm"]
@@ -397,14 +399,7 @@ NEWSY = re.compile(r"논란|발언|입장|제동|의혹|촉구|비판|공방|파
 POLITICS = re.compile(r"대통령|국회|의원|장관|여당|야당|민주당|국민의힘|대법원장|헌재소장|총리|선거|탄핵|대선|총선|국감|국정감사")
 
 
-_QUOTE_MARKS = "\"'“”‘’「」『』"
-
-
-def _pure_quote(seg: dict) -> bool:
-    """cap 'quote' and the whole line inside one pair of quotation marks (same test as pipeline/render.pure_quote)."""
-    t = str(seg.get("text", "")).strip().rstrip(".!?… ")
-    return seg.get("cap") == "quote" and len(t) > 2 and t[0] in _QUOTE_MARKS and t[-1] in _QUOTE_MARKS \
-        and not any(c in _QUOTE_MARKS for c in t[1:-1])
+_pure_quote = reader.pure_quote      # cap 'quote' and the whole line inside one pair of quotation marks
 
 
 def lint(script: dict) -> list[str]:
@@ -525,6 +520,9 @@ def lint(script: dict) -> list[str]:
         p.append(f"only {len(segs)} screens - one short line per screen (a new picture every ~2 s), 8-16 screens")
     if total < 160:
         p.append(f"only {total} chars - target 170-230 chars; if the story has too few facts pick another one, never pad")
+    title = str(segs[0].get("text", "")).strip() if segs else ""
+    if len(title) > 24:   # validate() says it about the card, but the stranger reads the words before there is a card
+        p.append(f"segment 0: the title is {len(title)} chars (max 24, it has to fit the post card): {title!r}")
     post = next((it for it in ((segs[0].get("visual") or {}).get("items", []) if segs else [])
                  if it.get("style") == "post"), None)
     if post:   # 2026-10-07: @dolongcha/@군림보 read the title aloud first; ours jumped straight into the story
@@ -611,7 +609,10 @@ def lint(script: dict) -> list[str]:
     elif "레인: 우리얘기" in brief and "댓글거리:" not in brief:
         p.append("우리 얘기 레인 brief has no '댓글거리:' line - what would a viewer add from their own life?")
     if "이해검사:" not in brief:
-        p.append("brief has no '이해검사:' line - write who / what / how it ended in one sentence using only the script's words")
+        p.append("brief has no '이해검사:' line - the answer key for the stranger: who / what / how it ended in one sentence")
+    # 2026-12-20 사용자: "자꾸 뭔 내용인지 모르겠다는 댓글이 달리는데 대본 점검은 잘 하고 있는 거야?" - the line above was
+    # written by the writer, who fills the gaps from the research; now somebody who doesn't know the story has to follow it
+    p += reader.problems(script)
     if "유행:" not in brief:   # 2026-10-27 사용자: "유행에 민감하게 반응은 해야지" - ROUTINE 유행 레인
         p.append("brief has no '유행:' line - name the trending word this story rides (inbox trends), or '유행: 없음 (<words you checked>)'")
     if not any(k in kinds for k in ("doc", "sms", "price")) and "증거없음:" not in brief:
@@ -657,8 +658,10 @@ def series_problems(path: Path, script: dict) -> list[str]:
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    script = json.loads(open(sys.argv[1], encoding="utf-8").read())
-    problems = validate(script) + lint(script) + series_problems(Path(sys.argv[1]).resolve(), script)
+    path = Path(sys.argv[1])
+    script = json.loads(path.read_text(encoding="utf-8"))
+    reader.attach(path, script)
+    problems = validate(script) + lint(script) + series_problems(path.resolve(), script)
     for x in problems:
         print("PROBLEM:", x)
     print("OK" if not problems else f"{len(problems)} problem(s)")
