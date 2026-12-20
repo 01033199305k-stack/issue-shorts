@@ -1,22 +1,45 @@
 {
- "detected_at": "2026-12-20T08:59+09:00",
+ "detected_at": "2026-12-20T13:50+09:00",
  "candidates": [
   {
+   "kind": "community",
+   "title": "[싱갤] 싱글벙글 해외에서 칭찬받는 모두의 AI",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491883&_dcbest=1&page=1",
+   "board": "디시 실베",
+   "why": "커뮤니티 2곳 동시 화제 + 기사화(지디넷코리아)",
+   "news": [
+    {
+     "url": "https://n.news.naver.com/article/092/0002450276",
+     "headline": "\"우리도 한국처럼\"…해외서 호평받는 '모두의 AI'"
+    }
+   ]
+  },
+  {
    "kind": "news",
-   "title": "한준호, 유튜브에 페북·인스타까지…SNS 줄줄이 비공개",
-   "url": "https://n.news.naver.com/article/422/0000937977",
-   "press": "연합뉴스TV",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "title": "[속보] 김민석 “조희대 탄핵은 민주주의 성장통…당 어려움 무겁게 인식”",
+   "url": "https://n.news.naver.com/article/028/0002837656",
+   "press": "한겨레",
+   "why": "[속보] 기사 + 언론사 8곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "SBS Biz",
-     "title": "한준호, 블로그·유튜브 이어 페이스북·인스타 비공개 전환",
-     "url": "https://n.news.naver.com/article/374/0000550327"
+     "press": "디지털타임스",
+     "title": "김민석 “대법원장 탄핵은 K-민주주의 성장, 정부 도와달라”…대학가엔 “경청”",
+     "url": "https://n.news.naver.com/article/029/0003065347"
     },
     {
-     "press": "조선비즈",
-     "title": "한준호, 유튜브 폐쇄 이어 페이스북·인스타도 비공개로 전환",
-     "url": "https://n.news.naver.com/article/366/0001212726"
+     "press": "채널A",
+     "title": "김민석 “조희대 탄핵은 민주주의 성장통…대학생 의견들 무겁게 지켜보고 경청”",
+     "url": "https://n.news.naver.com/article/449/0000371340"
+    },
+    {
+     "press": "대전일보",
+     "title": "김민석 \"대법원장 탄핵은 대한민국 민주주의의 성장통\"",
+     "url": "https://n.news.naver.com/article/656/0000196009"
+    },
+    {
+     "press": "한국일보",
+     "title": "김민석 \"조희대 탄핵은 민주주의 성장통\"… 대학가 비판엔 \"무겁게 경청\"",
+     "url": "https://n.news.naver.com/article/469/0000972487"
     }
    ]
   }
