@@ -1,89 +1,54 @@
 {
- "detected_at": "2026-12-20T15:11+09:00",
+ "detected_at": "2026-12-20T19:45+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "李대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"",
-   "url": "https://n.news.naver.com/article/001/0016509539",
-   "press": "연합뉴스",
+   "title": "‘리디아 고에 사과 X’ 주진우 “트럼프가 내 골프 영상 본듯…뿌듯” 자찬",
+   "url": "https://n.news.naver.com/article/028/0002837650",
+   "press": "한겨레",
    "why": "언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "YTN",
-     "title": "이 대통령 \"대구·세종서도 업무 가능\"...한은 반발 격화",
-     "url": "https://n.news.naver.com/article/052/0002449398"
+     "press": "경기일보",
+     "title": "주진우, 트럼프 ‘김혜경 골프’ 언급에 “내 영상 본 듯” 주장...“트럼프도 부러웠을 것”",
+     "url": "https://n.news.naver.com/article/666/0000137485"
     },
     {
-     "press": "MBC",
-     "title": "이 대통령 \"한은, 대구나 세종에서 독립 업무 안 되는 것 아냐\"",
-     "url": "https://n.news.naver.com/article/214/0001543281"
+     "press": "부산일보",
+     "title": "\"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”",
+     "url": "https://n.news.naver.com/article/082/0001412585"
     },
     {
-     "press": "노컷뉴스",
-     "title": "李대통령 \"한국은행이 대구나 세종서 독립적 업무 안 되는 건 아냐\"",
-     "url": "https://n.news.naver.com/article/079/0004222091"
+     "press": "JTBC",
+     "title": "트럼프 \"김혜경 여사 골프 잘 친다\"…주진우 \"내 공개 영상 본 듯\"",
+     "url": "https://n.news.naver.com/article/437/0000526469"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "'대구·세종' 콕 집은 李대통령…한은 지방 이전 반발에 \"인제 와서 '나만 빼고'?\"",
-   "url": "https://n.news.naver.com/article/088/0001046800",
-   "press": "매일신문",
-   "why": "언론사 5곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "YTN",
-     "title": "이 대통령 \"대구·세종서도 업무 가능\"...한은 반발 격화",
-     "url": "https://n.news.naver.com/article/052/0002449398"
-    },
-    {
-     "press": "SBS",
-     "title": "이 대통령, 한은 지방 이전 반발에 \"이제와 '나만 빼고'?\"",
-     "url": "https://n.news.naver.com/article/055/0001411803"
-    },
-    {
-     "press": "KBS",
-     "title": "이 대통령 “한은, 공공기관 이전 주장해와…이제와서 ‘나만 빼고’?”",
-     "url": "https://n.news.naver.com/article/056/0012316776"
-    },
-    {
-     "press": "연합뉴스TV",
-     "title": "이 대통령, 한은 이전 반발에 \"'나만 빼고' 이전 안 돼\"",
-     "url": "https://n.news.naver.com/article/422/0000938097"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 오세훈 “사법부 무너지면 일권국가”…김민석 “당 기강 바로잡겠다”",
-   "url": "https://n.news.naver.com/article/022/0004184403",
+   "title": "[속보] 나경원, SNS서 한미정상회담 비판…“동반 라운딩 불발·압박과 청구서만”",
+   "url": "https://n.news.naver.com/article/022/0004184425",
    "press": "세계일보",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "시사저널",
-     "title": "김민석 \"조희대 탄핵, 민주주의 성장통\"…당 내부엔 \"해당행위 기강 바로잡겠다\"",
-     "url": "https://n.news.naver.com/article/586/0000144731"
-    }
-   ]
+   "why": "[속보] 기사",
+   "related": []
   },
   {
    "kind": "news",
-   "title": "이하늘의 헛웃음 \"한준호 같은 사람이 장관 되는 건 처음 봐\"",
-   "url": "https://n.news.naver.com/article/053/0000063996",
-   "press": "주간조선",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "title": "[속보] 靑 \"한은 지방 이전, 시대적 소명…대의에 동참해달라\"",
+   "url": "https://n.news.naver.com/article/119/0003168459",
+   "press": "데일리안",
+   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "파이낸셜뉴스",
-     "title": "\"한준호 같은 사람이 장관 되는 건 처음 봐\"…행안부 장관 임명에 당혹감 드러낸 이하늘",
-     "url": "https://n.news.naver.com/article/014/0005621763"
+     "press": "미디어오늘",
+     "title": "靑 \"한국은행 지방 이전에 반발, 공공기관 이전 대의에 동참해달라\"",
+     "url": "https://n.news.naver.com/article/006/0000139355"
     },
     {
-     "press": "문화일보",
-     "title": "가수 이하늘 “한준호 같은 사람이 장관되는 거 처음 봐”",
-     "url": "https://n.news.naver.com/article/021/0002841239"
+     "press": "kbc광주방송",
+     "title": "청와대 \"공공기관 지방 이전은 시대적 소명…한은 동참해야\"",
+     "url": "https://n.news.naver.com/article/660/0000124018"
     }
    ]
   }
