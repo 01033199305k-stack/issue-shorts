@@ -1,56 +1,130 @@
 {
- "detected_at": "2026-12-20T19:45+09:00",
+ "detected_at": "2026-12-21T08:29+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "‘리디아 고에 사과 X’ 주진우 “트럼프가 내 골프 영상 본듯…뿌듯” 자찬",
-   "url": "https://n.news.naver.com/article/028/0002837650",
-   "press": "한겨레",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "경기일보",
-     "title": "주진우, 트럼프 ‘김혜경 골프’ 언급에 “내 영상 본 듯” 주장...“트럼프도 부러웠을 것”",
-     "url": "https://n.news.naver.com/article/666/0000137485"
-    },
-    {
-     "press": "부산일보",
-     "title": "\"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”",
-     "url": "https://n.news.naver.com/article/082/0001412585"
-    },
-    {
-     "press": "JTBC",
-     "title": "트럼프 \"김혜경 여사 골프 잘 친다\"…주진우 \"내 공개 영상 본 듯\"",
-     "url": "https://n.news.naver.com/article/437/0000526469"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 나경원, SNS서 한미정상회담 비판…“동반 라운딩 불발·압박과 청구서만”",
-   "url": "https://n.news.naver.com/article/022/0004184425",
-   "press": "세계일보",
+   "title": "[속보]李 지지 29.3%…호남서 14%p 급락-리얼미터",
+   "url": "https://n.news.naver.com/article/021/0002841363",
+   "press": "문화일보",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "[속보] 靑 \"한은 지방 이전, 시대적 소명…대의에 동참해달라\"",
-   "url": "https://n.news.naver.com/article/119/0003168459",
-   "press": "데일리안",
-   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
+   "title": "30여 개 대학 \"23일 총궐기…국회로 행진\"",
+   "url": "https://n.news.naver.com/article/055/0001411910",
+   "press": "SBS",
+   "why": "언론사 5곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "미디어오늘",
-     "title": "靑 \"한국은행 지방 이전에 반발, 공공기관 이전 대의에 동참해달라\"",
-     "url": "https://n.news.naver.com/article/006/0000139355"
+     "press": "MBC",
+     "title": "'대법원장 탄핵 규탄' 총궐기‥\"23일 국회로 행진\"",
+     "url": "https://n.news.naver.com/article/214/0001543356"
     },
     {
-     "press": "kbc광주방송",
-     "title": "청와대 \"공공기관 지방 이전은 시대적 소명…한은 동참해야\"",
-     "url": "https://n.news.naver.com/article/660/0000124018"
+     "press": "한겨레",
+     "title": "전국대학 총학 “23일 총궐기 집회…신촌서 국회로 행진”",
+     "url": "https://n.news.naver.com/article/028/0002837747"
+    },
+    {
+     "press": "JTBC",
+     "title": "전국 대학 총학생회, 23일 '조희대 탄핵 반대' 총궐기…5000명 규모 국회 행진 예고",
+     "url": "https://n.news.naver.com/article/437/0000526503"
+    },
+    {
+     "press": "서울신문",
+     "title": "“대법원장 탄핵은 정치보복”… 30개 대학 23일 국회 행진",
+     "url": "https://n.news.naver.com/article/081/0003710618"
     }
    ]
+  },
+  {
+   "kind": "news",
+   "title": "전국대학 총학, 모레 ‘탄핵 규탄’ 대규모 집회…국회로 행진",
+   "url": "https://n.news.naver.com/article/056/0012316934",
+   "press": "KBS",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "MBC",
+     "title": "'대법원장 탄핵 규탄' 총궐기‥\"23일 국회로 행진\"",
+     "url": "https://n.news.naver.com/article/214/0001543356"
+    },
+    {
+     "press": "한겨레",
+     "title": "전국대학 총학 “23일 총궐기 집회…신촌서 국회로 행진”",
+     "url": "https://n.news.naver.com/article/028/0002837747"
+    },
+    {
+     "press": "JTBC",
+     "title": "전국 대학 총학생회, 23일 '조희대 탄핵 반대' 총궐기…5000명 규모 국회 행진 예고",
+     "url": "https://n.news.naver.com/article/437/0000526503"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보]李대통령, 미·페루 순방 마치고 21일 서울공항 도착",
+   "url": "https://n.news.naver.com/article/008/0005457940",
+   "press": "머니투데이",
+   "why": "[속보] 기사 + 언론사 5곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "kbc광주방송",
+     "title": "[속보]李대통령, 서울공항 도착… G20·페루·한미 정상회담 마치고 귀국",
+     "url": "https://n.news.naver.com/article/660/0000124044"
+    },
+    {
+     "press": "TV조선",
+     "title": "李대통령, 순방 마치고 귀국…한준호 행안장관은 불참",
+     "url": "https://n.news.naver.com/article/448/0000658612"
+    },
+    {
+     "press": "세계일보",
+     "title": "[속보] 李대통령, 서울공항 도착…G20·페루·한미 정상회담 마치고 귀국",
+     "url": "https://n.news.naver.com/article/022/0004184565"
+    },
+    {
+     "press": "한국일보",
+     "title": "[속보] 이 대통령, 서울공항 도착... 미국·페루 순방 마무리",
+     "url": "https://n.news.naver.com/article/469/0000972610"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 정부, 통폐합 공공기관 직원에 2년간 480만원 수당준다",
+   "url": "https://n.news.naver.com/article/654/0000218234",
+   "press": "강원도민일보",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "5000명 서강대교 건너 국회로…대학가 '曺탄핵 규탄' 슈퍼위크",
+   "url": "https://n.news.naver.com/article/003/0014395284",
+   "press": "뉴시스",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "MBC",
+     "title": "'대법원장 탄핵 규탄' 총궐기‥\"23일 국회로 행진\"",
+     "url": "https://n.news.naver.com/article/214/0001543356"
+    },
+    {
+     "press": "JTBC",
+     "title": "전국 대학 총학생회, 23일 '조희대 탄핵 반대' 총궐기…5000명 규모 국회 행진 예고",
+     "url": "https://n.news.naver.com/article/437/0000526503"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 자영업자 대출 연체액 44.7% 급증…고금리·내수부진 이중고 탓",
+   "url": "https://n.news.naver.com/article/082/0001412641",
+   "press": "부산일보",
+   "why": "[속보] 기사",
+   "related": []
   }
  ]
 }
