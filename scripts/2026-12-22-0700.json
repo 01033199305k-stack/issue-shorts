@@ -1,0 +1,367 @@
+{
+ "segments": [
+  {
+   "text": "크리스마스이브에 900만 원 받는 삼성맨",
+   "say": "크리스마스이브에 구백만 원 받는 삼성맨",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "크리스마스이브에\n900만 원 받는 삼성맨",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "punch",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "기본급 300만 원인 삼성전기 직원은,",
+   "say": "기본급 삼백만 원인 삼성전기 직원은,",
+   "join": true,
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "会社員 男性",
+       "サラリーマン",
+       "ビジネスマン"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎄",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "office desk computer",
+     "office workspace",
+     "computer office night"
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a Korean man in his mid 30s with short black hair, white dress shirt and dark gray cardigan, employee ID lanyard",
+     "prompt": "photorealistic waist-up shot, a Korean man in his mid 30s with short black hair, white dress shirt and dark gray cardigan, employee ID lanyard, sitting at his desk in a bright Korean electronics company office, he looks at his smartphone and his eyebrows rise in surprise, small Christmas decorations on the partition, soft daylight, slow push-in, face in the upper third of the frame, hands and the phone at chest height, no text, no logo"
+    }
+   },
+   "sfx": "whoosh",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서"
+  },
+  {
+   "text": "이번 24일에 900만 원을 따로 받음.",
+   "say": "이번 이십사 일에 구백만 원을 따로 받음.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "한계돌파 격려금",
+      "lines": [
+       "12월 24일 지급",
+       "기본급 300%",
+       "세전 900만 원"
+      ],
+      "mark": 2
+     },
+     {
+      "type": "illust",
+      "q": [
+       "喜ぶ 会社員",
+       "喜ぶ 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "stamp"
+  },
+  {
+   "text": "AI 서버 부품으로 역대 최대 이익을 내서 주는 격려금임.",
+   "say": "에이아이 서버 부품으로 역대 최대 이익을 내서 주는 격려금임.",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "サーバー",
+       "データセンター",
+       "コンピューター"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📈",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "server room data center",
+     "data center servers",
+     "circuit board"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "근데 여기서 반전, 같은 삼성이라도 배수가 다름.",
+   "say": "근데 여기서 반전, 같은 삼성이라도 배수가 다름.",
+   "visual": {
+    "bg": "night",
+    "cam": "punch",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "驚く 男性",
+       "驚く 会社員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "shake"
+     },
+     {
+      "type": "emoji",
+      "text": "❗",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "stamp"
+     }
+    ]
+   },
+   "sfx": "question",
+   "tone": "소곤소곤 비밀 털어놓듯 낮게, 발음은 또박또박"
+  },
+  {
+   "text": "삼성전기는 기본급의 3배인데,",
+   "say": "삼성전기는 기본급의 세 배인데,",
+   "join": true,
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ガッツポーズ 会社員",
+       "ガッツポーズ 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "✖️3",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "electronic components factory",
+     "circuit board closeup",
+     "microchip manufacturing"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "단체급식 회사 삼성웰스토리는 1배임.",
+   "say": "단체급식 회사 삼성웰스토리는 한 배임.",
+   "visual": {
+    "items": [
+     {
+      "type": "emoji",
+      "text": "🍱",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "cafeteria tray",
+     "lunch tray",
+     "cafeteria food"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "기본급이 똑같이 300만 원이어도",
+   "say": "기본급이 똑같이 삼백만 원이어도",
+   "join": true,
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "会社員 二人",
+       "会社員 男性 女性",
+       "同僚"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🤝",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "two Korean office workers in their 30s, one man in a white dress shirt and one woman in a beige knit sweater",
+     "prompt": "photorealistic waist-up shot, two Korean office workers in their 30s, one man in a white dress shirt and one woman in a beige knit sweater, standing side by side in a Korean office break room holding paper coffee cups, both glance down at their phones at the same moment, warm winter afternoon light, gentle handheld camera, faces in the upper third of the frame, cups and phones at chest height, no text, no logo"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "누구는 900만, 누구는 300만 원임.",
+   "say": "누구는 구백만, 누구는 삼백만 원임.",
+   "cap": "hit",
+   "visual": {
+    "bg": "desk",
+    "cam": "push",
+    "items": [
+     {
+      "type": "doc",
+      "title": "격려금 비교",
+      "lines": [
+       "삼성전기 900만",
+       "중공업·E&A 600만",
+       "웰스토리 300만"
+      ],
+      "mark": 2
+     },
+     {
+      "type": "illust",
+      "q": [
+       "落ち込む 会社員",
+       "落ち込む 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "punch",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "같은 배지, 다른 크리스마스.",
+   "say": "같은 배지, 다른 크리스마스.",
+   "cap": "react",
+   "visual": {
+    "bg": "street",
+    "cam": "pull",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "クリスマス 男性",
+       "クリスマスツリー"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "🎁",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "christmas lights city",
+     "christmas street night",
+     "christmas tree lights"
+    ]
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 7.5,
+  "story": "기본급 300만 원인 삼성전기 직원은 AI 서버 부품으로 역대 최대 이익을 내서 24일에 기본급 3배인 격려금 900만 원을 받는데, 같은 삼성이라도 단체급식 회사 삼성웰스토리는 1배라 300만 원만 받는다는 얘기. 왜 회사마다 배수가 다른지는 안 나옴.",
+  "lost": [
+   {
+    "line": 4,
+    "why": "처음 듣는 제도·업계 말 (\"배수\"가 기본급의 몇 배를 주는지라는 말인지 바로 안 잡힘)"
+   },
+   {
+    "line": 6,
+    "why": "앞줄과 안 이어짐 (웰스토리가 왜 1배인지, 이익이 어땠는지 안 나옴)"
+   }
+  ],
+  "words": "73a24889ff",
+  "scores": [
+   7.5
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "samsung-christmas-bonus-multiplier",
+ "credit": "",
+ "title_lines": [
+  "크리스마스이브에",
+  "900만 원 받는 삼성맨"
+ ],
+ "youtube": {
+  "title": "크리스마스이브에 900만 원 받는 삼성맨 #shorts",
+  "description": "삼성 계열사 6곳이 12월 24일 '한계돌파 격려금'을 줍니다.\n기본급 300만 원인 삼성전기 직원은 900만 원.\n그런데 같은 삼성이라도 회사마다 배수가 달라서, 삼성웰스토리는 1배입니다.\n\n※ AI 음성으로 제작했습니다.\n#삼성 #격려금 #성과급 #크리스마스 #직장인 #shorts",
+  "tags": [
+   "삼성",
+   "삼성전기",
+   "격려금",
+   "성과급",
+   "크리스마스 보너스",
+   "삼성웰스토리",
+   "직장인",
+   "연말"
+  ]
+ },
+ "source_post": "https://biz.sbs.co.kr/amp/article/20000352944",
+ "facts_used": [
+  "삼성 계열사 6곳(삼성전기·삼성중공업·삼성E&A·삼성웰스토리·호텔신라 레저부문·삼성서울병원)에 12월 24일 '한계돌파 격려금' 지급, 정기 성과급(TAI)과 별도 — SBS Biz 2026-12-15 https://biz.sbs.co.kr/amp/article/20000352944",
+  "지급률: 삼성전기 300%, 삼성중공업·삼성E&A 200%, 삼성웰스토리 100% — SBS Biz, 코리아중앙데일리 2026-12-16 https://www.koreajoongangdaily.com/business/six-samsung-affiliates-to-pay-special-christmas-bonuses-of-up-to-300/13025391",
+  "상여기초액 300만 원 예시: 삼성전기 세전 900만 원, 중공업·E&A 600만 원, 웰스토리 300만 원 / 계열사 차원 지급은 2021년 이후 5년 만 — 위키트리 2026-12-16 https://www.wikitree.co.kr/articles/1183819",
+  "삼성전기: AI 데이터센터용 MLCC·반도체 패키지 기판 수요로 3분기 매출·영업이익 역대 최대 — SBS Biz, 위키트리"
+ ],
+ "brief": "점수(사건 30): 이게됨 3(같은 그룹인데 크리스마스 보너스가 3배 차이) / 궁금증 4(900만 원 → 다 그런 건 아님) / 감정 6(내 월급과 비교, 회사 따라 갈리는 보너스) / 대상 5(삼성·직장인 성과급) / 판정 3(배수 차이가 맞나) = 21. 후보: 동지 팥죽(오늘 동지, 2026 기사·사람·돈 장면 못 찾음) · 2027 최저임금(7월 확정된 옛 소식, 사람 장면 없음) · 야간근무 제한 권고(조건 여러 겹 제도, 정당 공방) · 버거킹 어워즈(할인 행사 보도자료) · 야쿠르트 아줌마 변신로봇 피규어(기사 확인 안 됨)\n화제: 없음 — 뜨거운 것 5개: ① 대학생 시국선언·탄핵(구글 대진연·커뮤니티 동시 단어 탄핵·대학생들·연세대) 정치라 못 씀 ② 연세대 커피차(같은 시국선언 집회) 정치 ③ 버거킹 어워즈(구글 1000+) 할인 행사 보도자료뿐, 반응·사람 장면 없음 ④ 골드만삭스 로봇주(구글 1000+) 주식 투자라 못 씀 ⑤ 더쿠 쿠팡 로켓프레시 추천글(댓글 1,025) 상품 추천 질문이라 광고처럼 보이고 사건·반전 없음. 그래서 12/08 1순위(30~50대 남성 직장·월급) 범위에서 12/15~16 보도된 삼성 계열사 크리스마스 격려금을 고름\n유행: 없음 (탄핵·대학생들·연세대·시국선언=정치, 버거킹·골드만삭스·동지 확인)\n레인: 사건\n구조: 시작=기본급 300만 원 삼성전기 직원이 24일 900만 원 / 커짐=5년 만의 계열사 격려금→AI 서버 부품 역대 최대 이익 / 뒤집힘=같은 삼성이라도 배수가 다름 / 정체=전기 3배, 웰스토리 1배 / 그 뒤=같은 300만 원 기본급인데 900만 vs 300만\n댓글: 0개 (SBS Biz·위키트리·코리아중앙데일리 본문에 직원 반응·댓글 없음, 인용 없이 씀)\n이해검사: 삼성 계열사들이 크리스마스이브에 격려금을 주는데, 기본급 300만 원이면 삼성전기 직원은 3배인 900만 원, 단체급식 회사 삼성웰스토리 직원은 1배인 300만 원이라 같은 삼성이라도 크게 갈린다.\n첫장면: 사람\n훅3안: 제목 '크리스마스이브에 900만 원 받는 삼성맨' / '같은 삼성인데 3배 차이 난 격려금' / '결국 회사 따라 갈린 삼성 크리스마스 보너스' → 사람+돈이 바로 보이는 1안. 훅 '기본급 300만 원인 삼성전기 직원은 24일 900만 원' / '삼성이 5년 만에 격려금 풂' / 'AI 덕에 보너스 3배' → 그 사람이 받는 돈으로 여는 1안\n주의: 금액은 상여기초액(기사에 따라 월 기본급) 300만 원 가정 예시, 세전. 삼성전자는 이번 명단에 없지만 별도 반도체 특별성과급이 있어 '삼성전자 0원'으로 말하지 않음. 호텔신라 레저·삼성서울병원 지급률은 보도 없음\n낯선독자: 1차 7.5점 통과 (모른 줄: 4 '배수' 낯섦, 6 웰스토리가 왜 1배인지)\n그림대조: 완료\n화면점검: 1번(삼성전기 직원 — 일본 회사원 일러스트로는 한국 전자회사 30대 직원이 안 보임)·7번(기본급 같은 두 직원 — 이라스토야 회사원 둘은 한국 사무실이 아님)을 muse 로 / 2·8번은 doc 소품, 3·5번은 서버·부품 스톡, 6번은 급식 식판 사진, 9번은 크리스마스 거리 스톡이라 문장 그대로"
+}
