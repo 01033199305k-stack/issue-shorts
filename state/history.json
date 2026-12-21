@@ -15161,5 +15161,87 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-21_1800_right-turn-honk-fine/video.mp4"
   },
   "seconds": 1580
+ },
+ {
+  "key": "2026-12-22-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-22T07:00:00+09:00",
+  "started": "2026-12-22T04:20:33.877229+09:00",
+  "sound_qa": {
+   "lufs": -14.4,
+   "true_peak": -1.4,
+   "lra": 2.6,
+   "cuts": 18,
+   "cut_hit_100ms": 0.944,
+   "cuts_without_sound": [
+    2.667
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 1.91,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [
+   1,
+   7
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "https://pixabay.com/videos/id-380334/",
+   "https://pixabay.com/videos/id-140076/",
+   "https://pixabay.com/photos/food-service-buffet-open-4505944/",
+   "",
+   "https://pixabay.com/videos/id-141321/"
+  ],
+  "cc_clips": [],
+  "duration": 21.91,
+  "matches": [
+   1.0,
+   0.98,
+   0.98,
+   0.96,
+   0.93,
+   0.98,
+   0.98,
+   1.0,
+   1.0,
+   0.96
+  ],
+  "sfx": 9,
+  "illustrations": 6,
+  "cuts": 10,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "회사 / 삼성웰스토리는 (55)"
+  ],
+  "title": "크리스마스이브에 900만 원 받는 삼성맨 #shorts",
+  "source_post": "https://biz.sbs.co.kr/amp/article/20000352944",
+  "facts_used": [
+   "삼성 계열사 6곳(삼성전기·삼성중공업·삼성E&A·삼성웰스토리·호텔신라 레저부문·삼성서울병원)에 12월 24일 '한계돌파 격려금' 지급, 정기 성과급(TAI)과 별도 — SBS Biz 2026-12-15 https://biz.sbs.co.kr/amp/article/20000352944",
+   "지급률: 삼성전기 300%, 삼성중공업·삼성E&A 200%, 삼성웰스토리 100% — SBS Biz, 코리아중앙데일리 2026-12-16 https://www.koreajoongangdaily.com/business/six-samsung-affiliates-to-pay-special-christmas-bonuses-of-up-to-300/13025391",
+   "상여기초액 300만 원 예시: 삼성전기 세전 900만 원, 중공업·E&A 600만 원, 웰스토리 300만 원 / 계열사 차원 지급은 2021년 이후 5년 만 — 위키트리 2026-12-16 https://www.wikitree.co.kr/articles/1183819",
+   "삼성전기: AI 데이터센터용 MLCC·반도체 패키지 기판 수요로 3분기 매출·영업이익 역대 최대 — SBS Biz, 위키트리"
+  ],
+  "slug": "2026-12-22_0700_samsung-christmas-bonus-multiplier",
+  "late": false,
+  "video_id": "9f7_SIZ4gPQ",
+  "url": "https://youtube.com/shorts/9f7_SIZ4gPQ",
+  "privacy": "private",
+  "scheduled_for": "2026-12-21T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b29806e09c616b361b3db37",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-21T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-22_0700_samsung-christmas-bonus-multiplier/video.mp4"
+  },
+  "seconds": 1133
  }
 ]
