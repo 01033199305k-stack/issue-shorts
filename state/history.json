@@ -15078,5 +15078,88 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-21_1200_jang-nara-donation-mortgage-23-years/video.mp4"
   },
   "seconds": 1618
+ },
+ {
+  "key": "2026-12-21-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-21T18:00:00+09:00",
+  "started": "2026-12-21T15:21:47.589514+09:00",
+  "sound_qa": {
+   "lufs": -14.3,
+   "true_peak": -1.4,
+   "lra": 1.9,
+   "cuts": 19,
+   "cut_hit_100ms": 0.895,
+   "cuts_without_sound": [],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.05,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   1,
+   3
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "https://pixabay.com/videos/id-224155/",
+   "",
+   "https://pixabay.com/photos/bicycle-traffic-light-red-2367705/",
+   "https://pixabay.com/videos/id-180386/",
+   "https://pixabay.com/videos/id-294435/",
+   "https://pixabay.com/photos/asphalt-auto-automobile-back-view-3679117/"
+  ],
+  "cc_clips": [],
+  "duration": 23.71,
+  "matches": [
+   0.95,
+   0.98,
+   0.98,
+   0.95,
+   1.0,
+   0.96,
+   0.96,
+   0.95,
+   0.95,
+   0.95,
+   0.92
+  ],
+  "sfx": 9,
+  "illustrations": 6,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "뒤차 / 경적 (55)"
+  ],
+  "title": "결국 경적에 밀려 우회전한 앞차의 6만 원 #shorts",
+  "source_post": "https://www.dogdrip.net/dogdrip/740638416",
+  "facts_used": [
+   "원글(개드립 2026-12-21, 댓글 295·추천 107 — 본문은 서울신문 기사 캡처, tools/read_post.py 로 읽음): 서울신문 2026-12-21 11:19 '[속보] 오늘부터 우회전 집중단속…빨간불엔 무조건 일시정지' — 경찰청, 21일부터 내년 3월 20일까지 3개월간 교차로 우회전 통행 방법 위반 집중단속, 전방 차량 신호가 적색이면 보행자 유무와 관계없이 정지선·횡단보도·교차로 직전에서 일시정지 https://www.dogdrip.net/dogdrip/740638416",
+   "뉴스1 2026-12-21 이세현 기자 '어린이보호구역 잇단 사고… 우회전 일시정지 3개월 집중 단속': 21일부터 3개월, 적색 신호 정지, 위반별 범칙금 6만 원·벌점 10점 또는 15점 https://www.news1.kr/society/incident-accident/6392488",
+   "여성신문·네이트 뉴스 2026-12-21: 같은 단속 기간·내용 https://www.womennews.co.kr/news/articleView.html?idxno=285922",
+   "한국경제 2026-04-21 '우회전 단속 1시간 만에 40대 적발': 범칙금 승용차 6만 원·승합차 7만 원, 벌점 신호·지시 위반 15점·보행자 보호 의무 위반 10점 https://www.hankyung.com/article/2026042167711",
+   "뉴시스 2026-04-20 전주 덕진광장 사거리 단속 현장: 경찰 \"한 운전자분은 이걸 알긴 아는데, 뒤에서 경적을 울리니 그냥 지나갔다고 하셨다\", 기사 첫머리 \"(우회전 일시정지를) 알긴 아는데, 뒤 차가 빵빵대니까 그냥 지나갔다고도 하시더라구요\" https://mobile.newsis.com/view/NISX20260420_0003598149"
+  ],
+  "slug": "2026-12-21_1800_right-turn-honk-fine",
+  "late": false,
+  "video_id": "gSST_pvaciI",
+  "url": "https://youtube.com/shorts/gSST_pvaciI",
+  "privacy": "private",
+  "scheduled_for": "2026-12-21T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b28cba5544619e160683185",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-21T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-21_1800_right-turn-honk-fine/video.mp4"
+  },
+  "seconds": 1580
  }
 ]
