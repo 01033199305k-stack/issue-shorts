@@ -14998,5 +14998,85 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-21_0700_single-income-husband-parents-allowance/video.mp4"
   },
   "seconds": 1064
+ },
+ {
+  "key": "2026-12-21-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-21T12:00:00+09:00",
+  "started": "2026-12-21T09:19:27.830054+09:00",
+  "sound_qa": {
+   "lufs": -14.5,
+   "true_peak": -1.3,
+   "lra": 2.9,
+   "cuts": 22,
+   "cut_hit_100ms": 0.818,
+   "cuts_without_sound": [
+    2.233,
+    13.733
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 4.1,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-222365/",
+   "https://pixabay.com/videos/id-202623/",
+   "https://pixabay.com/photos/house-keys-key-security-door-key-4521073/",
+   "https://pixabay.com/videos/id-992/",
+   "https://pixabay.com/photos/smart-watch-apple-wrist-wristwatch-821557/"
+  ],
+  "cc_clips": [],
+  "duration": 26.1,
+  "matches": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.95,
+   0.91,
+   0.98,
+   0.98,
+   1.0,
+   0.94,
+   1.0
+  ],
+  "sfx": 10,
+  "illustrations": 8,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "200억 기부한 장나라의 23년 집 대출 #shorts",
+  "source_post": "https://bbs.ruliweb.com/best/board/300143/read/77810130",
+  "facts_used": [
+   "헤럴드경제 2026-12-20 '200억 기부 장나라, 정작 집 대출 3억8000만원은 23년 걸렸다' (뉴시스 보도 인용): 2002년 일산 이주·같은 아파트 25년째, 1994년 준공 187㎡, 시세 10억 안팎, 2002년 매입 때 주담대 3억8000여만원, 지난해 전액 상환(6엔터테인먼트 이적 뒤), 2000년대 초부터 광고료·출연료를 직접 받지 않고 기부처에 바로 전달, 지난해 말 누적 200억원 이상, 명품은 시계 하나 https://biz.heraldcorp.com/article/10975202",
+   "한국경제 2026-12-20 강경주 기자: 같은 사실 + 자신을 \"대중이 준 돈을 전달하는 심부름꾼\"이라고 표현, 2025년 10월 금융의 날 대통령 표창 https://www.hankyung.com/article/2026122010277",
+   "한국경제TV 2026-12-20: 3억8천여만원 대출 2025년 상환, 광고료·출연료 기부처 직접 전달, 누적 200억, 명품은 피아제 시계가 사실상 전부 https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200021",
+   "뉴스1 제목(inbox news_hot): '200억 기부 장나라, 주담대로 산 10억 일산 아파트 거주…\"대중의 돈 전하는 심부름꾼\"' https://n.news.naver.com/article/421/0009354903",
+   "계산(대본이 함): 200억 ÷ 3억 8천만 = 약 52 → '쉰 번도'"
+  ],
+  "slug": "2026-12-21_1200_jang-nara-donation-mortgage-23-years",
+  "late": false,
+  "video_id": "8z53aj-xOK4",
+  "url": "https://youtube.com/shorts/8z53aj-xOK4",
+  "privacy": "private",
+  "scheduled_for": "2026-12-21T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2876e00a2e7b2b42ab8034",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-21T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-21_1200_jang-nara-donation-mortgage-23-years/video.mp4"
+  },
+  "seconds": 1618
  }
 ]
