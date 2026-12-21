@@ -1,77 +1,59 @@
 {
- "detected_at": "2026-12-21T11:39+09:00",
+ "detected_at": "2026-12-21T15:13+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "이 대통령 지지율 29.3%, 취임 후 최저…첫 20%대[리얼미터]",
-   "url": "https://n.news.naver.com/article/003/0014395424",
-   "press": "뉴시스",
-   "why": "언론사 12곳이 댓글 많은 기사 1위로",
+   "title": "靑, 李 지지율 하락에 “비상한 각오로 국정 뒷받침에 최선 다할 것”",
+   "url": "https://n.news.naver.com/article/366/0001212984",
+   "press": "조선비즈",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "연합뉴스TV",
-     "title": "리얼미터 \"이 대통령 국정 지지율 29.3%…호남서도 급락\"",
-     "url": "https://n.news.naver.com/article/422/0000938293"
+     "press": "오마이뉴스",
+     "title": "청와대, '20%대 지지율'에 \"비상한 각오로...\"",
+     "url": "https://n.news.naver.com/article/047/0002540206"
     },
     {
-     "press": "아시아경제",
-     "title": "李대통령 지지율 29.3%…취임 후 첫 20%대 진입[아경-리얼미터 여론조사]",
-     "url": "https://n.news.naver.com/article/277/0005858796"
+     "press": "더팩트",
+     "title": "靑, 지지율 20%대 추락에 \"비상한 각오…국민 삶 직결된 문제에 최선\"",
+     "url": "https://n.news.naver.com/article/629/0000563689"
     },
     {
-     "press": "매경이코노미",
-     "title": "[속보] 李대통령 지지율 29.3% ‘최저’…호남 14.2%p 하락 [리얼미터]",
-     "url": "https://n.news.naver.com/article/024/0000110469"
-    },
-    {
-     "press": "연합뉴스",
-     "title": "李대통령 지지율 29.3%로 첫 20%대…與 31.3%·국힘 44.7%[리얼미터]",
-     "url": "https://n.news.naver.com/article/001/0016510404"
+     "press": "전자신문",
+     "title": "李대통령 지지율 29.3%…靑 “비상한 각오로 국정 뒷받침”",
+     "url": "https://n.news.naver.com/article/030/0003499131"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 웬 ‘국민명령서’? 서강대교 40대 기습 고공시위에 여의도 출근길 대혼잡",
-   "url": "https://n.news.naver.com/article/029/0003065471",
+   "title": "[속보] 초·중·고생들, ‘최대 9000만원’ 도박에 썼다…262명 자진신고",
+   "url": "https://n.news.naver.com/article/029/0003065516",
    "press": "디지털타임스",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "[속보] 李 지지율 첫 20%대 추락…“조희대 탄핵, 한준호 강행 여파”[리얼미터]",
-   "url": "https://n.news.naver.com/article/005/0001892438",
-   "press": "국민일보",
-   "why": "[속보] 기사 + 언론사 5곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "매경이코노미",
-     "title": "[속보] 李대통령 지지율 29.3% ‘최저’…호남 14.2%p 하락 [리얼미터]",
-     "url": "https://n.news.naver.com/article/024/0000110469"
-    },
-    {
-     "press": "헤럴드경제",
-     "title": "[속보]이재명 대통령 지지율 29.3%…취임후 첫 20%대[리얼미터]",
-     "url": "https://n.news.naver.com/article/016/0002739569"
-    },
-    {
-     "press": "매일경제",
-     "title": "[속보] 이 대통령 지지율 4주 연속 하락…첫 20%대 진입 [리얼미터]",
-     "url": "https://n.news.naver.com/article/009/0005780444"
-    },
-    {
-     "press": "노컷뉴스",
-     "title": "[속보] 李대통령 지지율 29.3%…취임 후 첫 20%대 추락",
-     "url": "https://n.news.naver.com/article/079/0004222191"
-    }
-   ]
+   "title": "[속보] 전국법관대표회의 임시회의 정회…오후1시30분 속개",
+   "url": "https://n.news.naver.com/article/057/0001983574",
+   "press": "MBN",
+   "why": "[속보] 기사",
+   "related": []
   },
   {
    "kind": "news",
-   "title": "[속보] “피해자가 저항 안했다”…미성년자 대응 탓한 20대 성폭행범 실형",
-   "url": "https://n.news.naver.com/article/658/0000164466",
-   "press": "국제신문",
+   "title": "[속보] '부모 싸움' 스트레스에...父살해·母살인미수 10대 ‘징역 13년’",
+   "url": "https://n.news.naver.com/article/655/0000034018",
+   "press": "CJB청주방송",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보]김어준 “李 지지층 와해…좋은 소식 나올 구석 없다”",
+   "url": "https://n.news.naver.com/article/021/0002841413",
+   "press": "문화일보",
    "why": "[속보] 기사",
    "related": []
   }
