@@ -1,58 +1,45 @@
 {
- "detected_at": "2026-12-21T15:13+09:00",
+ "detected_at": "2026-12-21T19:24+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "靑, 李 지지율 하락에 “비상한 각오로 국정 뒷받침에 최선 다할 것”",
-   "url": "https://n.news.naver.com/article/366/0001212984",
-   "press": "조선비즈",
-   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "title": "[속보]검은 넥타이 매고 법관대표회의 “대법원장 탄핵소추, 깊은 우려와 유감” 이례적 입장문 낭독",
+   "url": "https://n.news.naver.com/article/032/0003490259",
+   "press": "경향신문",
+   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "오마이뉴스",
-     "title": "청와대, '20%대 지지율'에 \"비상한 각오로...\"",
-     "url": "https://n.news.naver.com/article/047/0002540206"
+     "press": "연합뉴스",
+     "title": "'검은 넥타이' 법관대표회의…曺탄핵소추에 \"깊은 유감\"(종합)",
+     "url": "https://n.news.naver.com/article/001/0016512176"
     },
     {
-     "press": "더팩트",
-     "title": "靑, 지지율 20%대 추락에 \"비상한 각오…국민 삶 직결된 문제에 최선\"",
-     "url": "https://n.news.naver.com/article/629/0000563689"
-    },
-    {
-     "press": "전자신문",
-     "title": "李대통령 지지율 29.3%…靑 “비상한 각오로 국정 뒷받침”",
-     "url": "https://n.news.naver.com/article/030/0003499131"
+     "press": "강원일보",
+     "title": "[속보] 전국 법관 “조희대 대법원장 탄핵소추·직무정지 깊은 우려와 유감”",
+     "url": "https://n.news.naver.com/article/087/0001239489"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 초·중·고생들, ‘최대 9000만원’ 도박에 썼다…262명 자진신고",
-   "url": "https://n.news.naver.com/article/029/0003065516",
-   "press": "디지털타임스",
+   "title": "[속보] 與윤리심판원, 최민희 재심신청 기각…당원권 정지 2년 확정",
+   "url": "https://n.news.naver.com/article/082/0001412829",
+   "press": "부산일보",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "[속보] 전국법관대표회의 임시회의 정회…오후1시30분 속개",
-   "url": "https://n.news.naver.com/article/057/0001983574",
-   "press": "MBN",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "[속보] '부모 싸움' 스트레스에...父살해·母살인미수 10대 ‘징역 13년’",
-   "url": "https://n.news.naver.com/article/655/0000034018",
+   "title": "[속보] \"李, 대법원장 탄핵 찬성하는지 밝혀야\"...국힘·개혁신당 공동 회견",
+   "url": "https://n.news.naver.com/article/655/0000034021",
    "press": "CJB청주방송",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "[속보]김어준 “李 지지층 와해…좋은 소식 나올 구석 없다”",
-   "url": "https://n.news.naver.com/article/021/0002841413",
+   "title": "[속보]횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져",
+   "url": "https://n.news.naver.com/article/021/0002841599",
    "press": "문화일보",
    "why": "[속보] 기사",
    "related": []
