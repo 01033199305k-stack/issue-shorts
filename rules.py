@@ -623,6 +623,10 @@ def lint(script: dict) -> list[str]:
         p.append("brief has no '레인:' line - write '레인: 우리얘기' or '레인: 사건' (ROUTINE 2026-11-13: 12시·18시 = 우리 얘기)")
     elif "레인: 우리얘기" in brief and "댓글거리:" not in brief:
         p.append("우리 얘기 레인 brief has no '댓글거리:' line - what would a viewer add from their own life?")
+    # 2026-12-22: 12/09-12/20, 8 videos whose answer was a state rule (tax, pension, fine) - median 1,822 vs 4,619 for the other 27
+    if not topic_kind(script):
+        p.append("brief has no '소재형:' line - write '소재형: 이야기 (답: ...)' or '소재형: 제도설명 (답: ...)' by what the ending "
+                 "reveals (ROUTINE 2026-12-22)")
     if "이해검사:" not in brief:
         p.append("brief has no '이해검사:' line - the answer key for the stranger: who / what / how it ended in one sentence")
     # 2026-12-20 사용자: "자꾸 뭔 내용인지 모르겠다는 댓글이 달리는데 대본 점검은 잘 하고 있는 거야?" - the line above was
@@ -645,9 +649,18 @@ def lint(script: dict) -> list[str]:
     return p
 
 
+RULE_TOPIC_GAP = 8   # 3 videos a day: at most one rule-explainer in three days (ROUTINE 2026-12-22)
+
+
+def topic_kind(script: dict) -> str:
+    """'이야기' or '제도설명' from the brief's 소재형 line, '' when it is missing."""
+    m = re.search(r"소재형:[ *`]*(이야기|제도설명)", str(script.get("brief", "")))
+    return m[1] if m else ""
+
+
 def series_problems(path: Path, script: dict) -> list[str]:
     """Checks against the scripts just before this one (2026-10-25 사용자: "패턴이 너무 동일해서 재미가 없어"):
-    no ⚠ warn two videos running, and not the same title opener three times in a row."""
+    no ⚠ warn two videos running, not the same title opener three times in a row, one rule-explainer in nine."""
     if script.get("skip") or not path.parent.is_dir():
         return []
     prev = []
@@ -660,8 +673,11 @@ def series_problems(path: Path, script: dict) -> list[str]:
             continue
         if not d.get("skip"):
             prev.append(d)
-    prev = prev[-2:]
     p = []
+    if topic_kind(script) == "제도설명" and any(topic_kind(d) == "제도설명" for d in prev[-RULE_TOPIC_GAP:]):
+        p.append(f"one of the last {RULE_TOPIC_GAP} videos already explained a rule (tax/pension/fine ...) - find the person, object or "
+                 "price story inside this topic, or take the next hot one (ROUTINE 2026-12-22)")
+    prev = prev[-2:]
     kinds = lambda d: [it.get("type") for s in d.get("segments", []) for it in (s.get("visual") or {}).get("items", [])]
     if prev and "warn" in kinds(prev[-1]) and "warn" in kinds(script):
         p.append("the previous video already used the ⚠ warn sign - turn this one with cam punch + 💥 or a photo scene")
