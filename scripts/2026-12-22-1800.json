@@ -1,0 +1,394 @@
+{
+ "segments": [
+  {
+   "text": "결국 배민이 얹어 준 청담동 아파트 배달료",
+   "say": "결국 배민이 얹어 준 청담동 아파트 배달료",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "결국 배민이 얹어 준\n청담동 아파트 배달료",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "dudung",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "청담동 새 아파트가 배달 오토바이를 막아서,",
+   "say": "청담동 새 아파트가 배달 오토바이를 막아서,",
+   "join": true,
+   "visual": {
+    "bg": "apartment",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "バイク 配達",
+       "フードデリバリー",
+       "バイク"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🚫",
+      "pos": "center",
+      "size": "l",
+      "at": 0.5,
+      "fx": "stamp"
+     }
+    ],
+    "video": [
+     "apartment complex gate",
+     "apartment buildings",
+     "apartment entrance"
+    ],
+    "cc": [
+     "seoul gangnam apartment",
+     "korean apartment complex"
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서"
+  },
+  {
+   "text": "기사들이 걸어서 왕복 15분을 감.",
+   "say": "기사들이 걸어서 왕복 십오 분을 감.",
+   "visual": {
+    "bg": "apartment",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "配達員 歩く",
+       "出前 配達",
+       "歩く 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "run-right"
+     },
+     {
+      "type": "emoji",
+      "text": "⏱️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a Korean food delivery rider in his 40s with a black helmet, black padded jacket and a square insulated delivery bag on his back",
+     "prompt": "photorealistic waist-up tracking shot, a Korean food delivery rider in his 40s with a black helmet, black padded jacket and a square insulated delivery bag on his back, holding a fried chicken box in a plastic bag, walking briskly along a long tree-lined pedestrian path between tall new Korean apartment towers, his motorbike left far behind, cold winter evening light, camera moving backward in front of him, face in the upper third of the frame, the chicken bag at chest height, no text, no logo"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "택배차는 되는데 음식 배달 오토바이만 막힘.",
+   "say": "택배차는 되는데 음식 배달 오토바이만 막힘.",
+   "visual": {
+    "bg": "parking",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "宅配 トラック",
+       "トラック"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "slide-left"
+     },
+     {
+      "type": "emoji",
+      "text": "⭕",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "delivery truck street",
+     "truck driving city",
+     "van parking garage"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "기사가 받는 돈은 한 건 값 그대로임.",
+   "say": "기사가 받는 돈은 한 건 값 그대로임.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "price",
+      "label": "왕복 15분 걸어도",
+      "new": "한 건 값"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "落ち込む 男性",
+       "困る 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "punch",
+   "tone": "힘 빠진 듯 한숨 섞어, 말끝은 분명하게"
+  },
+  {
+   "text": "기사들이 정문 앞에서 항의하자,",
+   "say": "기사들이 정문 앞에서 항의하자,",
+   "join": true,
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "デモ 抗議",
+       "抗議 男性",
+       "プラカード"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "scooter parked street",
+     "motorbike parked street",
+     "motorcycle parking"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "아파트 대표들이 배민에 공문을 보냄.",
+   "say": "아파트 대표들이 배민에 공문을 보냄.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "공문",
+      "lines": [
+       "받는 곳: 배민·쿠팡",
+       "배달운임·라이더 처우",
+       "적극 해결 요청",
+       "7일 내 답변"
+      ],
+      "mark": 1
+     },
+     {
+      "type": "illust",
+      "q": [
+       "書類 渡す",
+       "会議 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "tr": "whoosh"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "기사 대우는 배달앱이 풀라는 거임.",
+   "say": "기사 대우는 배달앱이 풀라는 거임.",
+   "visual": {
+    "items": [
+     {
+      "type": "emoji",
+      "text": "📱",
+      "size": "l",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "smartphone app",
+     "phone screen",
+     "smartphone hand"
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "어이없다는 듯 또박또박 힘주어"
+  },
+  {
+   "text": "근데 여기서 반전, 진짜 돈이 더 붙음.",
+   "say": "근데 여기서 반전, 진짜 돈이 더 붙음.",
+   "cap": "hit",
+   "visual": {
+    "bg": "night",
+    "cam": "punch",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "驚く 男性",
+       "びっくり 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "stamp"
+     }
+    ]
+   },
+   "sfx": "stamp",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "배민이 이 아파트엔 추가 배달료를 준다고.",
+   "say": "배민이 이 아파트엔 추가 배달료를 준다고.",
+   "visual": {
+    "bg": "apartment",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "喜ぶ 男性",
+       "ガッツポーズ 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💵",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "delivery motorbike city",
+     "scooter city night",
+     "food delivery scooter"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "막은 건 아파트, 웃돈은 배민.",
+   "say": "막은 건 아파트, 웃돈은 배민.",
+   "cap": "react",
+   "visual": {
+    "bg": "apartment",
+    "cam": "pull",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "マンション",
+       "高層マンション"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "💸",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "apartment building",
+     "apartment towers"
+    ]
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 8.0,
+  "story": "청담동 새 아파트가 음식 배달 오토바이 출입을 막아 기사들이 걸어서 왕복 15분을 다니는데 받는 돈은 그대로였고, 기사들이 항의하자 아파트 대표들이 배민에 해결하라는 공문을 보냈다. 결국 배민이 이 아파트 배달에 추가 배달료를 주기로 했다(액수는 안 나옴).",
+  "lost": [
+   {
+    "line": 7,
+    "why": "앞줄과 안 이어짐 (공문 내용을 '기사 대우는 배달앱이 풀라는'으로 줄여 말해 누구에게 무엇을 요구한 건지 한 번에 안 잡힘)"
+   }
+  ],
+  "words": "5b7c01a55d",
+  "scores": [
+   7.5,
+   8.0
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "cheongdam-apartment-delivery-extra-fee",
+ "credit": "",
+ "title_lines": [
+  "결국 배민이 얹어 준",
+  "청담동 아파트 배달료"
+ ],
+ "youtube": {
+  "title": "결국 배민이 얹어 준 청담동 아파트 배달료 #shorts",
+  "description": "배달 오토바이를 막은 청담동 새 아파트. 기사들은 걸어서 왕복 15분을 다니는데 받는 돈은 그대로였습니다.\n기사들이 항의하자 입주자대표회의는 배민·쿠팡에 '배달운임·라이더 처우를 해결하라'는 공문을 보냈고,\n배민은 이 단지를 추가 배달료 지급 대상에 넣었습니다.\n\n※ AI 음성으로 제작했습니다.\n#배달 #배달기사 #아파트 #배민 #청담동 #shorts",
+  "tags": [
+   "배달",
+   "배달기사",
+   "라이더",
+   "아파트",
+   "청담동",
+   "배민",
+   "쿠팡이츠",
+   "배달료",
+   "썰"
+  ]
+ },
+ "source_post": "https://www.dogdrip.net/dogdrip/740799953",
+ "facts_used": [
+  "청담르엘(강남구 청담동, 1,261세대, 2025년 11월 입주) 배달 오토바이 출입 제한, 올해 4월부터 지하주차장 진입도 금지 — 뉴스스페이스 2026-12-16 https://www.newsspace.kr/news/article.html?no=17461 / 뉴데일리 2026-12-20 https://biz.newdaily.co.kr/site/data/html/2026/12/20/2026122050020.html",
+  "단지 밖에 오토바이를 세우고 걸어서 배달, 안쪽 동 왕복 10~15분(엘리베이터 대기 포함) / 라이더 측 '15분 안팎 더 걸림', 건당 배달료 구조라 별도 보상 없음 — 뉴데일리 2026-12-20, 뉴스스페이스 2026-12-16",
+  "택배 차량·우체국 이륜차는 진입 허용, 음식 배달 이륜차만 막힘(노조 '직업 차별' 주장, 인권위 진정) — 뉴스스페이스, 시사위크 2026-12-17 https://www.sisaweek.com/news/articleView.html?idxno=239603, 비즈워치 2026-12-18 https://news.bizwatch.co.kr/article/real_estate/2026/12/18/0040",
+  "라이더유니온지부 12월 10일부터 '아파트 입구 앞 배달운동'(단지 앞 항의) — 뉴데일리, 뉴스스페이스",
+  "12월 16일 입주자대표회의가 배민·쿠팡에 공문: 배달운임 및 라이더 처우 문제 적극 해결, 집회 중재, 7일 내 답변 — 시사위크, 뉴스스페이스, 데일리안 2026-12-16 https://www.dailian.co.kr/news/view/1728295/",
+  "배민이 배달 난도 높은 아파트 추가 배달료 지급 대상을 넓혔고 청담르엘도 포함 — 뉴데일리 2026-12-20, 비즈워치 2026-12-18 (금액·시행 시점은 보도 없음)"
+ ],
+ "brief": "점수(사건 30): 이게됨 4(막은 쪽이 아니라 배달앱이 웃돈) / 궁금증 4(배민이 얹어 준 게 뭔지 끝에 공개) / 감정 7(걸어서 15분인데 돈은 그대로인 기사, 억울함) / 대상 5(배달·아파트) / 판정 5(누가 내야 하나) = 25+화제5. 후보: 천룡인 아파트(채택) · 피자스쿨 이메일 록밴드(더쿠 403, 국내 기사 없음 — 본문 못 읽음) · 디시 자영업 멸망(본문·기사 미확인, 통계형) · 아우디 '김호중 방지법' 벌금 2천만 원(뉴스 한 곳, 화제 5개 밖) · 유재석 반찬 미담(어제 장나라 기부와 같은 결)\n화제: 청담르엘 '천룡인 아파트' 입장발표 (inbox 1위 더쿠 HOT 댓글 520 + 2위 개드립 댓글 178 동시 화제, buzz '아파트'·'천룡인', 12/16~21 언론 다수)\n레인: 사건 — 18시 우리 얘기 자리지만 11/21 절(화제 우선). 12/08 규칙 2 '집·아파트·직업(배달기사)'. 한 단지 사건이라 우리 얘기 재료(반응 3~5개·이유 2개)를 못 채움. 11/24 18시 '왕복 20분 걸어서 배달하라는 강남 아파트'와 같은 단지지만 각도가 다름(공문·배민 추가 배달료, 현수막·20분은 안 씀)\n유행: 천룡인·아파트 (커뮤니티 동시 단어)\n구조: 시작=청담동 새 아파트가 배달 오토바이를 막아 걸어서 왕복 15분 / 커짐=택배차는 되는데 음식 배달만 막힘→돈은 한 건 값 그대로→기사들 정문 앞 항의 / 뒤집힘=아파트 대표들이 배민에 공문 '기사 처우는 배달앱이 해결' / 정체=배민이 이 단지를 추가 배달료 지급 대상에 넣음 / 그 뒤=막은 건 아파트, 웃돈은 배민\n댓글: 0개 (데일리안·시사위크·뉴데일리·비즈워치 본문에 누리꾼 따옴표 없음, 개드립 댓글은 요약으로만 읽혀 인용 안 함)\n이해검사: 청담동 새 아파트가 음식 배달 오토바이만 막아 기사들이 걸어서 왕복 15분을 다니는데 돈은 그대로라 항의하자, 아파트 대표들이 배민에 '기사 처우는 배달앱이 풀라'는 공문을 보냈고, 결국 배민이 이 아파트에 추가 배달료를 주게 됐다.\n첫장면: 손해\n훅3안: 제목 '결국 배민이 얹어 준 청담동 아파트 배달료' / '오토바이 막고 배민에 공문 보낸 아파트' / '걸어서 15분 배달하는 청담동 아파트의 웃돈' → 돈+결과가 끝에 공개되는 1안. 훅 '청담동 새 아파트가 배달 오토바이를 막아서' / '치킨 들고 왕복 15분 걷는 기사' / '택배차는 되는데 배달 오토바이만 안 됨' → 장면이 바로 그려지는 1안\n주의: 12/15 기사 분신 시도는 위급·자해라 쓰지 않음. 추가 배달료 금액·시행일·로봇배달 안건(한 곳 보도)은 확인 안 돼 안 씀. '보상·공개 사과 요구·정부 중재 거절'은 커뮤니티 글 주장뿐이라 안 씀. 오늘(22일) 입주자대표회의 결과는 아직 보도 없음\n낯선독자: 원고 2개 — 7.5점(통과, 모른 줄 8 '진짜 웃돈' 앞말 없음 → '진짜 돈이 더 붙음'으로 고침), 8점(통과, 줄거리 이해검사와 일치; 남은 모른 줄 7 공문 요구가 짧게 줄여짐)\n그림대조: 완료\n화면점검: 2번(걸어서 배달하는 40대 한국 라이더 — いらすとや 배달원·도보 그림은 일본풍이고 아파트 단지 길이 안 보임)을 muse 로 / 1·9·10번은 아파트 단지 사진·스톡, 3번 택배 트럭, 5번 주차된 오토바이 스톡, 4·6번은 price·doc 소품, 7번 휴대폰 사진, 8번은 반전 리액션이라 문장 그대로\n증거: 공문 요구사항(doc) · 15분 vs 한 건 값(price)"
+}
