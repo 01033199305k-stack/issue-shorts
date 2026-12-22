@@ -15243,5 +15243,85 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-22_0700_samsung-christmas-bonus-multiplier/video.mp4"
   },
   "seconds": 1133
+ },
+ {
+  "key": "2026-12-22-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-22T12:00:00+09:00",
+  "started": "2026-12-22T09:19:22.557395+09:00",
+  "sound_qa": {
+   "lufs": -14.5,
+   "true_peak": -1.2,
+   "lra": 1.6,
+   "cuts": 21,
+   "cut_hit_100ms": 0.905,
+   "cuts_without_sound": [],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.65,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   2
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-26865/",
+   "",
+   "https://pixabay.com/videos/id-388941/",
+   "https://pixabay.com/videos/id-175/",
+   "https://pixabay.com/photos/hands-phone-smartphone-electronics-1851218/",
+   "https://pixabay.com/videos/id-167592/",
+   "https://pixabay.com/photos/strawberries-berries-fruits-food-6834750/"
+  ],
+  "cc_clips": [],
+  "duration": 22.24,
+  "matches": [
+   1.0,
+   0.98,
+   0.98,
+   0.97,
+   0.97,
+   0.99,
+   0.99,
+   0.96,
+   1.0,
+   1.0,
+   0.92,
+   0.98
+  ],
+  "sfx": 11,
+  "illustrations": 9,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "딸기 다 먹고 부산까지 들고 온 케이크 환불 #shorts",
+  "source_post": "https://www.bobaedream.co.kr/view?code=best&No=1057169",
+  "facts_used": [
+   "케이크집 사장이 SNS에 올린 글(보배드림 베스트·더쿠 HOT에 캡처로 옮겨짐, 2026-12-21): 12/20 오전 11시 픽업, 밤 10시 넘어 퍽퍽하다는 톡, 생딸기를 다 먹은 상태로 가져옴, 리뷰가 무서워 환불, 앞으로 맛 때문 환불 불가 — https://www.bobaedream.co.kr/view?code=best&No=1057169",
+   "같은 글의 카톡 캡처: 사장 '전액 환불 요건에 해당한다고 보기는 어렵다고 판단', 손님 '거제에서 부산까지 다시 간 건데 시간과 기름값 톨비까지 정산해서', 사장 최종 '구매금액 전액 환불'",
+   "댓글 600개 이상: 더쿠 HOT 글 제목 '스레드에서 댓글 600개 이상 달린 케이크 환불 이슈' — https://theqoo.net/hot/4441150996",
+   "인용 댓글 '저정도면 배찰때까지 먹다가 아~배부르다 환불하자 아님??': 같은 게시물 캡처 마지막 장"
+  ],
+  "slug": "2026-12-22_1200_cake-refund-strawberries-eaten",
+  "late": false,
+  "video_id": "og_ZaWtlXQA",
+  "url": "https://youtube.com/shorts/og_ZaWtlXQA",
+  "privacy": "private",
+  "scheduled_for": "2026-12-22T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b29c65063db521ce10dc4b2",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-22T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-22_1200_cake-refund-strawberries-eaten/video.mp4"
+  },
+  "seconds": 1095
  }
 ]
