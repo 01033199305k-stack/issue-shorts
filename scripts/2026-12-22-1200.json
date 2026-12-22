@@ -1,0 +1,440 @@
+{
+ "segments": [
+  {
+   "text": "딸기 다 먹고 부산까지 들고 온 케이크 환불",
+   "say": "딸기 다 먹고 부산까지 들고 온 케이크 환불",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "딸기 다 먹고 부산까지\n들고 온 케이크 환불",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "exclaim",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "케이크집 사장이 판 케이크가,",
+   "say": "케이크집 사장이 판 케이크가,",
+   "join": true,
+   "visual": {
+    "bg": "cafe",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "パティシエ",
+       "ケーキ屋",
+       "ケーキ 店員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎂",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "cake shop display",
+     "bakery cake showcase",
+     "strawberry cake"
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서"
+  },
+  {
+   "text": "딸기만 다 빠진 채 돌아왔음.",
+   "say": "딸기만 다 빠진 채 돌아왔음.",
+   "visual": {
+    "bg": "cafe",
+    "cam": "push",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ケーキ",
+       "ショートケーキ"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍓",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🚫",
+      "pos": "center",
+      "size": "l",
+      "at": 0.5,
+      "fx": "stamp"
+     }
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a Korean cake shop owner's hands in a white apron",
+     "prompt": "photorealistic close-up shot, a Korean cake shop owner's hands in a white apron holding up a white cake board with a collapsed whipped cream cake, crumbled chocolate sponge and pale blue cream, every strawberry gone, the board slowly tilts toward the camera, small Korean cake shop counter behind, soft daylight, slow push-in, the cake board held at chest height, no text, no logo"
+    }
+   },
+   "sfx": "punch"
+  },
+  {
+   "text": "밤에 빵이 퍽퍽하다고 톡 보낸 손님이,",
+   "say": "밤에 빵이 퍽퍽하다고 톡 보낸 손님이,",
+   "join": true,
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "주문 기록",
+      "lines": [
+       "12월 20일 11시 픽업",
+       "밤 10시 넘어 톡"
+      ],
+      "mark": 1
+     },
+     {
+      "type": "illust",
+      "q": [
+       "スマートフォン 女性",
+       "スマホ 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "거제에서 부산 가게까지 들고 온 거임.",
+   "say": "거제에서 부산 가게까지 들고 온 거임.",
+   "visual": {
+    "bg": "road",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "車 運転",
+       "運転 女性",
+       "自動車"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🚗",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "cc": [
+     "geoga bridge busan",
+     "busan geoje bridge"
+    ],
+    "video": [
+     "highway bridge sea",
+     "bridge highway car",
+     "highway car driving"
+    ],
+    "tr": "whoosh"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "사장이 전액 환불은 어렵다고 하자,",
+   "say": "사장이 전액 환불은 어렵다고 하자,",
+   "join": true,
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "sms",
+      "from": "케이크집 사장",
+      "lines": [
+       "전액 환불 요건에",
+       "해당한다고 보기는",
+       "어렵다고 판단"
+      ]
+     },
+     {
+      "type": "illust",
+      "q": [
+       "困る 店員",
+       "困る 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "손님은 기름값에 톨비까지 달라고 함.",
+   "say": "손님은 기름값에 톨비까지 달라고 함.",
+   "visual": {
+    "bg": "parking",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "怒る 女性",
+       "怒る 主婦"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💸",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "gas station pump",
+     "toll gate highway",
+     "gas pump car"
+    ]
+   },
+   "sfx": "exclaim",
+   "tone": "어이없다는 듯 또박또박 힘주어"
+  },
+  {
+   "text": "근데 여기서 반전, 결국 100% 환불해 줌.",
+   "say": "근데 여기서 반전, 결국 백 퍼센트 환불해 줌.",
+   "cap": "hit",
+   "visual": {
+    "bg": "night",
+    "cam": "punch",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "謝る 店員",
+       "頭を下げる 店員",
+       "謝る 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💯",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "stamp"
+     }
+    ]
+   },
+   "sfx": "stamp",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "나쁜 리뷰가 무서웠다고.",
+   "say": "나쁜 리뷰가 무서웠다고.",
+   "visual": {
+    "bg": "cafe",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "スマホ 悩む",
+       "落ち込む 店員",
+       "落ち込む 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "⭐",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "다 포기한 듯 힘 빠진 목소리로, 말끝은 분명하게"
+  },
+  {
+   "text": "댓글이 600개 넘게 달림.",
+   "say": "댓글이 육백 개 넘게 달림.",
+   "visual": {
+    "items": [
+     {
+      "type": "emoji",
+      "text": "💬",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "smartphone screen",
+     "phone hand",
+     "smartphone hand"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "“배찰 때까지 먹다가 환불하자 아님?”",
+   "say": "배찰 때까지 먹다가 환불하자 아님?",
+   "cap": "quote",
+   "visual": {
+    "bg": "cafe",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ケーキ 食べる",
+       "食べる 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍰",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "eating cake fork",
+     "cake slice fork",
+     "cake dessert plate"
+    ]
+   },
+   "sfx": "question"
+  },
+  {
+   "text": "케이크는 반품, 딸기는 뱃속.",
+   "say": "케이크는 반품, 딸기는 뱃속.",
+   "cap": "react",
+   "visual": {
+    "bg": "cafe",
+    "cam": "pull",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "いちご",
+       "苺"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "🍓",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "fresh strawberries",
+     "strawberries bowl"
+    ]
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 7.5,
+  "story": "거제에 사는 손님이 부산 케이크집에서 산 케이크를 두고 밤에 빵이 퍽퍽하다고 톡을 보낸 뒤, 딸기만 다 빼 먹은 케이크를 부산 가게까지 들고 와 환불을 요구했고, 사장이 전액 환불은 어렵다고 하자 기름값과 톨비까지 달라고 함. 사장은 나쁜 리뷰가 무서워 결국 100% 환불해 줬고, 기름값·톨비를 줬는지는 안 나옴.",
+  "lost": [
+   {
+    "line": 10,
+    "why": "누구 말·누구 얘기인지 모름"
+   },
+   {
+    "line": 2,
+    "why": "앞줄과 안 이어짐"
+   },
+   {
+    "line": 7,
+    "why": "앞줄과 안 이어짐"
+   }
+  ],
+  "words": "8f00b08e58",
+  "scores": [
+   7.5
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "cake-refund-strawberries-eaten",
+ "credit": "",
+ "title_lines": [
+  "딸기 다 먹고 부산까지",
+  "들고 온 케이크 환불"
+ ],
+ "youtube": {
+  "title": "딸기 다 먹고 부산까지 들고 온 케이크 환불 #shorts",
+  "description": "오전에 가져간 크리스마스 케이크를 밤에 '퍽퍽하다'며 거제에서 부산 가게까지 들고 온 손님.\n안에 든 생딸기는 다 먹은 상태였고, 기름값과 톨비까지 요구했다고 합니다.\n전액 환불은 어렵다던 사장님은 결국 100% 환불해 줬습니다.\n\n※ AI 음성으로 제작했습니다.\n#케이크 #환불 #자영업 #크리스마스케이크 #shorts",
+  "tags": [
+   "케이크",
+   "환불",
+   "자영업",
+   
+   "크리스마스 케이크",
+   "케이크집",
+   "사장님",
+   "썰"
+  ]
+ },
+ "source_post": "https://www.bobaedream.co.kr/view?code=best&No=1057169",
+ "facts_used": [
+  "케이크집 사장이 SNS에 올린 글(보배드림 베스트·더쿠 HOT에 캡처로 옮겨짐, 2026-12-21): 12/20 오전 11시 픽업, 밤 10시 넘어 퍽퍽하다는 톡, 생딸기를 다 먹은 상태로 가져옴, 리뷰가 무서워 환불, 앞으로 맛 때문 환불 불가 — https://www.bobaedream.co.kr/view?code=best&No=1057169",
+  "같은 글의 카톡 캡처: 사장 '전액 환불 요건에 해당한다고 보기는 어렵다고 판단', 손님 '거제에서 부산까지 다시 간 건데 시간과 기름값 톨비까지 정산해서', 사장 최종 '구매금액 전액 환불'",
+  "댓글 600개 이상: 더쿠 HOT 글 제목 '스레드에서 댓글 600개 이상 달린 케이크 환불 이슈' — https://theqoo.net/hot/4441150996",
+  "인용 댓글 '저정도면 배찰때까지 먹다가 아~배부르다 환불하자 아님??': 같은 게시물 캡처 마지막 장"
+ ],
+ "brief": "점수표: 케이크 환불(이게됨5·궁금증4·감정8·대상5·판정5=27+화제5) / 3천만원 교도소 여자(본문 사진 미확인) / 천룡인 아파트(가게 손님 아님·반응 없음) / 마이너스 통장(통계 기사뿐) / 대학 학생총회 탄핵 규탄(정치 — 안 씀)\n화제: 스레드 댓글 600개 넘은 케이크 환불 글 (inbox 4위 더쿠 HOT 댓글 441 + 5위 보배드림 베스트 동시 화제, buzz '이상'·'아파트' 목록 중 동시 사이트)\n레인: 사건 — 12시 우리 얘기 자리지만 11/21 절(화제 우선). 12/08 규칙 2 '자영업·가게 손님'. 한 가게 사건이라 우리 얘기 재료(반응 3~5개·이유 2개)를 못 채움. 판정은 시청자 몫\n유행: 없음 (구글 급상승 오현규·마이너스 통장·s&p 500·투수·한파 — 가게 손님 이야기와 안 엮임. 크리스마스 케이크 시즌이라 '크리스마스'만 겹침)\n구조: 시작=크리스마스 케이크가 딸기만 빠진 채 돌아옴 / 커짐=밤 10시 넘어 퍽퍽하다는 톡→거제에서 부산까지 들고 옴→전액 환불 어렵다 하자 기름값·톨비 요구 / 뒤집힘=그래도 사장이 100% 환불 / 정체=나쁜 리뷰가 무서워서 / 그 뒤=댓글 600개, '배 찰 때까지 먹다가 환불' 댓글\n첫장면: 손해\n본문: 보배드림 글(사진 14장)을 tools/read_post.py 로 받아 읽음 — 사장 글 3장(12/20 오전 10시 완성·11시 픽업, 밤 10시 넘어 '케이크가 퍽퍽하다'는 톡, 고객이 케이크 들고 옴, 생딸기는 다 먹고 엉망인 상태, 100% 환불은 옳지 않다고 판단했으나 여성 세 분이 따지듯 말하고 대기 손님이 있어 계좌번호 남기라 함, 톨비·기름값 요구, 안 좋은 리뷰가 무서워 환불 진행, 앞으로 맛 평가·단순 변심 환불 절대 불가) + 카톡(사장: 전액 환불 요건에 해당한다고 보기는 어렵다고 판단 / 손님: 거제에서 부산까지 다시 간 건데 시간과 기름값 톨비까지 정산해서 알려드리면 될까요 / 사장 최종: 원만한 마무리 위해 구매금액 전액 환불, 이동 비용 보상은 아님). 더쿠 원글은 403.\n주의: 커뮤니티(스레드) 글이라 사장 쪽 주장임 — 대본은 사장 글에 적힌 경위만 씀. 가게 이름·지역 상호·손님 신상·'여성 세 분' 같은 성별 언급은 안 씀. 케이크 가격은 글에 없어 안 씀. 보배드림 댓글 대부분이 비하·욕설이라 고르지 않음.\n댓글: 2개 (보배드림 베스트 글 댓글 \"끝까지 싸웠어야지 왜....\" / 원글 캡처에 실린 댓글 \"저정도면 배찰때까지 먹다가 아~배부르다 환불하자 아님??\") — 대본엔 1개만 인용\n이해검사: 손님이 케이크 딸기를 다 먹고 밤에 퍽퍽하다며 거제에서 부산 가게까지 들고 와 환불과 기름값·톨비를 요구했고, 사장은 전액 환불은 어렵다고 했다가 나쁜 리뷰가 무서워 결국 100% 환불해 줬다.\n훅 3안: ①'케이크집 사장이 판 케이크가 딸기만 다 빠진 채 돌아왔음'(사람+물건, 고름) ②'밤 10시에 퍽퍽하다는 톡이 왔음'(시간으로 엶 — 금지) ③'손님이 거제에서 부산까지 케이크를 들고 옴'(제목 되풀이). 제목: '딸기 다 먹고 부산까지 들고 온 케이크 환불'(물건+결과) > '결국 100% 환불해 준 케이크집'(답 노출) > '톨비까지 달라던 케이크 손님'(사람으로 끝남 -2.8)\n낯선독자: 1차 7.5 통과 (모른 줄 10 '댓글 600개 누구 얘기' — 글자 수 230자 상한이라 그대로 둠)\n그림대조: 완료\n화면점검: 2번 muse — 'ケーキ' 그림은 멀쩡한 케이크라 '딸기만 빠진 채 돌아온 케이크'와 정반대 → 무너진 케이크를 든 손 영상 / 나머지는 사장·손님 역할 그림, 주문 기록 doc·사장 문자 sms 소품, 도로·주유소·딸기 스톡이 문장 그대로라 맞음"
+}
