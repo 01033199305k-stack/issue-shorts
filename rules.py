@@ -654,7 +654,7 @@ RULE_TOPIC_GAP = 8   # 3 videos a day: at most one rule-explainer in three days 
 
 def topic_kind(script: dict) -> str:
     """'이야기' or '제도설명' from the brief's 소재형 line, '' when it is missing."""
-    m = re.search(r"소재형:[ *`]*(이야기|제도설명)", str(script.get("brief", "")))
+    m = re.search(r"소재형:[ *`]*(이야기|제도설명) *\(답: *[^)\s]", str(script.get("brief", "")))
     return m[1] if m else ""
 
 

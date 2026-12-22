@@ -28,7 +28,9 @@ class RuleTopicGap(unittest.TestCase):
         self.assertFalse(self.flagged(["레인: 사건"] * 3, RULE))
 
     def test_line_is_required(self):
+        self.assertEqual("", rules.topic_kind({"brief": "소재형: 이야기"}))   # the answer has to be named
         script = json.loads((REPO / "scripts" / "2026-12-22-1800.json").read_text(encoding="utf-8"))
+        script["brief"] = str(script["brief"]).replace("소재형", "")
         missing = lambda: any("소재형" in p for p in rules.lint(script))
         self.assertTrue(missing())
         script["brief"] = str(script["brief"]) + "\n**소재형:** 이야기 (답: 배민이 얹어 준 배달료)"
