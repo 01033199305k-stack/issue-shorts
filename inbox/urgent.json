@@ -1,49 +1,29 @@
 {
- "detected_at": "2026-12-22T11:05+09:00",
+ "detected_at": "2026-12-22T15:13+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 김민석 \"청년 움직임, 與에 대한 포괄적 주문·질책으로 이해\"",
-   "url": "https://n.news.naver.com/article/008/0005458588",
-   "press": "머니투데이",
+   "title": "[속보]대학가 분노에 김민석 “청년들 원하는 방식으로 만나 소통하고 싶다”",
+   "url": "https://n.news.naver.com/article/021/0002841745",
+   "press": "문화일보",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "[속보]김민석 \"민주당, 대학생과 소통 희망…학생 원하는 방식으로\"",
-   "url": "https://n.news.naver.com/article/277/0005859456",
-   "press": "아시아경제",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "세계일보",
-     "title": "[속보] 김민석 “학생들 원하는 방식으로 언제 어디서든 소통 희망”",
-     "url": "https://n.news.naver.com/article/022/0004184897"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 경찰, 전국 대학생 총궐기 대비 대책 회의 소집",
-   "url": "https://n.news.naver.com/article/052/0002450163",
-   "press": "YTN",
+   "title": "[속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야”",
+   "url": "https://n.news.naver.com/article/032/0003490458",
+   "press": "경향신문",
    "why": "[속보] 기사",
    "related": []
   },
   {
    "kind": "news",
-   "title": "[속보] 김민석, 대학총학 공동행동에 \"학생 목소리 주의깊게 경청\"",
-   "url": "https://n.news.naver.com/article/079/0004222662",
-   "press": "노컷뉴스",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "부산일보",
-     "title": "[속보] 김민석, 대학총학 공동행동에 \"진지하게 대화하겠다\"",
-     "url": "https://n.news.naver.com/article/082/0001412857"
-    }
-   ]
+   "title": "[속보] '실종 허위종결' 경찰관, 13세 아동 실종 신고도 '사망' 처리",
+   "url": "https://n.news.naver.com/article/031/0001086152",
+   "press": "아이뉴스24",
+   "why": "[속보] 기사",
+   "related": []
   }
  ]
 }
