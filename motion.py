@@ -403,7 +403,7 @@ body { font-family: BH, 'Malgun Gothic', 'Noto Sans CJK KR', sans-serif; color:#
 #credit.dark { color:rgba(255,255,255,.55); }
 /* stock footage behind a scene's items, swapped frame by frame; '자료화면' so it never passes as the real event */
 .bgv { position:absolute; left:-30px; top:-30px; width:1140px; height:1020px; object-fit:cover; z-index:0; }   /* wider than the panel like .pbg: the pan must not show the panel behind it */
-.tag { position:absolute; right:18px; top:16px; z-index:4; font-family:'Noto Sans CJK KR','Malgun Gothic',sans-serif;
+#tag { visibility:hidden; position:absolute; right:18px; top:16px; z-index:4; font-family:'Noto Sans CJK KR','Malgun Gothic',sans-serif;
   font-weight:700; font-size:30px; color:#fff; background:rgba(0,0,0,.5); padding:4px 14px; border-radius:8px; }
 /* captions like @dolongcha (2026-10-08): up to 2 big lines in a see-through grey box laid over the
    bottom of the picture, and the colour tells what the line is - narration white, the key action red,
@@ -548,6 +548,7 @@ const scenes = [...document.querySelectorAll('.sc')];
 const cam = document.getElementById('cam');
 const panel = document.getElementById('panel');
 const credit = document.getElementById('credit');
+const tagEl = document.getElementById('tag');   // on the panel, not in the scene: the zoom and pan cut its right edge off
 const capEl = document.getElementById('cap');
 const flashEl = document.getElementById('flash');
 let lastCue = -2;
@@ -640,6 +641,8 @@ window.render = function (t) {
     if (out) { s.items.forEach((d, j) => item(el.children[j], d, t, s)); return; }
     panel.style.background = s.place ? '#000' : s.bg;
     credit.className = s.dark ? 'dark' : '';
+    tagEl.textContent = s.clip ? s.clip.tag : '';
+    tagEl.style.visibility = s.clip ? 'visible' : 'hidden';
     if (s.clip) {   // stock clip: next frame (loops if the sentence outlasts the clip)
       const k = Math.floor(Math.max(0, t - (s.start - D.lead)) * D.fps) % s.clip.n + 1;
       const img = el.querySelector('.bgv');
@@ -1072,26 +1075,11 @@ def _hero(items: list, has_clip: bool, picker=None, place: bool = False) -> list
             it["size"], it["pos"], it["dx"], it["dy"] = "m", "bottom-right", 0, 0
             prop["dx"] = -110
         return [prop] + pics
-    if has_clip:   # the footage is the scene's picture: one small sticker beside the caption, never an xl picture over it
-        drawn = [it for it in items if it.get("type") in ("illust", "crowd")]
-        # a grid of little people over real footage is clutter, and a drawing that carries its own white
-        # background is a white box on the footage - both are left out
-        pics = [it for it in drawn if it.get("type") == "illust"
-                and not (picker and _opaque(picker.fetch(it.get("q", ""))))]
-        # 2026-11-22 사용자: "이모티콘 같은 애들이 위치가 이상한데 자꾸 올라가서 보기 불편해" - the sticker sat in the
-        # top-left corner, where every push-in carried its head out under the title bar. It now stands at the
-        # lower left, resting on this scene's caption box (build() sets the height from the caption floor).
-        for it in pics[:1]:
-            it["size"], it["pos"], it["dx"], it["dy"], it["perch"] = "s", "bottom-left", -110, 0, True
-        for it in items:   # reaction marks: the top corners belong to the title bar and the '자료화면' tag
-            if it.get("type") != "emoji":
-                continue
-            pos = it.get("pos", "center")
-            if pos in ("top-right", "top"):
-                it["pos"] = "right"
-            elif pos in ("top-left", "left", "bottom-left"):
-                it["pos"] = "right" if pics else "left"
-        return [it for it in items if not any(it is x for x in drawn)] + pics[:1]
+    if has_clip:   # real footage or a photo is the whole picture: only the story's own paper/phone/price may cover it
+        # 2026-12-22 사용자 (이삭토스트 편, 음식 영상 위의 토스트 그림과 📈): "그 그지같은 저런 무분별한 배치는 왜그러는거야?"
+        # The sticker (always lower left) and the emoji (always right) went to fixed spots whatever the footage
+        # showed. They stay in the script and are drawn only when the scene ends up without footage.
+        return [it for it in items if it.get("type") not in ("illust", "crowd", "emoji")]
     extra =[it for it in items if it.get("type") in ("illust", "crowd")][2:]
     items = [it for it in items if not any(it is x for x in extra)]   # 3 pictures = thumbnails; keep two
     pics = [it for it in items if it.get("type") in ("illust", "crowd")]
@@ -1221,8 +1209,6 @@ def build(segments, visuals, times, cues, title, credit, picker, font_path, clip
         # sticker was left out); a plain panel still gets one
         items = _hero(items, has_clip, picker, bool(place)) or \
             ([] if has_clip else [{"type": "emoji", "text": "🤔", "pos": "center", "size": "xl", "fx": "pop"}])
-        if has_clip and clips[i].get("tag"):   # a real photo (photo.py) stands alone: no cartoon sticker on it
-            items = [it for it in items if it.get("type") not in ("illust", "crowd")]   # may be empty: the photo is enough
         parts, data = [], []
         pics = {}
         floor = _item_floor(cues, st, en)                    # words stay above the caption box
@@ -1308,8 +1294,6 @@ def build(segments, visuals, times, cues, title, credit, picker, font_path, clip
             # (drop starts 420 px above its resting place, so clamping the rest position is enough)
             fl = pfloor if d["type"] != "text" and d["h"] >= 420 else floor   # small stickers stay in view
             d["y"] = min(max(d["y"], d["h"] / 2 + 24), max(fl - d["h"] / 2, d["h"] / 2 + 24))
-            if it.get("perch"):   # the footage sticker stands on the caption box (ZOOM_ROOM keeps it off the words)
-                d["y"] = max(d["h"] / 2 + 24, floor - d["h"] / 2)
             if it.get("stand") and d["type"] == "illust":
                 d["y"] = PANEL_H - d["h"] / 2 + 70   # standing in the photo: the panel edge cuts the feet
             elif d["type"] == "warn":
@@ -1328,7 +1312,7 @@ def build(segments, visuals, times, cues, title, credit, picker, font_path, clip
         if clip:   # after the items so el.children[j] still indexes them
             base = file_url(Path(clip["dir"]) / "f_")
             # stock says '자료화면'; an official photo (photo.py) carries its credit, "사진=○○소방본부 제공"
-            parts.append(f'<img class="bgv" src="{base}0001.jpg"><div class="tag">{esc(clip.get("tag") or "자료화면")}</div>')
+            parts.append(f'<img class="bgv" src="{base}0001.jpg">')
         elif place:   # after the items too (el.children[j] indexes them); z-index 0 keeps it underneath
             gray = " gray" if any(d["type"] == "warn" for d in data) else ""
             url = file_url(PLACES_DIR / (place + ".jpg"))
@@ -1375,7 +1359,7 @@ def build(segments, visuals, times, cues, title, credit, picker, font_path, clip
                             "dark": bg_key in ("night", "red") or bool(place), "place": place, "shake": seg.get("sfx") in SHAKE_SFX,
                             "cam": cam_mode if cam_mode in CAMS else "", "tr": vis.get("tr") if vis.get("tr") in TRS else "",
                             "focus": focus, "kb": kb, "pan": 1 if i % 2 else -1, "zmax": round(zmax, 3),
-                            "clip": {"base": base, "n": clip["n"]} if clip else None})
+                            "clip": {"base": base, "n": clip["n"], "tag": clip.get("tag") or "자료화면"} if clip else None})
     # 2026-10-17: while the title card is read, the card is the caption - @dolongcha shows no caption box
     # there and @군림보/@통찰맨 only the title. Ours stacked title bar + card + caption box (three texts).
     has_post = bool(segments) and any(it.get("style") == "post" for it in (visuals[0] or {}).get("items", []))
@@ -1390,7 +1374,7 @@ def build(segments, visuals, times, cues, title, credit, picker, font_path, clip
     payload = {"scenes": scenes_data, "caps": cues, "lead": LEAD, "fps": FPS}
     html = (f'<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>{css}</style></head><body>'
             f'<div id="title" style="font-size:{title_size([t1, t2])}px"><div>{esc(t1)}</div><div class="t2">{esc(t2)}</div></div>'
-            f'<div id="panel"><div id="credit">{esc(credit)}</div><div id="cam">{"".join(scenes_html)}</div><div id="flash"></div></div>'
+            f'<div id="panel"><div id="credit">{esc(credit)}</div><div id="cam">{"".join(scenes_html)}</div><div id="tag"></div><div id="flash"></div></div>'
             f'<div id="cap"></div><script>window.DATA={json.dumps(payload, ensure_ascii=False)};</script>'
             f'<script>{JS}</script></body></html>')
     return html, [s["start"] for s in scenes_data[1:]]

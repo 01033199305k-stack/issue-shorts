@@ -24,10 +24,10 @@ PANEL = (1080, 960)
 CACHE = Path.home() / ".cache" / "issue-shorts" / "pexels"
 
 
-def _search_pixabay(query: str, key: str) -> list[dict]:
+def _search_pixabay(query: str, key: str, by_id: str = "", n: int = 8) -> list[dict]:
     """Pixabay hits in the Pexels shape the rest of this module uses."""
     url = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode(
-        {"key": key, "q": query, "per_page": 8, "safesearch": "true"})
+        {"key": key, "id": by_id} if by_id else {"key": key, "q": query, "per_page": n, "safesearch": "true"})
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "issue-shorts"}), timeout=20) as r:
         hits = json.loads(r.read()).get("hits", [])
     out = []
@@ -36,6 +36,8 @@ def _search_pixabay(query: str, key: str) -> list[dict]:
                  for f in (h.get("videos") or {}).values() if f.get("url")]
         out.append({"id": f"pb{h['id']}", "duration": h.get("duration", 0), "url": h.get("pageURL", ""),
                     "tags": h.get("tags", ""),
+                    "thumb": next((f["thumbnail"] for s in ("medium", "small", "tiny", "large")
+                                   if (f := (h.get("videos") or {}).get(s) or {}).get("thumbnail")), ""),
                     "user": {"name": h.get("user", "")}, "video_files": files})
     return out
 
@@ -168,9 +170,24 @@ def clip_frames(query: str, seconds: float, out_dir: Path, fps: int = 30, used: 
     return None
 
 
+def picked_frames(pick: str, seconds: float, out_dir: Path, fps: int = 30, used: set | None = None) -> dict | None:
+    """The very clip the script writer looked at and chose (tools/footage.py), by its Pixabay id: "pb34578".
+    No word test - it was judged by eye against its sentence."""
+    key = os.environ.get("PIXABAY_API_KEY", "").strip()
+    if not key:
+        return None
+    try:
+        videos = [v for v in _search_pixabay("", key, pick[2:]) if v["id"] == pick]
+    except Exception as ex:
+        print(f"    stock: lookup of {pick} failed: {ex}")
+        return None
+    return _first_usable(videos, None, seconds, out_dir, fps, used if used is not None else set())
+
+
 def _first_usable(videos, query, seconds, out_dir, fps, used):
+    """query None: the clip was picked by eye, so its words are not tested again."""
     for v in videos:
-        if v["id"] in used or v.get("duration", 0) < 3 or not _relevant(v, query):
+        if v["id"] in used or v.get("duration", 0) < 3 or (query is not None and not _relevant(v, query)):
             continue
         f = _best_file(v)
         if not f:
@@ -200,7 +217,7 @@ def _first_usable(videos, query, seconds, out_dir, fps, used):
         n = len(frames)
         if n:
             used.add(v["id"])
-            print(f"    stock: clip {v['id']} for {query!r} ({n} frames)")
+            print(f"    stock: clip {v['id']} for {query or 'pick'!r} ({n} frames)")
             return {"dir": str(out_dir), "n": n, "id": v["id"], "url": v.get("url", ""),
                     "by": (v.get("user") or {}).get("name", "")}
     return None

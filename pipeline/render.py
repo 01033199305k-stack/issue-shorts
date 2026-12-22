@@ -298,8 +298,9 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
             if clip:
                 clips.append(clip)
                 continue
+        picks = (vis or {}).get("pick")   # ids the writer chose by looking at the candidates (tools/footage.py)
         # a free stock still of the real place/object (stillphoto.py) - the @짧은주녑 look without their copying
-        if (pq := (vis or {}).get("pic")) and (clip := stillphoto.frames(pq, en - st + motion.LEAD + 0.2,
+        if picks is None and (pq := (vis or {}).get("pic")) and (clip := stillphoto.frames(pq, en - st + motion.LEAD + 0.2,
                                                                          work_dir / f"still_{i:02d}", motion.FPS, used_clips)):
             clips.append(clip)
             continue
@@ -310,6 +311,14 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
                                             motion.FPS, used_clips, (vis or {}).get("cc_from"))):
                 break
         if clip:
+            clips.append(clip)
+            continue
+        if picks is not None:   # 2026-12-22: only those are used; [] = nothing fitted, the scene keeps its illustration
+            for k, pid in enumerate(picks):
+                mod = stillphoto if pid.startswith("pbi") else stock
+                if (clip := mod.picked_frames(pid, en - st + motion.LEAD + 0.2, work_dir / f"pick_{i:02d}_{k}",
+                                              motion.FPS, used_clips)):
+                    break
             clips.append(clip)
             continue
         for k, q in enumerate([qs] if isinstance(qs, str) else qs):   # candidates in order, like illust q lists

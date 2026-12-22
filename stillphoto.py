@@ -38,12 +38,14 @@ def _get_json(url: str, headers: dict | None = None) -> dict:
         return json.loads(r.read())
 
 
-def _pixabay(query: str, key: str) -> list[dict]:
+def _pixabay(query: str, key: str, by_id: str = "") -> list[dict]:
     d = _get_json("https://pixabay.com/api/?" + urllib.parse.urlencode(
+        {"key": key, "id": by_id} if by_id else
         {"key": key, "q": query, "image_type": "photo", "orientation": "horizontal", "safesearch": "true",
          "per_page": 20, "min_width": MIN_W}))
     return [{"id": f"pbi{h['id']}", "desc": h.get("tags", ""), "link": h.get("largeImageURL") or h.get("webformatURL"),
-             "w": h.get("imageWidth", 0), "url": h.get("pageURL", "")} for h in d.get("hits", [])]
+             "w": h.get("imageWidth", 0), "h": h.get("imageHeight", 0), "thumb": h.get("webformatURL", ""),
+             "url": h.get("pageURL", "")} for h in d.get("hits", [])]
 
 
 def _pexels(query: str, key: str) -> list[dict]:
@@ -114,6 +116,30 @@ def find(query: str, used: set | None = None) -> dict | None:
             return {"url": h["url"], "who": name, "path": str(dst)}
     print(f"    still: nothing usable for {query!r}")
     return None
+
+
+def picked_frames(pick: str, seconds: float, out_dir: Path, fps: int = 30, used: set | None = None) -> dict | None:
+    """The very photo the script writer looked at and chose (tools/footage.py), by its Pixabay id: "pbi763731"."""
+    used = used if used is not None else set()
+    key = os.environ.get("PIXABAY_API_KEY", "").strip()
+    if not key or pick in used:
+        return None
+    CACHE.mkdir(parents=True, exist_ok=True)
+    dst = CACHE / f"{pick}.jpg"
+    try:
+        hit = next(h for h in _pixabay("", key, pick[3:]) if h["id"] == pick)
+        if not dst.exists():
+            stock._download(hit["link"], dst)
+        clip = photo.frames({"url": hit["url"], "who": "pixabay", "path": str(dst)}, seconds, out_dir, fps,
+                            tag="자료사진", strip_bottom=False)
+    except Exception as ex:
+        dst.unlink(missing_ok=True)
+        print(f"    still: {pick} failed: {ex!r}")
+        return None
+    if clip:
+        used.add(pick)
+        print(f"    still: {pick} (picked)")
+    return clip
 
 
 def frames(query_list, seconds: float, out_dir: Path, fps: int = 30, used: set | None = None) -> dict | None:
