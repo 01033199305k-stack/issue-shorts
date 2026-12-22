@@ -84,6 +84,13 @@ def _check_visual(i: int, v: dict) -> list[str]:
     if pq is not None and not (isinstance(pqs, list) and 1 <= len(pqs) <= 3 and all(
             isinstance(q, str) and re.fullmatch(r"[A-Za-z0-9 ,'-]{2,40}", q) for q in pqs)):
         p.append(f"segment {i}: pic must be 2-40 chars of English search words (or a list of 1-3 such candidates), got {pq!r}")
+    pk = v.get("pick")   # tools/footage.py: the candidates the writer looked at and chose (2026-12-22)
+    if pk is not None:
+        if not (isinstance(pk, list) and len(pk) <= 3 and all(isinstance(x, str) and re.fullmatch(r"pbi?\d+", x) for x in pk)):
+            p.append(f"segment {i}: pick must be a list of 0-3 ids from the candidate sheet like \"pb34578\" (video) or "
+                     f"\"pbi763731\" (photo), got {pk!r}")
+        elif not (vq or pq):
+            p.append(f"segment {i}: pick goes with the `video` or `pic` words it was found by")
     cq = v.get("cc")   # ccvideo.py: CC BY YouTube footage, credited on screen (2026-10-25)
     cqs = [cq] if isinstance(cq, str) else cq
     # an official Korean channel titles its videos in Korean, so with cc_from the words may be Korean (2026-11-17)
@@ -459,7 +466,9 @@ def lint(script: dict) -> list[str]:
         p.append(f"{n_grok + len(muse_at)} generated scenes (grok + muse) - max 4 in a 25-30 s video")
     if muse_at and muse_at[0] == 0:
         p.append("segment 0: the opening post card takes no muse scene - keep the measured title format unchanged")
-    media = [a or b or bool((s.get("visual") or {}).get("photo")) for a, b, s in zip(vids, pics, segs_)]
+    # "pick": [] - nothing fitted, the scene goes out as its illustration, so it is no footage scene
+    media = [((a or b) and (v.get("pick") != [] or bool(v.get("cc_from")))) or bool(v.get("photo"))
+             for a, b, v in zip(vids, pics, [s.get("visual") or {} for s in segs_])]
     if sum(pics) < 1:
         p.append(f"only {sum(pics)} scenes with a real photo - give 1-3 screens \"pic\": [English words for the place/"
                  "object they name] (ROUTINE pic: stock stills, no people)")
@@ -471,9 +480,15 @@ def lint(script: dict) -> list[str]:
         p.append("six footage/photo scenes in a row - put an illustrated scene between them")
     if pics and pics[0]:
         p.append("segment 0: the opening post card takes no pic")
-    if sum(pics) >= 2 and not any(pc and not any(it.get("type") in ("illust", "crowd") for it in (s.get("visual") or {}).get("items", []))
-                                  for pc, s in zip(pics, segs_)):
-        p.append("no photo-only scene - leave the illustration out of one pic scene (just the photo + an emoji), the @짧은주녑 look")
+    # 2026-12-22: a script called its footage "문장 그대로" from the search words alone, and the video showed a
+    # Vietnamese roundabout for 청담동 and a US petrol pump for 기름값. Someone has to look (tools/footage.py).
+    unseen = [i for i, s in enumerate(segs_) if ((v := s.get("visual") or {}).get("video") or v.get("pic")) and v.get("pick") is None]
+    if unseen and "화면후보: 못 봄" not in str(script.get("brief", "")):
+        p.append(f"segments {unseen}: footage nobody looked at - run the footage workflow, open its sheet and write the ids that "
+                 "show the sentence in \"pick\" ([] when none does) (ROUTINE 후보 화면 보기)")
+    picked = [x for s in segs_ for x in (s.get("visual") or {}).get("pick") or []]
+    if len(picked) != len(set(picked)):
+        p.append("the same clip is picked for two scenes - each clip is shown once a video")
     bgs = [(s.get("visual") or {}).get("bg", "white") for s in segs_]
     kinds = [it.get("type") for s in segs_ for it in (s.get("visual") or {}).get("items", [])]
     n_place = sum(1 for b, v in zip(bgs, media) if b in PLACES and not v)

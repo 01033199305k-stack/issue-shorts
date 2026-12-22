@@ -298,18 +298,28 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
             if clip:
                 clips.append(clip)
                 continue
+        picks = (vis or {}).get("pick")   # ids the writer chose by looking at the candidates (tools/footage.py)
         # a free stock still of the real place/object (stillphoto.py) - the @짧은주녑 look without their copying
-        if (pq := (vis or {}).get("pic")) and (clip := stillphoto.frames(pq, en - st + motion.LEAD + 0.2,
+        if picks is None and (pq := (vis or {}).get("pic")) and (clip := stillphoto.frames(pq, en - st + motion.LEAD + 0.2,
                                                                          work_dir / f"still_{i:02d}", motion.FPS, used_clips)):
             clips.append(clip)
             continue
         # CC BY YouTube footage of the real place/thing (ccvideo.py), credited on screen; `video` is the fallback
-        cq = (vis or {}).get("cc") or []
+        # nobody has seen what a cc search returns, so a scene with picks takes it only from the subject's own channel
+        cq = ((vis or {}).get("cc") or []) if picks is None or (vis or {}).get("cc_from") else []
         for k, q in enumerate([cq] if isinstance(cq, str) else cq):
             if (clip := ccvideo.clip_frames(q, en - st + motion.LEAD + 0.2, work_dir / f"cc_{i:02d}_{k}",
                                             motion.FPS, used_clips, (vis or {}).get("cc_from"))):
                 break
         if clip:
+            clips.append(clip)
+            continue
+        if picks is not None:   # 2026-12-22: only those are used; [] = nothing fitted, the scene keeps its illustration
+            for k, pid in enumerate(picks):
+                mod = stillphoto if pid.startswith("pbi") else stock
+                if (clip := mod.picked_frames(pid, en - st + motion.LEAD + 0.2, work_dir / f"pick_{i:02d}_{k}",
+                                              motion.FPS, used_clips)):
+                    break
             clips.append(clip)
             continue
         for k, q in enumerate([qs] if isinstance(qs, str) else qs):   # candidates in order, like illust q lists

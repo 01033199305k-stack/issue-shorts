@@ -63,7 +63,8 @@ def preview(script_path: Path, cfg: dict) -> dict:
     visuals = [seg.get("visual") or motion.card_to_visual(seg.get("card") or {}) for seg in segments]
     cues = motion.caption_cues(words, int(cfg.get("caption_line_chars", 11)), int(cfg.get("caption_words", 6)),
                                int(cfg.get("caption_lines", 2)), [seg.get("cap") for seg in segments])
-    clips = [grey_clip(work) if (v or {}).get("video") or (v or {}).get("pic") else None for v in visuals]
+    clips = [grey_clip(work) if ((v or {}).get("video") or (v or {}).get("pic")) and (v.get("pick") != [] or v.get("cc_from"))
+             else None for v in visuals]
     # Grok scenes the PC already made (다운로드/썰가챠/grok-<script name>/scene_XX.mp4) show as they will on air
     import grokclips
     gdir = Path.home() / "Downloads" / "썰가챠" / f"grok-{script_path.stem}"

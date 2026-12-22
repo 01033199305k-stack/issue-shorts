@@ -1,0 +1,46 @@
+# 자료화면 후보를 한 장의 그림으로 → footage 브랜치 (매번 덮어씀, 쌓이지 않음).
+# 대본 루틴이 그림 단계에서 직접 돌리고, 나온 그림을 눈으로 보고 문장과 맞는 것만 고른다 (ROUTINE 후보 화면 보기).
+# 루틴에는 Pixabay 키가 없어서 키가 있는 Actions 가 대신 찾아 준다 (2026-12-22).
+name: footage
+run-name: "footage ${{ inputs.key }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      key:
+        description: "회차-지금시각, 돌릴 때마다 새로 (예: 2026-12-23-0700-041530)"
+        required: true
+      scenes:
+        description: '장면별 검색어 JSON (예: {"1": {"video": ["seoul apartment", "apartment complex"]}, "7": {"pic": ["food delivery"]}})'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: footage
+  cancel-in-progress: false
+
+jobs:
+  footage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow numpy
+      - name: 후보 화면 만들기
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          FOOTAGE: ${{ inputs.scenes }}
+          KEY: ${{ inputs.key }}
+        run: |
+          [[ "$KEY" =~ ^[0-9A-Za-z-]+$ ]] || { echo "::error::key 형식이 틀림"; exit 1; }
+          python tools/footage.py "$RUNNER_TEMP/out/$KEY"
+      - name: footage 브랜치에 올리기
+        run: |
+          cd "$RUNNER_TEMP/out"
+          git init -q -b footage
+          git config user.name "issue-shorts-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add . && git commit -q -m "footage"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" footage
