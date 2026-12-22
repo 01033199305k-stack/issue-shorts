@@ -824,7 +824,7 @@ window.qa = function (t) {
     if (getComputedStyle(sc).visibility === 'hidden' || +(sc.style.opacity || 1) < .99) return;
     D.scenes[i].items.forEach((d, j) => {
       const el = sc.children[j];
-      const small = d.type === 'emoji' ? Math.max(d.w, d.h) <= 330 : (d.type === 'illust' && !!D.scenes[i].clip);
+      const small = d.type === 'emoji' && Math.max(d.w, d.h) <= 330;
       if (!small || d.fx === 'stamp' || !el || (el._life ?? -1) < .6 || opacityOf(el) < .5) return;
       const r = el.getBoundingClientRect(), cut = Math.max(P.left - r.left, r.right - P.right, P.top - r.top);
       if (cut > 10) out.push({t: +t.toFixed(2), kind: 'sticker-cut', msg: `${d.type} ${Math.round(cut)}px past the panel edge`,
@@ -1019,7 +1019,7 @@ def _cam_reach(cam: str, focus, kb, zmax) -> tuple[float, float, float, float]:
     return 1.05, 540, 430, 0.0
 
 
-def _keep_in_frame(data: list, cam: str, focus, kb, zmax, has_clip: bool) -> None:
+def _keep_in_frame(data: list, cam: str, focus, kb, zmax) -> None:
     """Small stickers and reaction emoji stay inside the picture panel whatever the camera does.
     2026-11-22 (사용자: "이모티콘 같은 애들이 위치가 이상한데 자꾸 올라가서 보기 불편해"): a corner item rides the scene's
     zoom outwards - a top-right emoji 36 px under the title bar lost 85 px of its 208 to a 1.3x punch. Its
@@ -1028,10 +1028,7 @@ def _keep_in_frame(data: list, cam: str, focus, kb, zmax, has_clip: bool) -> Non
     z, ox, oy, pan = _cam_reach(cam, focus, kb, zmax)
     m = 16   # + the idle bob (6 px) and breathing (1.2 %)
     for d in data:
-        if d["type"] == "emoji":
-            small = max(d["w"], d["h"]) <= 330      # s / m reaction marks; an xl emoji is the scene's picture
-        else:
-            small = d["type"] == "illust" and has_clip
+        small = d["type"] == "emoji" and max(d["w"], d["h"]) <= 330   # s / m reaction marks; an xl emoji is the scene's picture
         if not small or d["fx"] == "stamp":
             continue
         hw, hh = d["w"] / 2, d["h"] / 2
@@ -1079,7 +1076,7 @@ def _hero(items: list, has_clip: bool, picker=None, place: bool = False) -> list
         # 2026-12-22 사용자 (이삭토스트 편, 음식 영상 위의 토스트 그림과 📈): "그 그지같은 저런 무분별한 배치는 왜그러는거야?"
         # The sticker (always lower left) and the emoji (always right) went to fixed spots whatever the footage
         # showed. They stay in the script and are drawn only when the scene ends up without footage.
-        return [it for it in items if it.get("type") not in ("illust", "crowd", "emoji")]
+        return [it for it in items if it.get("type") in ("doc", "sms", "price")]
     extra =[it for it in items if it.get("type") in ("illust", "crowd")][2:]
     items = [it for it in items if not any(it is x for x in extra)]   # 3 pictures = thumbnails; keep two
     pics = [it for it in items if it.get("type") in ("illust", "crowd")]
@@ -1322,7 +1319,7 @@ def build(segments, visuals, times, cues, title, credit, picker, font_path, clip
         cam_mode = vis.get("cam") or ("punch" if seg.get("cap") == "shout" else "")
         hero = next((d for d in data if d["type"] in ("illust", "crowd", "emoji")), None)
         focus = [round(hero["x"]), round(min(hero["y"], 600))] if hero else [540, 430]
-        if clip:   # the footage is the picture: punch into its middle, not into the sticker beside the caption
+        if clip:   # the footage is the picture: punch into its middle
             focus = [540, 430]
         # 2026-10-24 (사용자: "사진이 움직이는 표현 좋은데 왜 안 따라 하지?"): @군림보 moves the picture in 10-11 of
         # 11-17 scenes (zoom up to 7-12 %/s, pans), ours in 3-4 (2-3 %/s). Every scene now pushes in or pulls out
@@ -1354,7 +1351,7 @@ def build(segments, visuals, times, cues, title, credit, picker, font_path, clip
                 cam_mode = ""
                 zmax = 1.0
                 kb = 0
-        _keep_in_frame(data, cam_mode if cam_mode in CAMS else "", focus, kb, zmax, bool(clip))
+        _keep_in_frame(data, cam_mode if cam_mode in CAMS else "", focus, kb, zmax)
         scenes_data.append({"start": st, "end": en, "items": data, "bg": BG.get(bg_key, BG["white"]),
                             "dark": bg_key in ("night", "red") or bool(place), "place": place, "shake": seg.get("sfx") in SHAKE_SFX,
                             "cam": cam_mode if cam_mode in CAMS else "", "tr": vis.get("tr") if vis.get("tr") in TRS else "",

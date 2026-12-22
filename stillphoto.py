@@ -8,8 +8,8 @@ Openverse results limited to CC0 / public domain. Never news, community or SNS p
 
 The script asks with "visual": {"pic": ["convenience store counter", "cash register"]} - English words for
 a place or an object, candidates in order. The photo becomes the scene's background like stock footage
-(slow push-in, tagged '자료사진'), and the scene's illustrations stand on top of it as usual; a scene with
-no items is a plain photo with the caption, the @짧은주녑 look.
+(slow push-in, tagged '자료사진') with only the caption on it, the @짧은주녑 look; the scene's illustrations are
+drawn only when no photo is found.
 
 People are filtered out on purpose (no identifiable person may stand in for someone in a story), and so are
 AI-generated, cartoon and 3D images.

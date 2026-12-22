@@ -305,7 +305,8 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
             clips.append(clip)
             continue
         # CC BY YouTube footage of the real place/thing (ccvideo.py), credited on screen; `video` is the fallback
-        cq = (vis or {}).get("cc") or []
+        # nobody has seen what a cc search returns, so a scene with picks takes it only from the subject's own channel
+        cq = ((vis or {}).get("cc") or []) if picks is None or (vis or {}).get("cc_from") else []
         for k, q in enumerate([cq] if isinstance(cq, str) else cq):
             if (clip := ccvideo.clip_frames(q, en - st + motion.LEAD + 0.2, work_dir / f"cc_{i:02d}_{k}",
                                             motion.FPS, used_clips, (vis or {}).get("cc_from"))):

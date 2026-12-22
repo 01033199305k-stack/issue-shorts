@@ -24,7 +24,7 @@ class NothingOnFootage(unittest.TestCase):
         self.assertEqual([], motion._hero(copy.deepcopy(self.ITEMS), True))
 
     def test_story_prop_stays(self):
-        kept = motion._hero([{"type": "price", "label": "매출", "new": "180만 원"}] + copy.deepcopy(self.ITEMS), True)
+        kept = motion._hero([{"type": "price", "label": "매출", "new": "180만 원"}, {"type": "warn"}] + copy.deepcopy(self.ITEMS), True)
         self.assertEqual(["price"], [it["type"] for it in kept])
 
     def test_scene_without_footage_keeps_its_picture(self):

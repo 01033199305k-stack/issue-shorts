@@ -466,7 +466,9 @@ def lint(script: dict) -> list[str]:
         p.append(f"{n_grok + len(muse_at)} generated scenes (grok + muse) - max 4 in a 25-30 s video")
     if muse_at and muse_at[0] == 0:
         p.append("segment 0: the opening post card takes no muse scene - keep the measured title format unchanged")
-    media = [a or b or bool((s.get("visual") or {}).get("photo")) for a, b, s in zip(vids, pics, segs_)]
+    # "pick": [] - nothing fitted, the scene goes out as its illustration, so it is no footage scene
+    media = [((a or b) and (v.get("pick") != [] or bool(v.get("cc_from")))) or bool(v.get("photo"))
+             for a, b, v in zip(vids, pics, [s.get("visual") or {} for s in segs_])]
     if sum(pics) < 1:
         p.append(f"only {sum(pics)} scenes with a real photo - give 1-3 screens \"pic\": [English words for the place/"
                  "object they name] (ROUTINE pic: stock stills, no people)")
