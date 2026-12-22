@@ -1,83 +1,47 @@
 {
- "detected_at": "2026-12-22T09:11+09:00",
+ "detected_at": "2026-12-22T11:05+09:00",
  "candidates": [
   {
-   "kind": "community",
-   "title": "[국갤] 연세대 학생총회 대법원장 탄핵 규탄안 가결",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492952&_dcbest=1&page=1",
-   "board": "디시 실베",
-   "why": "커뮤니티 2곳 동시 화제 + 기사화(헤럴드경제)",
-   "news": [
-    {
-     "url": "https://n.news.naver.com/article/016/0002740073",
-     "headline": "[속보] 연세대 학생총회 ‘대법원장 탄핵소추안 통과 규탄’ 가결"
-    }
-   ]
+   "kind": "news",
+   "title": "[속보] 김민석 \"청년 움직임, 與에 대한 포괄적 주문·질책으로 이해\"",
+   "url": "https://n.news.naver.com/article/008/0005458588",
+   "press": "머니투데이",
+   "why": "[속보] 기사",
+   "related": []
   },
   {
    "kind": "news",
-   "title": "중앙대 이어 연세대도 가결…찬성 97.6%",
-   "url": "https://n.news.naver.com/article/422/0000938633",
-   "press": "연합뉴스TV",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "KBS",
-     "title": "연세대·중앙대·부산대 등 ‘탄핵소추’ 규탄 결의",
-     "url": "https://n.news.naver.com/article/056/0012317772"
-    },
-    {
-     "press": "뉴스1",
-     "title": "부산대, 고려대·중앙대 이어 조희대 탄핵 규탄안 가결(종합)",
-     "url": "https://n.news.naver.com/article/421/0009357820"
-    }
-   ]
-  },
-  {
-   "kind": "news",
-   "title": "'李 대통령 모교' 중앙대, 2400여명 모여 탄핵 규탄 가결(종합)",
-   "url": "https://n.news.naver.com/article/277/0005859336",
+   "title": "[속보]김민석 \"민주당, 대학생과 소통 희망…학생 원하는 방식으로\"",
+   "url": "https://n.news.naver.com/article/277/0005859456",
    "press": "아시아경제",
-   "why": "언론사 7곳이 댓글 많은 기사 1위로",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "KBS",
-     "title": "연세대·중앙대·부산대 등 ‘탄핵소추’ 규탄 결의",
-     "url": "https://n.news.naver.com/article/056/0012317772"
-    },
-    {
-     "press": "한겨레",
-     "title": "연세대 학생총회도 ‘조희대 탄핵 규탄’ 결의…밤샘 끝 가결",
-     "url": "https://n.news.naver.com/article/028/0002837934"
-    },
-    {
-     "press": "매일경제",
-     "title": "이 대통령 모교 중앙대, 학생총회서 ‘대법원장 탄핵 규탄’ 결의안 가결",
-     "url": "https://n.news.naver.com/article/009/0005780967"
-    },
-    {
-     "press": "JTBC",
-     "title": "'이 대통령 모교' 중앙대, 학생총회…대법원장 탄핵소추 규탄 결의안 가결",
-     "url": "https://n.news.naver.com/article/437/0000526713"
+     "press": "세계일보",
+     "title": "[속보] 김민석 “학생들 원하는 방식으로 언제 어디서든 소통 희망”",
+     "url": "https://n.news.naver.com/article/022/0004184897"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 들불처럼 번지는 탄핵 규탄… 중앙대 이어 부산대·연세대까지",
-   "url": "https://n.news.naver.com/article/005/0001892675",
-   "press": "국민일보",
-   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
+   "title": "[속보] 경찰, 전국 대학생 총궐기 대비 대책 회의 소집",
+   "url": "https://n.news.naver.com/article/052/0002450163",
+   "press": "YTN",
+   "why": "[속보] 기사",
+   "related": []
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 김민석, 대학총학 공동행동에 \"학생 목소리 주의깊게 경청\"",
+   "url": "https://n.news.naver.com/article/079/0004222662",
+   "press": "노컷뉴스",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "KBS",
-     "title": "연세대·중앙대·부산대 등 ‘탄핵소추’ 규탄 결의",
-     "url": "https://n.news.naver.com/article/056/0012317772"
-    },
-    {
-     "press": "뉴스1",
-     "title": "부산대, 고려대·중앙대 이어 조희대 탄핵 규탄안 가결(종합)",
-     "url": "https://n.news.naver.com/article/421/0009357820"
+     "press": "부산일보",
+     "title": "[속보] 김민석, 대학총학 공동행동에 \"진지하게 대화하겠다\"",
+     "url": "https://n.news.naver.com/article/082/0001412857"
     }
    ]
   }
