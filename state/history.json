@@ -15323,5 +15323,87 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-22_1200_cake-refund-strawberries-eaten/video.mp4"
   },
   "seconds": 1095
+ },
+ {
+  "key": "2026-12-22-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-22T18:00:00+09:00",
+  "started": "2026-12-22T15:22:38.627550+09:00",
+  "sound_qa": {
+   "lufs": -14.4,
+   "true_peak": -1.4,
+   "lra": 3.1,
+   "cuts": 19,
+   "cut_hit_100ms": 0.789,
+   "cuts_without_sound": [
+    3.767
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.38,
+   "air_s": 0.27,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-146944/",
+   "https://pixabay.com/videos/id-34578/",
+   "https://pixabay.com/videos/id-51131/",
+   "https://pixabay.com/photos/social-media-facebook-smartphone-763731/",
+   "https://pixabay.com/videos/id-99704/",
+   "https://pixabay.com/photos/apartments-architecture-balconies-1845884/"
+  ],
+  "cc_clips": [],
+  "duration": 23.43,
+  "matches": [
+   1.0,
+   1.0,
+   1.0,
+   0.98,
+   0.9,
+   0.97,
+   0.97,
+   0.93,
+   1.0,
+   0.96,
+   0.92
+  ],
+  "sfx": 10,
+  "illustrations": 9,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "준 / 청담동 (65)"
+  ],
+  "title": "결국 배민이 얹어 준 청담동 아파트 배달료 #shorts",
+  "source_post": "https://www.dogdrip.net/dogdrip/740799953",
+  "facts_used": [
+   "청담르엘(강남구 청담동, 1,261세대, 2025년 11월 입주) 배달 오토바이 출입 제한, 올해 4월부터 지하주차장 진입도 금지 — 뉴스스페이스 2026-12-16 https://www.newsspace.kr/news/article.html?no=17461 / 뉴데일리 2026-12-20 https://biz.newdaily.co.kr/site/data/html/2026/12/20/2026122050020.html",
+   "단지 밖에 오토바이를 세우고 걸어서 배달, 안쪽 동 왕복 10~15분(엘리베이터 대기 포함) / 라이더 측 '15분 안팎 더 걸림', 건당 배달료 구조라 별도 보상 없음 — 뉴데일리 2026-12-20, 뉴스스페이스 2026-12-16",
+   "택배 차량·우체국 이륜차는 진입 허용, 음식 배달 이륜차만 막힘(노조 '직업 차별' 주장, 인권위 진정) — 뉴스스페이스, 시사위크 2026-12-17 https://www.sisaweek.com/news/articleView.html?idxno=239603, 비즈워치 2026-12-18 https://news.bizwatch.co.kr/article/real_estate/2026/12/18/0040",
+   "라이더유니온지부 12월 10일부터 '아파트 입구 앞 배달운동'(단지 앞 항의) — 뉴데일리, 뉴스스페이스",
+   "12월 16일 입주자대표회의가 배민·쿠팡에 공문: 배달운임 및 라이더 처우 문제 적극 해결, 집회 중재, 7일 내 답변 — 시사위크, 뉴스스페이스, 데일리안 2026-12-16 https://www.dailian.co.kr/news/view/1728295/",
+   "배민이 배달 난도 높은 아파트 추가 배달료 지급 대상을 넓혔고 청담르엘도 포함 — 뉴데일리 2026-12-20, 비즈워치 2026-12-18 (금액·시행 시점은 보도 없음)"
+  ],
+  "slug": "2026-12-22_1800_cheongdam-apartment-delivery-extra-fee",
+  "late": false,
+  "video_id": "nl2ahuexoKQ",
+  "url": "https://youtube.com/shorts/nl2ahuexoKQ",
+  "privacy": "private",
+  "scheduled_for": "2026-12-22T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2a2740b3fbd43a63c2a9bf",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-22T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-22_1800_cheongdam-apartment-delivery-extra-fee/video.mp4"
+  },
+  "seconds": 4115
  }
 ]
