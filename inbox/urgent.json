@@ -1,27 +1,54 @@
 {
- "detected_at": "2026-12-22T15:13+09:00",
+ "detected_at": "2026-12-22T17:48+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보]대학가 분노에 김민석 “청년들 원하는 방식으로 만나 소통하고 싶다”",
-   "url": "https://n.news.naver.com/article/021/0002841745",
+   "title": "李대통령 \"전월세 씨 안 말랐다…물량 오히려 늘어나고 있어\"",
+   "url": "https://n.news.naver.com/article/001/0016514046",
+   "press": "연합뉴스",
+   "why": "언론사 5곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "중앙일보",
+     "title": "李대통령 “전월세 씨 안 말랐다…물량 오히려 늘고 있어”",
+     "url": "https://n.news.naver.com/article/025/0003574384"
+    },
+    {
+     "press": "연합뉴스TV",
+     "title": "이 대통령 \"전월세 씨 안 말랐다…물량 오히려 늘어\"",
+     "url": "https://n.news.naver.com/article/422/0000938790"
+    },
+    {
+     "press": "이데일리",
+     "title": "李대통령 “전월세 씨 마르지 않았다…오히려 늘고 있어”",
+     "url": "https://n.news.naver.com/article/018/0006429326"
+    },
+    {
+     "press": "조선비즈",
+     "title": "李 “전월세 씨 말라? 물량 오히려 늘어... 불안감 조성 보도에 시장 왜곡”",
+     "url": "https://n.news.naver.com/article/366/0001213305"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보] 내년 1월1일부터 혼인신고하면 100만원…하반기부터 지급",
+   "url": "https://n.news.naver.com/article/022/0004184987",
+   "press": "세계일보",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "대전일보",
+     "title": "내년부터 혼인신고 부부에 100만 원 지원… 하반기 지급",
+     "url": "https://n.news.naver.com/article/656/0000196260"
+    }
+   ]
+  },
+  {
+   "kind": "news",
+   "title": "[속보]최혁진 “대학총학들, 曺탄핵 사유 학생들에 제대로 알렸나”",
+   "url": "https://n.news.naver.com/article/021/0002841853",
    "press": "문화일보",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "[속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야”",
-   "url": "https://n.news.naver.com/article/032/0003490458",
-   "press": "경향신문",
-   "why": "[속보] 기사",
-   "related": []
-  },
-  {
-   "kind": "news",
-   "title": "[속보] '실종 허위종결' 경찰관, 13세 아동 실종 신고도 '사망' 처리",
-   "url": "https://n.news.naver.com/article/031/0001086152",
-   "press": "아이뉴스24",
    "why": "[속보] 기사",
    "related": []
   }
