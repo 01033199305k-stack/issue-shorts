@@ -15405,5 +15405,90 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-22_1800_cheongdam-apartment-delivery-extra-fee/video.mp4"
   },
   "seconds": 4115
+ },
+ {
+  "key": "2026-12-23-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-23T07:00:00+09:00",
+  "started": "2026-12-23T04:19:50.845945+09:00",
+  "sound_qa": {
+   "lufs": -14.4,
+   "true_peak": -1.4,
+   "lra": 1.9,
+   "cuts": 20,
+   "cut_hit_100ms": 0.7,
+   "cuts_without_sound": [
+    16.233
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.09,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [
+   4,
+   8
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-224220/",
+   "",
+   "https://pixabay.com/videos/id-71124/",
+   "",
+   "https://pixabay.com/videos/id-24602/",
+   "https://pixabay.com/photos/kimchi-korean-food-traditional-food-2449656/"
+  ],
+  "cc_clips": [],
+  "duration": 23.25,
+  "matches": [
+   0.9,
+   1.0,
+   1.0,
+   0.96,
+   0.96,
+   0.96,
+   0.96,
+   0.91,
+   0.91,
+   0.97,
+   0.92
+  ],
+  "sfx": 9,
+  "illustrations": 7,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "매주 | 사 (50)",
+   "후배 / 개그맨들 (55)"
+  ],
+  "title": "유재석이 매주 사 간 50만 원 반찬의 행방 #shorts",
+  "source_post": "https://www.fnnews.com/news/202612212108392048",
+  "facts_used": [
+   "A씨 글(어머니가 반찬가게·전집 운영, 코로나 때 망할 뻔함, 매주 50만 원어치, 자취하는 후배 개그맨들에게 나눠 줌, '평생 은인') — 파이낸셜뉴스 2026-12-21 https://www.fnnews.com/news/202612212108392048",
+   "같은 글: '우리 엄마가 반찬가게와 전집을 운영하는데 코로나 때 정말 망할 뻔했다', 가게 접으려던 때 유재석 방문 — 일간스포츠 2026-12-21 https://isplus.com/article/view/isp202612210205",
+   "하소연 '장사가 너무 안 된다', '가게 내놓아야 할 거 같다' / '소문을 내줬는지 후배 개그맨들도 많이 찾아왔다' / '일반인들도 유재석 소개로 온다' / 누리꾼 댓글 — 인사이트 https://www.insight.co.kr/news/587009",
+   "소속사 '개인적인 일이라 확인해 드릴 수 있는 것이 제한된다' — SBS 2026-12-22 https://news.sbs.co.kr/news/endPage.do?news_id=N1008904918",
+   "네이버 댓글 많은 기사 목록: 한국경제 '유재석, 반찬 매주 50만원어치 사 갔다…뒤늦게 알려진 미담' https://n.news.naver.com/article/015/0005368348"
+  ],
+  "slug": "2026-12-23_0700_yu-jaesuk-banchan-shop-weekly-order",
+  "late": false,
+  "video_id": "M7mpmSxFyI0",
+  "url": "https://youtube.com/shorts/M7mpmSxFyI0",
+  "privacy": "private",
+  "scheduled_for": "2026-12-22T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2ad16412a5a7357cf3ed6c",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-22T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-23_0700_yu-jaesuk-banchan-shop-weekly-order/video.mp4"
+  },
+  "seconds": 1040
  }
 ]
