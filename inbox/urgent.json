@@ -1,48 +1,85 @@
 {
- "detected_at": "2026-12-21T19:24+09:00",
+ "detected_at": "2026-12-22T09:11+09:00",
  "candidates": [
   {
-   "kind": "news",
-   "title": "[속보]검은 넥타이 매고 법관대표회의 “대법원장 탄핵소추, 깊은 우려와 유감” 이례적 입장문 낭독",
-   "url": "https://n.news.naver.com/article/032/0003490259",
-   "press": "경향신문",
-   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
-   "related": [
+   "kind": "community",
+   "title": "[국갤] 연세대 학생총회 대법원장 탄핵 규탄안 가결",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492952&_dcbest=1&page=1",
+   "board": "디시 실베",
+   "why": "커뮤니티 2곳 동시 화제 + 기사화(헤럴드경제)",
+   "news": [
     {
-     "press": "연합뉴스",
-     "title": "'검은 넥타이' 법관대표회의…曺탄핵소추에 \"깊은 유감\"(종합)",
-     "url": "https://n.news.naver.com/article/001/0016512176"
-    },
-    {
-     "press": "강원일보",
-     "title": "[속보] 전국 법관 “조희대 대법원장 탄핵소추·직무정지 깊은 우려와 유감”",
-     "url": "https://n.news.naver.com/article/087/0001239489"
+     "url": "https://n.news.naver.com/article/016/0002740073",
+     "headline": "[속보] 연세대 학생총회 ‘대법원장 탄핵소추안 통과 규탄’ 가결"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] 與윤리심판원, 최민희 재심신청 기각…당원권 정지 2년 확정",
-   "url": "https://n.news.naver.com/article/082/0001412829",
-   "press": "부산일보",
-   "why": "[속보] 기사",
-   "related": []
+   "title": "중앙대 이어 연세대도 가결…찬성 97.6%",
+   "url": "https://n.news.naver.com/article/422/0000938633",
+   "press": "연합뉴스TV",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "KBS",
+     "title": "연세대·중앙대·부산대 등 ‘탄핵소추’ 규탄 결의",
+     "url": "https://n.news.naver.com/article/056/0012317772"
+    },
+    {
+     "press": "뉴스1",
+     "title": "부산대, 고려대·중앙대 이어 조희대 탄핵 규탄안 가결(종합)",
+     "url": "https://n.news.naver.com/article/421/0009357820"
+    }
+   ]
   },
   {
    "kind": "news",
-   "title": "[속보] \"李, 대법원장 탄핵 찬성하는지 밝혀야\"...국힘·개혁신당 공동 회견",
-   "url": "https://n.news.naver.com/article/655/0000034021",
-   "press": "CJB청주방송",
-   "why": "[속보] 기사",
-   "related": []
+   "title": "'李 대통령 모교' 중앙대, 2400여명 모여 탄핵 규탄 가결(종합)",
+   "url": "https://n.news.naver.com/article/277/0005859336",
+   "press": "아시아경제",
+   "why": "언론사 7곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "KBS",
+     "title": "연세대·중앙대·부산대 등 ‘탄핵소추’ 규탄 결의",
+     "url": "https://n.news.naver.com/article/056/0012317772"
+    },
+    {
+     "press": "한겨레",
+     "title": "연세대 학생총회도 ‘조희대 탄핵 규탄’ 결의…밤샘 끝 가결",
+     "url": "https://n.news.naver.com/article/028/0002837934"
+    },
+    {
+     "press": "매일경제",
+     "title": "이 대통령 모교 중앙대, 학생총회서 ‘대법원장 탄핵 규탄’ 결의안 가결",
+     "url": "https://n.news.naver.com/article/009/0005780967"
+    },
+    {
+     "press": "JTBC",
+     "title": "'이 대통령 모교' 중앙대, 학생총회…대법원장 탄핵소추 규탄 결의안 가결",
+     "url": "https://n.news.naver.com/article/437/0000526713"
+    }
+   ]
   },
   {
    "kind": "news",
-   "title": "[속보]횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져",
-   "url": "https://n.news.naver.com/article/021/0002841599",
-   "press": "문화일보",
-   "why": "[속보] 기사",
-   "related": []
+   "title": "[속보] 들불처럼 번지는 탄핵 규탄… 중앙대 이어 부산대·연세대까지",
+   "url": "https://n.news.naver.com/article/005/0001892675",
+   "press": "국민일보",
+   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "KBS",
+     "title": "연세대·중앙대·부산대 등 ‘탄핵소추’ 규탄 결의",
+     "url": "https://n.news.naver.com/article/056/0012317772"
+    },
+    {
+     "press": "뉴스1",
+     "title": "부산대, 고려대·중앙대 이어 조희대 탄핵 규탄안 가결(종합)",
+     "url": "https://n.news.naver.com/article/421/0009357820"
+    }
+   ]
   }
  ]
 }
