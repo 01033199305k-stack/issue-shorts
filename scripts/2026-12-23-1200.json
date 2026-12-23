@@ -1,0 +1,449 @@
+{
+ "segments": [
+  {
+   "text": "피자스쿨에 매일 메일 보낸 밴드의 경고장",
+   "say": "피자스쿨에 매일 메일 보낸 밴드의 경고장",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "피자스쿨에 매일 메일\n보낸 밴드의 경고장",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "absurd",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "영국 밴드가 피자스쿨 영국 1호점 내 달라고,",
+   "say": "영국 밴드가 피자스쿨 영국 일호점 내 달라고,",
+   "join": true,
+   "visual": {
+    "bg": "restaurant",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ピザ",
+       "ピザ 食べる"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍕",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "pizza slice",
+     "pizza oven",
+     "pizza baking"
+    ],
+    "pick": [
+     "pb136431",
+     "pb79570",
+     "pb86799"
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서"
+  },
+  {
+   "text": "1년 동안 매일 메일을 보냈다고.",
+   "say": "일 년 동안 매일 메일을 보냈다고.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "보낸 메일",
+      "lines": [
+       "영국 1호점",
+       "가맹점주 하고 싶다",
+       "1년 동안 매일"
+      ],
+      "mark": 2
+     },
+     {
+      "type": "illust",
+      "q": [
+       "パソコン 男性",
+       "メール 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "laptop typing",
+     "keyboard typing"
+    ],
+    "pick": [
+     "pb43559",
+     "pb3145",
+     "pb10822"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "근데 돌아온 건 변호사 경고장이었음.",
+   "say": "근데 돌아온 건 변호사 경고장이었음.",
+   "cap": "hit",
+   "visual": {
+    "bg": "desk",
+    "cam": "push",
+    "items": [
+     {
+      "type": "doc",
+      "title": "변호사 답장",
+      "lines": [
+       "메일 계속 보내면",
+       "법적 조치"
+      ],
+      "mark": 1
+     },
+     {
+      "type": "illust",
+      "q": [
+       "弁護士",
+       "弁護士 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "stamp",
+   "tone": "어이없다는 듯 또박또박 힘주어"
+  },
+  {
+   "text": "멤버 한 명은 며칠을 울었다고.",
+   "say": "멤버 한 명은 며칠을 울었다고.",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "泣く 男性",
+       "落ち込む 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😭",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a British man in his late 20s with shoulder-length dark hair, a black leather jacket over a white t-shirt",
+     "prompt": "photorealistic medium shot, a British man in his late 20s with shoulder-length dark hair, a black leather jacket over a white t-shirt, sits on a sofa in a small London flat holding a laptop on his knees, reads the screen and slowly covers his eyes with one hand, upset, face in the upper third of the frame, hands and the laptop at chest height, soft evening lamp light, slow push-in, no text, no logo"
+    }
+   },
+   "sfx": "none",
+   "tone": "다 포기한 듯 힘 빠진 목소리로, 말끝은 분명하게"
+  },
+  {
+   "text": "그러자 한국 피자스쿨 본사가 등판함.",
+   "say": "그러자 한국 피자스쿨 본사가 등판함.",
+   "visual": {
+    "bg": "office",
+    "tr": "whoosh",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "会社員 女性",
+       "スマートフォン 女性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📱",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "“우리 진짜 이런 메일 받은 적 없다”",
+   "say": "우리 진짜 이런 메일 받은 적 없다",
+   "cap": "quote",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "驚く 男性",
+       "困る 会社員"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "❓",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "exclaim"
+  },
+  {
+   "text": "알고 보니 밴드가 메일 보낸 곳은",
+   "say": "알고 보니 밴드가 메일 보낸 곳은",
+   "join": true,
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "手紙",
+       "封筒"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👀",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "fade"
+     }
+    ]
+   },
+   "sfx": "none",
+   "tone": "긴장감 있게 낮은 목소리로"
+  },
+  {
+   "text": "이름만 같은 이탈리아 피자 학교였음.",
+   "say": "이름만 같은 이탈리아 피자 학교였음.",
+   "cap": "hit",
+   "visual": {
+    "bg": "kitchen",
+    "cam": "punch",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ピザ職人",
+       "ピザ 料理人",
+       "コック"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🇮🇹",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "stamp"
+     }
+    ],
+    "video": [
+     "pizza chef",
+     "pizza dough",
+     "dough kneading"
+    ],
+    "pick": [
+     "pb316572",
+     "pb11991",
+     "pb43653"
+    ]
+   },
+   "sfx": "punch",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "경고장도 거기서 온 거였음.",
+   "say": "경고장도 거기서 온 거였음.",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "手紙 弁護士",
+       "手紙"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📮",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "진짜 본사는 밴드를 서울 본사로 초대함.",
+   "say": "진짜 본사는 밴드를 서울 본사로 초대함.",
+   "visual": {
+    "bg": "nightcity",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "招待状",
+       "手紙 渡す"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "✉️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "seoul skyline",
+     "seoul city"
+    ],
+    "pick": [
+     "pb321203",
+     "pb335407"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "경고장이 초대장으로 바뀜.",
+   "say": "경고장이 초대장으로 바뀜.",
+   "cap": "react",
+   "visual": {
+    "bg": "restaurant",
+    "cam": "pull",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ピザ"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "🎉",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "pizza slice",
+     "pizza box"
+    ],
+    "pick": [
+     "pbi3007395",
+     "pbi329523"
+    ]
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 8.0,
+  "story": "한 영국 밴드가 피자스쿨 영국 1호점을 내 달라고 1년 동안 매일 메일을 보냈는데 변호사 경고장을 받았고, 알고 보니 메일은 이름만 같은 이탈리아 피자 학교로 가고 있었으며, 이 일을 안 한국 피자스쿨 본사가 밴드를 서울 본사로 초대했다. 밴드 이름과 왜 1호점을 원했는지는 안 나옴.",
+  "lost": [
+   {
+    "line": 5,
+    "why": "앞줄과 안 이어짐 (한국 본사가 이 일을 어떻게 알고 나섰는지 안 나옴)"
+   },
+   {
+    "line": 3,
+    "why": "누구 말·누구 얘기인지 모름 (경고장을 누가 보냈는지 9번 줄까지 모름)"
+   }
+  ],
+  "words": "8d94390d35",
+  "scores": [
+   8.0
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "pizza-school-uk-band-wrong-email",
+ "credit": "",
+ "title_lines": [
+  "피자스쿨에 매일 메일",
+  "보낸 밴드의 경고장"
+ ],
+ "youtube": {
+  "title": "피자스쿨에 매일 메일 보낸 밴드의 경고장 #shorts",
+  "description": "한국 피자스쿨에 반한 영국 록밴드가 영국 1호점을 내 달라며 1년 동안 매일 메일을 보냈다가 변호사 경고장을 받았습니다.\n소식을 들은 피자스쿨 본사는 그런 메일을 받은 적이 없다고 밝혔고, 알고 보니 메일은 이름이 같은 이탈리아 피자 교육기관으로 가고 있었습니다.\n피자스쿨 본사는 밴드를 서울 본사로 초대했습니다.\n\n※ AI 음성으로 제작했습니다.\n#피자스쿨 #영국밴드 #크리스마스의기적 #피자 #shorts",
+  "tags": [
+   "피자스쿨",
+   "영국 밴드",
+   "HMLTD",
+   "피자",
+   "1호점",
+   "경고장",
+   "크리스마스의 기적",
+   "썰"
+  ]
+ },
+ "source_post": "https://www.fnnews.com/news/202612221019104162",
+ "facts_used": [
+  "1년간 매일 메일, 변호사 법적 조치 경고, 세스가 며칠 울음, 본사 스레드 '우리 진짜 이런 메일 받은 적 없다', 청담동 본사 초청·'세스야 경고장 말고 초대장 받아줘', '크리스마스의 기적' — 파이낸셜뉴스 2026-12-22 https://www.fnnews.com/news/202612221019104162",
+  "메일 보낸 곳은 이탈리아의 피자 전문 교육기관 — 머니투데이 2026-12-22 https://www.mt.co.kr/world/2026/12/22/2026122210572479837",
+  "보컬 헨리 영상 메시지, 2015년 런던 결성, 21일 계정 개설 — 레이디경향 2026-12-22 https://lady.khan.co.kr/issue/article/202612221059001/",
+  "헨리 '우리가 다른 피자스쿨에 이메일을 보내고 있었다', 누리꾼 반응, 'Pizza School Song' — 헤럴드경제 2026-12-22 https://www.heraldk.com/article/2026122204090302234"
+ ],
+ "brief": "점수표: 피자스쿨 영국 밴드 메일(이게됨5·궁금증5·감정7·대상5·판정3=25+화제5) / 서울대 등 학생총회 탄핵 규탄(정치 — 안 씀) / 대학가 '택시비 후원' 졸업생(같은 정치 집회 얽힘 — 안 씀) / 2년 만에 전세 5억(부갤 글, 디시 열기 거절·기사 없음) / 야쿠르트 아줌마 비밀병기(디시 열기 403, 본문 못 읽음)\n화제: 피자스쿨 영국 1호점 메일 밴드 (커뮤니티 동시 단어 '얼마나' — 디시·엠팍 '한국 피자스쿨 얼마나 맛있길래 영국에 제발 1호점', 12/22~23 머니투데이·파이낸셜뉴스·헤럴드경제·레이디경향·한국경제TV·네이트 일제 보도)\n레인: 사건 — 12시는 우리얘기 레인이지만 뜨거운 것 5개 중 정치를 뺀 화제가 이 사건뿐이고, 버릇·습관형 우리얘기 소재를 사실로 채울 만한 게 inbox 에 없었음\n소재형: 이야기 (답: 밴드가 1년 동안 메일 보낸 곳은 이름만 같은 이탈리아 피자 교육기관이었고 경고장도 거기서 옴)\n유행: 피자스쿨 (커뮤니티 동시 단어)\n구조: 시작=영국 록밴드가 피자스쿨 영국 1호점을 내 달라고 1년간 매일 메일 / 커짐=변호사 경고장 답장→멤버가 며칠 울었다는 인터뷰→한국 본사가 계정을 새로 열어 '받은 적 없다' / 뒤집힘=한국 본사는 메일을 받은 적 없음 / 정체=메일 받은 곳은 이탈리아의 같은 이름 피자 교육기관 / 그 뒤=한국 본사가 청담동 본사로 초대, 밴드는 '크리스마스의 기적'\n첫장면: 의외\n본문: 머니투데이·파이낸셜뉴스·레이디경향·헤럴드경제 본문 WebFetch 로 읽음. 공통: HMLTD(2015년 런던 결성), 2025 내한 때 피자스쿨 맛보고 노래('Pizza School Song')까지 만들어 공연, 1년간 매일 '영국 1호점 가맹점주가 되겠다' 메일, 변호사 답장 '중단하지 않으면 법적 조치', 멤버 세스 에번스가 며칠 울었다(17일 레코드 매거진 인터뷰), 피자스쿨 본사 21일 스레드 계정 개설 '우리 진짜 이런 메일 받은 적 없다', 청담동 본사 2층 100평 직영점에서 팬미팅·공연 제안 '세스야 경고장 말고 초대장 받아줘', 보컬 헨리 영상 '우리가 다른 피자스쿨에 이메일을 보내고 있었다' → 이탈리아 피자 전문 교육기관, '크리스마스의 기적'.\n주의: 밴드 사진·공연 영상·피자스쿨 로고·매장 사진 안 씀. 이탈리아 기관 이름은 기사에 없어 '이름만 같은 이탈리아 피자 학교'로만 씀. 경고장 문구는 기사가 풀어 쓴 말이라 따옴표 인용 안 하고 doc 소품에 요지만.\n댓글: 2개 (헤럴드경제: '피자스쿨 공식 계정까지 등판하니 너무 재밌다', '누가 피자스쿨 좀 보내줘라') — 230자 안에 못 넣어 대본 인용은 피자스쿨 본사 발언 1개\n이해검사: 영국 밴드가 피자스쿨 영국 1호점을 내 달라고 1년간 매일 메일을 보냈다가 변호사 경고장을 받고 울었는데, 알고 보니 메일과 경고장은 이름만 같은 이탈리아 피자 학교 것이었고 진짜 한국 본사는 밴드를 서울로 초대했다.\n훅 3안: ①'영국 밴드가 피자스쿨 영국 1호점 내 달라고 1년 동안 매일 메일을 보냈다고'(고름, 제목보다 한 발 더: 1년·영국 1호점) ②'멤버가 며칠을 울었다는 영국 밴드'(이유 모름) ③'피자스쿨 본사가 계정을 새로 만듦'(순서 꼬임). 제목: '피자스쿨에 매일 메일 보낸 밴드의 경고장'(물건으로 끝남, 경고장의 정체가 답) > '결국 피자스쿨이 초대한 영국 밴드'(결말 노출) > '1년 메일 보낸 영국 밴드의 답장'(대상 흐림)\n낯선독자: 1차 8점 통과 (모른 줄 5 '본사가 어떻게 알고 나섰는지', 3 '경고장 보낸 쪽' — 3은 9번에서 풀리는 반전이라 그대로, 5는 글자 수 때문에 그대로)\n그림대조: 완료\n화면후보: 1번 피자 클로즈업(pb136431·pb79570·pb86799), 2번 노트북 타자(pb43559·pb3145·pb10822), 8번 반죽 다루는 손(pb316572·pb11991·pb43653), 10번 서울 한강 노을(pb321203·pb335407), 11번 피자 사진(pbi3007395·pbi329523) — 5번 'office building'은 바르샤바·쿠알라룸푸르 빌딩뿐이라 영상 빼고 그림으로\n화면점검: 4번 muse — '泣く 男性' 일본 그림은 메일 보던 20대 영국 밴드 멤버와 다름 / 나머지는 피자·노트북·반죽·서울 실사, doc 소품(메일·변호사 답장)이 문장 그대로라 맞음"
+}
