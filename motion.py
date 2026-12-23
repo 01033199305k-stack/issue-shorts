@@ -957,7 +957,8 @@ def _beside_paper(parts, data, pics, floor) -> None:
     if not card or j is None:
         return
     d, edge = data[j], card["x"] + card["w"] / 2
-    strip = W - 12 - edge
+    right = W - 60   # the push-in (1.07) and the pan (18 px) carry the edge ~52 px outwards
+    strip = right - edge
     if strip < 120:   # nowhere to stand
         return
     k = min(1.0, strip / (0.82 * d["w"]))   # at most ~a fifth goes behind the card
@@ -969,7 +970,7 @@ def _beside_paper(parts, data, pics, floor) -> None:
     if k < 1:
         d["w"], d["h"] = int(d["w"] * k), int(d["h"] * k)
         parts[j] = _re.sub(r"width:\d+px;height:\d+px", f"width:{d['w']}px;height:{d['h']}px", parts[j], count=1)
-    d["x"] = min(edge + d["w"] / 2 + 10, W - 12 - d["w"] / 2)
+    d["x"] = min(edge + d["w"] / 2 + 10, right - d["w"] / 2)
     d["y"] = floor + 0.15 * d["h"] - d["h"] / 2   # the caption box may cover the feet, not the body
 
 
@@ -1357,7 +1358,7 @@ def build(segments, visuals, times, cues, title, credit, picker, font_path, clip
         post_card = any(d.get("style") == "post" for d in data)
         kb = 0 if post_card else (-1 if i % 3 == 2 else 1)
         pics = [d for d in data if d["type"] in ("illust", "crowd")]
-        if kb and len(pics) == 1 and not clip:
+        if kb and len(pics) == 1 and not clip and not any(d["type"] in ("doc", "sms", "price") for d in data):
             pics[0]["drift"] = 1 if i % 2 else -1
         doc = next((d for d in data if d["type"] == "doc" and "mark_dy" in d), None)
         zmax = 1.3

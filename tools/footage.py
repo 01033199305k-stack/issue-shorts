@@ -12,7 +12,7 @@ pipeline/render.py uses exactly those (ROUTINE 후보 화면 보기).
 '기름값' over a US pump priced per gallon, '배달앱' over a Facebook login.
 2026-12-24: the drawings were just as blind - スマートフォン came back as a phone-shaped cushion, 弁当 as a shop with
 a Japanese sign - and 118 of the last 319 scenes went out as a drawing. They get their own sheets (drawings_<n>.jpg),
-and the chosen number goes first in the item's words: "q": ["il3f2a1b9c", "弁当"].
+and the chosen numbers become the item's q: "q": ["il3f2a1b9c", "il13701b9a"].
 """
 import io
 import json
@@ -102,14 +102,14 @@ def _thumb(c: dict) -> Image.Image | None:
         return None
 
 
-def sheet(scenes: list[tuple[str, list[dict]]], dst: Path, cols: int = COLS, tw: int = TW, th: int = TH) -> None:
+def sheet(scenes: list[tuple[str, list[dict], str]], dst: Path, cols: int = COLS, tw: int = TW, th: int = TH) -> None:
     font = ImageFont.load_default(size=24)
-    rows = [HEAD + -(-len(cs) // cols) * (th + FOOT) for _, cs in scenes]
+    rows = [HEAD + -(-len(cs) // cols) * (th + FOOT) for _, cs, _ in scenes]
     im = Image.new("RGB", (cols * tw, sum(rows)), "white")
     d, y = ImageDraw.Draw(im), 0
-    for (scene, cs), h in zip(scenes, rows):
+    for (scene, cs, note), h in zip(scenes, rows):
         d.rectangle([0, y, im.width, y + HEAD], fill="black")
-        d.text((12, y + 8), f"SCENE {scene}" + ("" if cs else "  - nothing found"), fill="yellow", font=font)
+        d.text((12, y + 8), f"SCENE {scene}{note}", fill="yellow", font=font)
         for k, c in enumerate(cs):
             x, top = k % cols * tw, y + HEAD + k // cols * (th + FOOT)
             im.paste(c["im"], (x, top))
@@ -140,14 +140,16 @@ def main() -> int:
         with ThreadPoolExecutor(8) as pool:
             for c, im in zip(flat, pool.map(load, flat)):
                 c["im"] = im
-        for _, cs in scenes:
-            cs[:] = [c for c in cs if c["im"]]   # what could not be seen cannot be picked
+        for n, (scene, cs) in enumerate(scenes):
+            seen = [c for c in cs if c["im"]]   # what could not be seen cannot be picked
+            note = "" if seen else "  - pictures did not load, run again" if cs else "  - nothing found, change the words"
+            scenes[n] = (scene, seen, note)
     for n in range(0, len(clips), SCENES_PER_SHEET):
         sheet(clips[n:n + SCENES_PER_SHEET], out / f"sheet_{n // SCENES_PER_SHEET + 1}.jpg")
     for n in range(0, len(drawn), D_PER_SHEET):
         sheet(drawn[n:n + D_PER_SHEET], out / f"drawings_{n // D_PER_SHEET + 1}.jpg", D_COLS, D_SIDE, D_SIDE)
     listed = {}
-    for s, cs in clips + drawn:
+    for s, cs, _ in clips + drawn:
         listed.setdefault(s, []).extend({k: c[k] for k in ("id", "kind", "words", "tags")} for c in cs)
     (out / "candidates.json").write_text(json.dumps(listed, ensure_ascii=False, indent=1), encoding="utf-8")
     return 0

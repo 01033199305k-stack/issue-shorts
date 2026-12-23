@@ -410,6 +410,14 @@ POLITICS = re.compile(r"대통령|국회|의원|장관|여당|야당|민주당|�
 _pure_quote = reader.pure_quote      # cap 'quote' and the whole line inside one pair of quotation marks
 
 
+def _may_draw(v: dict) -> bool:
+    """Can this scene's drawing reach the screen? Not over footage, and a sign or the post card stands alone.
+    muse, photo and cc scenes count: they fall back to the drawing when nothing arrives."""
+    if any(it.get("type") == "warn" or it.get("style") == "post" for it in v.get("items", [])):
+        return False
+    return not v.get("pick") and not ((v.get("video") or v.get("pic")) and v.get("pick") is None)
+
+
 def lint(script: dict) -> list[str]:
     """House style the routine must satisfy (run.py only warns - a script that is already
     written still renders): no hanja anywhere a viewer reads, and a varied set of pictures."""
@@ -488,14 +496,15 @@ def lint(script: dict) -> list[str]:
         p.append(f"segments {unseen}: footage nobody looked at - run the footage workflow, open its sheet and write the ids that "
                  "show the sentence in \"pick\" ([] when none does) (ROUTINE 후보 화면 보기)")
     # 2026-12-24: the same for the drawings - スマートフォン came back as a cushion, 弁当 as a shop with a Japanese sign.
-    # Only scenes whose drawing can reach the screen (a muse scene falls back to it when Muse never answers).
-    drawn = [(i, str(q[0] if isinstance(q := it["q"], list) else q).strip())
-             for i, (s, m) in enumerate(zip(segs_, media)) if not m
-             for it in (s.get("visual") or {}).get("items", []) if it.get("type") in ("illust", "crowd") and it.get("q")]
+    # Every entry of q is a number: when a drawing is refused (lettering) the renderer takes the next entry, and a word
+    # there brings back a drawing nobody saw.
+    drawn = [(i, str(q).strip()) for i, s in enumerate(segs_) if _may_draw(s.get("visual") or {})
+             for it in (s.get("visual") or {}).get("items", []) if it.get("type") in ("illust", "crowd") and it.get("q")
+             for q in (it["q"] if isinstance(it["q"], list) else [it["q"]])]
     blind = sorted({i for i, q in drawn if not illust.PIC_ID.fullmatch(q)})
     if blind and "그림후보: 못 봄" not in str(script.get("brief", "")):
         p.append(f"segments {blind}: drawings nobody looked at - send their words as \"illust\" to the footage workflow, open "
-                 "drawings_*.jpg and put the number that shows the sentence first in q ([\"il3f2a1b9c\", \"弁当\"]); none fits: "
+                 "drawings_*.jpg and write the numbers that show the sentence as q, no words ([\"il3f2a1b9c\", \"il13701b9a\"]); none fits: "
                  "new words once, then an emoji instead (ROUTINE 후보 화면 보기)")
     if (lost := [q for _, q in drawn if illust.PIC_ID.fullmatch(q) and not illust.matches(q)]):
         p.append(f"no drawing is numbered {lost} - copy the number from drawings_*.jpg / candidates.json")
