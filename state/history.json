@@ -15576,5 +15576,86 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-23_1200_pizza-school-uk-band-wrong-email/video.mp4"
   },
   "seconds": 1325
+ },
+ {
+  "key": "2026-12-23-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-23T18:00:00+09:00",
+  "started": "2026-12-23T15:20:21.075041+09:00",
+  "sound_qa": {
+   "lufs": -14.7,
+   "true_peak": -1.1,
+   "lra": 2.0,
+   "cuts": 21,
+   "cut_hit_100ms": 0.905,
+   "cuts_without_sound": [],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.52,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [
+   1,
+   4,
+   9
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "https://pixabay.com/photos/test-paper-answering-hand-note-7702622/",
+   "https://pixabay.com/videos/id-214736/",
+   "",
+   "https://pixabay.com/videos/id-20156/",
+   "https://pixabay.com/photos/test-testing-exam-sat-act-mcat-986769/",
+   ""
+  ],
+  "cc_clips": [],
+  "duration": 24.74,
+  "matches": [
+   0.92,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.97,
+   1.0,
+   0.98,
+   0.98,
+   0.94,
+   1.0
+  ],
+  "sfx": 9,
+  "illustrations": 6,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "AI 안경 쓰고 시험 본 30대의 성적표 #shorts",
+  "source_post": "https://seoul.co.kr/news/society/accident/2026/12/23/20261223500067",
+  "facts_used": [
+   "8월부터 양산 자격시험 7건 부정행위, 인터넷에서 산 스마트안경+스마트폰 연동해 시험지 촬영·AI로 답, 11월 7일 소방설비기사(기계) 2차 감독관 의심에 중도 퇴실, 나머지 6건 합격권, 압수수색·시험 시간대 폰 기록 제시하자 인정, 무직·취업 잇따라 실패, 구속 송치·첫 구속 사례 — 서울신문 2026-12-23 https://seoul.co.kr/news/society/accident/2026/12/23/20261223500067",
+   "감독관이 안경을 확인하려 하자 시험장 이탈, 현장에선 정황 못 찾음, 자택 압수수색으로 안경 확보, 전기기사·공인중개사 등 6차례 합격권, 취업이 어려워 범행 — 부산일보 2026-12-23 https://www.busan.com/view/busan/view.php?code=2026122309433924728",
+   "안경 단자를 여러 차례 만지다 감독관 신고 — KNN 2026-12-15 https://news.knn.co.kr/news/article/195825",
+   "시험 목록(소방설비기사 기계·전기, 전기기사, 공인중개사 1·2차) — 검색 요약(서울신문·네이트 뉴스 2026-12-23)"
+  ],
+  "slug": "2026-12-23_1800_ai-glasses-exam-cheat-six-passes",
+  "late": false,
+  "video_id": "BVTMEVTjJ8M",
+  "url": "https://youtube.com/shorts/BVTMEVTjJ8M",
+  "privacy": "private",
+  "scheduled_for": "2026-12-23T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2b6c5d26d3a0dbe570871d",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-23T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-23_1800_ai-glasses-exam-cheat-six-passes/video.mp4"
+  },
+  "seconds": 1082
  }
 ]
