@@ -1,0 +1,345 @@
+{
+ "segments": [
+  {
+   "text": "축의금 50만 원 내고 받은 단체문자 한 통",
+   "say": "축의금 오십만 원 내고 받은 단체문자 한 통",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "축의금 50만 원 내고\n받은 단체문자 한 통",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "absurd",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "자기 결혼식 때 20년 친구한테 10만 원 받은 사람이",
+   "say": "자기 결혼식 때 이십 년 친구한테 십만 원 받은 사람이",
+   "join": true,
+   "visual": {
+    "bg": "hotel",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilaac0111c"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💍",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "wedding hall",
+     "wedding ceremony"
+    ],
+    "pick": [
+     "pb175561",
+     "pb246412"
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a Korean woman in her early 40s with shoulder-length black hair, a beige knit cardigan over a navy dress",
+     "prompt": "photorealistic medium shot, a Korean woman in her early 40s with shoulder-length black hair, a beige knit cardigan over a navy dress, stands at the guest reception table of a bright Korean wedding hall, holds a white money envelope with both hands and gently places it on the table, face in the upper third of the frame, hands and the envelope at chest height, warm indoor lighting with soft flowers in the background, slow push-in, no text, no logo"
+    }
+   },
+   "sfx": "punch",
+   "tone": "어이없다는 듯 목소리를 확 높여서"
+  },
+  {
+   "text": "그 친구 결혼식엔 50만 원을 냈다는 글이 올라옴.",
+   "say": "그 친구 결혼식엔 오십만 원을 냈다는 글이 올라옴.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "price",
+      "label": "축의금",
+      "old": "10만 원",
+      "new": "50만 원"
+     },
+     {
+      "type": "emoji",
+      "text": "💸",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "shake"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "근데 식 끝나고 사흘간 온 건 단체문자 한 통뿐임.",
+   "say": "근데 식 끝나고 사흘간 온 건 단체문자 한 통뿐임.",
+   "visual": {
+    "bg": "living",
+    "tr": "whoosh",
+    "items": [
+     {
+      "type": "sms",
+      "from": "친구",
+      "lines": [
+       "와주셔서",
+       "감사합니다"
+      ]
+     },
+     {
+      "type": "illust",
+      "q": [
+       "ilb2d62bdc"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "허탈해서 힘이 쭉 빠진 듯, 말끝은 분명하게"
+  },
+  {
+   "text": "여기서 반전, 30만 원 낸 다른 친구는",
+   "say": "여기서 반전, 삼십만 원 낸 다른 친구는",
+   "join": true,
+   "visual": {
+    "bg": "cafe",
+    "cam": "punch",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilf6a5009d"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📞",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone call",
+     "phone call"
+    ],
+    "pick": [
+     "pb304045"
+    ]
+   },
+   "sfx": "question",
+   "tone": "긴장감 있게 낮은 목소리로"
+  },
+  {
+   "text": "따로 전화 받고 밥 약속까지 잡았다고.",
+   "say": "따로 전화 받고 밥 약속까지 잡았다고.",
+   "cap": "hit",
+   "visual": {
+    "bg": "restaurant",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il1cd5ee32"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍽️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "restaurant table",
+     "dinner table"
+    ],
+    "pick": [
+     "pb3152",
+     "pb202004"
+    ]
+   },
+   "sfx": "stamp",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "근데 추천 1위 댓글은 글쓴이 편이 아니었는데,",
+   "say": "근데 추천 일위 댓글은 글쓴이 편이 아니었는데,",
+   "join": true,
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilb92b8107"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💬",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone scrolling",
+     "smartphone screen"
+    ],
+    "pick": [
+     "pb214736",
+     "pb47743"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "10만 원 받았으면 20만 원이면 됐다는 거임.",
+   "say": "십만 원 받았으면 이십만 원이면 됐다는 거임.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il9c832acb"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🧮",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "calculator",
+     "calculator money"
+    ],
+    "pick": [
+     "pbi168360",
+     "pbi385506"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "축의금은 50, 답장은 단체문자.",
+   "say": "축의금은 오십, 답장은 단체문자.",
+   "cap": "react",
+   "visual": {
+    "bg": "living",
+    "cam": "pull",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il5c373f11"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "stamp"
+     },
+     {
+      "type": "emoji",
+      "text": "📱",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a Korean woman in her early 40s with shoulder-length black hair, a beige knit cardigan over a navy dress",
+     "prompt": "photorealistic medium shot, a Korean woman in her early 40s with shoulder-length black hair, a beige knit cardigan over a navy dress, sits alone on a sofa in a Korean apartment living room at night, holds her smartphone at chest height, looks at the screen and slowly lowers it with a small sigh, face in the upper third of the frame, hands and the phone at chest height, dim warm lamp light, slow push-in, no text, no logo"
+    }
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 7.5,
+  "story": "자기 결혼식 때 20년 친구에게 10만 원을 받은 글쓴이가 그 친구 결혼식에 50만 원을 냈는데, 식 후 사흘간 단체문자 한 통만 받았고, 30만 원 낸 다른 친구는 따로 전화와 밥 약속까지 받았다. 그런데 추천 1위 댓글은 10만 원 받았으면 20만 원이면 됐다며 글쓴이 편을 들지 않았다.",
+  "lost": [
+   {
+    "line": 7,
+    "why": "무엇을 센 숫자인지 모르거나 계산해야 함"
+   },
+   {
+    "line": 1,
+    "why": "누구 말·누구 얘기인지 모름"
+   }
+  ],
+  "words": "70b98bda11",
+  "scores": [
+   6.5,
+   7.5
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "wedding-gift-group-text",
+ "credit": "",
+ "title_lines": [
+  "축의금 50만 원 내고",
+  "받은 단체문자 한 통"
+ ],
+ "youtube": {
+  "title": "축의금 50만 원 내고 받은 단체문자 한 통 #shorts",
+  "description": "내 결혼식 때 20년 친구에게 10만 원을 받았는데, 그 친구 결혼식엔 50만 원을 냈다는 글이 올라왔습니다.\n식이 끝나고 사흘 동안 온 건 감사 단체문자 한 통뿐이었고, 30만 원 낸 다른 친구는 따로 전화와 밥 약속을 받았다고 합니다.\n그런데 추천 1위 댓글은 글쓴이 편이 아니었습니다.\n\n※ AI 음성으로 제작했습니다.\n#축의금 #결혼식 #단체문자 #친구 #썰 #shorts",
+  "tags": [
+   "축의금",
+   "결혼식",
+   "축의금 50만원",
+   "단체문자",
+   "친구 결혼식",
+   "축의금 얼마",
+   "썰"
+  ]
+ },
+ "source_post": "https://pann.nate.com/talk/375787786",
+ "facts_used": [
+  "네이트판 '20년 친구 결혼식에 50 했는데 단체문자 한통 받았어요' (2026-12-23, 댓글 25·조회 1.3만): 고등학교 때부터 20년 친구, 14년 전 글쓴이 결혼식에 친구가 10만 원, 이번에 비상금 털어 50만 원, 웨딩촬영 동행·가방순이·봉투 이름 적기 도움, 식 후 사흘간 '와주셔서 감사합니다' 단체문자뿐, 30만 원 낸 다른 친구는 따로 전화·신혼여행 뒤 식사 약속, 남편은 20만 원이면 충분하다며 반대 — https://pann.nate.com/talk/375787786 (WebFetch 로 본문 읽음)",
+  "같은 글 추천 1위 댓글(추천 7): '10받았으면 20하면되지 본인이하고나서 섭섭해 할필요없어여 그친구가 50달라고 한것도 아니구' — 같은 URL"
+ ],
+ "brief": "점수표: 축의금 50만 원 단체문자(이게됨3·궁금증5·감정7·대상5·판정5=25) / 한은 직원 명패 반납(세종 이전 반대 — 정부·지역 공방이라 안 씀) / 대학 학생총회·탄핵(정치) / 아이유 국밥 선결제 요구(정치 집회 엮임·연예인 압박) / 허경영 불로유(정당 대표 — 정치인) / 지자체 1인 20만 원(제도설명)\n화제: 없음 — 뜨거운 것 5개: ① 대학 학생총회·조희대 탄핵(buzz 학생총회·탄핵·제주대·대학생, 네이버 댓글 많은 기사 대부분) 정치 ② 한국은행 세종 이전·명패 반납(buzz 한국은행, 개드립 317·디시 304) 공공기관 지방이전 정부·노조·지역 공방이라 어떤 각도도 정치로 읽힘 ③ 아이유 국밥 선결제 요구(파이낸셜·TV조선·한겨레) 탄핵 반대 집회에 엮인 정치 공방 ④ 허경영 불로유(구글 200+) 정당 대표 ⑤ 더쿠 '왕덬 입장문'(댓글 952) 본문 403 못 읽음. 그래서 12/08 1순위(30~50대가 자기 돈으로 겪는 것: 축의금) 범위의 네이트판 글을 고름. 하루 3편 중 화제 없음은 이 1편\n레인: 사건 (07시) — 판정 썰(친구 vs 글쓴이, 댓글도 갈림)\n소재형: 이야기 (답: 50만 원 낸 글쓴이는 단체문자, 30만 원 낸 다른 친구는 따로 전화와 밥 약속 — 그런데 추천 1위 댓글은 10 받았으면 20이면 됐다고 함)\n유행: 없음 (학생총회·한국은행·제주대·탄핵·콜라보·AI — 정치거나 썰 없음)\n구조: 시작=10만 원 받은 20년 친구 결혼식에 50만 원 / 커짐=식 끝나고 사흘→단체문자 한 통뿐→30만 원 낸 친구는 따로 전화 / 뒤집힘=밥 약속까지 잡음 / 정체=추천 1위 댓글은 글쓴이 편이 아님(10 받았으면 20) / 그 뒤=축의금은 50, 답장은 단체문자\n첫장면: 손해 (10만 원 받고 50만 원 낸 사람)\n훅 3안: '축의금 50만 원 내고 받은 단체문자 한 통' / '20년 친구에게 50만 원 내고 받은 답장' / '10만 원 받고 50만 원 낸 축의금의 결과' → 물건(단체문자)으로 끝나고 숫자가 앞에 있는 1안. 1번 훅은 10만 원→50만 원 대비로 바로 엶\n본문: 네이트판 원글 WebFetch 로 읽음. 언론 보도 없음 — 커뮤니티 글로 전함('~라는 글이 올라옴', '~했다고'). 글쓴이·친구 신상 없음\n댓글: 3개 (네이트판 원글 베스트 댓글) — 1위 댓글 뜻만 내레이션으로 씀, 인용 화면 0개\n이해검사: 20년 친구 결혼식에 (14년 전 자기는 10만 원 받았는데) 50만 원을 낸 사람이 사흘간 단체문자 한 통만 받았고, 30만 원 낸 다른 친구는 따로 전화와 밥 약속을 받았다는 글을 올렸는데, 추천 1위 댓글은 10만 원 받았으면 20만 원이면 됐다며 글쓴이 편을 들지 않음\n낯선독자: 1차 6.5 (1번 '내' 누구인지·가방순이·댓글 숫자 계산) → '자기 결혼식 때 ~받은 사람이'·가방순이 줄 삭제·댓글을 20만 원으로 풀어 2차 7.5 통과\n그림대조: 완료\n화면후보: footage 2026-12-24-0700-041540 에서 눈으로 고름 (8번 사진은 'pictures did not load' — 사진 없이 그림+muse)\n화면점검: 1번 muse — 스톡은 서양 연회장, 그림은 일본 신부라 '한국 결혼식장에 축의금 내는 40대 여성'이 안 보임 / 8번 muse — 고개 숙인 정장 여성 그림뿐이라 '단체문자 보고 허탈한 글쓴이'가 약함 / 나머지: 2·3번은 가격표·문자 소품이 주인공, 4~7번은 전화·식탁·휴대폰·계산기가 문장 그대로\n주의: warn 은 앞 대본(12/23 18시)에 있어 안 씀. 0·1번 sfx absurd→punch (앞 대본 dudung→whoosh, 12시 absurd→whoosh, 07시 exclaim→punch와 다름)"
+}
