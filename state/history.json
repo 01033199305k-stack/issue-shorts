@@ -15657,5 +15657,82 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-23_1800_ai-glasses-exam-cheat-six-passes/video.mp4"
   },
   "seconds": 1082
+ },
+ {
+  "key": "2026-12-24-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-24T07:00:00+09:00",
+  "started": "2026-12-24T04:21:17.060658+09:00",
+  "sound_qa": {
+   "lufs": -14.7,
+   "true_peak": -1.4,
+   "lra": 2.7,
+   "cuts": 19,
+   "cut_hit_100ms": 0.842,
+   "cuts_without_sound": [
+    15.2
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 1.67,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [
+   1,
+   8
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "https://pixabay.com/videos/id-304045/",
+   "https://pixabay.com/videos/id-3152/",
+   "https://pixabay.com/videos/id-214736/",
+   "https://pixabay.com/photos/calculator-computer-solar-calculator-168360/",
+   ""
+  ],
+  "cc_clips": [],
+  "duration": 22.57,
+  "matches": [
+   0.92,
+   1.0,
+   1.0,
+   0.94,
+   0.98,
+   0.98,
+   1.0,
+   1.0,
+   0.97
+  ],
+  "sfx": 8,
+  "illustrations": 5,
+  "cuts": 9,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "축의금 50만 원 내고 받은 단체문자 한 통 #shorts",
+  "source_post": "https://pann.nate.com/talk/375787786",
+  "facts_used": [
+   "네이트판 '20년 친구 결혼식에 50 했는데 단체문자 한통 받았어요' (2026-12-23, 댓글 25·조회 1.3만): 고등학교 때부터 20년 친구, 14년 전 글쓴이 결혼식에 친구가 10만 원, 이번에 비상금 털어 50만 원, 웨딩촬영 동행·가방순이·봉투 이름 적기 도움, 식 후 사흘간 '와주셔서 감사합니다' 단체문자뿐, 30만 원 낸 다른 친구는 따로 전화·신혼여행 뒤 식사 약속, 남편은 20만 원이면 충분하다며 반대 — https://pann.nate.com/talk/375787786 (WebFetch 로 본문 읽음)",
+   "같은 글 추천 1위 댓글(추천 7): '10받았으면 20하면되지 본인이하고나서 섭섭해 할필요없어여 그친구가 50달라고 한것도 아니구' — 같은 URL"
+  ],
+  "slug": "2026-12-24_0700_wedding-gift-group-text",
+  "late": false,
+  "video_id": "Ud-a7eDdbBk",
+  "url": "https://youtube.com/shorts/Ud-a7eDdbBk",
+  "privacy": "private",
+  "scheduled_for": "2026-12-23T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2c24862880381f190c9b63",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-23T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-24_0700_wedding-gift-group-text/video.mp4"
+  },
+  "seconds": 1372
  }
 ]
