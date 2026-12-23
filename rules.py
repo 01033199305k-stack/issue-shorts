@@ -158,7 +158,7 @@ def _check_visual(i: int, v: dict) -> list[str]:
             continue
         q = it.get("q", "")
         if typ in ("illust", "crowd") and not (any(str(x).strip() for x in q) if isinstance(q, list) else str(q).strip()):
-            p.append(f"{tag}: {typ} needs q (いらすとや search words in Japanese, or a list of alternatives)")
+            p.append(f"{tag}: {typ} needs q (numbers from the drawings_*.jpg sheet)")
         qs = q if isinstance(q, list) else [q]
         # a sheet number hides the word: look at the drawing's title
         names = [(illust.matches(str(x)) or [(0, "", "")])[0][1] if illust.PIC_ID.fullmatch(str(x)) else str(x) for x in qs]
