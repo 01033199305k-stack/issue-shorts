@@ -118,7 +118,7 @@
    "say": "가게 온 유재석한테 엄마가 하소연했더니,",
    "join": true,
    "visual": {
-    "bg": "market",
+    "bg": "white",
     "items": [
      {
       "type": "illust",
@@ -245,7 +245,7 @@
    "say": "자취하는 후배 개그맨들 몫이었음.",
    "cap": "hit",
    "visual": {
-    "bg": "bedroom",
+    "bg": "white",
     "cam": "punch",
     "tr": "flash",
     "items": [

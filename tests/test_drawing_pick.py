@@ -148,6 +148,14 @@ class Built(unittest.TestCase):
         self.assertGreaterEqual(oy + 1.3 * (d["y"] - d["h"] / 2 - oy), 0)
 
 
+    def test_stamped_corner_emoji_is_whole_in_a_punch(self):
+        scene, _ = self.build({"cam": "punch", "bg": "room", "items": [{"type": "illust", "q": "x"}, {
+            "type": "emoji", "text": "🍱", "pos": "top-right", "size": "s", "fx": "stamp"}]}, 700, 700)
+        d, (ox, oy) = scene["items"][1], scene["focus"]
+        self.assertGreaterEqual(oy + 1.3 * (d["y"] - d["h"] / 2 - oy), 0)
+        self.assertLessEqual(ox + 1.3 * (d["x"] + d["w"] / 2 - ox), motion.W)
+
+
 class Sheets(unittest.TestCase):
     def run_main(self, want, get):
         with tempfile.TemporaryDirectory() as td, mock.patch.dict(os.environ, {"FOOTAGE": json.dumps(want), "PIXABAY_API_KEY": ""}), \

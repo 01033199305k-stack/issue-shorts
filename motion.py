@@ -1055,9 +1055,10 @@ def _keep_in_frame(data: list, cam: str, focus, kb, zmax) -> None:
     m = 16   # + the idle bob (6 px) and breathing (1.2 %)
     for d in data:
         small = d["type"] == "emoji" and max(d["w"], d["h"]) <= 330   # s / m reaction marks; an xl emoji is the scene's picture
-        if not small or d["fx"] == "stamp":
+        if not small:
             continue
-        hw, hh = d["w"] / 2, d["h"] / 2
+        # a stamp lands turned 9 deg, its corners swing out (2026-12-24: 🍱 stamped over 자취하는 후배 lost its top half)
+        hw, hh = (d["w"] / 2 * (1.14 if d["fx"] == "stamp" else 1), d["h"] / 2 * (1.14 if d["fx"] == "stamp" else 1))
         lo_x = ox + (m + pan - ox) / z + hw
         hi_x = ox + (W - m - pan - ox) / z - hw
         d["x"] = round((lo_x + hi_x) / 2 if lo_x > hi_x else min(max(d["x"], lo_x), hi_x), 1)
