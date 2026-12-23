@@ -1,0 +1,424 @@
+{
+ "segments": [
+  {
+   "text": "AI 안경 쓰고 시험 본 30대의 성적표",
+   "say": "에이아이 안경 쓰고 시험 본 삼십 대의 성적표",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "AI 안경 쓰고 시험 본\n30대의 성적표",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "dudung",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "30대 남자가 안경을 쓰고 자격증 시험을 봤는데,",
+   "say": "삼십 대 남자가 안경을 쓰고 자격증 시험을 봤는데,",
+   "join": true,
+   "visual": {
+    "bg": "classroom",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "眼鏡 男性",
+       "メガネ 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👓",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "classroom desks",
+     "exam desk"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "character": "a Korean man in his early 30s with short black hair, thick black-framed smart glasses, a gray hooded sweatshirt",
+     "prompt": "photorealistic medium shot, a Korean man in his early 30s with short black hair, thick black-framed smart glasses, a gray hooded sweatshirt, sits at a wooden desk in a Korean middle school classroom during an exam, adjusts the frame of his glasses with one finger while looking down at the exam paper he holds, face in the upper third of the frame, hands and the paper at chest height, soft daylight from windows, slow push-in, no text, no logo"
+    }
+   },
+   "sfx": "whoosh",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서"
+  },
+  {
+   "text": "안경 카메라로 시험지를 찍으면",
+   "say": "안경 카메라로 시험지를 찍으면",
+   "join": true,
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "カメラ",
+       "デジタルカメラ"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📸",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "answer sheet",
+     "exam paper"
+    ],
+    "pick": [
+     "pbi7702622",
+     "pbi986935"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "폰에 연결된 AI가 답을 알려 줬다고.",
+   "say": "폰에 연결된 에이아이가 답을 알려 줬다고.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "スマートフォン 男性",
+       "スマートフォン"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🤖",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone screen",
+     "smartphone hand"
+    ],
+    "pick": [
+     "pb214736",
+     "pb47743",
+     "pb3176"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "감독관이 안경을 보자고 하자 남자는 나가 버림.",
+   "say": "감독관이 안경을 보자고 하자 남자는 나가 버림.",
+   "visual": {
+    "bg": "classroom",
+    "cam": "punch",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "試験官",
+       "先生 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🏃",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "shake"
+     }
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a Korean man in his early 30s with short black hair, thick black-framed smart glasses, a gray hooded sweatshirt",
+     "prompt": "photorealistic medium shot, a Korean man in his early 30s with short black hair, thick black-framed smart glasses, a gray hooded sweatshirt, in a Korean middle school classroom during an exam, a middle-aged male exam supervisor in a navy cardigan leans toward him and points at his glasses, the young man quickly stands up and walks out of frame, face in the upper third of the frame, hands at chest height, daylight, handheld camera follows, no text, no logo"
+    }
+   },
+   "sfx": "exclaim",
+   "tone": "어이없다는 듯 또박또박 힘주어"
+  },
+  {
+   "text": "결국 경찰이 집에서 그 안경을 찾아냄.",
+   "say": "결국 경찰이 집에서 그 안경을 찾아냄.",
+   "visual": {
+    "bg": "living",
+    "tr": "whoosh",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "警察官",
+       "警察官 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🔍",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "eyeglasses table",
+     "eyeglasses"
+    ],
+    "pick": [
+     "pb20156",
+     "pb236256"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "근데 여기서 반전, 그게 첫 시험이 아니었음.",
+   "say": "근데 여기서 반전, 그게 첫 시험이 아니었음.",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "warn"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "驚く 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "question",
+   "tone": "긴장감 있게 낮은 목소리로"
+  },
+  {
+   "text": "앞서 공인중개사 시험까지 6번을 봤는데,",
+   "say": "앞서 공인중개사 시험까지 여섯 번을 봤는데,",
+   "join": true,
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "부정행위 시험",
+      "lines": [
+       "소방설비기사",
+       "전기기사",
+       "공인중개사 1·2차"
+      ],
+      "mark": 2
+     },
+     {
+      "type": "illust",
+      "q": [
+       "試験 男性",
+       "テスト 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "전부 합격권이었다고.",
+   "say": "전부 합격권이었다고.",
+   "cap": "hit",
+   "visual": {
+    "bg": "classroom",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "合格 男性",
+       "合格"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "💯",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "stamp"
+     }
+    ],
+    "pic": [
+     "test pencil",
+     "answer sheet"
+    ],
+    "pick": [
+     "pbi986769",
+     "pbi5432830"
+    ]
+   },
+   "sfx": "punch",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "취업이 계속 안 돼서 그랬다고 함.",
+   "say": "취업이 계속 안 돼서 그랬다고 함.",
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "就職活動 男性",
+       "落ち込む 男性"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📄",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "resume paper",
+     "office building"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "character": "a Korean man in his early 30s with short black hair, thick black-framed smart glasses, a gray hooded sweatshirt",
+     "prompt": "photorealistic medium shot, a Korean man in his early 30s with short black hair, thick black-framed smart glasses, a gray hooded sweatshirt, sits alone at a small desk in a dim one-room apartment in Korea, holding a printed resume, lowers it slowly and sighs, face in the upper third of the frame, hands and the resume at chest height, cool evening light from a window, slow push-in, no text, no logo"
+    }
+   },
+   "sfx": "none",
+   "tone": "다 포기한 듯 힘 빠진 목소리로, 말끝은 분명하게"
+  },
+  {
+   "text": "합격권 6번, 구속 1번.",
+   "say": "합격권 여섯 번, 구속 한 번.",
+   "cap": "react",
+   "visual": {
+    "bg": "white",
+    "cam": "pull",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "逮捕",
+       "手錠"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "stamp"
+     },
+     {
+      "type": "emoji",
+      "text": "🔒",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 7.0,
+  "story": "30대 남자가 AI 연결 안경으로 시험지를 찍어 답을 받으며 자격증 시험을 보다가, 감독관이 안경을 보자고 하자 나가 버렸고, 경찰이 집에서 그 안경을 찾아냄. 앞서 공인중개사 시험 등 6번을 같은 식으로 봐 모두 합격권이었고, 취업이 안 돼서 그랬다고 하며 결국 구속됨(구속됐다는 말은 마지막 줄에만 나옴).",
+  "lost": [
+   {
+    "line": 7,
+    "why": "앞줄과 안 이어짐 (공인중개사 시험이 이번 시험인지 앞선 6번 중 하나인지, 6번이 이번 시험을 포함하는지 모름)"
+   },
+   {
+    "line": 10,
+    "why": "앞줄과 안 이어짐 (구속됐다는 말이 앞에서 한 번도 안 나왔다가 마지막에 처음 나옴)"
+   },
+   {
+    "line": 8,
+    "why": "무엇을 센 숫자인지 모름 (합격권이라는 게 실제로 합격했다는 건지 점수만 그랬다는 건지 모름)"
+   }
+  ],
+  "words": "d44a0830ae",
+  "scores": [
+   7.0
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "ai-glasses-exam-cheat-six-passes",
+ "credit": "",
+ "title_lines": [
+  "AI 안경 쓰고 시험 본",
+  "30대의 성적표"
+ ],
+ "youtube": {
+  "title": "AI 안경 쓰고 시험 본 30대의 성적표 #shorts",
+  "description": "스마트 안경과 AI로 국가자격시험을 본 30대 남성이 감독관의 의심을 받고 시험장을 나갔다가, 경찰 압수수색으로 덜미를 잡혔습니다.\n알고 보니 앞서 8월부터 공인중개사·전기기사 등 6번의 시험을 같은 방식으로 봐 모두 합격권에 들었다고 합니다.\n스마트 안경 부정행위로 구속된 첫 사례입니다.\n\n※ AI 음성으로 제작했습니다.\n#AI안경 #스마트안경 #자격증시험 #부정행위 #shorts",
+  "tags": [
+   "AI 안경",
+   "스마트 안경",
+   "자격증 시험",
+   "부정행위",
+   "공인중개사",
+   "소방설비기사",
+   "양산",
+   "썰"
+  ]
+ },
+ "source_post": "https://seoul.co.kr/news/society/accident/2026/12/23/20261223500067",
+ "facts_used": [
+  "8월부터 양산 자격시험 7건 부정행위, 인터넷에서 산 스마트안경+스마트폰 연동해 시험지 촬영·AI로 답, 11월 7일 소방설비기사(기계) 2차 감독관 의심에 중도 퇴실, 나머지 6건 합격권, 압수수색·시험 시간대 폰 기록 제시하자 인정, 무직·취업 잇따라 실패, 구속 송치·첫 구속 사례 — 서울신문 2026-12-23 https://seoul.co.kr/news/society/accident/2026/12/23/20261223500067",
+  "감독관이 안경을 확인하려 하자 시험장 이탈, 현장에선 정황 못 찾음, 자택 압수수색으로 안경 확보, 전기기사·공인중개사 등 6차례 합격권, 취업이 어려워 범행 — 부산일보 2026-12-23 https://www.busan.com/view/busan/view.php?code=2026122309433924728",
+  "안경 단자를 여러 차례 만지다 감독관 신고 — KNN 2026-12-15 https://news.knn.co.kr/news/article/195825",
+  "시험 목록(소방설비기사 기계·전기, 전기기사, 공인중개사 1·2차) — 검색 요약(서울신문·네이트 뉴스 2026-12-23)"
+ ],
+ "brief": "점수표: AI 안경 자격시험 7번 부정행위(이게됨5·궁금증5·감정6·대상4·판정5=25+화제5) / NC 김주원 10년 310억(본문 못 읽음 — 연합·동아 WebFetch 거절, 검색에도 안 나옴) / 에어서울 노트북 파손 72만 원 배상(단독 1곳뿐, 사양·인과 다툼이라 확인된 사실 부족) / 20대·30대 개 키우지 마세요(루리웹+보배 동시, 기사 없음·이미지 글) / 공공기관 지방이전·한은 세종(정치 공방 — 안 씀)\n화제: AI 안경 자격시험 부정행위 첫 구속 (구글 급상승 '안경' 1000+, 12/23 서울신문·부산일보·동아일보·네이트 일제 보도)\n레인: 사건 — 18시 우리 얘기 자리지만 11/21 절(화제 우선). 12/08 규칙 2 '30대 남성·취업·자격증'. 한 사람 사건이라 우리 얘기 재료(반응 3~5개)를 못 채움\n소재형: 이야기 (답: 들킨 시험이 처음이 아니었고 앞선 6번 시험이 전부 합격권이었음)\n유행: 안경 (구글 급상승 — 11월 'AI 안경' 유행 이어짐)\n구조: 시작=30대 남자가 스마트 안경 쓰고 자격시험 / 커짐=안경 카메라로 시험지 촬영→폰 AI가 답→감독관이 안경 보자 하자 퇴실 / 뒤집힘=경찰이 집에서 안경 찾아냄 / 정체=앞서 6번 시험 전부 합격권 / 그 뒤=취업 안 돼서, 첫 구속\n첫장면: 사람\n본문: 서울신문·부산일보·KNN 본문 WebFetch 로 읽음 (동아·연합은 WebFetch 거절). 6번 vs 7번 집계: 서울신문 '7건 중 나머지 6건 합격권' 기준.\n주의: 이름·사는 곳 상세 안 씀(양산은 화면·대본에 안 넣음). '합격권'은 실제 자격 취득 여부가 기사에 없어 '합격'으로 바꾸지 않음. 경찰 자료 사진은 기자 표기라 photo 안 씀.\n댓글: 0개 (기사 본문·'누리꾼 반응' 검색 — 실린 반응 없음)\n이해검사: 30대 남자가 스마트 안경과 AI로 자격시험을 보다 감독관에게 의심받아 나갔는데, 경찰 수사로 앞서 공인중개사 등 6번 시험도 같은 방법으로 봐 전부 합격권이었던 게 드러나 구속됐다.\n훅 3안: ①'30대 남자가 안경을 쓰고 자격증 시험을 봤는데'(고름, 사람으로 열고 3번에서 방법) ②'안경 카메라로 시험지를 찍은 30대'(방법을 먼저 다 말함) ③'감독관이 안경을 보자고 하자 나가 버린 남자'(순서 꼬임). 제목: 'AI 안경 쓰고 시험 본 30대의 성적표'(물건으로 끝남, 답=합격권 6번) > '결국 구속된 AI 안경 수험생'(결말 노출) > 'AI 안경 쓴 수험생의 진실'(흐림)\n낯선독자: 1차 7점 통과 (모른 줄 7 '공인중개사가 이번 시험인지', 10 '구속이 처음 나옴', 8 '합격권 뜻' — 7은 '앞서'로 이미 보강, 나머지는 글자 수 때문에 그대로)\n그림대조: 완료\n화면후보: 2번 답안지 마킹 사진(pbi7702622·pbi986935), 3번 폰 만지는 손(pb214736·pb47743·pb3176), 5번 책상 위 안경(pb20156·pb236256), 8번 연필·답안지(pbi986769·pbi5432830) — 1번 'classroom'은 지구본뿐, 9번 'job interview/office building'은 초록 화면·외국 빌딩뿐이라 pick 없음(그림·muse)\n화면점검: 1·4·9번 muse — いらすとや 안경 남자·선생님·취준생 그림은 한국 중학교 시험장의 30대 수험생·감독관과 달라서 같은 인물로 재연 / 나머지는 답안지·폰·안경 실사와 doc 소품(시험 목록)이 문장 그대로라 맞음"
+}
