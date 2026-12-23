@@ -1,38 +1,54 @@
 {
- "detected_at": "2026-12-23T15:11+09:00",
+ "detected_at": "2026-12-23T18:03+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "총학 공동행동, 김민석 안 만난다…金 “독자 집회 뜻 존중”",
-   "url": "https://n.news.naver.com/article/020/0003771901",
-   "press": "동아일보",
-   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "title": "김어준 “대학생들 논리에 핵심 빠졌는데 언론은 찬양만…진짜 나쁜 어른들”",
+   "url": "https://n.news.naver.com/article/011/0004695932",
+   "press": "서울경제",
+   "why": "언론사 7곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "서울신문",
-     "title": "김민석 “더 젊은 민주당으로 일신우일신…대학생 독자 집회, 그 뜻 존중”",
-     "url": "https://n.news.naver.com/article/081/0003711514"
+     "press": "국민일보",
+     "title": "김어준 “대학생들 탄핵 반대 논리엔 핵심이 빠져 있다”",
+     "url": "https://n.news.naver.com/article/005/0001893001"
     },
     {
-     "press": "미디어오늘",
-     "title": "김민석 총학공동행동 만남 불발 \"학생 측 '독자 집회, 이후 만나자' 전해\"",
-     "url": "https://n.news.naver.com/article/006/0000139396"
+     "press": "중앙일보",
+     "title": "김어준 “대학생 논리에 핵심 빠졌는데 찬양…진짜 나쁜 어른들”",
+     "url": "https://n.news.naver.com/article/025/0003574655"
+    },
+    {
+     "press": "데일리안",
+     "title": "대학가는 난리났는데…김어준 \"대학생들 논리에 핵심 빠져있다\"",
+     "url": "https://n.news.naver.com/article/119/0003169884"
+    },
+    {
+     "press": "TV조선",
+     "title": "김어준 \"대학생 논리에 핵심 빠졌다…尹어게인 논리\"",
+     "url": "https://n.news.naver.com/article/448/0000659244"
     }
    ]
   },
   {
    "kind": "news",
-   "title": "[속보] '뇌물수수 혐의' 문 전 대통령, 항고 포기 \"국민참여재판 배제결정 수용\"",
-   "url": "https://n.news.naver.com/article/082/0001413121",
-   "press": "부산일보",
-   "why": "[속보] 기사",
-   "related": []
+   "title": "[속보] \"李대법관 재제청 요구, 국회 권한 침해 아니다\"…헌재, '각하'",
+   "url": "https://n.news.naver.com/article/079/0004223290",
+   "press": "노컷뉴스",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "한국일보",
+     "title": "헌재, 국민의힘 '대법관 재제청' 권한쟁의 각하",
+     "url": "https://n.news.naver.com/article/469/0000973180"
+    }
+   ]
   },
   {
    "kind": "news",
-   "title": "[속보] 28.1% 최저경신 李지지율, 호남 21%p 폭락 ‘과반 재붕괴’ 속 TK만 반등 [KSOI]",
-   "url": "https://n.news.naver.com/article/029/0003065978",
-   "press": "디지털타임스",
+   "title": "[속보] 헌법재판소, 대법원 확정 판결 취소했다",
+   "url": "https://n.news.naver.com/article/047/0002540531",
+   "press": "오마이뉴스",
    "why": "[속보] 기사",
    "related": []
   }
