@@ -74,7 +74,7 @@ def pic_id(url: str) -> str:
 
 KANJI = re.compile(r"^[一-鿿々]+")
 # Sheets of several faces/poses read as clutter in a single panel slot.
-SHEET = re.compile(r"いろいろな|色々な|表情のイラスト「|ポーズのイラスト「|セット|まとめ|一覧|段階|アイコン")
+SHEET = re.compile(r"いろいろな|色々な|表情のイラスト「|ポーズのイラスト「|「[^」]*・[^」]*・[^」]*」|セット|まとめ|一覧|段階|アイコン")
 # Drawings with readable Japanese on them (謝罪文 showed up for 謝罪) - viewers see foreign text.
 # 2026-10-25: 運転免許証（おばあさん） stood in for a 30s man's ID and 一万円 notes for a Korean meal bill - both
 # printed in Japanese. IDs, money, tickets and papers are Japanese documents in いらすとや; use an emoji or a doc prop.
