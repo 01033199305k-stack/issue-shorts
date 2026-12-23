@@ -15490,5 +15490,91 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-23_0700_yu-jaesuk-banchan-shop-weekly-order/video.mp4"
   },
   "seconds": 1040
+ },
+ {
+  "key": "2026-12-23-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-23T12:00:00+09:00",
+  "started": "2026-12-23T09:19:01.322028+09:00",
+  "sound_qa": {
+   "lufs": -14.4,
+   "true_peak": -1.4,
+   "lra": 2.5,
+   "cuts": 20,
+   "cut_hit_100ms": 0.75,
+   "cuts_without_sound": [
+    2.4,
+    4.567,
+    5.567
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.43,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   4
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-136431/",
+   "https://pixabay.com/videos/id-43559/",
+   "",
+   "https://pixabay.com/videos/id-316572/",
+   "https://pixabay.com/videos/id-321203/",
+   "https://pixabay.com/photos/pizza-italian-homemade-cheese-3007395/"
+  ],
+  "cc_clips": [],
+  "duration": 25.39,
+  "matches": [
+   0.97,
+   0.94,
+   0.94,
+   1.0,
+   1.0,
+   1.0,
+   0.96,
+   0.93,
+   0.93,
+   0.94,
+   0.95,
+   1.0
+  ],
+  "sfx": 9,
+  "illustrations": 7,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "피자스쿨 / 영국 (55)",
+   "피자스쿨 / 본사가 (55)"
+  ],
+  "title": "피자스쿨에 매일 메일 보낸 밴드의 경고장 #shorts",
+  "source_post": "https://www.fnnews.com/news/202612221019104162",
+  "facts_used": [
+   "1년간 매일 메일, 변호사 법적 조치 경고, 세스가 며칠 울음, 본사 스레드 '우리 진짜 이런 메일 받은 적 없다', 청담동 본사 초청·'세스야 경고장 말고 초대장 받아줘', '크리스마스의 기적' — 파이낸셜뉴스 2026-12-22 https://www.fnnews.com/news/202612221019104162",
+   "메일 보낸 곳은 이탈리아의 피자 전문 교육기관 — 머니투데이 2026-12-22 https://www.mt.co.kr/world/2026/12/22/2026122210572479837",
+   "보컬 헨리 영상 메시지, 2015년 런던 결성, 21일 계정 개설 — 레이디경향 2026-12-22 https://lady.khan.co.kr/issue/article/202612221059001/",
+   "헨리 '우리가 다른 피자스쿨에 이메일을 보내고 있었다', 누리꾼 반응, 'Pizza School Song' — 헤럴드경제 2026-12-22 https://www.heraldk.com/article/2026122204090302234"
+  ],
+  "slug": "2026-12-23_1200_pizza-school-uk-band-wrong-email",
+  "late": false,
+  "video_id": "x1DZBM0KFgM",
+  "url": "https://youtube.com/shorts/x1DZBM0KFgM",
+  "privacy": "private",
+  "scheduled_for": "2026-12-23T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2b18a026d3a0dbe551ddd6",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-23T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-23_1200_pizza-school-uk-band-wrong-email/video.mp4"
+  },
+  "seconds": 1325
  }
 ]
