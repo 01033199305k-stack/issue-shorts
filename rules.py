@@ -10,6 +10,7 @@ import re
 from pathlib import Path
 import sys
 
+import illust   # standard library only, like this file
 import reader
 
 SFX = ["none", "whoosh", "dudung", "punch", "exclaim", "stamp", "question", "absurd"]
@@ -157,9 +158,11 @@ def _check_visual(i: int, v: dict) -> list[str]:
             continue
         q = it.get("q", "")
         if typ in ("illust", "crowd") and not (any(str(x).strip() for x in q) if isinstance(q, list) else str(q).strip()):
-            p.append(f"{tag}: {typ} needs q (いらすとや search words in Japanese, or a list of alternatives)")
+            p.append(f"{tag}: {typ} needs q (numbers from the drawings_*.jpg sheet)")
         qs = q if isinstance(q, list) else [q]
-        bad = [w for w in JP_ONLY_WORDS for x in qs if w in str(x)]
+        # a sheet number hides the word: look at the drawing's title
+        names = [(illust.matches(str(x)) or [(0, "", "")])[0][1] if illust.PIC_ID.fullmatch(str(x)) else str(x) for x in qs]
+        bad = [w for w in JP_ONLY_WORDS for x in names if w in x]
         if typ in ("illust", "crowd") and bad:
             p.append(f"{tag}: q has {sorted(set(bad))} - いらすとや draws these as Japan; this story is not set in Japan, so show the place with text/emoji instead")
         if typ in PROPS:
@@ -409,6 +412,14 @@ POLITICS = re.compile(r"대통령|국회|의원|장관|여당|야당|민주당|�
 _pure_quote = reader.pure_quote      # cap 'quote' and the whole line inside one pair of quotation marks
 
 
+def _may_draw(v: dict) -> bool:
+    """Can this scene's drawing reach the screen? Not over footage, and a sign or the post card stands alone.
+    muse, photo and cc scenes count: they fall back to the drawing when nothing arrives."""
+    if any(it.get("type") == "warn" or it.get("style") == "post" for it in v.get("items", [])):
+        return False
+    return not v.get("pick") and not ((v.get("video") or v.get("pic")) and v.get("pick") is None)
+
+
 def lint(script: dict) -> list[str]:
     """House style the routine must satisfy (run.py only warns - a script that is already
     written still renders): no hanja anywhere a viewer reads, and a varied set of pictures."""
@@ -486,6 +497,19 @@ def lint(script: dict) -> list[str]:
     if unseen and "화면후보: 못 봄" not in str(script.get("brief", "")):
         p.append(f"segments {unseen}: footage nobody looked at - run the footage workflow, open its sheet and write the ids that "
                  "show the sentence in \"pick\" ([] when none does) (ROUTINE 후보 화면 보기)")
+    # 2026-12-24: the same for the drawings - スマートフォン came back as a cushion, 弁当 as a shop with a Japanese sign.
+    # Every entry of q is a number: when a drawing is refused (lettering) the renderer takes the next entry, and a word
+    # there brings back a drawing nobody saw.
+    drawn = [(i, str(q).strip()) for i, s in enumerate(segs_) if _may_draw(s.get("visual") or {})
+             for it in (s.get("visual") or {}).get("items", []) if it.get("type") in ("illust", "crowd") and it.get("q")
+             for q in (it["q"] if isinstance(it["q"], list) else [it["q"]])]
+    blind = sorted({i for i, q in drawn if not illust.PIC_ID.fullmatch(q)})
+    if blind and "그림후보: 못 봄" not in str(script.get("brief", "")):
+        p.append(f"segments {blind}: drawings nobody looked at - send their words as \"illust\" to the footage workflow, open "
+                 "drawings_*.jpg and write the numbers that show the sentence as q, no words ([\"il6df64181\", \"ildb3b6fda\"]); none fits: "
+                 "new words once, then an emoji instead (ROUTINE 후보 화면 보기)")
+    if (lost := [q for _, q in drawn if illust.PIC_ID.fullmatch(q) and not illust.matches(q)]):
+        p.append(f"no drawing is numbered {lost} - copy the number from drawings_*.jpg / candidates.json")
     picked = [x for s in segs_ for x in (s.get("visual") or {}).get("pick") or []]
     if len(picked) != len(set(picked)):
         p.append("the same clip is picked for two scenes - each clip is shown once a video")

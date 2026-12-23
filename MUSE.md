@@ -16,7 +16,7 @@ Claude 루틴과 Muse가 썰가챠의 구하기 힘든 장면을 주고받는 �
 "visual": {
   "bg": "restaurant",
   "items": [
-    {"type": "illust", "q": ["驚く 男性"], "pos": "center", "size": "l"},
+    {"type": "illust", "q": ["il5ada36d6"], "pos": "center", "size": "l"},
     {"type": "emoji", "text": "💦", "pos": "right", "size": "s"}
   ],
   "video": ["empty restaurant winter", "restaurant tables night"],

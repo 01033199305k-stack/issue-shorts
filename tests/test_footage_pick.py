@@ -36,7 +36,7 @@ class PickRule(unittest.TestCase):
         self.script = json.loads((REPO / "scripts" / "2026-12-22-1800.json").read_text(encoding="utf-8"))
 
     def looked_at(self):
-        return [p for p in rules.lint(self.script) if "nobody looked at" in p]
+        return [p for p in rules.lint(self.script) if "footage nobody looked at" in p]
 
     def test_unseen_footage_is_flagged_until_picked(self):
         self.assertTrue(self.looked_at())

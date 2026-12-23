@@ -64,15 +64,23 @@ def search(query: str) -> list[tuple[str, str]]:
     return out
 
 
+PIC_ID = re.compile(r"il[0-9a-f]{8}")
+
+
+def pic_id(url: str) -> str:
+    """The number a drawing carries on the candidate sheet (tools/footage.py): its address without the size."""
+    return "il" + hashlib.sha1(re.sub(r"/s\d+(-c)?/", "/", url).encode()).hexdigest()[:8]
+
+
 KANJI = re.compile(r"^[一-鿿々]+")
 # Sheets of several faces/poses read as clutter in a single panel slot.
-SHEET = re.compile(r"いろいろな|色々な|表情のイラスト「|ポーズのイラスト「|セット|まとめ|一覧|段階|アイコン")
+SHEET = re.compile(r"いろいろな|色々な|表情のイラスト「|ポーズのイラスト「|「[^」]*・[^」]*・[^」]*」|セット|まとめ|一覧|段階|アイコン")
 # Drawings with readable Japanese on them (謝罪文 showed up for 謝罪) - viewers see foreign text.
 # 2026-10-25: 運転免許証（おばあさん） stood in for a 30s man's ID and 一万円 notes for a Korean meal bill - both
 # printed in Japanese. IDs, money, tickets and papers are Japanese documents in いらすとや; use an emoji or a doc prop.
 TEXTY = re.compile(r"文のイラスト|謝罪文|文章|文字|新聞|看板|ポスター|張り紙|貼り紙|手紙|メッセージ|お知らせ|標識|カード|メモ|書き初め|習字|円|将来|"
                    r"免許証|身分証|保険証|マイナンバー|パスポート|お札|紙幣|札束|お金|通帳|レシート|領収書|切符|チケット|"
-                   r"カレンダー|時刻表|地図|国旗|メニュー|値札|請求書|契約書|書類|履歴書|名刺")
+                   r"カレンダー|時刻表|地図|国旗|メニュー|値札|請求書|契約書|書類|履歴書|名刺|屋の建物")
 OFF_TOPIC = re.compile(r"丼|戦時中|明治|大正|昭和|江戸|縄文|弥生|平安|戦国|古代")
 
 
@@ -127,6 +135,17 @@ def _score(title: str, words: list[str]) -> float | None:
             - len(main) / 200 - lead / 40)
 
 
+def matches(query: str) -> list[tuple[float, str, str]]:
+    """(score, title, url) of the drawings that fit the words, best first; a sheet number is that one drawing."""
+    if PIC_ID.fullmatch(query):
+        return [(9.0, t, re.sub(r"/s\d+(-c)?/", "/s800/", u)) for t, u in _index() if pic_id(u) == query]
+    words = query.split()
+    results = search(query)
+    if len(words) > 1 and not _index():   # the site's search is strict - widen with the main noun alone
+        results += search(words[0])
+    return sorted(((s, t, u) for t, u in results if (s := _score(t, words)) is not None), key=lambda r: -r[0])
+
+
 _OCR = None
 FOREIGN = re.compile(r"[぀-ヿ㐀-鿿¥￥]")   # kana + CJK ideographs + yen sign (reads as Japanese money)
 
@@ -178,7 +197,8 @@ class Picker:
         self.urls: set[str] = set()   # pictures already on screen: another query must not land on the same drawing
 
     def fetch(self, query) -> Path | None:
-        """query: "泣く 男性" or alternatives ["泣く 男性", "号泣 男性", "泣く 人"], tried in order."""
+        """query: "泣く 男性" or alternatives ["泣く 男性", "号泣 男性", "泣く 人"], tried in order. A number from the
+        candidate sheet ("il3f2a1b9c") is that very drawing: ["il3f2a1b9c", "泣く 男性"]."""
         if isinstance(query, (list, tuple)):
             for q in query:
                 if (path := self.fetch(q)):
@@ -201,20 +221,16 @@ class Picker:
         if path.exists() and meta.exists() and meta.read_text(encoding="utf-8") in self.urls:
             path.unlink()   # cached pick is a drawing this video already shows - choose again
         if not path.exists():
-            words = query.split()
             try:
-                results = search(query)
-                if len(words) > 1 and not _index():   # the site's search is strict - widen with the main noun alone
-                    results += search(words[0])
+                scored = matches(query)
             except Exception as ex:
                 print(f"    illust: search failed for {query!r}: {ex}")
                 return None
-            scored = [(s, t, u) for t, u in results if (s := _score(t, words)) is not None]
             if not scored:
-                print(f"    illust: nothing titled with {words[0]!r} for {query!r} - fallback")
+                print(f"    illust: nothing titled with {query.split()[0]!r} for {query!r} - fallback")
                 return None
             fresh = [r for r in scored if r[2] not in self.urls]   # prefer a drawing not yet used in this video
-            ranked = sorted(fresh, key=lambda r: -r[0]) + sorted([r for r in scored if r not in fresh], key=lambda r: -r[0])
+            ranked = fresh + [r for r in scored if r not in fresh]
             for _, title, url in ranked[:4]:
                 data, last = None, None
                 # some images 404 at s800 from some hosts - step down through sizes

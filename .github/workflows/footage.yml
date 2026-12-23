@@ -11,7 +11,7 @@ on:
         description: "회차-지금시각, 돌릴 때마다 새로 (예: 2026-12-23-0700-041530)"
         required: true
       scenes:
-        description: '장면별 검색어 JSON (예: {"1": {"video": ["seoul apartment", "apartment complex"]}, "7": {"pic": ["food delivery"]}})'
+        description: '장면별 검색어 JSON (예: {"1": {"video": ["seoul apartment", "apartment complex"]}, "3": {"illust": ["弁当"]}, "7": {"pic": ["food delivery"]}})'
         required: true
 
 permissions:
