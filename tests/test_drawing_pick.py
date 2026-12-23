@@ -91,6 +91,14 @@ class DrawingRule(unittest.TestCase):
         self.assertTrue(self.said("no drawing is numbered"))
 
 
+class JapanOnly(unittest.TestCase):
+    def test_a_number_does_not_hide_a_shrine(self):
+        shrine = illust.pic_id(next(u for t, u in illust._index() if "神社" in t))
+        said = lambda q: [p for p in rules._check_visual(1, {"items": [{"type": "illust", "q": q}]}) if "draws these as Japan" in p]
+        self.assertTrue(said([shrine]) and said("神社"))
+        self.assertFalse(said([NUMBER]))
+
+
 class BesidePaper(unittest.TestCase):
     def lay(self, w, h):
         data = [{"type": "price", "x": 430, "y": 400, "w": 720, "h": 420}, {"type": "illust", "x": 790, "y": 600, "w": w, "h": h}]
@@ -184,7 +192,7 @@ class Urgent(unittest.TestCase):
         for t in ("[속보] 헌재, '각하'", "李 지지율 20%대로 추락", "[속보] 김민석 “청년들과 소통”", "[속보] 우회전 트럭에 치여 숨져"):
             self.assertTrue(urgent.OFF_LIMITS.search(t), t)
         for t in ("[속보] 내년 1월1일부터 혼인신고하면 100만원", "[속보] 로또 1255회 1등 14명", "티모시샬라메 한국 의상 표절 논란",
-                  "[속보] 한의원 다이어트약 전량 회수", "한국정부, 내년부터 배달비 상한", "대선배 앞에서 무릎 꿇은 신인", "시신경 살리는 수술", "현장관계자의 증언"):
+                  "[속보] 한의원 다이어트약 전량 회수", "한국정부, 내년부터 배달비 상한", "소아과의원 오픈런", "대선배 앞에서 무릎 꿇은 신인", "시신경 살리는 수술", "현장관계자의 증언"):
             self.assertFalse(urgent.OFF_LIMITS.search(t), t)
 
     def test_detect_drops_them(self):

@@ -160,7 +160,9 @@ def _check_visual(i: int, v: dict) -> list[str]:
         if typ in ("illust", "crowd") and not (any(str(x).strip() for x in q) if isinstance(q, list) else str(q).strip()):
             p.append(f"{tag}: {typ} needs q (いらすとや search words in Japanese, or a list of alternatives)")
         qs = q if isinstance(q, list) else [q]
-        bad = [w for w in JP_ONLY_WORDS for x in qs if w in str(x)]
+        # a sheet number hides the word: look at the drawing's title
+        names = [(illust.matches(str(x)) or [(0, "", "")])[0][1] if illust.PIC_ID.fullmatch(str(x)) else str(x) for x in qs]
+        bad = [w for w in JP_ONLY_WORDS for x in names if w in x]
         if typ in ("illust", "crowd") and bad:
             p.append(f"{tag}: q has {sorted(set(bad))} - いらすとや draws these as Japan; this story is not set in Japan, so show the place with text/emoji instead")
         if typ in PROPS:
