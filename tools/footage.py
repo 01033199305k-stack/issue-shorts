@@ -12,7 +12,7 @@ pipeline/render.py uses exactly those (ROUTINE 후보 화면 보기).
 '기름값' over a US pump priced per gallon, '배달앱' over a Facebook login.
 2026-12-24: the drawings were just as blind - スマートフォン came back as a phone-shaped cushion, 弁当 as a shop with
 a Japanese sign - and 118 of the last 319 scenes went out as a drawing. They get their own sheets (drawings_<n>.jpg),
-and the chosen numbers become the item's q: "q": ["il3f2a1b9c", "il13701b9a"].
+and the chosen numbers become the item's q: "q": ["il6df64181", "ildb3b6fda"].
 """
 import io
 import json

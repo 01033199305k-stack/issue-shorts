@@ -506,7 +506,7 @@ def lint(script: dict) -> list[str]:
     blind = sorted({i for i, q in drawn if not illust.PIC_ID.fullmatch(q)})
     if blind and "그림후보: 못 봄" not in str(script.get("brief", "")):
         p.append(f"segments {blind}: drawings nobody looked at - send their words as \"illust\" to the footage workflow, open "
-                 "drawings_*.jpg and write the numbers that show the sentence as q, no words ([\"il3f2a1b9c\", \"il13701b9a\"]); none fits: "
+                 "drawings_*.jpg and write the numbers that show the sentence as q, no words ([\"il6df64181\", \"ildb3b6fda\"]); none fits: "
                  "new words once, then an emoji instead (ROUTINE 후보 화면 보기)")
     if (lost := [q for _, q in drawn if illust.PIC_ID.fullmatch(q) and not illust.matches(q)]):
         p.append(f"no drawing is numbered {lost} - copy the number from drawings_*.jpg / candidates.json")
