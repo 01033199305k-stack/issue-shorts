@@ -10,6 +10,7 @@ import re
 from pathlib import Path
 import sys
 
+import illust   # standard library only, like this file
 import reader
 
 SFX = ["none", "whoosh", "dudung", "punch", "exclaim", "stamp", "question", "absurd"]
@@ -486,6 +487,18 @@ def lint(script: dict) -> list[str]:
     if unseen and "화면후보: 못 봄" not in str(script.get("brief", "")):
         p.append(f"segments {unseen}: footage nobody looked at - run the footage workflow, open its sheet and write the ids that "
                  "show the sentence in \"pick\" ([] when none does) (ROUTINE 후보 화면 보기)")
+    # 2026-12-24: the same for the drawings - スマートフォン came back as a cushion, 弁当 as a shop with a Japanese sign.
+    # Only scenes whose drawing can reach the screen (a muse scene falls back to it when Muse never answers).
+    drawn = [(i, str(q[0] if isinstance(q := it["q"], list) else q).strip())
+             for i, (s, m) in enumerate(zip(segs_, media)) if not m
+             for it in (s.get("visual") or {}).get("items", []) if it.get("type") in ("illust", "crowd") and it.get("q")]
+    blind = sorted({i for i, q in drawn if not illust.PIC_ID.fullmatch(q)})
+    if blind and "그림후보: 못 봄" not in str(script.get("brief", "")):
+        p.append(f"segments {blind}: drawings nobody looked at - send their words as \"illust\" to the footage workflow, open "
+                 "drawings_*.jpg and put the number that shows the sentence first in q ([\"il3f2a1b9c\", \"弁当\"]); none fits: "
+                 "new words once, then an emoji instead (ROUTINE 후보 화면 보기)")
+    if (lost := [q for _, q in drawn if illust.PIC_ID.fullmatch(q) and not illust.matches(q)]):
+        p.append(f"no drawing is numbered {lost} - copy the number from drawings_*.jpg / candidates.json")
     picked = [x for s in segs_ for x in (s.get("visual") or {}).get("pick") or []]
     if len(picked) != len(set(picked)):
         p.append("the same clip is picked for two scenes - each clip is shown once a video")

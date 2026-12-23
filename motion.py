@@ -948,6 +948,31 @@ def _unstack(data, floor) -> None:
         placed.append(d)
 
 
+def _beside_paper(parts, data, pics, floor) -> None:
+    """The person next to a paper/price card stands in the free strip on its right. 2026-12-24: at their usual corner the
+    card covered most of a slim figure (변호사 답장: an ear and an arm) and cut a face in half (한 건 값: 고개 숙인 기사)."""
+    import re as _re
+    card = next((d for d in data if d["type"] in ("doc", "sms", "price")), None)
+    j = next((j for j in pics if data[j]["type"] == "illust"), None)
+    if not card or j is None:
+        return
+    d, edge = data[j], card["x"] + card["w"] / 2
+    strip = W - 12 - edge
+    if strip < 120:   # nowhere to stand
+        return
+    k = min(1.0, strip / (0.82 * d["w"]))   # at most ~a fifth goes behind the card
+    if k * d["h"] < 200:   # a wide group would be a row of specks: the paper alone, in the middle
+        del parts[j], data[j]
+        pics.clear()   # its indexes no longer match, and a paper scene has no other picture
+        card["x"] = W / 2
+        return
+    if k < 1:
+        d["w"], d["h"] = int(d["w"] * k), int(d["h"] * k)
+        parts[j] = _re.sub(r"width:\d+px;height:\d+px", f"width:{d['w']}px;height:{d['h']}px", parts[j], count=1)
+    d["x"] = min(edge + d["w"] / 2 + 10, W - 12 - d["w"] / 2)
+    d["y"] = floor + 0.15 * d["h"] - d["h"] / 2   # the caption box may cover the feet, not the body
+
+
 def _separate(parts, data, pics, floor, pfloor=None) -> None:
     """A picture must not sit under the words above it: when text items overlap it by
     more than ~12% of their height, move the picture below all of them (shrinking an
@@ -1303,6 +1328,7 @@ def build(segments, visuals, times, cues, title, credit, picker, font_path, clip
             d["x"] = min(max(d["x"], d["w"] / 2 + margin), W - d["w"] / 2 - margin) if d["w"] < W - 2 * margin else W / 2
             data.append(d)
         _unstack(data, floor)
+        _beside_paper(parts, data, pics, floor)
         if not place:   # standing people are anchored to the bottom edge on purpose
             _separate(parts, data, pics, floor, pfloor)
         clip = clips[i] if i < len(clips) else None
@@ -1321,6 +1347,9 @@ def build(segments, visuals, times, cues, title, credit, picker, font_path, clip
         focus = [round(hero["x"]), round(min(hero["y"], 600))] if hero else [540, 430]
         if clip:   # the footage is the picture: punch into its middle
             focus = [540, 430]
+        elif hero and cam_mode == "punch":   # 2026-12-24: 1.3x around a big picture's middle pushed its head out of the
+            top = hero["y"] - hero["h"] / 2      # panel (놀란 남자, 100 이모지) - grow it from the top edge down instead
+            focus[1] = round(max(0, min(focus[1], (1.3 * top - 8) / 0.3)))
         # 2026-10-24 (사용자: "사진이 움직이는 표현 좋은데 왜 안 따라 하지?"): @군림보 moves the picture in 10-11 of
         # 11-17 scenes (zoom up to 7-12 %/s, pans), ours in 3-4 (2-3 %/s). Every scene now pushes in or pulls out
         # while it pans, by turns; the place photo slides half as far as the people (parallax); a lone picture drifts
