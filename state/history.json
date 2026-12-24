@@ -15897,5 +15897,80 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-24_1800_gravity-4000-next-morning/video.mp4"
   },
   "seconds": 1677
+ },
+ {
+  "key": "2026-12-25-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-25T07:00:00+09:00",
+  "started": "2026-12-25T04:22:28.484914+09:00",
+  "sound_qa": {
+   "lufs": -14.0,
+   "true_peak": -1.2,
+   "lra": 2.6,
+   "cuts": 22,
+   "cut_hit_100ms": 1.0,
+   "cuts_without_sound": [],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 1.71,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-214888/",
+   "https://pixabay.com/videos/id-45985/",
+   "https://pixabay.com/photos/chairs-conference-room-contemporary-2181980/",
+   "https://pixabay.com/videos/id-209575/",
+   "https://pixabay.com/videos/id-21985/"
+  ],
+  "cc_clips": [],
+  "duration": 24.87,
+  "matches": [
+   1.0,
+   0.97,
+   0.97,
+   0.94,
+   0.95,
+   0.95,
+   0.97,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sfx": 10,
+  "illustrations": 9,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "147대 1 뚫고도 신입이 안 가겠다는 회사 #shorts",
+  "source_post": "https://n.news.naver.com/article/008/0005459958",
+  "facts_used": [
+   "경영직렬 1914명 지원 147대 1, 13명 중 3명 입사 포기·10명 확보, 28일 입사 예정, 23일 세종 이전 공식화 — 머니투데이 2026-12-24 https://n.news.naver.com/article/008/0005459958",
+   "33명 최종 합격 통지 뒤 6명 포기, 경영 13명 중 3명, 결국 10명 채용, 1914명 147대 1 — 매일경제 2026-12-24 https://n.news.naver.com/article/009/0005782537",
+   "신입 35명 중 6명 입사 포기(노조), 23일 제2차 공공기관 이전 발표에서 세종 이전 — 서울경제 https://n.news.naver.com/article/011/0004696426 , 파이낸셜뉴스 https://n.news.naver.com/article/014/0005624574",
+   "캠코·주택금융공사(부산)·신용보증기금(대구) 다니다 서울로 돌아오려고 예보 신입으로 다시 들어온 직원들 — 머니투데이 예보 관계자 발언, 위키트리 2026-12-24 https://www.wikitree.co.kr/articles/1186191"
+  ],
+  "slug": "2026-12-25_0700_kdic-147-to-1-sejong",
+  "late": false,
+  "video_id": "JmvUjZqDHFA",
+  "url": "https://youtube.com/shorts/JmvUjZqDHFA",
+  "privacy": "private",
+  "scheduled_for": "2026-12-24T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2d766117c09749fe183d02",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-24T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-25_0700_kdic-147-to-1-sejong/video.mp4"
+  },
+  "seconds": 1391
  }
 ]
