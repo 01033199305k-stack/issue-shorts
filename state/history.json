@@ -15734,5 +15734,92 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-24_0700_wedding-gift-group-text/video.mp4"
   },
   "seconds": 1372
+ },
+ {
+  "key": "2026-12-24-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-24T12:00:00+09:00",
+  "started": "2026-12-24T09:23:44.300751+09:00",
+  "sound_qa": {
+   "lufs": -14.7,
+   "true_peak": -1.4,
+   "lra": 1.6,
+   "cuts": 18,
+   "cut_hit_100ms": 0.778,
+   "cuts_without_sound": [
+    2.3,
+    18.133
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 3.27,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-131033/",
+   "https://pixabay.com/photos/scale-diet-health-tape-weight-403585/",
+   "https://pixabay.com/videos/id-95227/",
+   "https://pixabay.com/videos/id-57844/",
+   "https://pixabay.com/photos/parking-lot-underground-garage-6538926/",
+   "https://pixabay.com/videos/id-19167/"
+  ],
+  "cc_clips": [],
+  "duration": 25.18,
+  "matches": [
+   1.0,
+   0.94,
+   0.94,
+   0.99,
+   0.99,
+   0.97,
+   1.0,
+   1.0,
+   1.0,
+   0.97,
+   0.97,
+   1.0
+  ],
+  "sfx": 10,
+  "illustrations": 9,
+  "cuts": 12,
+  "layout_issues": [
+   {
+    "t": 18.93,
+    "kind": "cut",
+    "msg": "paper 15px past the panel edge",
+    "text": "보도 내용",
+    "seen": 1
+   }
+  ],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "결국 홍윤화 앞에서 열렸다는 주차 차단기 #shorts",
+  "source_post": "https://www.insight.co.kr/news/587210",
+  "facts_used": [
+   "12/22 강재준·이은형 유튜브 '기유TV'에 홍윤화 게스트 출연, 아파트 주차 차단기가 실제로 열린 적 있다고 말함 — 스타뉴스 https://www.starnewskorea.com/star/2026/12/23/2026122315313267151 , 마이데일리 https://www.mydaily.co.kr/page/view/2026122308340507663 , 일간스포츠 https://isplus.com/article/view/isp202612230051",
+   "오토바이를 타고 지나가던 중이었다 — 마이데일리(위), 인사이트 https://www.insight.co.kr/news/587210 , 뉴스엔 https://m.newsen.com/news_view.php?uid=202612231632202110",
+   "사람들에게 웃으며 말했더니 '에이 설마' 반응, 신기루가 '나도 나도' — 스타뉴스·마이데일리",
+   "신기루도 홍윤화가 사는 같은 아파트에서 비슷한 일을 겪음 — 마이데일리",
+   "40kg 감량 후 요요 — 스타뉴스·마이데일리·뉴스엔",
+   "차량 감지 루프 코일은 차체 금속이 자기장을 바꾸는 것으로 감지, 보행자 등 비금속은 거의 못 잡음 — arXiv 건널목 장애물 감지 서베이 https://arxiv.org/pdf/2602.01974 , Banner 차량 감지 https://www.bannerengineering.com/kr/ko/solutions/vehicle-detection/traffic-parking-tolls.html , 특허 US3984764"
+  ],
+  "slug": "2026-12-24_1200_hong-yunhwa-parking-gate-motorbike",
+  "held_for_layout": true,
+  "late": true,
+  "video_id": "nUHtUT2B8qg",
+  "url": "https://youtube.com/shorts/nUHtUT2B8qg",
+  "privacy": "private",
+  "scheduled_for": null,
+  "tiktok": {
+   "skipped": "화면 검수에 걸림 - 틱톡은 올리지 않음"
+  },
+  "seconds": 1105
  }
 ]
