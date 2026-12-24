@@ -1,18 +1,13 @@
 {
- "detected_at": "2026-12-24T15:12+09:00",
+ "detected_at": "2026-12-24T17:46+09:00",
  "candidates": [
   {
-   "kind": "community",
-   "title": "[미갤] 윤카 여론조사 건 무죄 확정",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494302&_dcbest=1&page=1",
-   "board": "디시 실베",
-   "why": "커뮤니티 2곳 동시 화제 + 기사화(KBS)",
-   "news": [
-    {
-     "url": "https://n.news.naver.com/article/056/0012319688",
-     "headline": "‘명태균 여론조사’ 윤석열 무죄 확정"
-    }
-   ]
+   "kind": "news",
+   "title": "[속보]김민웅 “대학생, 반지성 극치…파시즘 등장 예고”",
+   "url": "https://n.news.naver.com/article/021/0002842469",
+   "press": "문화일보",
+   "why": "[속보] 기사",
+   "related": []
   }
  ]
 }
