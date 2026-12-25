@@ -16125,5 +16125,85 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-25_1800_taipei-marathon-half-chip/video.mp4"
   },
   "seconds": 1285
+ },
+ {
+  "key": "2026-12-26-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-26T07:00:00+09:00",
+  "started": "2026-12-26T04:24:16.374059+09:00",
+  "sound_qa": {
+   "lufs": -14.5,
+   "true_peak": -1.4,
+   "lra": 1.6,
+   "cuts": 20,
+   "cut_hit_100ms": 0.75,
+   "cuts_without_sound": [
+    2.167,
+    20.267,
+    24.133
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.49,
+   "air_s": 0.26,
+   "flaws": [
+    "5:abrupt"
+   ]
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-73196/",
+   "https://pixabay.com/photos/dwaeji-gukbap-korean-cuisine-soup-10220566/",
+   "https://pixabay.com/videos/id-33262/",
+   "https://pixabay.com/videos/id-6410/",
+   "https://pixabay.com/photos/clock-yellow-pointer-background-4571957/",
+   "https://pixabay.com/photos/korean-ttukbaegi-cheonggukjang-7644353/"
+  ],
+  "cc_clips": [],
+  "duration": 24.24,
+  "matches": [
+   1.0,
+   0.99,
+   0.98,
+   0.98,
+   1.0,
+   1.0,
+   1.0,
+   0.96,
+   0.96,
+   1.0,
+   1.0
+  ],
+  "sfx": 9,
+  "illustrations": 9,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "배달기사가 쓰지도 않고 간직한다는 식권 #shorts",
+  "source_post": "https://www.wikitree.co.kr/articles/1185979",
+  "facts_used": [
+   "서울 중구 소고깃집, 조리 대기 중 배달 기사 A씨에게 사장이 식권, 대기 약 3분, \"기사님, 우리 집은 브레이크 타임이 없으니까 손님 없는 시간에 아무 때나 오셔서 한 그릇 드시고 가셔\", 식권 문구 '1만 4000원 한우국밥'·'배달 파트너님 식권'·'픽업 대기 시간 양해 바랍니다', 하루 한 끼만 먹어 방문할 일 없음, 조끼 안에 넣음, \"사장님께 쿠폰을 다시 돌려드릴까도 고민했지만, 건네주신 그 한마디가 너무 따스해서 소중히 간직하려 한다\" — 위키트리 2026-12-24 https://www.wikitree.co.kr/articles/1185979",
+   "소고깃집 사장이 배달 기사에게 식권 한 장, 쉬는 시간이 없으니 손님 없을 때 언제든 와서 식사하라는 말 — SBS 2026-12-25 '손난로보다 따뜻한 마음…기사 울린 식권 한 장' https://news.nate.com/view/20261225n02540"
+  ],
+  "slug": "2026-12-26_0700_delivery-rider-meal-ticket",
+  "late": false,
+  "video_id": "PUYt5cDZBqE",
+  "url": "https://youtube.com/shorts/PUYt5cDZBqE",
+  "privacy": "private",
+  "scheduled_for": "2026-12-25T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2ec6e16a8dfd2bf7e862fc",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-25T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-26_0700_delivery-rider-meal-ticket/video.mp4"
+  },
+  "seconds": 1027
  }
 ]
