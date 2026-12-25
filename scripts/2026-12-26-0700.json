@@ -1,0 +1,421 @@
+{
+ "segments": [
+  {
+   "text": "배달기사가 쓰지도 않고 간직한다는 식권",
+   "say": "배달기사가 쓰지도 않고 간직한다는 식권",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "배달기사가 쓰지도 않고\n간직한다는 식권",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "dudung",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "소고깃집 사장님이 배달기사한테 식권을 줬음.",
+   "say": "소고깃집 사장님이 배달기사한테 식권을 줬음.",
+   "visual": {
+    "bg": "restaurant",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ild341833d",
+       "ilf4f498fa"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎫",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "korean bbq grill",
+     "beef grill restaurant",
+     "meat grill"
+    ],
+    "pick": [
+     "pb73196",
+     "pb180295",
+     "pb227108"
+    ]
+   },
+   "muse": {
+    "kind": "video",
+    "character": "Korean woman in her 50s with short permed black hair, wearing a navy apron over a white shirt",
+    "prompt": "photorealistic medium shot, a Korean woman in her 50s with short permed black hair, wearing a navy apron over a white shirt smiles and hands a small paper meal ticket to a Korean man in his 40s wearing a dark padded delivery vest over a grey hoodie, black cap who waits by the counter of a busy Korean beef soup restaurant, warm evening light, steam in the background, face in the upper third of the frame, hands and the key prop at chest height, slow push-in, no text, no logo"
+   },
+   "sfx": "whoosh",
+   "tone": "뜻밖이라는 듯 눈을 동그랗게 뜨며 반갑게"
+  },
+  {
+   "text": "한우국밥 식권인데,",
+   "say": "한우국밥 식권인데,",
+   "join": true,
+   "visual": {
+    "bg": "restaurant",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilc9a6f65d",
+       "ile03d8738"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍲",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "gukbap",
+     "bone broth"
+    ],
+    "pick": [
+     "pbi10220566",
+     "pbi460010"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "‘픽업 대기 시간 양해 바랍니다’라고 찍혀 있었음.",
+   "say": "픽업 대기 시간 양해 바랍니다라고 찍혀 있었음.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "식권",
+      "lines": [
+       "배달 파트너님 식권",
+       "픽업 대기 시간",
+       "양해 바랍니다"
+      ],
+      "mark": 1
+     },
+     {
+      "type": "illust",
+      "q": [
+       "ild7d05a97"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "cam": "push"
+   },
+   "sfx": "stamp"
+  },
+  {
+   "text": "기사들 주려고 따로 만든 거임.",
+   "say": "기사들 주려고 따로 만든 거임.",
+   "visual": {
+    "bg": "restaurant",
+    "tr": "whoosh",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il67e0a7c2"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🛵",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "restaurant kitchen",
+     "restaurant interior"
+    ],
+    "pick": [
+     "pb33262",
+     "pb227134"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "아무 때나 와서 한 그릇 먹고 가라면서.",
+   "say": "아무 때나 와서 한 그릇 먹고 가라면서.",
+   "visual": {
+    "bg": "restaurant",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilf4f498fa",
+       "ild341833d"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🥄",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "restaurant interior",
+     "restaurant kitchen"
+    ],
+    "pick": [
+     "pb6410",
+     "pb202004"
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "정 많은 이웃 아주머니 말 전하듯 푸근하게"
+  },
+  {
+   "text": "근데 그날 기다린 건 고작 3분이었음.",
+   "say": "근데 그날 기다린 건 고작 삼 분이었음.",
+   "cap": "hit",
+   "visual": {
+    "bg": "white",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il2ddc918d"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "⏱️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "shake"
+     }
+    ],
+    "pic": [
+     "wall clock",
+     "clock"
+    ],
+    "pick": [
+     "pbi4571957",
+     "pbi2116007"
+    ],
+    "cam": "punch"
+   },
+   "sfx": "punch",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서"
+  },
+  {
+   "text": "게다가 기사는 하루 한 끼만 먹어서 쓸 일도 없다는데,",
+   "say": "게다가 기사는 하루 한 끼만 먹어서 쓸 일도 없다는데,",
+   "join": true,
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il10a1a3bc",
+       "il7d7e866e"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍚",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "돌려드릴까 하다가 조끼 안에 넣었다고.",
+   "say": "돌려드릴까 하다가 조끼 안에 넣었다고.",
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il80e83d80",
+       "il3f1b853e"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎫",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "muse": {
+    "kind": "video",
+    "character": "Korean man in his 40s wearing a dark padded delivery vest over a grey hoodie, black cap",
+    "prompt": "photorealistic close medium shot, a Korean man in his 40s wearing a dark padded delivery vest over a grey hoodie, black cap standing next to his scooter on a Korean city street at night looks at a small paper meal ticket for a moment, then gently folds it and tucks it into the inner pocket of his vest, soft street light, face in the upper third of the frame, hands and the key prop at chest height, handheld slight drift, no text, no logo"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "“그 한마디가 너무 따스해서”",
+   "say": "그 한마디가 너무 따스해서",
+   "cap": "quote",
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il67e0a7c2"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💛",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "sparkle"
+     }
+    ]
+   },
+   "sfx": "none",
+   "tone": "뭉클해서 목이 살짝 메듯 다정하게, 말끝은 분명하게"
+  },
+  {
+   "text": "3분 기다리고 국밥 한 그릇임.",
+   "say": "삼 분 기다리고 국밥 한 그릇임.",
+   "cap": "react",
+   "visual": {
+    "bg": "restaurant",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il264eb2b4",
+       "il50bc268d"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "🎫",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "stew bowl",
+     "hot soup"
+    ],
+    "pick": [
+     "pbi7644353"
+    ],
+    "cam": "pull"
+   },
+   "sfx": "none",
+   "tone": "기분 좋게 피식 웃으며 짧고 힘 있게"
+  }
+ ],
+ "skip": false,
+ "skip_reason": "",
+ "slug": "delivery-rider-meal-ticket",
+ "credit": "",
+ "title_lines": [
+  "배달기사가 쓰지도 않고",
+  "간직한다는 식권"
+ ],
+ "youtube": {
+  "title": "배달기사가 쓰지도 않고 간직한다는 식권 #shorts",
+  "description": "서울 한 소고깃집 사장님이 음식 기다리는 배달기사에게 한우국밥 식권을 건넸습니다.\n식권엔 '픽업 대기 시간 양해 바랍니다'라는 문구가 찍혀 있었다고 합니다.\n그날 기다린 시간은 고작 3분, 하루 한 끼만 먹는 기사는 쓸 일도 없었지만 식권을 간직하기로 했다고 합니다.\n\n※ AI 음성으로 제작했습니다.\n#배달기사 #식권 #사장님 #국밥 #훈훈 #shorts",
+  "tags": [
+   "배달기사",
+   "배달 라이더",
+   "식권",
+   "소고깃집",
+   "사장님",
+   "한우국밥",
+   "훈훈한 사연",
+   "썰가챠"
+  ]
+ },
+ "source_post": "https://www.wikitree.co.kr/articles/1185979",
+ "facts_used": [
+  "서울 중구 소고깃집, 조리 대기 중 배달 기사 A씨에게 사장이 식권, 대기 약 3분, \"기사님, 우리 집은 브레이크 타임이 없으니까 손님 없는 시간에 아무 때나 오셔서 한 그릇 드시고 가셔\", 식권 문구 '1만 4000원 한우국밥'·'배달 파트너님 식권'·'픽업 대기 시간 양해 바랍니다', 하루 한 끼만 먹어 방문할 일 없음, 조끼 안에 넣음, \"사장님께 쿠폰을 다시 돌려드릴까도 고민했지만, 건네주신 그 한마디가 너무 따스해서 소중히 간직하려 한다\" — 위키트리 2026-12-24 https://www.wikitree.co.kr/articles/1185979",
+  "소고깃집 사장이 배달 기사에게 식권 한 장, 쉬는 시간이 없으니 손님 없을 때 언제든 와서 식사하라는 말 — SBS 2026-12-25 '손난로보다 따뜻한 마음…기사 울린 식권 한 장' https://news.nate.com/view/20261225n02540"
+ ],
+ "brief": "점수표: 소고깃집 배달기사 전용 식권(이게됨3·궁금증4·감정8·대상5·판정3=23, 화제 가산 없음) / 공공기물 청소 민원신고(더쿠558·디시 동시, 본문 사진 8장 못 읽음·주인공과 나라 확인 안 됨·기사 없음 → 탈락) / 현우진 'AI 대체' 조언(디시 실베, 기사 확인 안 됨·수능 연기 대통령 결단 발언이 얽힘) / 리사 집 3채(구글 1000+, 연예인 재산·10~20대) / 해리포터 드라마 새 스네이프(더쿠 809·634, 캐스팅 인종 논쟁으로 번지는 각도뿐)\n화제: 없음 — 뜨거운 것 5개: ①공공기물 청소 민원신고(더쿠·디시 동시) 본문 사진을 못 읽었고 기사도 없어 누가·어느 나라인지 확인 불가(12/20 1번) ②해리포터 드라마 스네이프(더쿠·디시) 반응의 중심이 배우 인종 캐스팅 논쟁이라 특정 집단 각도 ③리사 집 3채(구글 1000+) 연예인 재산·사생활 ④시가총액·앤트로픽 상장(구글 1000+) 주가 ⑤아이유 선결제 악플(news_hot·디시 261) 정치 성향 다툼이 중심. 12/26 하루 중 '화제: 없음' 첫 편\n레인: 사건 — 07시 사건 레인. 12/08 규칙 2(배달 기사·자영업 가게 손님, 30~50대 남성이 자기 일로 겪는 것)\n소재형: 이야기 (답: 기사가 기다린 건 고작 3분이었고 하루 한 끼라 쓸 일도 없지만, 사장님 한마디가 따스해서 식권을 조끼 안에 간직함)\n유행: 크리스마스 (커뮤니티 동시 단어 — 12/24·25 성탄 무렵 퍼진 따뜻한 사연). 해리포터·AI·조희대는 이 회차에 못 씀\n구조: 시작=소고깃집 사장님이 배달기사한테 식권을 줌 / 커짐=한우국밥 식권→'픽업 대기 시간 양해 바랍니다' 문구→기사 전용으로 따로 만든 것→아무 때나 와서 먹고 가라는 말 / 뒤집힘=그날 기다린 건 고작 3분 / 정체=하루 한 끼만 먹어 쓸 일도 없는 식권 / 그 뒤=돌려줄까 하다 조끼 안에 넣음, \"그 한마디가 너무 따스해서\"\n댓글: 2개 인용 (위키트리 12/24 — 기사 A씨 글 \"건네주신 그 한마디가 너무 따스해서\", 사장 말 \"아무 때나 오셔서 한 그릇 드시고 가셔\"는 내레이션으로 풀어 씀). 누리꾼 반응 \"배달 파트너님 식권을 따로 제작해 둔 마음씀씀이부터 대단하다\" 등은 길이 때문에 안 씀\n첫장면: 사람 (식권을 건네는 사장님)\n훅 3안: '배달기사가 쓰지도 않고 간직한다는 식권' / '소고깃집이 배달기사한테만 준 식권' / '3분 기다린 배달기사가 받은 식권' → 3안은 반전(3분)을 미리 말함, 2안은 답이 없음. 1안은 '왜 안 쓰고 간직하지?'가 남고 끝에서 회수됨. 1번은 제목보다 한 발 나간 행동(사장님이 줬음)\n이해검사: 서울 한 소고깃집 사장님이 음식 기다리는 배달기사들 주려고 '픽업 대기 시간 양해 바랍니다'라고 찍은 한우국밥 식권을 따로 만들어 줬는데, 그 기사는 3분밖에 안 기다렸고 하루 한 끼라 쓸 일도 없지만 사장님 한마디가 따스해서 돌려주지 않고 조끼 안에 간직했다\n낯선독자: 1차 7.5 통과 (모른 줄: 9 누구 말인지, 6 '그날')\n본문: 위키트리 2026-12-24 08:39 용현지 기자 WebFetch 로 본문 읽음. SBS 2026-12-25 08:02 '기사 울린 식권 한 장'(네이트) — 본문 인코딩이 깨져 제목·요약(소고깃집 사장이 배달 기사에게 식권, 쉬는 시간 없으니 손님 없을 때 언제든 와서 식사)만 확인\n확인된 사실(두 곳): 서울 중구 소고깃집 / 사장이 배달 기사에게 식권 한 장 / 브레이크 타임 없으니 손님 없을 때 아무 때나 와서 먹으라는 말 (위키트리·SBS)\n한 곳뿐인 것(위키트리, 기사 A씨 SNS 글): 식권 문구 '1만 4000원 한우국밥'·'배달 파트너님 식권'·'픽업 대기 시간 양해 바랍니다' / 대기 시간 약 3분 / 하루 한 끼만 먹어 갈 일 없음 / 조끼 안에 넣고 간직, \"그 한마디가 너무 따스해서\" — 글쓴이 말로 전하므로 '~했다고'로 닫음\n주의: 가게 이름·기사 신상 없음. 사장은 '여자 사장님'이라 그림·muse 도 여성. 여름 얼음물 목격담은 곁가지라 뺌\n증거: doc 식권 소품(문구는 위키트리 보도 그대로)\n그림대조: 완료 — 1 사장님(앞치마 여성 점원)+고깃집 불판, 2 국밥 뚝배기 사진, 3 식권 doc+고개 숙인 점원(양해 바랍니다), 4 배달 오토바이 그림+가게 주방, 5 손짓하는 앞치마 여성+식당 안, 6 초시계·벽시계, 7 밥 먹는 남성, 8 주머니·조끼, 9 배달 기사, 10 밥과 찌개\n화면후보: 봄 (footage 2026-12-26-0700-191718, -191828). 배달 오토바이·밤거리 스톡은 전부 베트남·태국·유럽 거리라 안 고름 → 4·7·9는 그림. 국밥 사진은 2차 'gukbap' 에서 한국 뚝배기 고름\n그림후보: 봄 (drawings_1~3). 우편 마크 〒 달린 배달 오토바이 그림은 뺌\n화면점검: 1 (사장님이 배달기사에게 식권을 건네는 장면 — 폴백은 고기 굽는 불판·일본 점원 그림이라 '누가 누구에게 무엇을'이 안 보임), 8 (기사가 식권을 조끼 안주머니에 넣는 장면 — 폴백이 주머니·낚시 조끼 그림뿐) / 나머지는 소품·음식 사진·시계·식당 화면이라 문장 그대로 보임",
+ "reader": {
+  "score": 7.5,
+  "story": "소고깃집 사장님이 '픽업 대기 시간 양해 바랍니다'라고 찍힌 한우국밥 식권을 기사용으로 따로 만들어 배달기사에게 줬다. 기사는 그날 3분밖에 안 기다렸고 하루 한 끼만 먹어 쓸 일도 없지만, 돌려줄까 하다가 조끼 안에 넣어 간직했다. 기사가 누구인지, 나중에 식권을 썼는지는 안 나옴.",
+  "lost": [
+   {
+    "line": 9,
+    "why": "누구 말인지 모름 (기사 말인지, '그 한마디'가 3번 줄인지 5번 줄인지 말해 주지 않음)"
+   },
+   {
+    "line": 6,
+    "why": "앞줄과 안 이어짐 ('그날'이 어느 날인지, 식권 받은 날인지 말해 주지 않음)"
+   }
+  ],
+  "words": "692edb60de",
+  "scores": [
+   7.5
+  ]
+ }
+}
