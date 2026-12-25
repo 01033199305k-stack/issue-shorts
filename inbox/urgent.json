@@ -1,13 +1,29 @@
 {
- "detected_at": "2026-12-24T17:46+09:00",
+ "detected_at": "2026-12-25T15:13+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보]김민웅 “대학생, 반지성 극치…파시즘 등장 예고”",
-   "url": "https://n.news.naver.com/article/021/0002842469",
-   "press": "문화일보",
-   "why": "[속보] 기사",
-   "related": []
+   "title": "‘유승민 딸’ 유담 교수채용 논란 후폭풍…인천대 학생들 반발",
+   "url": "https://n.news.naver.com/article/016/0002741629",
+   "press": "헤럴드경제",
+   "why": "언론사 4곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "연합뉴스TV",
+     "title": "'유승민 딸 채용 특혜 논란' 후폭풍…인천대, 28일 학생총회 안건 상정",
+     "url": "https://n.news.naver.com/article/422/0000939710"
+    },
+    {
+     "press": "아시아경제",
+     "title": "\"내 딸이 지원했어\"…미리 심사결과 받은 유담 교수직 유지에 학생들 반발",
+     "url": "https://n.news.naver.com/article/277/0005861011"
+    },
+    {
+     "press": "강원일보",
+     "title": "[속보] 유담 교수 특혜 임용 의혹 후폭풍…학생·시민단체 반발 확산",
+     "url": "https://n.news.naver.com/article/087/0001240528"
+    }
+   ]
   }
  ]
 }
