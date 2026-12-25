@@ -16050,5 +16050,80 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-25_1200_dubai-cookie-pistachio-leftover/video.mp4"
   },
   "seconds": 1425
+ },
+ {
+  "key": "2026-12-25-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-25T18:00:00+09:00",
+  "started": "2026-12-25T15:23:01.328784+09:00",
+  "sound_qa": {
+   "lufs": -14.6,
+   "true_peak": -1.3,
+   "lra": 1.8,
+   "cuts": 20,
+   "cut_hit_100ms": 0.8,
+   "cuts_without_sound": [
+    15.6
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.66,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-33783/",
+   "https://pixabay.com/photos/sports-shoe-running-shoe-sports-4542014/",
+   "https://pixabay.com/videos/id-120683/",
+   "https://pixabay.com/videos/id-109801/"
+  ],
+  "cc_clips": [],
+  "duration": 25.19,
+  "matches": [
+   1.0,
+   0.97,
+   0.97,
+   0.97,
+   0.94,
+   0.94,
+   1.0,
+   1.0,
+   0.97,
+   0.94,
+   0.95
+  ],
+  "sfx": 10,
+  "illustrations": 9,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "풀코스 2시간 39분 인증한 러너의 칩 기록 #shorts",
+  "source_post": "https://www.seoul.co.kr/news/international/2026/12/25/20261225500067",
+  "facts_used": [
+   "12/20 타이베이 마라톤 풀코스 신청 후 하프코스 무리 따라 달리다 결승선 부근에서 풀코스로 이동, 2시간 39분대 인증·서브3 배지, 5~40km 계측 지점 10곳 기록 없음, 기록 취소·내년 출전 금지·배지 회수, 사과 — 서울신문 https://www.seoul.co.kr/news/international/2026/12/25/20261225500067",
+   "칩이 출발점과 결승점만 감지, 지인들이 농담으로 받아들일 줄 알았다며 고의 아니라고 해명, 2027 대회 출전 금지 — 아시아경제 https://view.asiae.co.kr/article/2026122513232885994",
+   "대만 보도 대조: TVBS https://news.tvbs.com.tw/sports/4069494 , 미러미디어 https://www.mirrormedia.mg/story/20261222edi094 , 스톰미디어 https://www.storm.mg/article/11193864"
+  ],
+  "slug": "2026-12-25_1800_taipei-marathon-half-chip",
+  "late": false,
+  "video_id": "NiTNivAiFLA",
+  "url": "https://youtube.com/shorts/NiTNivAiFLA",
+  "privacy": "private",
+  "scheduled_for": "2026-12-25T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2e10c86a8dfd2bf7a98b1d",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-25T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-25_1800_taipei-marathon-half-chip/video.mp4"
+  },
+  "seconds": 1285
  }
 ]
