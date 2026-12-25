@@ -15972,5 +15972,83 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-25_0700_kdic-147-to-1-sejong/video.mp4"
   },
   "seconds": 1391
+ },
+ {
+  "key": "2026-12-25-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-25T12:00:00+09:00",
+  "started": "2026-12-25T09:23:31.691083+09:00",
+  "sound_qa": {
+   "lufs": -14.8,
+   "true_peak": -1.4,
+   "lra": 2.3,
+   "cuts": 21,
+   "cut_hit_100ms": 0.905,
+   "cuts_without_sound": [],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.68,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/photos/cookies-baked-goods-chocolate-1372607/",
+   "https://pixabay.com/videos/id-148493/",
+   "https://pixabay.com/photos/pistachios-pistachio-nuts-6776945/",
+   "https://pixabay.com/videos/id-169000/",
+   "https://pixabay.com/videos/id-214736/",
+   "https://pixabay.com/videos/id-210024/"
+  ],
+  "cc_clips": [],
+  "duration": 23.42,
+  "matches": [
+   0.9,
+   0.94,
+   1.0,
+   0.94,
+   0.94,
+   1.0,
+   0.95,
+   0.94,
+   0.94,
+   0.93,
+   1.0
+  ],
+  "sfx": 10,
+  "illustrations": 9,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "사장님들 / 카페에 (55)"
+  ],
+  "title": "이불가게까지 팔던 두쫀쿠 근황 #shorts",
+  "source_post": "https://n.news.naver.com/article/008/0005460206",
+  "facts_used": [
+   "1월 7000원 가격표에도 품귀, 김밥집·김치찌개집·옷 가게·이불 가게도 팔았음, 자영업자 카페 \"2000원에 내놔도 안 팔린다\" \"팔지 못한 재고 폐기로 수백만원을 날렸다\", 피스타치오 1kg 3만원대→최고 15만원대, 중고거래 플랫폼에서 원재료를 매입가보다 싸게 급매, 경험·인증 소비라 반복 구매 안 함 — 머니투데이 2026-12-25 https://n.news.naver.com/article/008/0005460206",
+   "서울 양천구 염창역 인근 이불집 '두바이쫀득쿠키 안에 있어요', 금호동 닭발집, 철물점까지 판매, 탈각 피스타치오 1kg 4만원대→10만원대 — 머니투데이 2026-01-25 https://www.mt.co.kr/living/2026/01/25/2026012016185166968",
+   "시중 두쫀쿠 7000~1만원, 철물점·일식집·이불집까지 탑승, 자영업자 \"두쫀쿠 유행은 고점\" — 한국경제 2026-02-07 https://www.hankyung.com/article/202602044266i",
+   "피스타치오 수입량 2월 731t→7월 54t(92.6%↓), 정일영 의원 \"원재료 대량 확보·무리한 투자 부담\" — MTN 2026-08-23 https://news.mtn.co.kr/news-detail/2026082310220044469"
+  ],
+  "slug": "2026-12-25_1200_dubai-cookie-pistachio-leftover",
+  "late": false,
+  "video_id": "31hpijPyftY",
+  "url": "https://youtube.com/shorts/31hpijPyftY",
+  "privacy": "private",
+  "scheduled_for": "2026-12-25T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2dbd132b0a8710749d9b5a",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-25T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-25_1200_dubai-cookie-pistachio-leftover/video.mp4"
+  },
+  "seconds": 1425
  }
 ]
