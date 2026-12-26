@@ -16283,5 +16283,85 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-26_1200_army-gate-civilian-guard/video.mp4"
   },
   "seconds": 1102
+ },
+ {
+  "key": "2026-12-26-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-26T18:00:00+09:00",
+  "started": "2026-12-26T15:23:51.185370+09:00",
+  "sound_qa": {
+   "lufs": -14.4,
+   "true_peak": -1.2,
+   "lra": 4.1,
+   "cuts": 20,
+   "cut_hit_100ms": 0.75,
+   "cuts_without_sound": [
+    15.333,
+    22.667
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.68,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-992/",
+   "https://pixabay.com/photos/hands-phone-smartphone-electronics-1851218/",
+   "https://pixabay.com/videos/id-234544/",
+   "https://pixabay.com/photos/room-office-modern-lectronic-2559790/"
+  ],
+  "cc_clips": [],
+  "duration": 24.97,
+  "matches": [
+   0.99,
+   0.99,
+   0.99,
+   1.0,
+   1.0,
+   0.9,
+   1.0,
+   0.94,
+   0.94,
+   1.0,
+   1.0,
+   0.97
+  ],
+  "sfx": 10,
+  "illustrations": 11,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "데뷔 / 24년 (55)"
+  ],
+  "title": "차인표가 신인인 줄 알았다는 배우의 정체 #shorts",
+  "source_post": "https://www.xportsnews.com/article/2231121",
+  "facts_used": [
+   "차인표 발언·격려 문자 문장·사과: 엑스포츠뉴스 2026-12-22 https://www.xportsnews.com/article/2231121",
+   "12/22 크로스2 제작보고회, 차인표 '신인인 줄 알았다', 격려 문자: OSEN 2026-12-22 https://www.osen.co.kr/article/G1112926063",
+   "사진 같이 찍자는 말에 '역시 신인이구나', 윤경호 '겸손하게 살려고': 스포츠경향 2026-12-22 https://sports.khan.co.kr/article/202612221236003",
+   "윤경호 2002년 데뷔 24년 차·도깨비 출연, 갑론을박·좋아요: 텐아시아 2026-12-24 https://www.tenasia.co.kr/article/2026122406524"
+  ],
+  "slug": "2026-12-26_1800_cha-inpyo-rookie-text",
+  "late": false,
+  "video_id": "7ollnSddPGE",
+  "url": "https://youtube.com/shorts/7ollnSddPGE",
+  "privacy": "private",
+  "scheduled_for": "2026-12-26T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b2f622673b72b98a4fee78a",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-26T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-26_1800_cha-inpyo-rookie-text/video.mp4"
+  },
+  "seconds": 1202
  }
 ]
