@@ -16522,5 +16522,81 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-27_1200_kim-youngchul-auction-bid-price/video.mp4"
   },
   "seconds": 1502
+ },
+ {
+  "key": "2026-12-27-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-27T18:00:00+09:00",
+  "started": "2026-12-27T15:25:12.505293+09:00",
+  "sound_qa": {
+   "lufs": -14.3,
+   "true_peak": -0.7,
+   "lra": 2.6,
+   "cuts": 20,
+   "cut_hit_100ms": 0.9,
+   "cuts_without_sound": [],
+   "issues": [
+    "순간 최대 -0.7 dBTP (기준 -1 이하)"
+   ]
+  },
+  "voice": {
+   "after_s": 1.94,
+   "air_s": 0.23,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-149679/",
+   "https://pixabay.com/videos/id-79570/",
+   "https://pixabay.com/photos/pasta-italian-cuisine-dish-3547078/",
+   "https://pixabay.com/photos/wallet-empty-poverty-bankrupt-3548021/"
+  ],
+  "cc_clips": [],
+  "duration": 24.64,
+  "matches": [
+   0.95,
+   0.93,
+   0.93,
+   1.0,
+   0.93,
+   0.93,
+   0.99,
+   0.99,
+   1.0,
+   1.0,
+   0.94
+  ],
+  "sfx": 10,
+  "illustrations": 10,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "제값 내면 손해라는 도미노 피자 진짜 가격 #shorts",
+  "source_post": "https://www.dogdrip.net/dogdrip/741620324",
+  "facts_used": [
+   "정가 3만 5,400원(10/12 인상), 화요일 방문포장 회원 40% → 2만 1,240원, 앱 배달 20% 할인 2만 8,320원, 파스타+콜라 1만 800원, 포장+세트 3만 2,040원은 배달가보다 3,720원 더, 배달대행비 부담: 헤럴드경제 2026-12-16 https://www.heraldk.com/article/2026121606460343993",
+   "도미노 10월 12일 평균 4.4% 가격 인상: SBS Biz https://biz.sbs.co.kr/amp/article/20000338970",
+   "도미노 홈페이지 라구 스테이크 피자 L 28,320원 '도미노 회원 기본 혜택 배달가' 표기, 할인 배너 여러 개: 원글 https://www.dogdrip.net/dogdrip/741620324 (더쿠 https://theqoo.net/hot/4444993252 동시 화제)",
+   "12/26~28 매니아 회원 포장 50%: 전자신문 2026-12-23 https://www.etnews.com/20261223000173"
+  ],
+  "slug": "2026-12-27_1800_dominos-pizza-pickup-set-price",
+  "late": false,
+  "video_id": "m03x0zyL9f0",
+  "url": "https://youtube.com/shorts/m03x0zyL9f0",
+  "privacy": "private",
+  "scheduled_for": "2026-12-27T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b30b3947c55a0d3258016be",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-27T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-27_1800_dominos-pizza-pickup-set-price/video.mp4"
+  },
+  "seconds": 1102
  }
 ]
