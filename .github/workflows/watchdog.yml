@@ -31,8 +31,8 @@ jobs:
                       continue
                   key = f"{day}-{s.replace(':', '')}"
                   r = hist.get(key)
-                  if r and (r.get("video_id") or r.get("skipped")):
-                      print("비공개" if r.get("late") else "ok  ", key, "건너뜀: " + r["skipped"] if r.get("skipped") else r.get("url"))
+                  if r and (r.get("video_id") or "skipped" in r):
+                      print("비공개" if r.get("late") else "ok  ", key, "건너뜀: " + r["skipped"] if "skipped" in r else r.get("url"))
                   else:
                       why = "영상 기록 없음 (produce 실행 확인)" if os.path.exists(f"scripts/{key}.json") else "대본 없음 (클라우드 예약 작업 확인)"
                       missing.append(f"{key}: {why}")
