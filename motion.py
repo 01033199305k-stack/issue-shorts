@@ -29,6 +29,7 @@ Story props are drawn here, not searched for: {"type": "doc", "title": "계약�
 import datetime as dt
 import html as _html
 import json
+import math
 import os
 import re
 import subprocess
@@ -1065,6 +1066,25 @@ def _keep_in_frame(data: list, cam: str, focus, kb, zmax) -> None:
         d["y"] = round(max(d["y"], oy + (m - oy) / z + hh), 1)
 
 
+def _paper_in_frame(d: dict, kb: int, floor: float) -> int:
+    """A paper the camera does not zoom into (it lies on footage) stays whole while the scene pushes in and pans; returns
+    the Ken Burns direction to use. 2026-12-24: '보도 내용' on a motorcycle clip lost 28 px of its top edge to the 1.07x
+    push, the layout check held the whole video back as private and the 12시 slot stayed empty."""
+    lean = math.sin(math.radians(3))   # papers lie at -3 deg: the corners swing out
+    hw, hh = d["w"] / 2 + lean * d["h"] / 2, d["h"] / 2 + lean * d["w"] / 2
+    foot = d["h"] / 2 - 100            # the empty foot may go behind the caption box, the last line may not
+    for kb in ((kb, 0) if kb else (0,)):
+        z, ox, oy, pan = _cam_reach("", None, kb, 1.0) if kb else (1.03, 540, 430, 0.0)   # held still, a scene still grows 3 %
+        top = oy + (4 - oy) / z + hh
+        low = oy + (floor + ZOOM_ROOM - oy) / z - foot
+        if top <= low:
+            break
+    d["y"] = round(max(d["y"], min(top, low)), 1)
+    lo_x, hi_x = ox + (4 + pan - ox) / z + hw, ox + (W - 4 - pan - ox) / z - hw
+    d["x"] = round(min(max(d["x"], lo_x), hi_x), 1)
+    return kb
+
+
 def title_size(lines) -> int:
     longest = max(len(l) for l in lines)
     return max(64, min(130, int(1000 / (0.76 * max(1, longest)))))
@@ -1144,7 +1164,6 @@ def _stars(w: int, h: int, d: dict) -> str:
     """Eight sparkle stars around an item with fx 'sparkle' (animated in JS item())."""
     if d["fx"] != "sparkle":
         return ""
-    import math
     out = []
     for m in range(10):
         a = (m / 10 + d["seed"] * .037) * 2 * math.pi
@@ -1382,6 +1401,8 @@ def build(segments, visuals, times, cues, title, credit, picker, font_path, clip
                 cam_mode = ""
                 zmax = 1.0
                 kb = 0
+        if doc and not cam_mode:
+            kb = _paper_in_frame(doc, kb, floor)
         _keep_in_frame(data, cam_mode if cam_mode in CAMS else "", focus, kb, zmax)
         scenes_data.append({"start": st, "end": en, "items": data, "bg": BG.get(bg_key, BG["white"]),
                             "dark": bg_key in ("night", "red") or bool(place), "place": place, "shake": seg.get("sfx") in SHAKE_SFX,
