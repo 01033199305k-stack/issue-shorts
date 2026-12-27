@@ -1,32 +1,67 @@
 {
- "generated_at": "2026-12-27T11:53+09:00",
+ "generated_at": "2026-12-27T15:12+09:00",
  "warnings": [
   "에펨 포텐: HTTPError HTTP Error 430: Unknown",
   "루리웹 베스트: URLError <urlopen error timed out>"
  ],
  "posts": [
   {
-   "title": "[중갤] 동국대도 '탄핵 규탄' 결의…오늘 중고생 '교복행진'",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496011&_dcbest=1&page=1",
-   "views": 2594,
-   "comments": 141,
+   "title": "[미갤] 대한민국 자영업 근황",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496117&_dcbest=1&page=1",
+   "views": 7478,
+   "comments": 266,
    "board": "디시 실베",
    "heat": 0.8979591836734694,
-   "also_on": [],
-   "score": 1.198,
-   "in_news": "연합뉴스TV",
-   "news": [
-    {
-     "url": "https://n.news.naver.com/article/422/0000940035",
-     "headline": "동국대도 '탄핵 규탄' 가결…오늘 중고생 '교복집회'도"
-    }
-   ]
+   "also_on": [
+    "보배드림"
+   ],
+   "score": 1.398,
+   "news": []
   },
   {
-   "title": "[더갤] 이재명이 추진하는 공공기관 지방이전이 개소름인 이유",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495983&_dcbest=1&page=1",
-   "views": 9018,
-   "comments": 408,
+   "title": "19살 대한민국 천재 복서 송세영 근황",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058434",
+   "views": 0,
+   "comments": 32,
+   "board": "보배드림 베스트",
+   "heat": 0.75,
+   "also_on": [
+    "디시"
+   ],
+   "score": 1.25,
+   "news": []
+  },
+  {
+   "title": "너무너무 공감되는 요즘 브랜드 피자들 잘 안시키게 되는 이유 중 하나",
+   "url": "https://www.dogdrip.net/dogdrip/741620324",
+   "votes": 101,
+   "comments": 79,
+   "board": "개드립",
+   "heat": 0.65,
+   "also_on": [
+    "더쿠"
+   ],
+   "score": 1.15,
+   "news": []
+  },
+  {
+   "title": "너무너무 공감되는 요즘 브랜드 피자들 잘 안시키게 되는 이유 중 하나",
+   "url": "https://theqoo.net/hot/4444993252",
+   "views": 37229,
+   "comments": 255,
+   "board": "더쿠 HOT",
+   "heat": 0.6,
+   "also_on": [
+    "개드립"
+   ],
+   "score": 1.1,
+   "news": []
+  },
+  {
+   "title": "[부갤] 이대남 개꼴통세대들이 존나 이해가 안가는점",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496098&_dcbest=1&page=1",
+   "views": 9024,
+   "comments": 672,
    "board": "디시 실베",
    "heat": 1.0,
    "also_on": [],
@@ -36,7 +71,7 @@
   {
    "title": "그 시절, 우리가 사랑했던 디시인사이드...manhwa",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17806&page=1",
-   "views": 152666,
+   "views": 152730,
    "comments": 925,
    "board": "디시 HIT",
    "heat": 1.0,
@@ -45,10 +80,10 @@
    "news": []
   },
   {
-   "title": "강아지 산책한다니까 개 얼겠다라고 한 남자 어때",
-   "url": "https://theqoo.net/hot/4444898192",
-   "views": 69914,
-   "comments": 850,
+   "title": "사람들이 본죽과 이삭토스트에 대해 거의 모르고 있었던 사실........jpg",
+   "url": "https://theqoo.net/hot/4444971472",
+   "views": 67709,
+   "comments": 636,
    "board": "더쿠 HOT",
    "heat": 1.0,
    "also_on": [],
@@ -56,10 +91,10 @@
    "news": []
   },
   {
-   "title": "해외에서 난리 난 대한항공 착륙 영상",
-   "url": "https://www.dogdrip.net/dogdrip/741538493",
-   "votes": 170,
-   "comments": 198,
+   "title": "[단독]\"한은 위치보다 '왜 옮기나'가 중요\"…세계 석학들, 독립성 우려 진단",
+   "url": "https://www.dogdrip.net/dogdrip/741612682",
+   "votes": 100,
+   "comments": 265,
    "board": "개드립",
    "heat": 1.0,
    "also_on": [],
@@ -69,8 +104,8 @@
   {
    "title": "이혼남은 원래 여자를 쉽게보나요?",
    "url": "https://pann.nate.com/talk/375794734",
-   "views": 13507,
-   "comments": 50,
+   "views": 21203,
+   "comments": 71,
    "board": "네이트판",
    "heat": 1.0,
    "also_on": [],
@@ -79,19 +114,19 @@
    "best_comments": [
     {
      "text": "쉽게 요구하는 하룻밤에 응하는 순간부터 본인 스스로 쉬운 여자 취급 받는데 동의한거잖아요 쉬운거 맞는데 어느 포인트가 그렇게…",
-     "likes": 52
+     "likes": 73
     },
     {
      "text": "남자들이 들러붙고 자자니까 본인이 아직도 남자한테 먹히고 인기 많은 것 같음? 그냥 쉬워보이는 여자일 뿐인데ㅋㅋㅋ 이혼했고 애…",
-     "likes": 44
+     "likes": 62
     },
     {
      "text": "이혼남이 여자를 쉽게보는거 아닙니다 이혼남이 이혼녀를 쉽게 본것도 아닙니다 남자가 쉬운여자를 알아보고 쉽게대한것 뿐입니다",
-     "likes": 36
+     "likes": 56
     },
     {
      "text": "그런목적으로 이혼녀만 찾는 남자들 많음. 연애경험이랑 관계경험 많은 미혼여성 보는거랑 또 다른 느낌으로 접근함. 이혼녀는 소위…",
-     "likes": 21
+     "likes": 34
     }
    ]
   },
@@ -99,7 +134,7 @@
    "title": "고속도로 터널에 버스 버리고 튀튀",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058389",
    "views": 0,
-   "comments": 43,
+   "comments": 61,
    "board": "보배드림 베스트",
    "heat": 1.0,
    "also_on": [],
@@ -109,8 +144,8 @@
   {
    "title": "[미갤] [속보] 인구 1%가 전체 금융자산 60% 보유",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496051&_dcbest=1&page=1",
-   "views": 4043,
-   "comments": 249,
+   "views": 8044,
+   "comments": 338,
    "board": "디시 실베",
    "heat": 0.9795918367346939,
    "also_on": [],
@@ -120,8 +155,8 @@
   {
    "title": "아이가 있는 남친하고 결혼 어떨까요??",
    "url": "https://pann.nate.com/talk/375796274",
-   "views": 3249,
-   "comments": 28,
+   "views": 7548,
+   "comments": 49,
    "board": "네이트판",
    "heat": 0.98,
    "also_on": [],
@@ -130,14 +165,26 @@
    "best_comments": [
     {
      "text": "'그사람 주변에서는 다들 축하해 주시는데 제 주변에서는 하나같이 반대하네요' 이게 답입니다",
-     "likes": 17
+     "likes": 49
+    },
+    {
+     "text": "몇년전 세상 좋은 남자라며 친구가 남친을 소개함 애둘 딸린 이혼남 그 친구부모부터 주변지인들 모두 말렸는데 식도 없이 혼인신고…",
+     "likes": 34
+    },
+    {
+     "text": "혹시 지팔지꼰 이라는 말 아시나요?",
+     "likes": 21
+    },
+    {
+     "text": "아가씨.. 하지마요 나 8년전에 딸 하나있던 남자와 결혼했어요 사람들이 남이 먹다버린 남자 주워먹는다고 욕했지만 이렇게 보석같…",
+     "likes": 10
     }
    ]
   },
   {
    "title": "메피스토펠레스 완성 + 제작 과정",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17809&page=1",
-   "views": 139486,
+   "views": 139490,
    "comments": 858,
    "board": "디시 HIT",
    "heat": 0.9787234042553191,
@@ -146,10 +193,10 @@
    "news": []
   },
   {
-   "title": "극우청년들아 이런건 왜 시위안해?",
-   "url": "https://pann.nate.com/talk/375794484",
-   "views": 2129,
-   "comments": 27,
+   "title": "월380벌면서 애 낳자는 남편",
+   "url": "https://pann.nate.com/talk/375794954",
+   "views": 12594,
+   "comments": 42,
    "board": "네이트판",
    "heat": 0.96,
    "also_on": [],
@@ -157,20 +204,24 @@
    "news": [],
    "best_comments": [
     {
-     "text": "지금 기득권은 민주당이니까 민주당을 먼저 끌어내려야지",
-     "likes": 21
+     "text": "'솔직히 35세에 월380이면 진짜 한숨만 나오는데'?? 이게 정상보다 많이 버는 거야. 진짜 SNS가 세상 다 망쳐 놓고 있…",
+     "likes": 34
     },
     {
-     "text": "ㅋㅋㅋ어디서 개그지같은 엠빙신같은 언론 같지도 않은 언론거 발췌해서 이러고 있냐? ㅋㅋㅋㅋ 늙다리 4050좌파들. 이제 즈그가…",
-     "likes": 20
+     "text": "답을 알려줄게. 너도 나가서 벌면 돼. ㅇㅋ?",
+     "likes": 16
+    },
+    {
+     "text": "그래서 넌 얼마버는데??? 이딴 ai 갈라치기 글 쓰지마라 진짜.. 사실이라면 넌 일자리나 구하고 떠들고",
+     "likes": 14
     }
    ]
   },
   {
-   "title": "[부갤] 지방이전이 인재유출된다? ㅋ ㅋㅋㅋㅋ헛소리지",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496040&_dcbest=1&page=1",
-   "views": 4466,
-   "comments": 200,
+   "title": "[싱갤] 소비세 인하한 일본 근황...JPG",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496063&_dcbest=1&page=1",
+   "views": 13885,
+   "comments": 285,
    "board": "디시 실베",
    "heat": 0.9591836734693877,
    "also_on": [],
@@ -180,7 +231,7 @@
   {
    "title": "전에 주워서 키웠던 응애참새",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17763&page=1",
-   "views": 100593,
+   "views": 100595,
    "comments": 760,
    "board": "디시 HIT",
    "heat": 0.9574468085106383,
@@ -189,10 +240,10 @@
    "news": []
   },
   {
-   "title": "친구가 좀 꾸미고 나오래",
-   "url": "https://theqoo.net/hot/4444914391",
-   "views": 74379,
-   "comments": 599,
+   "title": "드라마 해리포터 스네이프 배우 (파파 에시에두) 이사람 영국 연극계에서 인정받는 배우임",
+   "url": "https://theqoo.net/hot/4444951285",
+   "views": 55159,
+   "comments": 626,
    "board": "더쿠 HOT",
    "heat": 0.95,
    "also_on": [],
@@ -200,10 +251,10 @@
    "news": []
   },
   {
-   "title": "츄가 인스타 댓글 닫은 이유 JPG",
-   "url": "https://www.dogdrip.net/dogdrip/741541357",
-   "votes": 141,
-   "comments": 161,
+   "title": "한국인이 공기업 민영화 반대하는 이유",
+   "url": "https://www.dogdrip.net/dogdrip/741587830",
+   "votes": 144,
+   "comments": 155,
    "board": "개드립",
    "heat": 0.95,
    "also_on": [],
@@ -211,21 +262,39 @@
    "news": []
   },
   {
-   "title": "월380벌면서 애 낳자는 남편",
-   "url": "https://pann.nate.com/talk/375794954",
-   "views": 6926,
-   "comments": 26,
+   "title": "다들 그사람이 왜 좋아졌냐",
+   "url": "https://pann.nate.com/talk/375795062",
+   "views": 4577,
+   "comments": 29,
    "board": "네이트판",
    "heat": 0.94,
    "also_on": [],
    "score": 0.94,
-   "news": []
+   "news": [],
+   "best_comments": [
+    {
+     "text": "얼굴도 마음도 이뻐서",
+     "likes": 24
+    },
+    {
+     "text": "그 사람이 건네주던 온기는 사소했는데 점점 마음속에 쌓여서 어느 순간 보니 사랑이더라",
+     "likes": 19
+    },
+    {
+     "text": "너무 이뻐서",
+     "likes": 18
+    },
+    {
+     "text": "그사람은 진짜 눈을 일부러 안마주치려는듯 못마주치는 사람인데 마주쳤을때 심장 두근두근 거렸지 아직도 기억나네",
+     "likes": 13
+    }
+   ]
   },
   {
-   "title": "[부갤] 지지율 20프로면 걍 지발로 내려와야 함",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496021&_dcbest=1&page=1",
-   "views": 6966,
-   "comments": 173,
+   "title": "[싱갤] 싱글벙글 레전드 스윗 판사...jpg",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496065&_dcbest=1&page=1",
+   "views": 14519,
+   "comments": 283,
    "board": "디시 실베",
    "heat": 0.9387755102040817,
    "also_on": [],
@@ -233,43 +302,46 @@
    "news": []
   },
   {
-   "title": "1억 주면 군대 다시 간다 vs 안간다",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058388",
+   "title": "시국선언한 학생들 큰일난이유 ㄷㄷㄷ",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058439",
    "views": 0,
-   "comments": 33,
+   "comments": 50,
    "board": "보배드림 베스트",
    "heat": 0.9375,
    "also_on": [],
-   "score": 0.938,
-   "news": []
+   "score": 0.938
   },
   {
    "title": "야쿠르트 아줌마의 비밀병기",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17808&page=1",
-   "views": 133031,
+   "views": 133034,
    "comments": 546,
    "board": "디시 HIT",
    "heat": 0.9361702127659575,
    "also_on": [],
-   "score": 0.936,
-   "news": []
+   "score": 0.936
   },
   {
-   "title": "보고싶은사람 초성쓰기",
-   "url": "https://pann.nate.com/talk/375795134",
-   "views": 1707,
-   "comments": 22,
+   "title": "남친이 여자 나오는 술집에 갔대요",
+   "url": "https://pann.nate.com/talk/375794816",
+   "views": 6493,
+   "comments": 27,
    "board": "네이트판",
    "heat": 0.92,
    "also_on": [],
    "score": 0.92,
-   "news": []
+   "best_comments": [
+    {
+     "text": "영업은 그런일 계속있음",
+     "likes": 12
+    }
+   ]
   },
   {
-   "title": "[중갤] 현재 2030 여론 체감…jpg",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496044&_dcbest=1&page=1",
-   "views": 7883,
-   "comments": 149,
+   "title": "[싱갤] 싱글벙글..은근히 한국인과 비슷한 미녀가 많다는 국가",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496094&_dcbest=1&page=1",
+   "views": 10614,
+   "comments": 277,
    "board": "디시 실베",
    "heat": 0.9183673469387755,
    "also_on": [],
@@ -286,52 +358,34 @@
    "score": 0.915
   },
   {
-   "title": "와 그릭요거트 17종에서 2종만 합격함;",
-   "url": "https://theqoo.net/hot/4444864796",
-   "views": 83342,
-   "comments": 585,
+   "title": "초반 시청률 추이가 너무 안 좋은 MBC 새 드라마",
+   "url": "https://theqoo.net/hot/4444968131",
+   "views": 66009,
+   "comments": 417,
    "board": "더쿠 HOT",
    "heat": 0.9,
    "also_on": [],
    "score": 0.9
   },
   {
-   "title": "GPT-6.3 Astra가 기계공학자들을 대체할 것이다.jpg",
-   "url": "https://www.dogdrip.net/dogdrip/741537231",
-   "votes": 194,
-   "comments": 103,
+   "title": "200-300 받는 급여소득자에게 고마워해야 하는 이유",
+   "url": "https://www.dogdrip.net/dogdrip/741582519",
+   "votes": 141,
+   "comments": 119,
    "board": "개드립",
    "heat": 0.9,
    "also_on": [],
    "score": 0.9
   },
   {
-   "title": "다들 그사람이 왜 좋아졌냐",
-   "url": "https://pann.nate.com/talk/375795062",
-   "views": 3441,
-   "comments": 20,
+   "title": "보고싶은사람 초성쓰기",
+   "url": "https://pann.nate.com/talk/375795134",
+   "views": 2153,
+   "comments": 25,
    "board": "네이트판",
    "heat": 0.9,
    "also_on": [],
-   "score": 0.9,
-   "best_comments": [
-    {
-     "text": "얼굴도 마음도 이뻐서",
-     "likes": 23
-    },
-    {
-     "text": "너무 이뻐서",
-     "likes": 16
-    },
-    {
-     "text": "그 사람이 건네주던 온기는 사소했는데 점점 마음속에 쌓여서 어느 순간 보니 사랑이더라",
-     "likes": 15
-    },
-    {
-     "text": "처음부터 내 사람같은 느낌이었어",
-     "likes": 11
-    }
-   ]
+   "score": 0.9
   },
   {
    "title": "전 특수부대 저격수 예비군 갔다 온 만화",
@@ -344,20 +398,20 @@
    "score": 0.894
   },
   {
-   "title": "남친이 여자 나오는 술집에 갔대요",
-   "url": "https://pann.nate.com/talk/375794816",
-   "views": 3998,
-   "comments": 19,
+   "title": "스킨십 없는 남친 결혼하는게 맞을까요",
+   "url": "https://pann.nate.com/talk/375794793",
+   "views": 3471,
+   "comments": 22,
    "board": "네이트판",
    "heat": 0.88,
    "also_on": [],
    "score": 0.88
   },
   {
-   "title": "[더갤] 탄핵반대 교복행진 주최측 극우단체로 밝혀짐 ㄷㄷ",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495975&_dcbest=1&page=1",
-   "views": 4666,
-   "comments": 135,
+   "title": "[중갤] 현재 2030 여론 체감…jpg",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496044&_dcbest=1&page=1",
+   "views": 15678,
+   "comments": 205,
    "board": "디시 실베",
    "heat": 0.8775510204081632,
    "also_on": [],
@@ -367,28 +421,16 @@
    "title": "현대인은 조선시대로 가면 식사 못 할 거라는 임용한 교수",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058431",
    "views": 0,
-   "comments": 26,
+   "comments": 39,
    "board": "보배드림 베스트",
    "heat": 0.875,
    "also_on": [],
    "score": 0.875
   },
   {
-   "title": "딕헌터 신동훈 10살 연하 여자친구 공개ㄷㄷㄷ",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058426",
-   "views": 0,
-   "comments": 10,
-   "board": "보배드림 베스트",
-   "heat": 0.375,
-   "also_on": [
-    "개드립"
-   ],
-   "score": 0.875
-  },
-  {
    "title": "추석 .MANHWA",
    "url": "https://gall.dcinside.com/board/view/?id=hit&no=17802&page=1",
-   "views": 162651,
+   "views": 162652,
    "comments": 442,
    "board": "디시 HIT",
    "heat": 0.8723404255319149,
@@ -396,20 +438,20 @@
    "score": 0.872
   },
   {
-   "title": "지수 보니까 자연미인위대함를 느낀다",
-   "url": "https://pann.nate.com/talk/375794568",
-   "views": 9639,
-   "comments": 18,
+   "title": "결혼을 서두르는 예비시댁",
+   "url": "https://pann.nate.com/talk/375794761",
+   "views": 6025,
+   "comments": 22,
    "board": "네이트판",
    "heat": 0.86,
    "also_on": [],
    "score": 0.86
   },
   {
-   "title": "[싱갤] 소비세 인하한 일본 근황...JPG",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496063&_dcbest=1&page=1",
-   "views": 5480,
-   "comments": 131,
+   "title": "[자갤] 한국인을 대놓고 차별하는 브랜드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496086&_dcbest=1&page=1",
+   "views": 11301,
+   "comments": 193,
    "board": "디시 실베",
    "heat": 0.8571428571428571,
    "also_on": [],
@@ -426,124 +468,224 @@
    "score": 0.851
   },
   {
-   "title": "드라마 해리포터 스네이프 배우 (파파 에시에두) 이사람 영국 연극계에서 인정받는 배우임",
-   "url": "https://theqoo.net/hot/4444951285",
-   "views": 36670,
-   "comments": 501,
+   "title": "담임쌤이 자기 아들 졸업식 간다고 우리 졸업식에 못 온다는데 이게 맞아?",
+   "url": "https://theqoo.net/hot/4445012111",
+   "views": 43038,
+   "comments": 416,
    "board": "더쿠 HOT",
    "heat": 0.85,
    "also_on": [],
    "score": 0.85
   },
   {
-   "title": "피자홈스쿨.jpg",
-   "url": "https://www.dogdrip.net/dogdrip/741543380",
-   "votes": 152,
-   "comments": 103,
+   "title": "의외로 어른들이 생각하는 사악한 기득권 집단",
+   "url": "https://www.dogdrip.net/dogdrip/741592950",
+   "votes": 134,
+   "comments": 118,
    "board": "개드립",
    "heat": 0.85,
    "also_on": [],
    "score": 0.85
   },
   {
-   "title": "결혼을 서두르는 예비시댁",
-   "url": "https://pann.nate.com/talk/375794761",
-   "views": 3911,
-   "comments": 15,
+   "title": "아이러니하네",
+   "url": "https://pann.nate.com/talk/375794892",
+   "views": 2770,
+   "comments": 12,
    "board": "네이트판",
    "heat": 0.84,
    "also_on": [],
    "score": 0.84
   },
   {
-   "title": "[싱갤] 싱글벙글 근들갑모음",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496034&_dcbest=1&page=1",
-   "views": 4949,
-   "comments": 119,
+   "title": "[미갤] 속보) 국장 개미들 피눈물 ㄷㄷㄷㄷㄷ",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496119&_dcbest=1&page=1",
+   "views": 9748,
+   "comments": 179,
    "board": "디시 실베",
    "heat": 0.8367346938775511,
    "also_on": [],
    "score": 0.837
-  },
-  {
-   "title": "대보협 Mr.YMCA 대회 참가 후기",
-   "url": "https://gall.dcinside.com/board/view/?id=hit&no=17779&page=1",
-   "views": 69212,
-   "comments": 375,
-   "board": "디시 HIT",
-   "heat": 0.8297872340425532,
-   "also_on": [],
-   "score": 0.83
-  },
-  {
-   "title": "스킨십 없는 남친 결혼하는게 맞을까요",
-   "url": "https://pann.nate.com/talk/375794793",
-   "views": 1434,
-   "comments": 12,
-   "board": "네이트판",
-   "heat": 0.82,
-   "also_on": [],
-   "score": 0.82
   }
  ],
  "news_hot": [
   {
-   "title": "李 “목숨 위협받으며 대통령 돼…국민과 약속 반드시 지킬 것”",
-   "url": "https://n.news.naver.com/article/018/0006431115",
-   "press": "이데일리",
+   "title": "두 역사강사, '대학 탄핵반대' 평가 엇갈려…\"방향 잘못\" vs \"청춘=하늘의 마음\"",
+   "url": "https://n.news.naver.com/article/008/0005460466",
+   "press": "머니투데이",
    "rank": 1
   },
   {
-   "title": "'탄핵규탄' 결의 대학 22곳으로 늘어…오후 국회앞 중고생 집회",
-   "url": "https://n.news.naver.com/article/001/0016521397",
+   "title": "李대통령 “변화엔 기득권 반발 따르기 마련…국민께 약속드린 일 꼭 해내야”",
+   "url": "https://n.news.naver.com/article/081/0003712514",
+   "press": "서울신문",
+   "rank": 1
+  },
+  {
+   "title": "‘대통령 김대중’ 1월6일 개봉… 왜 지금 ‘김대중’인가",
+   "url": "https://n.news.naver.com/article/036/0000054644",
+   "press": "한겨레21",
+   "rank": 1
+  },
+  {
+   "title": "하루 X글 9개 쏟아낸 李…탄핵엔 침묵 “권한, 의사 반해 강제할수 있는 힘”",
+   "url": "https://n.news.naver.com/article/020/0003772641",
+   "press": "동아일보",
+   "rank": 1
+  },
+  {
+   "title": "중고생 2100명 거리 나왔다…“교과서 속 삼권분립 지켜내자”",
+   "url": "https://n.news.naver.com/article/025/0003575381",
+   "press": "중앙일보",
+   "rank": 1
+  },
+  {
+   "title": "2027년 부동산, 최대 복병은 '전월세 불안'",
+   "url": "https://n.news.naver.com/article/586/0000145143",
+   "press": "시사저널",
+   "rank": 1
+  },
+  {
+   "title": "[속보] 李대통령 “더 많은 혜택 누리는 변화엔 기득권 반발 따르기 마련…약속 꼭 해낼 것”",
+   "url": "https://n.news.naver.com/article/022/0004186092",
+   "press": "세계일보",
+   "rank": 1
+  },
+  {
+   "title": "李대통령 \"언제까지 무료 보장될지 누가 알겠나\"...연일 AI 자립 강조",
+   "url": "https://n.news.naver.com/article/092/0002450969",
+   "press": "지디넷코리아",
+   "rank": 1
+  },
+  {
+   "title": "김민석, 당원들에 문자…\"조희대 탄핵, 내란 청산·사법 정의 회복 위한 책무\"",
+   "url": "https://n.news.naver.com/article/437/0000527519",
+   "press": "JTBC",
+   "rank": 1
+  },
+  {
+   "title": "[속보] '조희대 탄핵규탄' 중고생집회 주최측 \"2,100명 집결\"",
+   "url": "https://n.news.naver.com/article/660/0000124525",
+   "press": "kbc광주방송",
+   "rank": 1
+  },
+  {
+   "title": "李대통령 \"비난·반발 있어도 약속한 일, 해야 할 일 꼭 해내야\"",
+   "url": "https://n.news.naver.com/article/079/0004224155",
+   "press": "노컷뉴스",
+   "rank": 1
+  },
+  {
+   "title": "중고생 '조희대 탄핵규탄' 교복행진 국회 집결 중…\"1천명 신고\"",
+   "url": "https://n.news.naver.com/article/001/0016521636",
    "press": "연합뉴스",
    "rank": 1
   },
   {
-   "title": "[속보]중고생 ‘조희대 탄핵규탄’ 교복행진에 기동대 200명 등 배치",
-   "url": "https://n.news.naver.com/article/021/0002842679",
-   "press": "문화일보",
+   "title": "“자발적”이라는 ‘청소년 교복행진’, 채팅방선 “대표님입니다”···극우 성향 ‘애국대학’ 연관 의혹",
+   "url": "https://n.news.naver.com/article/032/0003491424",
+   "press": "경향신문",
    "rank": 1
   },
   {
-   "title": "이 대통령, 한은 이전 반발 속 “비난해도 할 일 꼭 해내야”",
-   "url": "https://n.news.naver.com/article/028/0002838636",
-   "press": "한겨레",
+   "title": "이 대통령 “변화에는 기득권 반발 따르기 마련…권한은 강제할 수 있는 힘”",
+   "url": "https://n.news.naver.com/article/056/0012320836",
+   "press": "KBS",
    "rank": 1
   },
   {
-   "title": "장동혁, 李대통령 향해 “국민 의사 무시하는 건 권한 아닌 폭력…독재자 말로 기억하라”",
-   "url": "https://n.news.naver.com/article/366/0001214120",
-   "press": "조선비즈",
-   "rank": 1
-  },
-  {
-   "title": "대통령 핵심 지지 ‘X세대’도 이탈…40대는 부정평가 처음 앞서[數싸움]",
-   "url": "https://n.news.naver.com/article/016/0002741864",
-   "press": "헤럴드경제",
-   "rank": 1
-  },
-  {
-   "title": "‘성남시장 초심’ 소환한 李대통령…“마지막 한순간까지 일을 하고 싶다”",
-   "url": "https://n.news.naver.com/article/011/0004696748",
+   "title": "삼겹살에 소주 한잔했더니 “10만원 입니다”…밖에서 밥 사 먹기가 무서워졌다",
+   "url": "https://n.news.naver.com/article/011/0004696802",
    "press": "서울경제",
    "rank": 1
   },
   {
-   "title": "“전남대생은 부모님과 절연할 각오로 모였는데”…학생총회 변수 된 ‘방학’",
-   "url": "https://n.news.naver.com/article/009/0005783111",
+   "title": "[속보] 오늘 오후 대법원장 탄핵 반대 중고생 교복행진에 경찰 200여명 배치",
+   "url": "https://n.news.naver.com/article/654/0000219129",
+   "press": "강원도민일보",
+   "rank": 1
+  },
+  {
+   "title": "김민석 “조희대 탄핵은 시대적 책무”…당원들에 문자 메시지",
+   "url": "https://n.news.naver.com/article/366/0001214145",
+   "press": "조선비즈",
+   "rank": 1
+  },
+  {
+   "title": "조국 “한국은행은 ‘서울’은행 아니다…본점 세종으로 옮겨야”",
+   "url": "https://n.news.naver.com/article/666/0000138293",
+   "press": "경기일보",
+   "rank": 1
+  },
+  {
+   "title": "김민석, 당원 특별 메시지 \"대법원장 탄핵은 시대적 책무…힘 모아달라\"",
+   "url": "https://n.news.naver.com/article/015/0005370077",
+   "press": "한국경제",
+   "rank": 1
+  },
+  {
+   "title": "李 \"목숨 위협받으며 대통령 돼… 기득권 반발해도 최대한 일할 것\"",
+   "url": "https://n.news.naver.com/article/469/0000973752",
+   "press": "한국일보",
+   "rank": 1
+  },
+  {
+   "title": "[속보]한동훈 “李, 권한이니 계엄도 할 건가…국민 의사 반해 강제할 권한 없다”",
+   "url": "https://n.news.naver.com/article/021/0002842726",
+   "press": "문화일보",
+   "rank": 1
+  },
+  {
+   "title": "李대통령 \"기득권 반발하고, 비난받아도 국민과의 약속 지켜야\"",
+   "url": "https://n.news.naver.com/article/277/0005861147",
+   "press": "아시아경제",
+   "rank": 1
+  },
+  {
+   "title": "이 대통령 \"비난·반발해도 해야할 일 해내야\"",
+   "url": "https://n.news.naver.com/article/422/0000940155",
+   "press": "연합뉴스TV",
+   "rank": 1
+  },
+  {
+   "title": "[속보] 이 대통령 “목숨 위협받고 대통령 돼…마지막까지 일할 것”",
+   "url": "https://n.news.naver.com/article/029/0003066349",
+   "press": "디지털타임스",
+   "rank": 1
+  },
+  {
+   "title": "李대통령 “목숨 위협받으며 된 대통령…국민들께 드린 약속 반드시 지킬 것”",
+   "url": "https://n.news.naver.com/article/009/0005783126",
    "press": "매일경제",
    "rank": 1
   },
   {
-   "title": "李대통령 \"한은 춘천 이전 공약한 국힘, 세종은 반대\"",
-   "url": "https://n.news.naver.com/article/374/0000551424",
-   "press": "SBS Biz",
+   "title": "'헌법 수호' 청년 행진이라더니‥'윤 어게인' 극우 구호 쏟아져",
+   "url": "https://n.news.naver.com/article/214/0001544563",
+   "press": "MBC",
    "rank": 1
   },
   {
-   "title": "돈벌이 위해 박정희와 70년대 ‘악마화’... 역사적 진실은?",
-   "url": "https://n.news.naver.com/article/023/0004017675",
+   "title": "은박담요 덮고 ‘탄핵 규탄’ 대학 22곳으로…오늘 중·고생 국회 앞 집회",
+   "url": "https://n.news.naver.com/article/028/0002838652",
+   "press": "한겨레",
+   "rank": 1
+  },
+  {
+   "title": "\"반발해도 꼭 해내야\" 李대통령, 공공기관 이전 놓고 '폭풍 SNS'",
+   "url": "https://n.news.naver.com/article/014/0005624904",
+   "press": "파이낸셜뉴스",
+   "rank": 1
+  },
+  {
+   "title": "李 “변화에는 늘 기득권 반발 따라…해야할 일 할 것”",
+   "url": "https://n.news.naver.com/article/005/0001893573",
+   "press": "국민일보",
+   "rank": 1
+  },
+  {
+   "title": "李, X에 글 9개 “기득권 반발은 따르기 마련”...대학생 집회엔 침묵",
+   "url": "https://n.news.naver.com/article/023/0004017697",
    "press": "조선일보",
    "rank": 1
   },
@@ -554,400 +696,268 @@
    "rank": 1
   },
   {
-   "title": "'조희대 탄핵 규탄' 대학 22곳으로 늘어…오늘 중고생 400명 교복 입고 국회로",
-   "url": "https://n.news.naver.com/article/057/0001984335",
-   "press": "MBN",
+   "title": "한동훈, 李 '권한' 발언에 \"독재 선언…계엄이라도 할 건가\"",
+   "url": "https://n.news.naver.com/article/018/0006431173",
+   "press": "이데일리",
    "rank": 1
   },
   {
-   "title": "李대통령 \"목숨까지 위협받으며 대통령 돼…남은 일은 대동세상 만드는 것\"",
-   "url": "https://n.news.naver.com/article/088/0001047938",
-   "press": "매일신문",
+   "title": "“살찌는 지름길” 풍자가 저녁에 먹은 ‘이것’… 뭐야?",
+   "url": "https://n.news.naver.com/article/346/0000120930",
+   "press": "헬스조선",
    "rank": 1
   },
   {
-   "title": "장동혁에 ‘지도부 일괄 사퇴’ 요구한 배현진… 4년 전엔 본인이, 2년 전엔 장동혁이 물러났다",
-   "url": "https://n.news.naver.com/article/022/0004186003",
-   "press": "세계일보",
+   "title": "曺탄핵규탄 결의 '전체 학생' 뜻 맞나…\"정족수 충족했다면 '대표성' 인정\"",
+   "url": "https://n.news.naver.com/article/003/0014407782",
+   "press": "뉴시스",
    "rank": 1
   },
   {
-   "title": "李 “변화에는 늘 기득권 반발 따라…해야할 일 할 것”",
-   "url": "https://n.news.naver.com/article/005/0001893573",
-   "press": "국민일보",
+   "title": "[속보] 여의도 ‘청소년 교복행진’…“중고생 1천명 신고”",
+   "url": "https://n.news.naver.com/article/016/0002741957",
+   "press": "헤럴드경제",
    "rank": 1
   },
   {
-   "title": "李대통령 \"기득권 반발하고, 비난받아도 국민과의 약속 지켜야\"",
-   "url": "https://n.news.naver.com/article/277/0005861147",
-   "press": "아시아경제",
+   "title": "김민석 \"조희대 탄핵은 시대적 책무\"…당원들에 특별메시지",
+   "url": "https://n.news.naver.com/article/421/0009366182",
+   "press": "뉴스1",
    "rank": 1
   },
   {
-   "title": "류근 “전남대생들, 선배·부모·형제 배신”…한동훈 “당신들이야말로 배신자”",
-   "url": "https://n.news.naver.com/article/032/0003491365",
-   "press": "경향신문",
-   "rank": 1
-  },
-  {
-   "title": "이 대통령, AI부터 핵잠·지방이전까지 광폭 SNS...탄핵엔 말 아껴",
-   "url": "https://n.news.naver.com/article/052/0002452222",
-   "press": "YTN",
-   "rank": 1
-  },
-  {
-   "title": "이 대통령 \"기득권 반발 따르기 마련‥국민께 약속한 일 꼭 해내야\"",
-   "url": "https://n.news.naver.com/article/214/0001544583",
-   "press": "MBC",
-   "rank": 1
-  },
-  {
-   "title": "동국대 학생총회 ‘대법원장 탄핵소추 규탄안’ 가결…찬성 97.5%",
-   "url": "https://n.news.naver.com/article/056/0012320803",
-   "press": "KBS",
-   "rank": 1
-  },
-  {
-   "title": "李대통령 \"누군가 비난하고 반발해도…국민에게 약속드린 일 꼭 해내야\"",
-   "url": "https://n.news.naver.com/article/014/0005624815",
-   "press": "파이낸셜뉴스",
-   "rank": 1
-  },
-  {
-   "title": "李 “전월세 늘었다”…따져보니 증가분 98%가 10곳에 쏠렸다",
-   "url": "https://n.news.naver.com/article/025/0003575343",
-   "press": "중앙일보",
-   "rank": 1
-  },
-  {
-   "title": "공공기관 지방이전 '전선 확대'…李대통령 등판에 예보 노조 \"공개토론\"",
-   "url": "https://n.news.naver.com/article/008/0005460405",
-   "press": "머니투데이",
-   "rank": 1
-  },
-  {
-   "title": "李 “반발해도 해야할 일 꼭 해내야”…공공기관 지방이전 의지 강조",
-   "url": "https://n.news.naver.com/article/020/0003772641",
-   "press": "동아일보",
-   "rank": 1
-  },
-  {
-   "title": "반도체 대박은 우리 몫, 나랏빚은 자녀 몫…'K보너스'의 함정",
-   "url": "https://n.news.naver.com/article/586/0000145124",
-   "press": "시사저널",
-   "rank": 1
-  },
-  {
-   "title": "李 \"국힘도 한은 이전 공약\"… 임이자 \"도지사 공약과 대통령 결정 같나\"",
-   "url": "https://n.news.naver.com/article/469/0000973716",
-   "press": "한국일보",
-   "rank": 1
-  },
-  {
-   "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
-   "url": "https://n.news.naver.com/article/092/0002450954",
-   "press": "지디넷코리아",
-   "rank": 1
-  },
-  {
-   "title": "조희대 탄핵소추 규탄 대학 22곳으로…30여곳 학생총회 예고",
-   "url": "https://n.news.naver.com/article/015/0005370047",
-   "press": "한국경제",
-   "rank": 1
-  },
-  {
-   "title": "'탄핵 반대' 시국에 헌법학자가 정말 궁금한 것",
-   "url": "https://n.news.naver.com/article/047/0002540791",
-   "press": "오마이뉴스",
-   "rank": 1
-  },
-  {
-   "title": "'5·18 왜곡' 현수막 허용 논란…JTBC 보도에 행안부 장관 전수점검 지시",
-   "url": "https://n.news.naver.com/article/437/0000527507",
-   "press": "JTBC",
-   "rank": 1
-  },
-  {
-   "title": "李대통령 \"목숨 위협받고 대통령 돼…마지막까지 일하고 싶다\"",
-   "url": "https://n.news.naver.com/article/215/0001277604",
-   "press": "한국경제TV",
-   "rank": 1
-  },
-  {
-   "title": "한동훈 “‘삼권 통폐합’ 이재명, 曺탄핵 취소않으면 끌려내려와…86 꼰대들 26세대가 끝내”",
-   "url": "https://n.news.naver.com/article/029/0003066290",
-   "press": "디지털타임스",
-   "rank": 1
-  },
-  {
-   "title": "이 대통령 \"목숨 위협받으며 대통령 돼…위임 권한으로 최대한의 일 하고싶다\"",
-   "url": "https://n.news.naver.com/article/082/0001413545",
-   "press": "부산일보",
-   "rank": 1
-  },
-  {
-   "title": "이언주 “대학생들의 민주당 비판 직시해야…폄훼하면 미래 없다”",
-   "url": "https://n.news.naver.com/article/087/0001240566",
-   "press": "강원일보",
-   "rank": 1
-  },
-  {
-   "title": "한준호 행안부 장관, '지만원 옹호' 현수막 유권해석 지시",
-   "url": "https://n.news.naver.com/article/079/0004224097",
-   "press": "노컷뉴스",
-   "rank": 1
-  },
-  {
-   "title": "중고등학생 교복행진에 기동대 200여명 배치… “조희대 탄핵 규탄” 채택 대학교 22곳으로 늘어",
-   "url": "https://n.news.naver.com/article/081/0003712491",
-   "press": "서울신문",
-   "rank": 1
-  },
-  {
-   "title": "[현장] 역대급 한파도 못 막은 '曺 탄핵 반대' 외침…한동훈, 시민들과 2차 만민공동회 성사",
-   "url": "https://n.news.naver.com/article/119/0003170796",
-   "press": "데일리안",
-   "rank": 1
-  },
-  {
-   "title": "'국평 30억' 반포124, 모델하우스도 못 보고 청약?",
-   "url": "https://n.news.naver.com/article/648/0000053810",
+   "title": "2027년에도 긴축 무게…기준금리 얼마나 오를까",
+   "url": "https://n.news.naver.com/article/648/0000053816",
    "press": "비즈워치",
    "rank": 1
   },
   {
-   "title": "윤석열 '공짜 여론조사' 무죄 판결에 한겨레 \"이러니 법원 비판 나와\"",
-   "url": "https://n.news.naver.com/article/006/0000139464",
-   "press": "미디어오늘",
+   "title": "李 '권한' 발언 논란…한동훈 \"대통령 독재 선언\"",
+   "url": "https://n.news.naver.com/article/119/0003170886",
+   "press": "데일리안",
    "rank": 1
   },
   {
-   "title": "[속보] 한준호, '5·18 왜곡·혐오' 현수막 전수점검 긴급 지시",
-   "url": "https://n.news.naver.com/article/448/0000659887",
-   "press": "TV조선",
+   "title": "조국 \"한은 '서울'은행 아니다…공공기관 174곳 이전, '노무현 꿈' 잇는 결단\"",
+   "url": "https://n.news.naver.com/article/082/0001413574",
+   "press": "부산일보",
+   "rank": 1
+  },
+  {
+   "title": "\"우리는 학교에서 삼권분립을 배웠다\" [현장영상+]",
+   "url": "https://n.news.naver.com/article/052/0002452406",
+   "press": "YTN",
    "rank": 1
   }
  ],
  "trends": {
   "google": [
    {
-    "keyword": "화재",
+    "keyword": "서울 sk 대 울산 현대모비스",
     "traffic": "200+",
     "news": [
      {
-      "title": "성탄절 선물 사러 간 사이 참변…삼남매 화재 합동감식",
-      "url": "https://news.jtbc.co.kr/article/NB12334940"
+      "title": "[사진]안영준 슛블록, '베즐리 덩크 막아라'",
+      "url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/MIZTIODCMEYGGZTDGMZDCZTFGY/"
      },
      {
-      "title": "장흥군, 성탄절 화재로 삼남매 잃은 부모 생계·주거 지원",
-      "url": "https://imnews.imbc.com/news/2026/society/article/10003366_36918.html"
+      "title": "[사진]이우석, 빠르게",
+      "url": "https://www.chosun.com/sports/sports_photo/2026/12/27/G5RTQMRZGVQWMYJUMMZTONRYMU/"
      }
     ]
    },
    {
-    "keyword": "배윤정",
+    "keyword": "장흥군",
     "traffic": "500+",
     "news": [
      {
-      "title": "13㎏ 감량에 안면거상 효과…배윤정 만난 가인 “언니 예뻐졌다”",
-      "url": "https://www.donga.com/news/Culture/article/all/20261226/135268655/1"
+      "title": "“삼 남매 선물 사러 간 사이”…‘슬픔’ 잠긴 마을",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8748860"
      },
      {
-      "title": "'프로포폴 자숙' 가인, \"병원 갔더니 아니었다\"..루머 직접 해명 ('가족같은 브아걸')",
-      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GY2DSOJUGA2TCY3EGY4DGMJWHE/"
+      "title": "세남매 숨진 장흥 주택 화재, 최초 발화 지점 못 찾아",
+      "url": "https://www.yna.co.kr/view/AKR20261227029800054"
      }
     ]
    },
    {
-    "keyword": "김어준",
+    "keyword": "도루",
     "traffic": "500+",
     "news": [
      {
-      "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
-      "url": "https://www.khan.co.kr/article/202612261136001"
+      "title": "[MLB] 美 매체 \"송성문, 주력 다소 아쉬워…유망주 키워야 할 때\"",
+      "url": "https://www.newspim.com/news/view/20261226000042"
      },
      {
-      "title": "김어준 \"학총, 끼리끼리 모여 투표\"…여론조사에선 학생층 ‘탄핵 찬성’ 12% 불과",
-      "url": "https://news.jtbc.co.kr/article/NB12334826"
+      "title": "송성문, 빅리그 13도루에도 여전히 위기···美 매체 “샌디에이고에는 더 빠른 선수가 필요하다”",
+      "url": "https://sports.khan.co.kr/article/202612261000003"
      }
     ]
    },
    {
-    "keyword": "로버트 다우니 주니어",
+    "keyword": "철도",
     "traffic": "200+",
     "news": [
      {
-      "title": "로버트 다우니 주니어, 닥터 둠의 크리스마스 리스트에 세 명의 피터 파커를 올리다",
-      "url": "https://hypebeast.kr/2026/12/robert-downey-jr-doctor-doom-christmas-list-three-spider-men"
+      "title": "코레일 \"철도화물 수송량 1천856만t, 감소 추세 끊고 반등\"",
+      "url": "https://www.yna.co.kr/view/AKR20261227025100063"
      },
      {
-      "title": "로버트 다우니 주니어, 닥터 둠 목록 공개…시크릿 워즈 히어로 암시",
-      "url": "https://feeelthemovie.kr/report/article/190547/"
+      "title": "코레일 “올해 철도화물 수송량 1856만톤… 반등 전망”",
+      "url": "https://www.mk.co.kr/news/society/12243533"
      }
     ]
    },
    {
-    "keyword": "네이버클라우드",
+    "keyword": "고속철도",
+    "traffic": "500+",
+    "news": [
+     {
+      "title": "수색~광명 고속철도 기본설계 착수 철도망 확충 ‘속도’",
+      "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045245"
+     },
+     {
+      "title": "광명시 철도망 확충 가시화…GTX-D·광명시흥선 국가철도망",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793611"
+     }
+    ]
+   },
+   {
+    "keyword": "자녀",
     "traffic": "200+",
     "news": [
      {
-      "title": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
-      "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html"
+      "title": "5억 있어도 74세에 빈털터리 된다?…\"자녀 지원에 선 그어야\"",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924276"
      },
      {
-      "title": "성탄절 전후 잇단 해킹 피해…공공·민간 가리지 않았다",
-      "url": "https://www.etnews.com/20261227000066"
+      "title": "5억 갖고 은퇴해도 74세엔 무일푼 \"자녀 지원 선 그어라\" 경고",
+      "url": "https://www.mt.co.kr/society/2026/12/27/2026122710335910987"
      }
     ]
    },
    {
-    "keyword": "보일러",
-    "traffic": "500+",
+    "keyword": "주식시장",
+    "traffic": "200+",
     "news": [
      {
-      "title": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
-      "url": "https://www.yna.co.kr/view/AKR20261227015300003"
+      "title": "주가가 큰 폭으로 하락한 이후 주식시장 움직임은 어떠했을까? [도와줘요 자산관리]",
+      "url": "https://www.sedaily.com/article/20130866"
      },
      {
-      "title": "냉방하며 버린 열로 온수까지…삼성전자, 실외기 한 대로 끝낸 'EHS 올인원' 출시",
-      "url": "https://www.etnews.com/20261227000020"
+      "title": "주식에도 때가 있다",
+      "url": "https://www.sisaweekly.com/news/articleView.html?idxno=49343"
      }
     ]
    },
    {
-    "keyword": "기안84",
-    "traffic": "1000+",
-    "news": []
-   },
-   {
-    "keyword": "트와이스",
-    "traffic": "100+",
+    "keyword": "퇴직",
+    "traffic": "2000+",
     "news": [
      {
-      "title": "[포토] 나연, 한 컷",
-      "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GY2GENBRGRRTSZBXHE2GKOBSGQ/"
+      "title": "정부, 2조원 규모 중기퇴직연기금 벤처투자 허용 추진",
+      "url": "https://www.yna.co.kr/view/AKR20261224159000030"
      },
      {
-      "title": "[영상] 나연, '신동엽 vs 성시경' 밸런스 게임 그 결과는…?(KBS 연예대상)",
-      "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529493"
+      "title": "'1.9조원' 중기 퇴직연기금, 벤처투자 빗장 푼다",
+      "url": "https://www.newsis.com/view/NISX20261227_0003924716"
      }
     ]
    },
    {
-    "keyword": "하계 올림픽 탁구 혼합 복식",
-    "traffic": "500+",
+    "keyword": "강원랜드",
+    "traffic": "200+",
     "news": [
      {
-      "title": "세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진출",
-      "url": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1"
+      "title": "강원랜드, 하이원 승강기에 ‘디지털 안전망’…AIoT 장치 50대 도입[PS]",
+      "url": "https://sports.donga.com/economy/article/all/20261226/135268924/1"
      },
      {
-      "title": "'역시 삐약이다!' 혼합복식 세계 1위 임종훈-신유빈, 4강 안착...종합탁구선수권 2연패 순항!",
-      "url": "https://www.chosun.com/sports/sports_general/2026/12/26/GQ4GCZTCGBTDKMLGMEYGMNDFMU/"
+      "title": "승강기안전공단, 하이원리조트 승강기 원격 관리",
+      "url": "https://www.metroseoul.co.kr/article/20261224500421"
      }
     ]
    },
    {
-    "keyword": "폭음",
-    "traffic": "100+",
+    "keyword": "lng선",
+    "traffic": "200+",
     "news": [
      {
-      "title": "술, 자주 조금? 가끔 많이?…\"둘 다 나쁘지만 굳이 고르자면\"",
-      "url": "https://www.yna.co.kr/view/AKR20261225023000530"
+      "title": "HD현대·한화오션에 도전장…日, 5조원 투입해 LNG선 부활",
+      "url": "https://www.hankyung.com/article/202612273665i"
      },
      {
-      "title": "술 마실 때 물 한 잔, 다음 날 해장국 한 그릇…정말 효과 있을까",
-      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223135505o76"
+      "title": "한화오션, '초대형 돛' 단 두 번째 LNG선 日 선사에 인도",
+      "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=12203"
      }
     ]
    }
   ],
   "buzz": [
    {
-    "word": "인스타",
+    "word": "하나",
     "boards": [
      "개드립",
+     "더쿠",
+     "디시",
+     "엠팍"
+    ],
+    "titles": [
+     "[싱갤] 삼국지에서 싸움 하나로 졸병에서 장군까지 출세한 인물",
+     "너무너무 공감되는 요즘 브랜드 피자들 잘 안시키게 되는 이유 중 하나",
+     "너무너무 공감되는 요즘 브랜드 피자들 잘 안시키게 되는 이유 중 하나"
+    ]
+   },
+   {
+    "word": "아이돌",
+    "boards": [
      "네이트판",
-     "디시"
-    ],
-    "titles": [
-     "[야갤] 리센느 인스타 제나 ㄹㅇ ..jpg",
-     "츄가 인스타 댓글 닫은 이유 JPG",
-     "츄 인스타 반응"
-    ]
-   },
-   {
-    "word": "올해",
-    "boards": [
-     "개드립",
      "디시",
      "엠팍"
     ],
     "titles": [
-     "홈마카세) 올해 먹은 식사중에 최고였다",
-     "스압) 올해의 마지막 자전거여행",
-     "올해 취업 호황기였던 컴공"
+     "[싱갤] 기괴) 일본 역사상 최악의 아이돌 팬미팅",
+     "요즘엔 아이돌 연말무대도 예전처럼",
+     "유연정 : (아이돌 출신) 뮤지컬 1회 출연료 평균이 300~800만원"
     ]
    },
    {
-    "word": "vs",
+    "word": "브랜드",
     "boards": [
      "개드립",
-     "보배드림",
-     "엠팍"
-    ],
-    "titles": [
-     "꾸란 전부 암송 vs 20만원",
-     "1억 주면 군대 다시 간다 vs 안간다",
-     "빠따 든 오타니 vs 은가누 영상"
-    ]
-   },
-   {
-    "word": "백종원",
-    "boards": [
-     "개드립",
-     "디시"
-    ],
-    "titles": [
-     "[백갤] 백종원이 스타벅스측에 고소당한 이유",
-     "[백갤] 백종원, 이장우에 조언 \"문어발식 운영? 나처럼 욕 먹을 것\"",
-     "전직 검사가 백종원 법무팀 만나고 생긴일.jpg"
-    ]
-   },
-   {
-    "word": "한동훈",
-    "boards": [
-     "디시",
-     "보배드림"
-    ],
-    "titles": [
-     "[중갤] 한동훈 \" 이호선 망상 소송에 황당 \"",
-     "[기갤] 한동훈 페북) 2차 만민공동회 연설(12월26일 국회 본관 앞)",
-     "[중갤] 한동훈 페북업) 이재명 대통령. 제 사진은 써도 좋지만, “대법원장 탄핵에나 응답하세요.”"
-    ]
-   },
-   {
-    "word": "스네이프",
-    "boards": [
      "더쿠",
      "디시"
     ],
     "titles": [
-     "[야갤] 싱글벙글 스네이프 캐스팅이 인종 빼고 봐도 아쉬운 건",
-     "드라마 해리포터 스네이프 배우 (파파 에시에두) 이사람 영국 연극계에서 인정받는 배우임",
-     "롤링한테 자꾸 드라마 스네이프 억쉴드 친다해서 막판에 진짜 기분나빠함"
+     "[자갤] 한국인을 대놓고 차별하는 브랜드",
+     "너무너무 공감되는 요즘 브랜드 피자들 잘 안시키게 되는 이유 중 하나",
+     "너무너무 공감되는 요즘 브랜드 피자들 잘 안시키게 되는 이유 중 하나"
     ]
    },
    {
     "word": "드라마",
     "boards": [
      "네이트판",
-     "더쿠"
+     "더쿠",
+     "엠팍"
     ],
     "titles": [
+     "해포 영화말포이가 드라마 말포이에게 해준 말",
      "초반 시청률 추이가 너무 안 좋은 MBC 새 드라마",
-     "드라마 해리포터 스네이프 배우 (파파 에시에두) 이사람 영국 연극계에서 인정받는 배우임",
-     "롤링한테 자꾸 드라마 스네이프 억쉴드 친다해서 막판에 진짜 기분나빠함"
+     "해리포터 드라마 스네이프 배우에 대한 루머/날조들"
+    ]
+   },
+   {
+    "word": "인스타",
+    "boards": [
+     "개드립",
+     "네이트판",
+     "엠팍"
+    ],
+    "titles": [
+     "인스타에 난리난 사람 무는 리트리버..jpgif",
+     "츄 인스타 반응",
+     "[리센느] 원이 & 리브 인스타.jpg"
     ]
    },
    {
@@ -957,89 +967,108 @@
      "더쿠"
     ],
     "titles": [
-     "드라마 해리포터 스네이프 배우 (파파 에시에두) 이사람 영국 연극계에서 인정받는 배우임",
-     "난 솔직히 해리포터 영화만 본 팬들한테 편견있음",
-     "아니 해리포터 스네이프 ㄹㅇ 등장내내 저표정임"
+     "\"문이 열리네요 해리가 들어오죠.\" 수준인 영화 해리포터 오디션.gif",
+     "해리포터) 드디어 본색을 드러낸 퀴디치 훌리건",
+     "(스포주의) 해리포터에서 충격적이고 슬펐던 죽음"
     ]
    },
    {
-    "word": "대상",
-    "boards": [
-     "더쿠",
-     "엠팍"
-    ],
-    "titles": [
-     "[2026 KBS 40th 연예대상🏆] 🏆대상🏆 김영희 (w. 수상소감)",
-     "유재석 올해 무관 이겠죠? 대상",
-     "김연경 대상도 가능할듯"
-    ]
-   },
-   {
-    "word": "남친",
-    "boards": [
-     "네이트판",
-     "더쿠"
-    ],
-    "titles": [
-     "남친 : 니 페미햔 적 있어?",
-     "남친이 여자 나오는 술집에 갔대요",
-     "스킨십 없는 남친 결혼하는게 맞을까요"
-    ]
-   },
-   {
-    "word": "공개",
-    "boards": [
-     "개드립",
-     "보배드림"
-    ],
-    "titles": [
-     "딕헌터 신동훈 10살 연차 여친 공개 연애 근황..jpg",
-     "ㅇㅂ) 2026 SOOPer 스트리머 10인 공개",
-     "딕헌터 신동훈 10살 연하 여자친구 공개ㄷㄷㄷ"
-    ]
-   },
-   {
-    "word": "JPG",
+    "word": "공기업",
     "boards": [
      "개드립",
      "디시"
     ],
     "titles": [
-     "[싱갤] 소비세 인하한 일본 근황...JPG",
-     "츄가 인스타 댓글 닫은 이유 JPG"
+     "[공갤] 공기업 본사 건물 레전드..",
+     "한국인이 공기업 민영화 반대하는 이유"
     ]
    },
    {
-    "word": "크리스마스",
+    "word": "본사",
+    "boards": [
+     "개드립",
+     "디시"
+    ],
+    "titles": [
+     "[공갤] 공기업 본사 건물 레전드..",
+     "집주변 어디에도 없다고 하니 본사에서 직접 연락 옴..jpg"
+    ]
+   },
+   {
+    "word": "캐릭터",
+    "boards": [
+     "디시",
+     "엠팍"
+    ],
+    "titles": [
+     "[싱갤] 싱글벙글 2년 전vs후 호불호 갈리는 포켓몬 캐릭터.jpg",
+     "천천히 강렬하게 최고의 캐릭터"
+    ]
+   },
+   {
+    "word": "2년",
     "boards": [
      "디시",
      "보배드림"
     ],
     "titles": [
-     "[디갤] 어제 커플들 사이로 크리스마스 명동",
-     "크리스마스)"
+     "[싱갤] 싱글벙글 2년 전vs후 호불호 갈리는 포켓몬 캐릭터.jpg",
+     "대구법원 주차장서 사람죽인 30대 징역 2년.."
     ]
    },
    {
-    "word": "선수",
+    "word": "대한민국",
+    "boards": [
+     "디시",
+     "보배드림"
+    ],
+    "titles": [
+     "[미갤] 대한민국 자영업 근황",
+     "19살 대한민국 천재 복서 송세영 근황"
+    ]
+   },
+   {
+    "word": "평균",
+    "boards": [
+     "디시",
+     "엠팍"
+    ],
+    "titles": [
+     "[싱갤] 싱글벙글 싱붕이들 평균 나이가 높은이유",
+     "유연정 : (아이돌 출신) 뮤지컬 1회 출연료 평균이 300~800만원"
+    ]
+   },
+   {
+    "word": "이해",
     "boards": [
      "더쿠",
      "디시"
     ],
     "titles": [
-     "[M갤] (설문조사) 가장 잘생긴 MLB 선수 순위",
-     "핫게 갔던, 일본에서 욕 먹는 18세 야구 선수 근황"
+     "[부갤] 이대남 개꼴통세대들이 존나 이해가 안가는점",
+     "해리포터 케이크 얘기 계속 나오는게 이해 안되는게"
     ]
    },
    {
-    "word": "아이쇼스피드",
+    "word": "클로드",
+    "boards": [
+     "디시",
+     "엠팍"
+    ],
+    "titles": [
+     "[특갤] 클로드 3D Builds LNG선 통짜설계 ㄷㄷㄷㄷㄷㄷㄷ",
+     "클로드 졸업과제 통과"
+    ]
+   },
+   {
+    "word": "보고",
     "boards": [
      "개드립",
      "디시"
     ],
     "titles": [
-     "[힙갤] 아이쇼스피드에서 김하온 랩 외국인 댓글",
-     "아이쇼스피드는 얼마나 유명한가"
+     "[힙갤] 김하온 사우나 보고 생각난것",
+     "상하이 놀러온 한국인을 보고 빡친 중국인들"
     ]
    }
   ]
