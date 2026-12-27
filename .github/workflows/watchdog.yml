@@ -1,6 +1,6 @@
 # 감시: 회차마다 대본과 영상이 제때 나왔는지 본다. 없으면 실패 → GitHub 가 메일로 알린다.
 # 대본은 3시간마다 클라우드 예약 작업이, 영상은 그 푸시로 produce 가 만든다 (영상 하나 10~20분).
-# 공개 40분 전인데 영상 기록이 없는 회차, 지난 3시간 동안 빠진 회차를 찾는다.
+# 공개 40분 전인데 영상 기록이 없는 회차, 지난 3시간 동안 빠진 회차, 비공개로 묶인 회차를 찾는다.
 name: watchdog
 
 on:
@@ -30,7 +30,10 @@ jobs:
                       continue
                   key = f"{day}-{s.replace(':', '')}"
                   r = hist.get(key)
-                  if r and (r.get("video_id") or r.get("skipped")):
+                  if r and r.get("late"):   # 2026-12-24 12시: 화면 검수로 비공개가 됐는데 사흘 동안 아무도 몰랐다
+                      why = "화면 검수에 걸림" if r.get("layout_issues") else "회차 시각을 넘김"
+                      missing.append(f"{key}: 비공개로만 올라감 - {why} (스튜디오에서 공개·삭제 결정) {r.get('url')}")
+                  elif r and (r.get("video_id") or r.get("skipped")):
                       print("ok  ", key, "건너뜀: " + r["skipped"] if r.get("skipped") else r.get("url"))
                   else:
                       why = "영상 기록 없음 (produce 실행 확인)" if os.path.exists(f"scripts/{key}.json") else "대본 없음 (클라우드 예약 작업 확인)"
