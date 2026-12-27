@@ -16,10 +16,12 @@ LINES = ["오토바이 타고", "지나가는데", "차단기 열려", "그대�
 
 
 class OnFootage(unittest.TestCase):
-    def scene(self, n, clip=True, pos="center", before=1):
+    def scene(self, n, clip=True, pos="center", before=1, mark=0):
         """The paper scene as the page gets it; `before` scenes in front of it decide which way the camera moves."""
         with tempfile.TemporaryDirectory() as td:
-            paper = {"items": [{"type": "doc", "title": "보도 내용", "lines": LINES[:n], "mark": 0, "pos": pos}]}
+            paper = {"items": [{"type": "doc", "title": "보도 내용", "lines": LINES[:n], "pos": pos}]}
+            if mark is not None:
+                paper["items"][0]["mark"] = mark
             post = {"items": [{"type": "text", "style": "post", "text": "제목"}]}
             visuals = [post] + [{"items": [{"type": "emoji", "text": "👀"}]}] * (before - 1) + [paper]
             k = len(visuals)
@@ -47,6 +49,15 @@ class OnFootage(unittest.TestCase):
     def test_the_camera_still_moves_when_there_is_room(self):
         self.assertTrue(self.scene(3)["kb"])
         self.assertEqual(0, self.scene(4)["kb"])
+
+    def test_a_paper_without_a_circled_line_too(self):
+        for clip in (True, False):
+            d = self.scene(3, clip=clip, mark=None)["items"][0]
+            self.assertEqual(self.scene(3)["items"][0]["y"], d["y"], clip)
+
+    def test_a_stamped_paper_keeps_its_own_lean(self):
+        """The room is counted for 3 deg; landing at the emoji's 9 deg cut 31-47 px (2026-11-02 '경찰 수사')."""
+        self.assertIn("rot = d.rot || -9", (REPO / "motion.py").read_text(encoding="utf-8"))
 
     def test_a_circled_paper_without_footage_keeps_its_zoom(self):
         self.assertEqual("detail", self.scene(2, clip=False)["cam"])

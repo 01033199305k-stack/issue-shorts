@@ -1,6 +1,7 @@
 # 감시: 회차마다 대본과 영상이 제때 나왔는지 본다. 없으면 실패 → GitHub 가 메일로 알린다.
 # 대본은 3시간마다 클라우드 예약 작업이, 영상은 그 푸시로 produce 가 만든다 (영상 하나 10~20분).
-# 공개 40분 전인데 영상 기록이 없는 회차, 지난 3시간 동안 빠진 회차, 비공개로 묶인 회차를 찾는다.
+# 공개 40분 전인데 영상 기록이 없는 회차, 지난 26시간 동안 빠진 회차, 비공개로 묶인 영상을 찾는다.
+# (2시간마다로 적었지만 GitHub 는 보통 7시간, 길면 하루 간격으로 돌린다 - 2026-12-27 확인)
 name: watchdog
 
 on:
@@ -16,7 +17,7 @@ jobs:
       - name: 회차 점검
         run: |
           python3 - <<'PY'
-          import datetime as dt, json, os, re, sys
+          import datetime as dt, json, os, re, sys, urllib.error, urllib.request
           KST = dt.timezone(dt.timedelta(hours=9))
           now = dt.datetime.now(KST)
           cfg = open("config.yaml", encoding="utf-8").read()
@@ -26,18 +27,30 @@ jobs:
           for day in (now.date() - dt.timedelta(days=1), now.date()):
               for s in slots:
                   at = dt.datetime.combine(day, dt.time(*map(int, s.split(":"))), KST)
-                  if not (now - dt.timedelta(hours=3) <= at <= now + dt.timedelta(minutes=40)):
+                  if not (now - dt.timedelta(hours=26) <= at <= now + dt.timedelta(minutes=40)):
                       continue
                   key = f"{day}-{s.replace(':', '')}"
                   r = hist.get(key)
-                  if r and r.get("late"):   # 2026-12-24 12시: 화면 검수로 비공개가 됐는데 사흘 동안 아무도 몰랐다
-                      why = "화면 검수에 걸림" if r.get("layout_issues") else "회차 시각을 넘김"
-                      missing.append(f"{key}: 비공개로만 올라감 - {why} (스튜디오에서 공개·삭제 결정) {r.get('url')}")
-                  elif r and (r.get("video_id") or r.get("skipped")):
-                      print("ok  ", key, "건너뜀: " + r["skipped"] if r.get("skipped") else r.get("url"))
+                  if r and (r.get("video_id") or r.get("skipped")):
+                      print("비공개" if r.get("late") else "ok  ", key, "건너뜀: " + r["skipped"] if r.get("skipped") else r.get("url"))
                   else:
                       why = "영상 기록 없음 (produce 실행 확인)" if os.path.exists(f"scripts/{key}.json") else "대본 없음 (클라우드 예약 작업 확인)"
                       missing.append(f"{key}: {why}")
+          # 화면 검수에 걸리거나 회차 시각을 넘기면 비공개로만 올라간다. 2026-12-24 12시 편을 사흘 동안 아무도 몰랐다.
+          for r in hist.values():
+              if not r.get("late") or now - dt.datetime.fromisoformat(r["started"]) > dt.timedelta(hours=48):
+                  continue
+              try:
+                  code = urllib.request.urlopen(f"https://www.youtube.com/oembed?format=json&url={r['url']}", timeout=20).status
+              except urllib.error.HTTPError as ex:
+                  code = ex.code
+              except OSError as ex:
+                  code = str(ex)
+              if code in (200, 404):   # 이미 공개했거나 지웠다
+                  print("ok  ", r["key"], "비공개였으나 처리됨", code)
+                  continue
+              why = "화면 검수에 걸림" if r.get("layout_issues") else "회차 시각을 넘김"
+              missing.append(f"{r['key']}: 비공개로만 올라감 - {why} (스튜디오에서 공개·삭제 결정) {r['url']}")
           for m in missing:
               print(f"::error::{m}")
           sys.exit(1 if missing else 0)

@@ -572,7 +572,7 @@ function item(el, d, t, s) {
     case 'zoom': sc = .15 + .85 * eo(p); op = C(p * 2); break;
     case 'fade': op = eo(p); break;
     case 'shake': sc = .35 + .65 * eb(p); op = C(p * 3); x += Math.sin(life * 55) * 18 * Math.max(0, 1 - life / .5); break;
-    case 'stamp': sc = 2.6 - 1.6 * eo(p * 1.4); op = C(p * 4); rot = -9; break;
+    case 'stamp': sc = 2.6 - 1.6 * eo(p * 1.4); op = C(p * 4); rot = d.rot || -9; break;
     case 'run-left': x = d.x + 260 - 520 * C(life / Math.max(.8, s.end - t0)); op = C(p * 3); y += Math.abs(Math.sin(life * 9)) * -14; break;
     case 'run-right': x = d.x - 260 + 520 * C(life / Math.max(.8, s.end - t0)); op = C(p * 3); y += Math.abs(Math.sin(life * 9)) * -14; break;
     case 'sparkle': sc = .8 + .2 * eo(p); op = eo(p * 1.3); break;
@@ -1401,8 +1401,9 @@ def build(segments, visuals, times, cues, title, credit, picker, font_path, clip
                 cam_mode = ""
                 zmax = 1.0
                 kb = 0
-        if doc and not cam_mode:
-            kb = _paper_in_frame(doc, kb, floor)
+        paper = next((d for d in data if d["type"] == "doc"), None)   # with or without a circled line
+        if paper and not cam_mode:
+            kb = _paper_in_frame(paper, kb, floor)
         _keep_in_frame(data, cam_mode if cam_mode in CAMS else "", focus, kb, zmax)
         scenes_data.append({"start": st, "end": en, "items": data, "bg": BG.get(bg_key, BG["white"]),
                             "dark": bg_key in ("night", "red") or bool(place), "place": place, "shake": seg.get("sfx") in SHAKE_SFX,
