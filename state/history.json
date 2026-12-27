@@ -16445,5 +16445,82 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-27_0700_sesame-jeyuk-refund-photo/video.mp4"
   },
   "seconds": 1059
+ },
+ {
+  "key": "2026-12-27-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-27T12:00:00+09:00",
+  "started": "2026-12-27T09:23:14.837585+09:00",
+  "sound_qa": {
+   "lufs": -14.3,
+   "true_peak": -1.1,
+   "lra": 2.2,
+   "cuts": 20,
+   "cut_hit_100ms": 0.9,
+   "cuts_without_sound": [],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.41,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-61193/",
+   "https://pixabay.com/photos/piggy-bank-save-up-piggy-economical-1595992/",
+   "https://pixabay.com/videos/id-2340/",
+   "https://pixabay.com/videos/id-26771/",
+   "https://pixabay.com/photos/don-saved-payment-money-tax-gold-1264857/",
+   "https://pixabay.com/photos/house-keys-key-security-door-key-4521073/"
+  ],
+  "cc_clips": [],
+  "duration": 25.0,
+  "matches": [
+   0.9,
+   0.99,
+   0.99,
+   0.99,
+   0.99,
+   0.99,
+   0.98,
+   0.98,
+   0.96,
+   1.0
+  ],
+  "sfx": 9,
+  "illustrations": 9,
+  "cuts": 10,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "200만 원 차이로 청담동 잡은 입찰가 #shorts",
+  "source_post": "https://economist.co.kr/article/view/ecn202612170006",
+  "facts_used": [
+   "2014년 청담동 현대2차 아파트 경매 낙찰가 6억1000만원, 2026년 5월 7일 전용 84.76㎡ 24억8000만원 거래, 12/16 유튜브 '비보티비'에서 40대 월세 시청자 질문에 답하며 주식·투자 잘 안 한다고 말함: 이코노미스트 2026-12-17 https://economist.co.kr/article/view/ecn202612170006",
+   "김생민 조언대로 6억1000만원 입찰, 같은 단지 84㎡ 24억대 거래: 위키트리 2026-12-17 https://www.wikitree.co.kr/articles/1184132",
+   "2014년 3월 17일 낙찰, \"생민이 형이 쓰라는 대로 6억1000만원을 입찰가로 적었고 결국 낙찰이 됐다\" (유튜브 '김영철 오리지널'): 시대 2024-11-02 https://www.sidae.com/article/2024110211410845826",
+   "\"내가 최고가로 낙찰받았다. 다른 사람은 6억 800만 원을 적었더라\", 김생민이 경매 참여 방법과 금액 산정 노하우를 알려줌, 전액 현금: 다음 해시태그 https://v.daum.net/v/2BFFj12XJ8",
+   "\"생민이 형이 쓰라는 대로 썼다\": 트위그 2024-11-02 https://twig24.com/news/entertainments/celebrity/2024/11/02/20241102500027",
+   "대출 없이 전액 현금 매입: 허프포스트코리아 https://www.huffingtonpost.kr/article/232421"
+  ],
+  "slug": "2026-12-27_1200_kim-youngchul-auction-bid-price",
+  "late": false,
+  "video_id": "02bLMrdOoGc",
+  "url": "https://youtube.com/shorts/02bLMrdOoGc",
+  "privacy": "private",
+  "scheduled_for": "2026-12-27T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b3060503b7750b7ea3c45bd",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-27T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-27_1200_kim-youngchul-auction-bid-price/video.mp4"
+  },
+  "seconds": 1502
  }
 ]
