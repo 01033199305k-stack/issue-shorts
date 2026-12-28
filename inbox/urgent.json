@@ -1,19 +1,13 @@
 {
- "detected_at": "2026-12-27T15:12+09:00",
+ "detected_at": "2026-12-28T15:12+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 여의도 ‘청소년 교복행진’…“중고생 1천명 신고”",
-   "url": "https://n.news.naver.com/article/016/0002741957",
-   "press": "헤럴드경제",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "연합뉴스",
-     "title": "중고생 '조희대 탄핵규탄' 교복행진 국회 집결 중…\"1천명 신고\"",
-     "url": "https://n.news.naver.com/article/001/0016521636"
-    }
-   ]
+   "title": "[속보] 합격자 70.4%가 ‘여경’… 광주경찰청장 “여성 경찰관들이 더 잘하는 측면 있어 더 나을 수도”",
+   "url": "https://n.news.naver.com/article/081/0003712803",
+   "press": "서울신문",
+   "why": "[속보] 기사",
+   "related": []
   }
  ]
 }
