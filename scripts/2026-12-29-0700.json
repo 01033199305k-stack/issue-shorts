@@ -1,0 +1,403 @@
+{
+ "segments": [
+  {
+   "text": "송년회에 화사 부른 회사가 기다린 사람",
+   "say": "송년회에 화사 부른 회사가 기다린 사람",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "송년회에 화사 부른 회사가\n기다린 사람",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "exclaim",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "대만 회사 송년회에서 화사가 30분 노래했는데,",
+   "say": "대만 회사 송년회에서 화사가 삼십 분 노래했는데,",
+   "join": true,
+   "visual": {
+    "bg": "hotel",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il2f39de35",
+       "il07e3de19"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎤",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "concert crowd",
+     "stage lights"
+    ],
+    "pick": [
+     "pb1275",
+     "pb11832"
+    ]
+   },
+   "sfx": "punch",
+   "tone": "신나서 눈이 커지며 목소리를 확 높여서"
+  },
+  {
+   "text": "출연료가 4억 원이었다는 현지 보도가 나옴.",
+   "say": "출연료가 사억 원이었다는 현지 보도가 나옴.",
+   "visual": {
+    "bg": "desk",
+    "cam": "push",
+    "items": [
+     {
+      "type": "price",
+      "label": "30분 출연료",
+      "new": "4억 원"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "il0754d13c",
+       "il1b211f66"
+      ],
+      "pos": "bottom-right",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "엔비디아에 AI 서버 대는 회사의 40주년 행사였음.",
+   "say": "엔비디아에 에이아이 서버 대는 회사의 사십 주년 행사였음.",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ila106750a"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎉",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "data center",
+     "server room"
+    ],
+    "pick": [
+     "pb242599",
+     "pb377885"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "근데 하필 왜 화사였냐면",
+   "say": "근데 하필 왜 화사였냐면",
+   "join": true,
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il04baecf9"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🤔",
+      "pos": "top-right",
+      "size": "m",
+      "at": 0.3,
+      "fx": "zoom"
+     }
+    ]
+   },
+   "sfx": "question",
+   "tone": "비밀을 털어놓듯 솔깃하게 낮춰서"
+  },
+  {
+   "text": "엔비디아 사장 젠슨 황이 화사 팬이라서임.",
+   "say": "엔비디아 사장 젠슨 황이 화사 팬이라서임.",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il320892b5"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💚",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "올여름 한국 예능에서 이렇게 말했거든.",
+   "say": "올여름 한국 예능에서 이렇게 말했거든.",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilf014c56a",
+       "ild1dab9cd"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📺",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "television screen",
+     "tv studio"
+    ],
+    "pick": [
+     "pbi2559790"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "“화사는 무척 매력적”",
+   "say": "화사는 무척 매력적",
+   "cap": "quote",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il82e61a2b",
+       "il3a680a56"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😍",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "none",
+   "tone": "팬심 가득 담아 들뜬 목소리로"
+  },
+  {
+   "text": "그래서 젠슨 황이 오길 바라고 불렀다는데,",
+   "say": "그래서 젠슨 황이 오길 바라고 불렀다는데,",
+   "join": true,
+   "visual": {
+    "bg": "hotel",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilca582e66"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "✉️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "banquet hall",
+     "ballroom party"
+    ],
+    "pick": [
+     "pb246412"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "정작 젠슨 황은 그날 안 왔다고 함.",
+   "say": "정작 젠슨 황은 그날 안 왔다고 함.",
+   "cap": "hit",
+   "visual": {
+    "bg": "night",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il4386ece7"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "drop"
+     },
+     {
+      "type": "emoji",
+      "text": "💨",
+      "pos": "top-right",
+      "size": "m",
+      "at": 0.4,
+      "fx": "pop"
+     }
+    ],
+    "pic": [
+     "empty chair",
+     "empty seat"
+    ],
+    "pick": [
+     "pbi1549096"
+    ]
+   },
+   "sfx": "stamp",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "4억 무대는 직원들 차지가 됨.",
+   "say": "사억 무대는 직원들 차지가 됨.",
+   "cap": "react",
+   "visual": {
+    "bg": "hotel",
+    "cam": "pull",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il8e58ff4c",
+       "ilcbc9aa48"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🥳",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "concert crowd",
+     "concert audience"
+    ],
+    "pick": [
+     "pb1630",
+     "pb155395"
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "Taiwanese office workers in their 30s and 40s in smart casual year-end party clothes",
+     "prompt": "photorealistic medium shot, Taiwanese office workers in their 30s and 40s in smart casual year-end party clothes, cheer and clap at round banquet tables in a large exhibition hall during a company year-end party, colorful stage lights in the background, face in the upper third of the frame, hands at chest height, slow pull-back camera, no text, no logo"
+    }
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 8.0,
+  "story": "엔비디아에 AI 서버를 대는 대만 회사가 40주년 송년회에 화사를 불러 30분 노래에 4억 원을 줬다는 보도가 나왔는데, 화사 팬인 엔비디아 사장 젠슨 황이 오길 바라고 부른 것이었지만 젠슨 황은 그날 안 왔고 무대는 직원들만 봤다. 회사 이름은 안 나옴.",
+  "lost": [
+   {
+    "line": 3,
+    "why": "앞줄과 안 이어짐 (송년회라더니 40주년 행사라고 하고, 회사 이름 없이 업계 설명만 나옴)"
+   }
+  ],
+  "words": "efb8facea0",
+  "scores": [
+   8.0
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "gigabyte-hwasa-jensen-huang-no-show",
+ "credit": "",
+ "title_lines": [
+  "화사에게 4억 썼다는",
+  "대만 회사의 진짜 손님"
+ ],
+ "youtube": {
+  "title": "화사에게 4억 썼다는 대만 회사의 진짜 손님 #shorts",
+  "description": "엔비디아에 AI 서버를 대는 대만 회사가 창립 40주년 송년회에 화사를 불렀습니다.\n30분 공연 출연료가 4억 원이었다는 현지 보도까지 나왔는데,\n이 섭외에는 화사 팬으로 알려진 젠슨 황을 부르려는 계산이 있었다고 합니다.\n그런데 정작 그날 젠슨 황은 오지 않았습니다.\n\n※ AI 음성으로 제작했습니다.\n#화사 #젠슨황 #엔비디아 #송년회 #대만",
+  "tags": [
+   "화사",
+   "젠슨 황",
+   "엔비디아",
+   "기가바이트",
+   "송년회",
+   "화사 출연료",
+   "대만 회사",
+   "썰"
+  ]
+ },
+ "source_post": "https://marketin.edaily.co.kr/News/ReadE?newsId=02574806645683112",
+ "facts_used": [
+  "12/24 타이베이 난강전람관 기가바이트 창립 40주년 송년회, 화사 약 30분 6곡, 출연료 1000만 대만달러(약 4억 원) 대만 매체 보도(공식 확인 없음), 젠슨 황 참석 기대하고 섭외했으나 불참, 엔비디아 협력사(AI 서버): 이데일리 2026-12-28 https://marketin.edaily.co.kr/News/ReadE?newsId=02574806645683112",
+  "출연료 4억 보도·공식 확인 아님·40주년 연말행사: 세계일보 2026-12-28 https://www.segye.com/newsView/20261228504521",
+  "젠슨 황 불참, 30분 6곡, 엔비디아 협력사: 뉴스통 https://www.newstong.co.kr/view3.aspx?seq=14911044",
+  "젠슨 황 tvN 유퀴즈(2026-06-10) \"화사는 무척 매력적\": 스포츠경향 2026-06-11 https://sports.khan.co.kr/article/202606111140003"
+ ],
+ "brief": "점수표(사건 30): 화사 4억 송년회·젠슨 황 불참 26(이게됨 4, 궁금증 4, 감정 6, 대상 5+유행 3, 판정 4, 화제 +5) / 체외충격파 견디는 유형(더쿠 654+개드립 동시) — 밈 사진 모음, 숨긴 답 없음(궁금증 2) 탈락 / 한국 유료주차장 근황(개드립 172) — 본문 한 줄+사진, 겪은 사람 장면 없음 / 시부 환갑상 25만 원 포장 며느리(뉴스1 댓글 많은 기사) — 기사 본문을 못 엶(네이버 차단·검색 0건)이라 제외 / 등받이 몸싸움 회항(전자신문) — 폭력으로 열 수밖에 없고 본문 못 찾음\n화제: 화사 대만 송년회 4억 공연 (구글 검색 급상승 '화사' — 연합뉴스TV·이데일리 12/28 묶음 기사, 네이트 연예·뉴스 랭킹, 스타뉴스·세계일보·머니투데이 12/28 보도)\n유행: 화사 (구글 급상승), 젠슨 황\n레인: 사건 — 07시 회차. 30~50대 남성이 아는 엔비디아·젠슨 황 + 회사 송년회(회사 선물·행사) 이야기\n소재형: 이야기 (답: 회사가 화사 팬인 젠슨 황이 오길 바라고 4억 무대를 섭외했는데 정작 젠슨 황은 안 왔음 — 회사의 결정이 빗나감)\n구조: 시작=대만 회사 송년회에서 화사가 30분 노래 / 커짐=출연료 4억 보도→엔비디아 협력사 40주년→왜 화사였나 / 뒤집힘=젠슨 황이 화사 팬(\"화사는 무척 매력적\") / 정체=젠슨 황을 부르려는 섭외 / 그 뒤=젠슨 황 불참, 4억 무대는 직원들 차지\n댓글: 0개 (세계일보·뉴스통·이데일리 본문, 네이트 기사 페이지 — 누리꾼 반응 없음) — 인용은 젠슨 황 방송 발언 1개\n첫장면: 사람\n훅 3안: ①대만 회사 송년회에서 화사가 30분 노래했는데 4억 ②분당 1,350만 원꼴 공연 ③경품이 벤츠·BMW 포함 차 8대 — ①이 제목(화사 부른 회사)에서 한 발 나간 숫자라 고름. 제목 3안: '화사에게 4억 썼다는 대만 회사의 진짜 손님' / '젠슨 황 보려고 화사 부른 대만 회사' / '4억 주고 화사 부른 회사의 계산 착오' — 둘째는 답 절반을 밝혀 버려서, 셋째는 '착오'가 흐려서 첫 안. 앞머리는 앞 두 회차('결국'·'현재')와 겹치지 않게 없앰\n이해검사: 엔비디아에 AI 서버를 대는 대만 회사(기가바이트)가 40주년 송년회에 화사를 불러 30분 공연에 4억 원을 썼다는 보도가 나왔는데, 화사 팬인 젠슨 황이 오길 바라고 부른 것이었지만 정작 젠슨 황은 오지 않았다.\n취재: 이데일리 12/28(채나연) — 12/24 타이베이 난강전람관, 기가바이트 창립 40주년 송년회, 화사 약 30분 6곡, 중국어 인사·가사를 회사 이름으로 바꿔 부름, 대만 이핑신문이 내부 직원 말 인용 출연료 1000만 대만달러(약 4억 원), 나우뉴스 분당 약 1,350만 원 환산, 공식 확인 안 됨, 미러미디어: 젠슨 황 참석 기대하고 취향 고려해 섭외, 황 CEO는 참석 안 함, 경품 차 8대(벤츠·BMW·아우디)·오토바이 6대, 1억 대만달러 이상. 뉴스통 — 테이블 397개, 젠슨 황 모습 안 드러냄. 세계일보 12/28 — 이핀신문망 1000만 대만달러, 공식 확인 아님, 1986년 설립, 블랙웰 파트너. 스포츠경향 2026-06-11 — tvN 유퀴즈(6/10 방송) 젠슨 황 \"화사의 음악 또한 대단히 사랑한다. 화사는 무척 매력적\".\n주의: 4억은 대만 매체 보도일 뿐 회사 확인이 없어 '현지 보도'로만 말함. 젠슨 황·화사 얼굴·사진은 쓰지 않음(그림·스톡만). '사장'은 CEO를 푼 말. 화사 개인 사생활 없음.\n낯선독자: 원고 1개 8 (통과) — 남은 모른 줄: 3번 '40주년 행사'가 송년회와 같은 자리인지·회사 이름이 없음\n증거: 2번 price 소품(30분 출연료 4억 원 — 현지 보도 숫자)\n그림대조: 완료\n화면점검: 10번 muse(폴백 스톡이 서양 록 콘서트 관객이라 '대만 회사 송년회의 직원들'이 안 보임) / 1번 무대 조명 아래 환호하는 관객+마이크 든 여자 가수 그림, 2번 출연료 가격표, 3번 데이터센터 서버 영상, 4번 고민하는 회사원, 5번 사장 그림(실존 인물이라 생성 안 함), 6번 리모컨과 TV 화면 사진, 7번 하트 눈 팬 그림, 8번 연회장 영상+편지 기다리는 남자, 9번 텅 빈 의자 사진은 문장 그대로라 둠"
+}
