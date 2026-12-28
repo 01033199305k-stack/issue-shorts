@@ -16844,5 +16844,83 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-28_1800_soldiers-gukbap-receipt-no-green-onion/video.mp4"
   },
   "seconds": 1527
+ },
+ {
+  "key": "2026-12-29-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-29T07:00:00+09:00",
+  "started": "2026-12-29T06:08:36.852557+09:00",
+  "sound_qa": {
+   "lufs": -14.9,
+   "true_peak": -1.4,
+   "lra": 2.0,
+   "cuts": 21,
+   "cut_hit_100ms": 1.0,
+   "cuts_without_sound": [],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 1.85,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   10
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-1275/",
+   "https://pixabay.com/videos/id-242599/",
+   "https://pixabay.com/photos/room-office-modern-lectronic-2559790/",
+   "https://pixabay.com/videos/id-246412/",
+   "https://pixabay.com/photos/lost-places-old-decay-ruin-factory-1549096/",
+   ""
+  ],
+  "cc_clips": [],
+  "duration": 25.06,
+  "matches": [
+   1.0,
+   0.96,
+   0.96,
+   0.89,
+   0.97,
+   0.97,
+   1.0,
+   1.0,
+   0.97,
+   0.97,
+   0.91
+  ],
+  "sfx": 9,
+  "illustrations": 9,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "화사에게 4억 썼다는 대만 회사의 진짜 손님 #shorts",
+  "source_post": "https://marketin.edaily.co.kr/News/ReadE?newsId=02574806645683112",
+  "facts_used": [
+   "12/24 타이베이 난강전람관 기가바이트 창립 40주년 송년회, 화사 약 30분 6곡, 출연료 1000만 대만달러(약 4억 원) 대만 매체 보도(공식 확인 없음), 젠슨 황 참석 기대하고 섭외했으나 불참, 엔비디아 협력사(AI 서버): 이데일리 2026-12-28 https://marketin.edaily.co.kr/News/ReadE?newsId=02574806645683112",
+   "출연료 4억 보도·공식 확인 아님·40주년 연말행사: 세계일보 2026-12-28 https://www.segye.com/newsView/20261228504521",
+   "젠슨 황 불참, 30분 6곡, 엔비디아 협력사: 뉴스통 https://www.newstong.co.kr/view3.aspx?seq=14911044",
+   "젠슨 황 tvN 유퀴즈(2026-06-10) \"화사는 무척 매력적\": 스포츠경향 2026-06-11 https://sports.khan.co.kr/article/202606111140003"
+  ],
+  "slug": "2026-12-29_0700_gigabyte-hwasa-jensen-huang-no-show",
+  "late": false,
+  "video_id": "kuYUJ53-15c",
+  "url": "https://youtube.com/shorts/kuYUJ53-15c",
+  "privacy": "private",
+  "scheduled_for": "2026-12-28T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b32d5edbea3262700090cd9",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-28T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-29_0700_gigabyte-hwasa-jensen-huang-no-show/video.mp4"
+  },
+  "seconds": 1564
  }
 ]
