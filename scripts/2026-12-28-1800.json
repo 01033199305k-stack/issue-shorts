@@ -1,0 +1,423 @@
+{
+ "segments": [
+  {
+   "text": "군인 둘 밥값 대신 낸 손님이 본 영수증",
+   "say": "군인 둘 밥값 대신 낸 손님이 본 영수증",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "군인 둘 밥값 대신 낸\n손님이 본 영수증",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "dudung",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "혼자 순댓국 먹던 손님이 처음 본 군인 둘 밥값을 냄.",
+   "say": "혼자 순댓국 먹던 손님이 처음 본 군인 둘 밥값을 냄.",
+   "visual": {
+    "bg": "restaurant",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il62d29360",
+       "il617a1a07"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💳",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "soup bowl",
+     "hot soup"
+    ],
+    "pick": [
+     "pb372554"
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "놀라서 눈이 커지며 목소리를 확 높여서"
+  },
+  {
+   "text": "휴가 나온 자기 아들 같았다는데,",
+   "say": "휴가 나온 자기 아들 같았다는데,",
+   "join": true,
+   "visual": {
+    "bg": "restaurant",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il7d7e866e"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🪖",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "two young Korean army privates around 20, buzz cut hair, Korean army digital camouflage winter uniforms",
+     "prompt": "photorealistic medium shot, two young Korean army privates around 20, buzz cut hair, Korean army digital camouflage winter uniforms, sit side by side at a small table in a cozy Korean pork soup restaurant, steaming black stone bowls in front of them, they talk quietly and smile, warm indoor lighting in winter, face in the upper third of the frame, hands and the key prop at chest height, slow push-in camera, no text, no logo"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "사장님이 아는 사이냐며 한마디 함.",
+   "say": "사장님이 아는 사이냐며 한마디 함.",
+   "visual": {
+    "bg": "restaurant",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il31a39afc",
+       "il3583823a"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "❓",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "question"
+  },
+  {
+   "text": "“내 아들은 훈련소에 있다”",
+   "say": "내 아들은 훈련소에 있다",
+   "cap": "quote",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il941cbcd5"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🥲",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a young Korean male army recruit around 20, buzz cut hair, Korean army digital camouflage uniform",
+     "prompt": "photorealistic medium shot, a young Korean male army recruit around 20, buzz cut hair, Korean army digital camouflage uniform, stands in line on a snowy Korean army training ground at dawn and breathes out white steam in the cold, gray winter light, face in the upper third of the frame, slow push-in camera, no text, no logo"
+    }
+   },
+   "sfx": "none",
+   "tone": "목이 살짝 메어 조용하게, 말끝은 분명하게"
+  },
+  {
+   "text": "둘 다 군인 부모라 눈물이 글썽했다고.",
+   "say": "둘 다 군인 부모라 눈물이 글썽했다고.",
+   "visual": {
+    "bg": "restaurant",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il7fc98285"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💧",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "근데 사람들을 울린 건 그 영수증이었음.",
+   "say": "근데 사람들을 울린 건 그 영수증이었음.",
+   "visual": {
+    "bg": "desk",
+    "cam": "push",
+    "items": [
+     {
+      "type": "doc",
+      "title": "영수증",
+      "lines": [
+       "얼큰항정수육국밥",
+       "특사이즈로 변경",
+       "대파 X"
+      ],
+      "mark": 2
+     }
+    ]
+   },
+   "sfx": "exclaim",
+   "tone": "비밀을 털어놓듯 솔깃하게 낮춰서"
+  },
+  {
+   "text": "군인 둘이 국밥을 특사이즈로 바꿨는데,",
+   "say": "군인 둘이 국밥을 특사이즈로 바꿨는데,",
+   "join": true,
+   "visual": {
+    "bg": "restaurant",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilbc762686"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍲",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "korean soup",
+     "soup bowl"
+    ],
+    "pick": [
+     "pb95440",
+     "pb142758"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "요청사항이 대파 빼 달라는 거였음.",
+   "say": "요청사항이 대파 빼 달라는 거였음.",
+   "cap": "hit",
+   "visual": {
+    "bg": "white",
+    "tr": "flash",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilfd18d015"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "🚫",
+      "pos": "center",
+      "size": "l",
+      "at": 0.5,
+      "fx": "stamp"
+     }
+    ],
+    "pic": [
+     "chives",
+     "scallion"
+    ],
+    "pick": [
+     "pbi8231068",
+     "pbi715542"
+    ]
+   },
+   "sfx": "punch",
+   "tone": "결정적 한 방을 터뜨리듯 크고 또렷하게"
+  },
+  {
+   "text": "이걸 본 댓글이 이랬음.",
+   "say": "이걸 본 댓글이 이랬음.",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilb14faa70",
+       "il2cb9fc2d"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📱",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "“대파 빼고 먹는 아직 애기들인데”",
+   "say": "대파 빼고 먹는 아직 애기들인데",
+   "cap": "quote",
+   "visual": {
+    "bg": "restaurant",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il7d7e866e"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🥹",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "spoon soup",
+     "korean soup"
+    ],
+    "pick": [
+     "pb24473"
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "two young Korean army privates around 20, buzz cut hair, Korean army digital camouflage winter uniforms",
+     "prompt": "photorealistic close medium shot, two young Korean army privates around 20, buzz cut hair, Korean army digital camouflage winter uniforms, eat hot pork soup with spoons at a Korean restaurant table, one of them carefully picks out green onion pieces from his bowl with chopsticks, warm indoor lighting, face in the upper third of the frame, hands and the key prop at chest height, slow handheld camera, no text, no logo"
+    }
+   },
+   "sfx": "none",
+   "tone": "짠해서 웃음 섞인 따뜻한 목소리로"
+  },
+  {
+   "text": "파 빼는 애들이 나라 지키는 중.",
+   "say": "파 빼는 애들이 나라 지키는 중.",
+   "cap": "react",
+   "visual": {
+    "bg": "white",
+    "cam": "pull",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilfd18d015"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🫡",
+      "pos": "top-right",
+      "size": "m",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "none",
+   "tone": "피식 웃으며 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 7.0,
+  "story": "순댓국집에서 혼자 먹던 손님이 처음 본 군인 둘의 밥값을 대신 냈는데, 알고 보니 손님과 사장님 둘 다 군인 부모였음. 영수증에 군인들이 국밥을 특사이즈로 바꾸고 대파를 빼 달라고 한 게 찍혀 있어서, 아직 애들이라는 댓글이 달림.",
+  "lost": [
+   {
+    "line": 4,
+    "why": "누구 말인지 모름 (손님 말인지 사장님 말인지 안 나옴)"
+   },
+   {
+    "line": 3,
+    "why": "앞줄과 안 이어짐 (사장님이 한 한마디가 무엇인지, 4번이 그 대답인지 사장님 말인지 헷갈림)"
+   }
+  ],
+  "words": "cddfbe25a6",
+  "scores": [
+   7.0
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "soldiers-gukbap-receipt-no-green-onion",
+ "credit": "",
+ "title_lines": [
+  "현재 부모들 울렸다는",
+  "군인 영수증 요청사항"
+ ],
+ "youtube": {
+  "title": "현재 부모들 울렸다는 군인 영수증 요청사항 #shorts",
+  "description": "순댓국집에서 처음 본 군인 둘의 밥값을 대신 낸 손님, 알고 보니 사장님도 아들이 훈련소에 있는 군인 부모였습니다.\n그런데 사람들을 더 울린 건 군인들 영수증에 적힌 요청사항이었습니다.\n국밥은 특사이즈로, 대파는 빼 달라고.\n\n※ AI 음성으로 제작했습니다.\n#군인 #국밥 #영수증 #군대 #훈훈",
+  "tags": [
+   "군인 밥값",
+   "국밥 영수증",
+   "대파 빼주세요",
+   "군인 아들",
+   "훈련소",
+   "군대",
+   "순댓국",
+   "썰"
+  ]
+ },
+ "source_post": "https://theqoo.net/hot/4445550442",
+ "facts_used": [
+  "손님 A씨가 순댓국집에서 군인 둘 밥값 대신 결제, '꼭 우리 아들 같아서', 아들 휴가 중, 사장 '아는 분들이냐' 질문, 사장 \"내 아들은 훈련소에 있다\", '둘이 동시에 눈물 글썽', 영수증: 얼큰항정수육국밥 특사이즈 변경·대파 빼달라, 댓글 \"대파 빼고 먹는 아직 애기들인데 추운데 고생이 많다\": 헤럴드경제 2026-12-28 https://biz.heraldcorp.com/article/10981782",
+  "같은 사연(12/27 SNS 게시, 사장도 훈련소 아들, 눈물 글썽): 인사이트 2026-12-28 https://www.insight.co.kr/news/587675",
+  "뉴스1 기사 제목 「\"아직 애기들인데\"…'대파 X' 국밥 영수증에 군인 엄마들 글썽인 이유」(더쿠 HOT 댓글 815, 네이트 뉴스 랭킹 상위): https://theqoo.net/hot/4445550442"
+ ],
+ "brief": "점수표(우리얘기 30): 군인 국밥 '대파 X' 영수증 26(내 얘기 5·5, 갈림 3, 몰랐던 이유 4, 한 장면 5, 대상 4, 화제 +5) / 회사 20대 안 뽑는 이유 글(개드립 262+보배 동시) — 세대 깎아내리기 각도라 제외 / 삼성·하닉 성과급 60조(구글) — 전망 기사뿐, 겪은 사람 장면 없음 / 공군 F-35 조종사 분장(구글 '공군') — 기사 본문 못 찾음(검색 0건) / 청담동 배달로봇 — 오늘 12시에 씀\n화제: 군인 국밥 '대파 X' 영수증 (더쿠 HOT 댓글 815, inbox 상위 14위, 커뮤니티 동시 단어 '아들' 개드립·더쿠·디시, 12/28 헤럴드경제·인사이트·뉴스1 보도, 네이트 뉴스 랭킹 상위)\n유행: 아들 (커뮤니티 동시 단어 개드립·더쿠·디시 — 예 '군대간 아들을 그리워하는 어머니'). 구글 급상승 중 '병무청'·'공군'도 군대 화제\n레인: 우리얘기 — 아들 군대 보낸 부모, 군대 다녀온 30~50대 남성이 \"나도 휴가 때 누가 밥값 내 줌\", \"우리 아들도 파 안 먹음\"을 달 수 있는 이야기\n소재형: 이야기 (답: 사람들을 울린 건 군인 둘이 국밥을 특사이즈로 바꾸면서 대파는 빼 달라고 한 영수증 요청사항 — 나라 지키는 군인이 아직 파 골라내는 애들이라는 것)\n구조: 발단=혼자 순댓국 먹던 손님이 처음 본 군인 둘 밥값을 냄 / 반응=사장 \"내 아들은 훈련소에 있다\"→군인 부모 둘이 눈물 글썽→댓글 \"대파 빼고 먹는 아직 애기들인데\" / 이유=영수증: 특사이즈 변경 + 대파 X / 갈림=두 반응이 서로 반대는 아님 — 손님·사장의 눈물과 댓글의 웃음 섞인 짠함 / 한 방=파 빼는 애들이 나라 지키는 중\n댓글거리: 휴가 때 모르는 어른이 밥값 내 준 경험, 군인 밥값 대신 내 본 경험, 군대 간 아들의 편식\n댓글: 6개 (헤럴드경제 12/28 기사에 실린 누리꾼 반응 — \"대파 빼고 먹는 아직 애기들인데 추운데 고생이 많다\", \"추운데 짠하다\", \"세상의 모든 군인들 내 아들 같아\", 중국집 탕수육·박카스 경험담 등) — 인용 화면은 사장 말 1 + 댓글 1\n첫장면: 사람\n훅 3안: ①혼자 순댓국 먹던 손님이 처음 본 군인 둘 밥값을 냄 ②사장님이 '아는 분들이냐' 물음 ③영수증에 '대파 X' — ③은 답이라 숨기고, 제목(손님이 본 영수증)에서 한 발 나간 행동인 ①을 고름. 제목 3안: '현재 부모들 울렸다는 군인 영수증 요청사항' / '대파 빼 달라는 군인 둘의 영수증' / '밥값 내 준 손님이 본 군인 영수증' — 답(대파)을 안 밝히고 정체가 궁금한 첫 안. 앞머리 '현재'는 앞 두 회차에 없음\n이해검사: 순댓국집에서 혼자 밥 먹던 손님이 아들 같아서 처음 본 군인 둘의 밥값을 냈는데 사장님도 아들이 훈련소에 있어 둘이 눈물을 글썽였고, 사람들을 더 울린 건 군인들이 국밥을 특사이즈로 바꾸며 대파를 빼 달라고 한 영수증이었다(아직 애들이라는 댓글).\n취재: 헤럴드경제 12/28 14:30(한지숙 기자) — SNS 스레드 A씨 글: \"혼자 순대국 먹으러 갔는데 군인 둘이 밥 먹으러 온 것을 보게 됐다\", \"꼭 우리 아들 같아서 밥 값을 대신 내줬다\", \"같이 계산해달랬더니 사장님이 아는 분들이냐고 물었다\", 사장 \"내 아들은 훈련소에 있다\", \"둘이 동시에 눈물 글썽, 하마터면 얼싸안고 엉엉 울 뻔 했다\", 영수증: '얼큰항정수육국밥' 특사이즈 변경, 대파 빼달라. 인사이트 12/28 — 12/27 SNS 게시, A씨 아들 휴가 중, 사장 아들 훈련소, 둘이 눈물 글썽. 뉴스1 제목 「\"아직 애기들인데\"…'대파 X' 국밥 영수증에 군인 엄마들 글썽인 이유」.\n주의: 원글(더쿠) 403으로 못 열어 기사 본문 두 곳으로 확인. 손님·사장 성별은 기사마다 달라('엄마들' 제목 vs '손님-업주') 말에 쓰지 않고 '손님'·'사장님'·'군인 부모'로. 영수증 문구는 메뉴명·특사이즈 변경·대파 빼기만 보도된 대로, 금액 안 씀. 식당 이름·지역 안 씀.\n낯선독자: 원고 1개 7 (통과) — 남은 모른 줄: 3·4번 '한마디'가 누구 말인지 살짝 헷갈림\n그림대조: 완료\n화면점검: 2번 muse(군인 그림 후보가 갑옷 병사뿐, 스톡 군복 영상은 전부 외국 전쟁 장면이라 '한국 식당의 젊은 장병 둘'이 안 보임) · 4번 muse(훈련소 영상 후보가 우크라이나 군인·사격장이라 '훈련소에 있는 한국 아들'이 안 보임) · 10번 muse(댓글이 말하는 '대파 빼고 먹는 어린 장병'을 보여 줄 그림·영상 없음, 폴백은 찌개 영상) / 1번 김 나는 국밥 영상+계산 그림, 3번 앞치마 사장, 5번 우는 표정, 6번 영수증 소품, 7번 뚝배기 국물 영상, 8번 썬 대파 사진, 9번 휴대폰 보는 어른, 11번 대파+경례 이모지는 문장 그대로라 둠"
+}
