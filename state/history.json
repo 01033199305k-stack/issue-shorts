@@ -16677,5 +16677,88 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-28_0700_man-utd-relegation-wage-clause/video.mp4"
   },
   "seconds": 1166
+ },
+ {
+  "key": "2026-12-28-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-28T12:00:00+09:00",
+  "started": "2026-12-28T09:24:12.016481+09:00",
+  "sound_qa": {
+   "lufs": -14.1,
+   "true_peak": -1.4,
+   "lra": 1.1,
+   "cuts": 13,
+   "cut_hit_100ms": 0.769,
+   "cuts_without_sound": [
+    2.4,
+    18.333
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 1.72,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [
+   1,
+   4
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "https://pixabay.com/videos/id-131033/",
+   "https://pixabay.com/videos/id-133841/",
+   "",
+   "https://pixabay.com/photos/fast-food-delivery-online-service-6974507/",
+   "https://pixabay.com/photos/architecture-windows-modern-city-10506784/"
+  ],
+  "cc_clips": [],
+  "duration": 22.76,
+  "matches": [
+   0.95,
+   0.94,
+   1.0,
+   0.97,
+   0.99,
+   0.99,
+   1.0,
+   1.0,
+   0.97
+  ],
+  "sfx": 8,
+  "illustrations": 6,
+  "cuts": 9,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "결국 배달로봇까지 막았다는 청담동 아파트 #shorts",
+  "source_post": "https://www.dogdrip.net/dogdrip/741684067",
+  "facts_used": [
+   "12/22 입주자대표회의 배달로봇 도입 검토 안건 참석자 전원 반대·찬성 0표, 회의록 '승강기 연동 및 시스템 관련 문제로 보류', 4월부터 지하주차장 출입 금지: 아주경제 2026-12-23 https://www.ajunews.com/view/20261223210328949",
+   "로봇은 정문에서 받아 세대 현관까지, 안쪽 가구 왕복 약 15분(기사들 주장): 파이낸셜뉴스 2026-12-24 https://www.fnnews.com/news/202612240909011623",
+   "지상에 이어 지하주차장까지 오토바이 통행 금지, 왕복 15분가량: 서울경제 2026-12-24 https://www.sedaily.com/article/20130980",
+   "배민이 해당 단지 추가 배달료를 '자체 비용으로 부담', 도보 10~15분: 주간경향 2026-12-25 https://weekly.khan.co.kr/article/202612251407011",
+   "배민 추가 배달료 지급: 뉴스1 2026-12-18 https://m.news.nate.com/view/20261218n03142",
+   "누리꾼 반응·왕복 8~10분+엘리베이터 15분: 위키트리 2026-11-23 https://www.wikitree.co.kr/articles/1177069",
+   "원글(배달로봇 전원 반대 무산, 댓글 180): https://www.dogdrip.net/dogdrip/741684067"
+  ],
+  "slug": "2026-12-28_1200_cheongdam-apartment-delivery-robot-vote",
+  "late": false,
+  "video_id": "T6Em0OhUxng",
+  "url": "https://youtube.com/shorts/T6Em0OhUxng",
+  "privacy": "private",
+  "scheduled_for": "2026-12-28T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b31b011ff2c8162daa0299c",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-28T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-28_1200_cheongdam-apartment-delivery-robot-vote/video.mp4"
+  },
+  "seconds": 999
  }
 ]
