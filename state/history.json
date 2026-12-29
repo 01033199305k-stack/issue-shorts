@@ -17090,5 +17090,86 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-29_1800_santa-bus-complaint-one-word/video.mp4"
   },
   "seconds": 1546
+ },
+ {
+  "key": "2026-12-30-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-30T07:00:00+09:00",
+  "started": "2026-12-30T04:22:35.296337+09:00",
+  "sound_qa": {
+   "lufs": -14.4,
+   "true_peak": -1.4,
+   "lra": 2.5,
+   "cuts": 19,
+   "cut_hit_100ms": 0.789,
+   "cuts_without_sound": [
+    2.9,
+    7.433
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.63,
+   "air_s": 0.41,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "muse_scenes": [
+   1,
+   3
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "",
+   "https://pixabay.com/videos/id-90453/",
+   "https://pixabay.com/photos/white-fan-hardwood-floor-wall-926202/",
+   "https://pixabay.com/videos/id-47743/"
+  ],
+  "cc_clips": [],
+  "duration": 22.89,
+  "matches": [
+   0.99,
+   0.94,
+   0.94,
+   0.95,
+   0.96,
+   1.0,
+   0.99,
+   0.99,
+   0.97,
+   0.97,
+   0.95
+  ],
+  "sfx": 9,
+  "illustrations": 7,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "한겨울 반팔 초5에게 할머니가 건넨 쪽지 #shorts",
+  "source_post": "https://www.news1.kr/society/general-society/6401123",
+  "facts_used": [
+   "초5 딸이 더위를 많이 타 한겨울에도 반팔에 바람막이 차림으로 등교, 아동지킴이 할머니가 쪽지를 건넴, 쪽지 \"할머니가 너하고 얘기하고 싶어. 옷 입은 것이 너무 추워 보여서 내복이라도 사주고 싶어\" \"할머니는 12월 31일까지 일해. 전화해 줘. 통화 안 되면 메시지 남겨주고 꼭 연락 줘\" + 연락처, A씨 12/28 스레드 공개: 스페셜타임스 https://www.specialtimes.co.kr/news/articleView.html?idxno=503535",
+   "엄마가 쪽지 번호로 '항상 하굣길 지켜봐 주셔서 감사하다'는 문자, 할머니 답장 \"답장 주셔서 감사합니다. 너무 걱정이 되었어요. 이제 안심입니다\", 엄마 \"다행히도 우리 딸은 사연이 없지만…\", 누리꾼 \"세상이 아직도 따뜻하고 살 만하다고 느껴진다\": 서플 https://supple.kr/news/cmy8gh0o5181sma5wq7myfvo8",
+   "같은 사연, 할머니가 내복을 제안하고 A씨가 딸이 더위를 타 감기 없이 지낸다고 안심시킴, 할머니 답장: 뉴스1 2026-12-29 신초롱 기자 https://www.news1.kr/society/general-society/6401123",
+   "같은 사연 보도: 아이뉴스24 2026-12-29 http://www.inews24.com/view/tp/9993190 (네이트 https://news.nate.com/view/20261229n29943)"
+  ],
+  "slug": "2026-12-30_0700_short-sleeve-girl-grandma-note",
+  "late": false,
+  "video_id": "xakXMJ9dCqg",
+  "url": "https://youtube.com/shorts/xakXMJ9dCqg",
+  "privacy": "private",
+  "scheduled_for": "2026-12-29T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b340d3c2a68e87cc67dd939",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-29T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-30_0700_short-sleeve-girl-grandma-note/video.mp4"
+  },
+  "seconds": 1219
  }
 ]
