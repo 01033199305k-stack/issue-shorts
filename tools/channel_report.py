@@ -97,9 +97,13 @@ def read_window(span: tuple[dt.date, dt.date], account: str) -> dict[str, dict]:
     return rows(text)
 
 
+def history() -> list[dict]:
+    return json.loads((ROOT / "state/history.json").read_text(encoding="utf-8"))
+
+
 def join(total: dict[str, dict], since: str) -> list[dict]:
     out = []
-    for h in json.loads((ROOT / "state/history.json").read_text(encoding="utf-8")):
+    for h in history():
         path = ROOT / "scripts" / f"{h['key']}.json"
         if h["key"] < since or h.get("title") not in total or not path.exists():
             continue
@@ -108,7 +112,8 @@ def join(total: dict[str, dict], since: str) -> list[dict]:
         lane = re.search(r"레인:[ *`]*(우리얘기|사건)", brief)
         out.append({"key": h["key"], "title": h["title"], **total[h["title"]], "회차": h["key"][-4:], "소재형": rules.topic_kind(s) or "-",
                     "제목끝": rules.title_end(s) or "-", "아이": "-" if kid is None else "예" if kid else "아니오",
-                    "레인": lane[1] if lane else "-", "Muse 장면": "있음" if h.get("muse_scenes") else "없음"})
+                    "레인": lane[1] if lane else "-", "Muse 장면": "있음" if h.get("muse_scenes") else "없음",
+                    "아이없음": rules.no_kid_reason(s)})
     return out
 
 
@@ -127,8 +132,9 @@ def main() -> None:
     ap.add_argument("--account", default="u1", help="썰가챠 계정이 든 Aside 프로필")
     a = ap.parse_args()
     with ThreadPoolExecutor(2) as pool:
-        parts = list(pool.map(lambda w: read_window(w, a.account), windows(a.since, dt.date.today())))
-    videos = join(add_up(parts), a.since.isoformat())
+        parts = list(pool.map(lambda w: read_window(w, a.account), windows(a.since, dt.date.today() + dt.timedelta(days=1))))
+    total = add_up(parts)
+    videos = join(total, a.since.isoformat())
     if not videos:
         raise SystemExit("그 기간에 공개한 편의 수치가 아직 없습니다.")
     out = ROOT / "output" / "channel_report.json"
@@ -139,6 +145,11 @@ def main() -> None:
         print(f"\n[{name}]")
         for value in sorted({x[name] for x in videos}):
             print(f"  {value:6} {summary([x for x in videos if x[name] == value])}")
+    dodged = [x["key"] for x in videos if x["아이없음"]]
+    print(f"\n'아이없음'으로 넘어간 회차 {len(dodged)}편: {', '.join(dodged) or '-'}")
+    # 표는 기간마다 상위 50편까지다: 빠지는 건 조회가 가장 낮은 편이라, 많이 빠지면 중앙값이 실제보다 높게 나온다
+    lost = [h["key"] for h in history() if h["key"] >= a.since.isoformat() and h.get("video_id") and h.get("title") not in total]
+    print(f"표에 없는 편 {len(lost)}편 (아직 집계 전이거나 비공개이거나 50위 밖): {', '.join(lost) or '-'}")
     best = sorted(videos, key=lambda x: -x["views"])
     print("\n[위 5편 / 아래 5편]")
     for x in best[:5] + best[5:][-5:]:

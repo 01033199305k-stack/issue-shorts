@@ -652,13 +652,17 @@ def lint(script: dict) -> list[str]:
         p.append("brief has no '소재형:' line - write '소재형: 이야기 (답: ...)' or '소재형: 제도설명 (답: ...)' by what the ending "
                  "reveals (ROUTINE 2026-12-22)")
     # 2026-12-30: 236 videos 10/05-12/29, titles sorted without seeing the views - object endings x1.26, amounts/numbers x0.80
-    if not title_end(script):
-        p.append(f"brief has no '제목끝:' line - write '제목끝: <{'|'.join(TITLE_ENDS)}> (<the last word>)' by what the title ends on "
-                 "(ROUTINE 2026-12-30)")
-    elif title_end(script) != "돈" and MONEY_END.search(plain_title(script)):
+    end, word = title_end(script), title_end_word(script)
+    if not end or not word:
+        p.append(f"brief's '제목끝:' line is missing or in another shape - write '제목끝: <{'|'.join(TITLE_ENDS)}> (<the title's last "
+                 "word>)' (ROUTINE 2026-12-30)")
+    elif bare(word) not in bare(plain_title(script)):
+        p.append(f"'제목끝:' names {word!r} but the title is {plain_title(script)!r} - the word in brackets is copied from the title")
+    elif end != "돈" and MONEY_END.search(plain_title(script)):
         p.append(f"title {plain_title(script)!r} ends on an amount - end it on the object from the reports, or write '제목끝: 돈'")
     if kid_story(script) is None:
-        p.append("brief has no '아이:' line - write '아이: 예 (<what the child did>)' or '아이: 아니오' (ROUTINE 2026-12-30)")
+        p.append("brief's '아이:' line is missing or in another shape - write '아이: 예 (<what the child did>)' or '아이: 아니오' "
+                 "(ROUTINE 2026-12-30)")
     if "이해검사:" not in brief:
         p.append("brief has no '이해검사:' line - the answer key for the stranger: who / what / how it ended in one sentence")
     # 2026-12-20 사용자: "자꾸 뭔 내용인지 모르겠다는 댓글이 달리는데 대본 점검은 잘 하고 있는 거야?" - the line above was
@@ -690,27 +694,47 @@ def topic_kind(script: dict) -> str:
     return m[1] if m else ""
 
 
-TITLE_ENDS = ("물건", "말", "이유", "사람", "가게", "돈", "사건")
+TITLE_ENDS = ("물건", "말", "이유", "사람", "가게", "돈", "사건", "기타")
 MONEY_TITLE_GAP = 5  # at most one title in six ends on an amount (ROUTINE 2026-12-30)
 KID_GAP = 5          # at least one child story in six - two days; the goal is one a day (ROUTINE 2026-12-30)
-MONEY_END = re.compile(r"(\d[\d,.]*\s*(억|만|천|백)*\s*(원|달러|엔|점|%|퍼센트|배)|\d\s*(억|만|천)|값|가격|연봉|월급|성과급|보너스|벌금|과태료|범칙금|"
-                       r"세율|세금|연금|합의금|위약금|보험료|배달료|수수료|입찰가|환율|이자|대출|요금|형량)$")
+NO_KID_CHARS = 30    # '아이없음:' has to name two candidates and why - "없음" alone buried the 10/30 rule once already
+MONEY_END = re.compile(r"(\d[\d,.]*\s*(억|만|천|백)*\s*(원|달러|엔|점|%|퍼센트|배)|\d\s*(억|만|천)|[수몇십백천만억]*[십백천만억]\s*원|"
+                       r"(?<!나잇)(?<!꼴)(?<!이름)값|(?:용|(?<![가-힣]))돈|가격|연봉|월급|성과급|보너스|벌금|과태료|범칙금|합의금|위약금|포상금|상금|축의금|부의금|"
+                       r"퇴직금|보증금|지원금|보험금|당첨금|세율|세금|연금|보험료|배달료|수수료|관리비|치료비|수리비|택시비|캐디피|입찰가|환율|이자|"
+                       r"대출|요금|형량)$")
 
 
 def plain_title(script: dict) -> str:
     return re.sub(r"\s*#shorts\s*$", "", str((script.get("youtube") or {}).get("title", ""))).strip().rstrip(".!?…\"'”’")
 
 
+def bare(text: str) -> str:
+    return re.sub(r"[\W_]+", "", text)
+
+
+_END_LINE = re.compile(rf"제목끝[*`]* *:[ *`]*({'|'.join(TITLE_ENDS)})(?![가-힣])[ *`]*(?:\(([^)\n]*)\))?")
+
+
 def title_end(script: dict) -> str:
     """What the title ends on, from the brief's 제목끝 line, '' when it is missing."""
-    m = re.search(rf"제목끝:[ *`]*({'|'.join(TITLE_ENDS)})(?![가-힣])", str(script.get("brief", "")))
+    m = _END_LINE.search(str(script.get("brief", "")))
     return m[1] if m else ""
+
+
+def title_end_word(script: dict) -> str:
+    m = _END_LINE.search(str(script.get("brief", "")))
+    return (m[2] or "").strip() if m else ""
 
 
 def kid_story(script: dict) -> bool | None:
     """Is a child at the centre, from the brief's 아이 line. None when it is missing ('예' has to say what the child did)."""
-    m = re.search(r"(?m)^\W*아이:[ *`]*(?:(예) *\([^)\s]|(아니오))", str(script.get("brief", "")))
+    m = re.search(r"(?m)^[\W\d]*아이[*`]* *:[ *`]*(?:(예)[ *`]*[(\-–—] *[^)\s]|(아니[오요]))", str(script.get("brief", "")))
     return None if not m else bool(m[1])
+
+
+def no_kid_reason(script: dict) -> str:
+    m = re.search(r"아이없음[*`]* *:[ *`]*([^\n]*)", str(script.get("brief", "")))
+    return m[1].strip() if m else ""
 
 
 def series_problems(path: Path, script: dict) -> list[str]:
@@ -738,10 +762,12 @@ def series_problems(path: Path, script: dict) -> list[str]:
     if on_money(script) and any(on_money(d) for d in prev[-MONEY_TITLE_GAP:]):
         p.append(f"one of the last {MONEY_TITLE_GAP} titles already ended on an amount - end this one on the object from the reports "
                  "(receipt, bid sheet, photo ...), the person or the shop; the money story itself is fine (ROUTINE 2026-12-30)")
-    if len(prev) >= KID_GAP and not kid_story(script) and not any(kid_story(d) for d in prev[-KID_GAP:]) \
-            and not re.search(r"아이없음:[ *`]*[^\s*`]", str(script.get("brief", ""))):
+    # an urgent script (-u0930) covers what just happened and a words-only draft has no brief yet: neither is asked for a child story
+    urgent = re.search(r"-u\d{4}$", path.stem)
+    if len(prev) >= KID_GAP and script.get("brief") and not urgent and not kid_story(script) \
+            and not any(kid_story(d) for d in prev[-KID_GAP:]) and len(no_kid_reason(script)) < NO_KID_CHARS:
         p.append(f"no child story in the last {KID_GAP} videos - write one now, or '아이없음: <the two you found and why each was dropped>' "
-                 "in brief (ROUTINE 2026-12-30)")
+                 f"in brief, {NO_KID_CHARS}+ characters (ROUTINE 2026-12-30)")
     prev = prev[-2:]
     kinds = lambda d: [it.get("type") for s in d.get("segments", []) for it in (s.get("visual") or {}).get("items", [])]
     if prev and "warn" in kinds(prev[-1]) and "warn" in kinds(script):
