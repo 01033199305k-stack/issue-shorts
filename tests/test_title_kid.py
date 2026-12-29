@@ -62,8 +62,9 @@ class AmountTitles(unittest.TestCase):
 
 
     def test_the_word_has_to_be_in_the_title(self):
-        said = lambda title, end: any("copied from the title" in p for p in rules.lint({**script(title, end), "segments": []}))
+        said = lambda title, end: any("title's last word" in p and "names" in p for p in rules.lint({**script(title, end), "segments": []}))
         self.assertTrue(said("손님이 화낸 이유", "물건 (계산서)"))
+        self.assertTrue(said("계산서에 손님이 화낸 이유", "물건 (계산서)"))
         self.assertFalse(said("깨 하나로 환불 막았다는 제육 사진", "물건 (제육사진)"))
 
     def test_shapes_of_the_line(self):

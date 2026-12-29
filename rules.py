@@ -656,8 +656,8 @@ def lint(script: dict) -> list[str]:
     if not end or not word:
         p.append(f"brief's '제목끝:' line is missing or in another shape - write '제목끝: <{'|'.join(TITLE_ENDS)}> (<the title's last "
                  "word>)' (ROUTINE 2026-12-30)")
-    elif bare(word) not in bare(plain_title(script)):
-        p.append(f"'제목끝:' names {word!r} but the title is {plain_title(script)!r} - the word in brackets is copied from the title")
+    elif not bare(plain_title(script)).endswith(bare(word)):
+        p.append(f"'제목끝:' names {word!r} but the title is {plain_title(script)!r} - brackets hold only the title's last word")
     elif end != "돈" and MONEY_END.search(plain_title(script)):
         p.append(f"title {plain_title(script)!r} ends on an amount - end it on the object from the reports, or write '제목끝: 돈'")
     if kid_story(script) is None:
@@ -767,7 +767,7 @@ def series_problems(path: Path, script: dict) -> list[str]:
     if len(prev) >= KID_GAP and script.get("brief") and not urgent and not kid_story(script) \
             and not any(kid_story(d) for d in prev[-KID_GAP:]) and len(no_kid_reason(script)) < NO_KID_CHARS:
         p.append(f"no child story in the last {KID_GAP} videos - write one now, or '아이없음: <the two you found and why each was dropped>' "
-                 f"in brief, {NO_KID_CHARS}+ characters (ROUTINE 2026-12-30)")
+                 f"on one line in brief, {NO_KID_CHARS}+ characters (ROUTINE 2026-12-30)")
     prev = prev[-2:]
     kinds = lambda d: [it.get("type") for s in d.get("segments", []) for it in (s.get("visual") or {}).get("items", [])]
     if prev and "warn" in kinds(prev[-1]) and "warn" in kinds(script):
