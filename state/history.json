@@ -17007,5 +17007,88 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-29_1200_empty-parking-lot-fine-cheaper/video.mp4"
   },
   "seconds": 1313
+ },
+ {
+  "key": "2026-12-29-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-29T18:00:00+09:00",
+  "started": "2026-12-29T15:25:00.381525+09:00",
+  "sound_qa": {
+   "lufs": -14.4,
+   "true_peak": -0.8,
+   "lra": 1.4,
+   "cuts": 26,
+   "cut_hit_100ms": 0.923,
+   "cuts_without_sound": [],
+   "issues": [
+    "순간 최대 -0.8 dBTP (기준 -1 이하)"
+   ]
+  },
+  "voice": {
+   "after_s": 2.2,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   5
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-142755/",
+   "https://pixabay.com/videos/id-143237/",
+   "",
+   "https://pixabay.com/photos/hands-phone-smartphone-electronics-1851218/",
+   "https://pixabay.com/videos/id-3180/",
+   "https://pixabay.com/photos/folders-files-office-binders-desk-7382940/",
+   "https://pixabay.com/photos/santa-hat-pointed-hat-christmas-4704748/"
+  ],
+  "cc_clips": [],
+  "duration": 24.97,
+  "matches": [
+   0.97,
+   1.0,
+   0.96,
+   0.96,
+   1.0,
+   1.0,
+   0.98,
+   0.98,
+   0.98,
+   0.97,
+   1.0,
+   0.95
+  ],
+  "sfx": 9,
+  "illustrations": 9,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "산타버스마다 민원 넣는 사람의 한마디 #shorts",
+  "source_post": "https://www.dogdrip.net/dogdrip/741891916",
+  "facts_used": [
+   "부산 동진여객 3번 산타버스 올해도 민원으로 운행 중단(12월 첫 주), 대표 \"올해는 … 조명 장식 등 많은 부분을 포기하고 진행했다\": 머니투데이 2026-12-05 https://supple.kr/news/cmx9y1nff695ldgw0qk35lo6j",
+   "작년 12월 화재 위험 민원으로 187·508·3·109번 등 산타버스 장식 철거: 파이낸셜뉴스 2025-12-16 https://www.fnnews.com/news/202512160820159113 · twig24 2025-12-22 https://www.twig24.com/news/local_bs/2025/12/22/20251222500182",
+   "전국 산타버스 민원을 SNS에 밝힌 사람, 제작진에 직접 전화해 인터뷰, 헌법상 권리 행사일 뿐·계속 민원 넣겠다: 스타데일리뉴스 2026-12-24 https://www.stardailynews.co.kr/news/articleView.html?idxno=605141 · ㅍㅍㅅㅅ https://www.ppss.kr/news/articleView.html?idxno=328566 · bnt https://www.bntnews.co.kr/article/view/bnt202612240148",
+   "산타버스 기사 10년·사비 장식·올해 장식 줄임: 국민일보 2026-12-05 https://www.kmib.co.kr/article/20261204500179",
+   "원글: https://www.dogdrip.net/dogdrip/741891916 · 보배드림 https://www.bobaedream.co.kr/view?code=best&No=1059005"
+  ],
+  "slug": "2026-12-29_1800_santa-bus-complaint-one-word",
+  "late": false,
+  "video_id": "PY-lvateba0",
+  "url": "https://youtube.com/shorts/PY-lvateba0",
+  "privacy": "private",
+  "scheduled_for": "2026-12-29T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b3358445a6ad1030a2a9419",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-29T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-29_1800_santa-bus-complaint-one-word/video.mp4"
+  },
+  "seconds": 1546
  }
 ]
