@@ -1,30 +1,46 @@
 {
- "detected_at": "2026-12-30T10:36+09:00",
+ "detected_at": "2026-12-30T15:13+09:00",
  "candidates": [
   {
-   "kind": "community",
-   "title": "2026 MBC 연예대상 대상 김연경",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059237",
-   "board": "보배드림 베스트",
-   "why": "커뮤니티 3곳 동시 화제",
-   "news": []
+   "kind": "news",
+   "title": "[속보] 박나래, ‘매니저 갑질·폭행’ 의혹 벗었다…공소청, ‘혐의 없음’ 처분",
+   "url": "https://n.news.naver.com/article/029/0003067038",
+   "press": "디지털타임스",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "서울신문",
+     "title": "박나래, 매니저 갑질 의혹 벗었다…‘미등록 1인 기획사’는 기소유예",
+     "url": "https://n.news.naver.com/article/081/0003713491"
+    }
+   ]
   },
   {
    "kind": "news",
-   "title": "[속보] 김정은 \"美 적대정책 철회시 못지낼 이유 없어…韓, 배척 대상\"",
-   "url": "https://n.news.naver.com/article/422/0000941057",
-   "press": "연합뉴스TV",
-   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
+   "title": "[속보]공소청, ‘군무이탈 및 방조’ 아들·추미애 모두 무혐의로",
+   "url": "https://n.news.naver.com/article/016/0002743378",
+   "press": "헤럴드경제",
+   "why": "[속보] 기사 + 언론사 7곳이 댓글 많은 기사 1위로",
    "related": [
     {
-     "press": "YTN",
-     "title": "[속보] 김정은 \"트럼프에 좋은감정...적대정책 철회시 못지낼 이유 없어\"",
-     "url": "https://n.news.naver.com/article/052/0002453776"
+     "press": "연합뉴스",
+     "title": "공소청, '군무이탈 및 방조' 아들·추미애 모두 무혐의",
+     "url": "https://n.news.naver.com/article/001/0016527751"
     },
     {
-     "press": "한겨레",
-     "title": "김정은 “트럼프에 여전히 좋은 감정…한국은 무조건 배척 대상”",
-     "url": "https://n.news.naver.com/article/028/0002839139"
+     "press": "경향신문",
+     "title": "[속보]공소청, 추미애 아들 ‘군 복무 특혜 휴가 의혹’ 무혐의 처분",
+     "url": "https://n.news.naver.com/article/032/0003492132"
+    },
+    {
+     "press": "연합뉴스TV",
+     "title": "[속보] 공소청, '군무이탈 및 방조' 아들·추미애 모두 무혐의",
+     "url": "https://n.news.naver.com/article/422/0000941128"
+    },
+    {
+     "press": "중앙일보",
+     "title": "공소청, ‘군무이탈 및 방조’ 추미애·아들 모두 무혐의",
+     "url": "https://n.news.naver.com/article/025/0003576178"
     }
    ]
   }
