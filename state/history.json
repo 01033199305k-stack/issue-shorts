@@ -17171,5 +17171,87 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-30_0700_short-sleeve-girl-grandma-note/video.mp4"
   },
   "seconds": 1219
+ },
+ {
+  "key": "2026-12-30-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-30T12:00:00+09:00",
+  "started": "2026-12-30T09:37:58.952426+09:00",
+  "sound_qa": {
+   "lufs": -14.5,
+   "true_peak": -1.4,
+   "lra": 1.8,
+   "cuts": 18,
+   "cut_hit_100ms": 0.778,
+   "cuts_without_sound": [
+    1.733,
+    7.433
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.25,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [
+   1,
+   4
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "https://pixabay.com/videos/id-67031/",
+   "https://pixabay.com/photos/korea-seoul-architecture-3671495/",
+   "",
+   "https://pixabay.com/videos/id-42923/",
+   "https://pixabay.com/photos/architecture-windows-modern-city-10506784/"
+  ],
+  "cc_clips": [],
+  "duration": 22.71,
+  "matches": [
+   1.0,
+   0.97,
+   1.0,
+   1.0,
+   0.93,
+   0.99,
+   0.99,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sfx": 9,
+  "illustrations": 6,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "외부인 막으려 아파트 지름길에 내린 차단기 #shorts",
+  "source_post": "https://www.dogdrip.net/dogdrip/742013233",
+  "facts_used": [
+   "A시 한 아파트 단지가 지구단위계획상 공공보행통로 구간에 접이식 차단기 설치해 시민 통행 막음, 기존 단지 소급 적용 안 함: 아시아경제 2026-12-28 https://view.asiae.co.kr/article/2026122821183096066 · 이코리아 https://www.ekoreanews.co.kr/news/articleView.html?idxno=89899",
+   "국토부 지구단위계획수립지침 개정 12월 29일 시행, 공공보행통로 = 일반에 상시 개방하는 통로, 시행일 이후 새로 입안·변경 입안하는 계획부터 적용, 기존 단지 일괄 적용 아님: 파이낸셜뉴스 2026-12-28 https://www.fnnews.com/news/202612281607373388",
+   "기존 단지라도 당초 인허가 조건에 개방 의무가 있었다면 그 의무 유지: 시사저널 https://www.sisajournal.com/news/articleView.html?idxno=399025",
+   "원글(아파트 출입금지 이제 못한다, 댓글 131): https://www.dogdrip.net/dogdrip/742013233"
+  ],
+  "slug": "2026-12-30_1200_apartment-shortcut-barrier-rule",
+  "late": false,
+  "video_id": "rbc9PAfMcx0",
+  "url": "https://youtube.com/shorts/rbc9PAfMcx0",
+  "privacy": "private",
+  "scheduled_for": "2026-12-30T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b34579d816c717eb764f90e",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-30T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-30_1200_apartment-shortcut-barrier-rule/video.mp4"
+  },
+  "seconds": 1338
  }
 ]
