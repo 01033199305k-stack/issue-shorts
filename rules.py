@@ -424,13 +424,20 @@ def _may_draw(v: dict) -> bool:
 VISUAL_KEYS = ("bg", "items", "cam", "tr", "video", "pic", "pick", "cc", "cc_from", "photo", "grok", "muse")
 MAX_DRAWN = 2          # scenes that go out as a drawing or an emoji alone
 KEEP_DRAWN_CHARS = 30
-KEEP_DRAWN = re.compile(r"그림유지[^:：\n]*[:：][ \t]*([^\n]+)")
+# the line itself, not a sentence that only mentions it; the reason ends where the next " / " part begins
+KEEP_DRAWN = re.compile(r"그림 ?유지[ \t*`]*(?:\([^)\n]*\))?[ \t*`]*[:：][ \t*`]*(?!없음|해당|불필요)((?:(?! / )[^\n])+)")
 # children on screen are drawings only (ROUTINE 아이 레인 2026-10-30); prompts up to 12/15 still asked for them.
 # Words for people, not places: a grown man sat an exam in a middle school classroom (12/23 18시)
-MINOR = re.compile(r"(?i)\b(child(ren)?|kids?|toddlers?|bab(y|ies)|infants?|boys?|girls?|school(boy|girl)s?|teen(age)?(r|rs)?|"
-                   r"minors|pupils?|preschoolers?|kindergart(e)?ners?|(elementary|middle|high)[ -]school(ers?| students?)|school uniforms?)\b"
-                   r"|\b(\d|1[0-7]|(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(thir|four|fif|six|seven)teen))[ -]years?[ -]old\b")
-NO_MINOR = re.compile(r"(?i)\b(no|without)( any)? (child(ren)?|kids?|bab(y|ies)|minors?)\b")
+_AGE = r"(\d|1[0-7]|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(thir|four|fif|six|seven)teen)"
+MINOR = re.compile(r"(?i)\b(child(ren)?|kids?|toddlers?|bab(y|ies)|infants?|newborns?|boys?|girls?|school ?(boy|girl|kid|child)(s|ren)?|"
+                   r"(pre-?)?teen(age)?(r|rs)?|tweens?|adolescents?|youngsters?|minors|underage|pupils?|preschoolers?|kindergart(e)?ners?|"
+                   r"grand(child(ren)?|sons?|daughters?)|(elementary|middle|high)[ -]?school(ers?| students?)|(elementary|junior high) students?|"
+                   r"(first|second|third|fourth|fifth|sixth)[ -]grade(rs?| students?)|school uniforms?|"
+                   + _AGE + r"([ -]years?[ -]old| ?yo| yrs? old)|aged? " + _AGE + r")\b")
+# the same words about things, and about nobody being there
+NO_MINOR = re.compile(r"(?i)\b((no|without)( any| young| small| school)* (child(ren)?|kids?|bab(y|ies)|minors?)( or (child(ren)?|kids?|bab(y|ies)))?|"
+                      r"baby (blue|pink|boomers?|carrots?)|baby's breath|child (car )?seats?|kid-sized|"
+                      + _AGE + r"[ -]years?[ -]old (car|truck|pickup|building|apartment|contract|document|dog|cat|puppy)s?)\b")
 
 
 def asks_for_a_child(s: dict) -> str:

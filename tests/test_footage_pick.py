@@ -123,8 +123,12 @@ class MovingPictureFirst(unittest.TestCase):
         self.assertIn("[1, 2, 3]", flagged(3)[0])
         self.assertTrue(flagged(3, "그림유지: 없음"))
         why = " 3번은 초등학생이 우는 장면이라 실사로 만들지 않고 맞는 영상도 없었음"
-        for head in ("- **그림유지:**", "3) 그림유지:", "그림유지(3번):", "그림유지：", "화면점검: 1번 muse / 그림유지:"):
+        for head in ("- **그림유지:**", "3) 그림유지:", "그림유지(3번):", "그림유지：", "화면점검: 1번 muse / 그림유지:", "그림 유지:"):
             self.assertFalse(flagged(3, head + why), head)
+        for said in ("그림유지 줄은 필요 없음: 모든 장면에 문장과 맞는 영상이 있어서 그림만 나가는 장면이 없다고 봄",
+                     "그림유지 해당 없음. 아이: 예 (할머니에게 쪽지를 받고 웃은 초등학생 이야기라 그림을 씀)",
+                     "그림유지: 없음 / 화면점검: 1번 muse, 나머지는 모두 문장 그대로 보이는 화면이라 두었음"):
+            self.assertTrue(flagged(3, said), said)
 
     def test_a_photo_scene_looks_for_a_clip_too(self):
         still = lambda v: [p for p in rules.lint(self.script(v)) if "pic without `video` words" in p]

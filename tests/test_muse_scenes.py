@@ -115,12 +115,17 @@ class RulesTest(unittest.TestCase):
             s["segments"][1]["visual"]["muse"].update(prompt=prompt, character=character)
             return [p for p in rules.lint(s) if "a child is only ever a drawing" in p]
         for who in ("a small boy in a yellow jacket", "a group of elementary school children", "a teenage student", "a 12-year-old",
-                    "a seven year old at a desk", "a woman holding a baby", "two high school students", "someone in a school uniform"):
+                    "a seven year old at a desk", "a woman holding a baby", "two high school students", "someone in a school uniform",
+                    "an elementary student", "a highschool student", "two schoolchildren", "a first grader", "a third-grade student",
+                    "a preteen", "a newborn", "twins aged five", "a 12yo", "a 12 yr old", "his granddaughter", "a junior high student"):
             self.assertTrue(child(who), who)
         self.assertTrue(child(PROMPT, "fictional girl with a ponytail"))
         for who in (PROMPT, "a man in his twenties, a university student", "a 65-year-old man", "a mother in her fifties, no children",
                     "an old schoolhouse street", "a 20-year-old car",
-                    "a man in his thirties taking an exam in a middle school classroom", "a car with a minor scratch"):
+                    "a man in his thirties taking an exam in a middle school classroom", "a car with a minor scratch",
+                    "a baby blue folder", "an empty child seat in a taxi", "a baby boomer man", "a 5 year old pickup truck",
+                    "a 3-year-old dog", "a street with no young children", "a room with no kids or babies", "a man aged 52",
+                    "a high school building at dusk", "a middle-aged man reaching for a higher shelf"):
             self.assertFalse(child(who), who)
 
     def test_a_muse_scene_brings_words_for_its_stand_in(self):
