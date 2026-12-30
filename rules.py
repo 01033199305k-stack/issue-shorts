@@ -11,6 +11,7 @@ from pathlib import Path
 import sys
 
 import illust   # standard library only, like this file
+import musescenes   # the same
 import reader
 
 SFX = ["none", "whoosh", "dudung", "punch", "exclaim", "stamp", "question", "absurd"]
@@ -283,7 +284,7 @@ def validate(script: dict) -> list[str]:
                if it.get("type") in ("illust", "crowd") and it.get("q")}
     n_video = sum(1 for s in segs if (s.get("visual") or {}).get("video"))
     if n_video > 12:   # hard limit (render refuses); the house range of 5-10 is in lint()
-        p.append(f"{n_video} scenes with stock video (max 12)")
+        p.append(f"{n_video} scenes with stock video words (max 12) - drop them from a drawing scene")
     if len(queries) > 20:
         p.append(f"{len(queries)} different illustrations - いらすとや licence allows 20 per video")
     for i, s in enumerate(segs):
@@ -420,6 +421,45 @@ def _may_draw(v: dict) -> bool:
     return not v.get("pick") and not ((v.get("video") or v.get("pic")) and v.get("pick") is None)
 
 
+VISUAL_KEYS = ("bg", "items", "cam", "tr", "video", "pic", "pick", "cc", "cc_from", "photo", "grok", "muse")
+MAX_DRAWN = 2          # scenes that go out as a drawing or an emoji alone
+KEEP_DRAWN_CHARS = 30
+# the line itself, not a sentence that only mentions it; the reason ends where the next " / " part begins
+KEEP_DRAWN = re.compile(r"그림 ?유지[ \t*`]*(?:\([^)\n]*\))?[ \t*`]*[:：][ \t*`]*(?!없음|해당|불필요)((?:(?! / )[^\n])+)")
+# children on screen are drawings only (ROUTINE 아이 레인 2026-10-30); prompts up to 12/15 still asked for them.
+# Words for people, not places: a grown man sat an exam in a middle school classroom (12/23 18시)
+_AGE = r"(\d|1[0-7]|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(thir|four|fif|six|seven)teen)"
+MINOR = re.compile(r"(?i)\b(child(ren)?|kids?|toddlers?|bab(y|ies)|infants?|newborns?|boys?|girls?|school ?(boy|girl|kid|child)(s|ren)?|"
+                   r"(pre-?)?teen(age)?(r|rs)?|tweens?|adolescents?|youngsters?|minors|underage|pupils?|preschoolers?|kindergart(e)?ners?|"
+                   r"grand(child(ren)?|sons?|daughters?)|(elementary|middle|high)[ -]?school(ers?| students?)|(elementary|junior high) students?|"
+                   r"(first|second|third|fourth|fifth|sixth)[ -]grade(rs?| students?)|school uniforms?|"
+                   + _AGE + r"([ -]years?[ -]old| ?yo| yrs? old)|aged? " + _AGE + r")\b")
+# the same words about things, and about nobody being there
+NO_MINOR = re.compile(r"(?i)\b((no|without)( any| young| small| school)* (child(ren)?|kids?|bab(y|ies)|minors?)( or (child(ren)?|kids?|bab(y|ies)))?|"
+                      r"baby (blue|pink|boomers?|carrots?)|baby's breath|child (car )?seats?|kid-sized|"
+                      + _AGE + r"[ -]years?[ -]old (car|truck|pickup|building|apartment|contract|document|dog|cat|puppy)s?)\b")
+
+
+def asks_for_a_child(s: dict) -> str:
+    """The word in a Muse/Grok request that puts a child on screen, or ''."""
+    for ask in (musescenes.ask(s), (s.get("visual") or {}).get("grok") or {}):
+        text = " | ".join(str(ask.get(k) or "") for k in ("prompt", "character")) if isinstance(ask, dict) else ""
+        if (m := MINOR.search(NO_MINOR.sub("", text))):
+            return m[0]
+    return ""
+
+
+def drawing_only(s: dict) -> bool:
+    """Nobody and nothing real on screen in this scene: no Muse/Grok/agency picture asked for, no footage chosen,
+    no paper/message/price that is the evidence itself."""
+    v = s.get("visual") or {}
+    if musescenes.ask(s) or any(v.get(k) for k in ("grok", "photo", "cc_from")):
+        return False
+    if (v.get("video") or v.get("pic")) and v.get("pick") != []:
+        return False
+    return not any(it.get("type") in PROPS or it.get("style") in ("post", "row") for it in v.get("items", []))
+
+
 def lint(script: dict) -> list[str]:
     """House style the routine must satisfy (run.py only warns - a script that is already
     written still renders): no hanja anywhere a viewer reads, and a varied set of pictures."""
@@ -457,11 +497,11 @@ def lint(script: dict) -> list[str]:
     vids = [bool((s.get("visual") or {}).get("video")) for s in script.get("segments", [])]
     # 2026-10-27 사용자 "영상 좀 많이 넣기로 했는데 왜 조금만 들어가": the routine always wrote the minimum (2)
     # 2026-11-17: 25-30 s videos have 9-16 screens, so 3-6 clips (was 5-10 for 15-27 screens)
-    if sum(vids) < 3:   # 2026-10-06~07: six videos in a row went out with no footage at all
-        p.append(f"only {sum(vids)} scenes with stock video - give 3-6 screens a real clip of the place/thing they name "
-                 "(ROUTINE video: a list of 2-3 English candidates per scene)")
-    if sum(vids) > 7:
-        p.append(f"{sum(vids)} scenes with stock video (max 7)")
+    # 2026-12-30 사용자 "정 쓸 데가 없으면 픽사에서 가져와서", "사진 말고 영상": every muse and pic scene now carries video
+    # words too, so 5+ is the usual case; the hard limit of 12 is in validate()
+    if sum(vids) < 5:   # 2026-10-06~07: six videos in a row went out with no footage at all
+        p.append(f"only {sum(vids)} scenes with stock video words - look for a real clip of the place/thing in 5+ scenes "
+                 "(ROUTINE video: a list of 2-3 English candidates per scene; none fits: \"pick\": [])")
     if vids and vids[0] and any(it.get("style") == "post" for it in (script["segments"][0].get("visual") or {}).get("items", [])):
         p.append("segment 0: the opening post card takes no stock video")
     # 2026-10-25 (사용자: "실사 사진이 짧주처럼 들어가면 좋을 것 같은데"): 2-3 real photos of the place/object per video
@@ -470,21 +510,40 @@ def lint(script: dict) -> list[str]:
     n_grok = sum(1 for s in segs_ if (s.get("visual") or {}).get("grok"))
     if n_grok > 2:   # 25-30 s since 2026-11-17 (was 4 for 40-60 s)
         p.append(f"{n_grok} grok scenes - max 2 (the ones a single picture can't tell: someone doing something)")
-    muse_at = [i for i, s in enumerate(segs_) if (s.get("visual") or {}).get("muse")]
-    if len(muse_at) > 4:
-        p.append(f"{len(muse_at)} muse scenes - max 4 (only the hard-to-source scenes stock/illustration gets wrong)")
-    if n_grok + len(muse_at) > 4:
-        p.append(f"{n_grok + len(muse_at)} generated scenes (grok + muse) - max 4 in a 25-30 s video")
+    # 2026-12-30: six scenes Muse had delivered were dropped without a word, their "muse" stood beside "visual"
+    for i, s in enumerate(segs_):
+        if (out := [k for k in VISUAL_KEYS if k in s]):
+            p.append(f"segment {i}: {out} stands beside \"visual\" - move it inside, nothing reads it there")
+        if (word := asks_for_a_child(s)):
+            p.append(f"segment {i}: the generated scene asks for {word!r} - a child is only ever a drawing: show the grown-up, the "
+                     "place or the thing instead, or leave the scene its drawing (ROUTINE 2026-12-30 화면 순서)")
+    muse_at = [i for i, s in enumerate(segs_) if musescenes.ask(s)]
+    if len(muse_at) > 6:   # 2026-12-30 사용자 "muse 장면을 더 추가해야 좋을거같은데" (was 4)
+        p.append(f"{len(muse_at)} muse scenes - max 6")
+    if n_grok + len(muse_at) > 6:
+        p.append(f"{n_grok + len(muse_at)} generated scenes (grok + muse) - max 6 in a 25-30 s video")
+    if (bare_muse := [i for i in muse_at if not vids[i]]):
+        p.append(f"segments {bare_muse}: muse without `video` words - Muse may send nothing, then a Pixabay clip steps in: "
+                 "give 2-3 English words and look at the candidates (\"pick\": [] when none fits)")
+    drawn_only = [i for i, s in enumerate(segs_) if i and drawing_only(s)]
+    kept = KEEP_DRAWN.search(str(script.get("brief", "")))
+    if len(drawn_only) > MAX_DRAWN and not (kept and len(kept[1].strip()) >= KEEP_DRAWN_CHARS):
+        p.append(f"segments {drawn_only}: a drawing alone - at most {MAX_DRAWN} a video. Ask Muse for the ones where someone does "
+                 "something or a Korean place is meant (a real person's story: the place, the thing, a made-up passer-by - never that "
+                 "person; a child: never), a Pixabay clip for the others; or '그림유지: <scene numbers and why neither works>' on one line in "
+                 f"brief, {KEEP_DRAWN_CHARS}+ characters (ROUTINE 2026-12-30 화면 순서)")
     if muse_at and muse_at[0] == 0:
         p.append("segment 0: the opening post card takes no muse scene - keep the measured title format unchanged")
     # "pick": [] - nothing fitted, the scene goes out as its illustration, so it is no footage scene
-    media = [((a or b) and (v.get("pick") != [] or bool(v.get("cc_from")))) or bool(v.get("photo"))
-             for a, b, v in zip(vids, pics, [s.get("visual") or {} for s in segs_])]
-    if sum(pics) < 1:
-        p.append(f"only {sum(pics)} scenes with a real photo - give 1-3 screens \"pic\": [English words for the place/"
-                 "object they name] (ROUTINE pic: stock stills, no people)")
-    if sum(pics) > 3:
-        p.append(f"{sum(pics)} pic scenes - max 3")
+    # (a muse scene's words are its stand-in, counted as the muse scene it is meant to be)
+    media = [not musescenes.ask(s) and (((a or b) and (v.get("pick") != [] or bool(v.get("cc_from")))) or bool(v.get("photo")))
+             for a, b, s, v in zip(vids, pics, segs_, [s.get("visual") or {} for s in segs_])]
+    # 2026-12-30: photos were a must (1-3) since 10/25; now they are what is left when no clip fits
+    if (still := [i for i, (a, b) in enumerate(zip(vids, pics)) if b and not a]):
+        p.append(f"segments {still}: pic without `video` words - look for a moving picture first, the photo is for when none "
+                 "fits (ROUTINE 2026-12-30 화면 순서)")
+    if sum(pics) > 2:
+        p.append(f"{sum(pics)} pic scenes - max 2")
     if sum(media) > 10:
         p.append(f"{sum(media)} scenes on footage/photos - max 10")
     if any(all(media[i:i + 6]) for i in range(len(media) - 5)):
@@ -676,7 +735,7 @@ def lint(script: dict) -> list[str]:
     # 2026-12-16 사용자: "최소 두 개가 중요한 게 아니라 해당 장면에 알맞는 좋은 장면을 생성하는 게 내 목적" -
     # no count target; but 9 scripts in a row marked none without saying why, so a script with no muse scene
     # must show it checked every scene's fallback picture against its sentence (ROUTINE muse 화면 점검)
-    if not any((s.get("visual") or {}).get("muse") for s in segs) and "화면점검:" not in brief:
+    if not any(musescenes.ask(s) for s in segs) and "화면점검:" not in brief:
         p.append("no muse scene and no '화면점검:' line - check each scene's fallback (stock words / illustration) against its "
                  "sentence (who/where/doing what); mark the mismatched ones muse, or write '화면점검: <why every scene already fits>'")
     sfx = [s.get("sfx") for s in segs]

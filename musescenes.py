@@ -71,20 +71,24 @@ def _poll_seconds() -> float:
         return 30.0
 
 
+def ask(seg: dict) -> dict:
+    """What a segment asks Muse for. It belongs in ``visual.muse``; three scripts (12/26 07 and 12, 12/30 18)
+    had it beside ``visual``, and the six scenes Muse delivered for them were never put on screen."""
+    for place in ((seg or {}).get("visual") or {}, seg or {}):
+        if isinstance(place.get("muse"), dict):
+            return place["muse"]
+    return {}
+
+
 def wanted(script: dict) -> list[int]:
     """Segment indexes Claude marked for a Muse-generated scene."""
-    out = []
-    for i, seg in enumerate(script.get("segments", [])):
-        muse = ((seg.get("visual") or {}).get("muse") or {})
-        if isinstance(muse, dict) and str(muse.get("prompt") or "").strip():
-            out.append(i)
-    return out
+    return [i for i, seg in enumerate(script.get("segments", [])) if str(ask(seg).get("prompt") or "").strip()]
 
 
 def kinds(script: dict) -> dict[int, str]:
     out = {}
     for i in wanted(script):
-        muse = script["segments"][i]["visual"]["muse"]
+        muse = ask(script["segments"][i])
         out[i] = muse.get("kind") if muse.get("kind") in ("image", "video") else "image"
     return out
 

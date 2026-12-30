@@ -31,14 +31,15 @@ import stillphoto
 import stock
 
 PER_SCENE = 8            # two rows of four
+PHOTOS = 2               # of them stills, when clips fill the rest: a moving picture comes first (2026-12-30)
 COLS, TW, TH = 4, 450, 400   # the panel's own shape (1080x960): what is cropped away here is cropped on air too
 HEAD, FOOT, SCENES_PER_SHEET = 44, 40, 2
 D_COLS, D_SIDE, D_PER_SHEET = 6, 300, 4   # drawings: one row of six a scene - a shape and its lettering read at this size
 
 
 def candidates(want: dict, key: str) -> list[dict]:
-    """Up to PER_SCENE usable hits for one scene, taking turns between its search words."""
-    lists = []
+    """Up to PER_SCENE usable hits for one scene, taking turns between its search words: clips first, then photos."""
+    lists = {"video": [], "pic": []}
     for kind, search, ok in (
             ("video", lambda q: stock._search_pixabay(q, key, n=30),
              lambda v, q: v["duration"] >= 3 and stock._relevant(v, q)),
@@ -52,9 +53,11 @@ def candidates(want: dict, key: str) -> list[dict]:
                 print(f"  search failed for {q!r}: {type(ex).__name__}")   # never the URL: it carries the key
                 hits = []
             print(f"  {kind} {q!r}: {len(hits)}")
-            lists.append([{"id": h["id"], "kind": kind, "words": q, "tags": h.get("tags") or h.get("desc", ""),
-                           "thumb": h["thumb"]} for h in hits])
-    return _turns(lists, PER_SCENE)
+            lists[kind].append([{"id": h["id"], "kind": kind, "words": q, "tags": h.get("tags") or h.get("desc", ""),
+                                 "thumb": h["thumb"]} for h in hits])
+    clips, stills = (_turns(lists[k], PER_SCENE) for k in ("video", "pic"))
+    clips = clips[:PER_SCENE - min(PHOTOS, len(stills))]
+    return clips + stills[:PER_SCENE - len(clips)]
 
 
 def _turns(lists: list[list[dict]], most: int) -> list[dict]:

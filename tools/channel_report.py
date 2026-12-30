@@ -110,9 +110,10 @@ def join(total: dict[str, dict], since: str) -> list[dict]:
         s = json.loads(path.read_text(encoding="utf-8"))
         kid, brief = rules.kid_story(s), str(s.get("brief", ""))
         lane = re.search(r"레인:[ *`]*(우리얘기|사건)", brief)
+        muse = len(h.get("muse_scenes") or [])
         out.append({"key": h["key"], "title": h["title"], **total[h["title"]], "회차": h["key"][-4:], "소재형": rules.topic_kind(s) or "-",
                     "제목끝": rules.title_end(s) or "-", "아이": "-" if kid is None else "예" if kid else "아니오",
-                    "레인": lane[1] if lane else "-", "Muse 장면": "있음" if h.get("muse_scenes") else "없음",
+                    "레인": lane[1] if lane else "-", "Muse 장면": "없음" if not muse else "1~2" if muse < 3 else "3 이상",
                     "아이없음": rules.no_kid_reason(s)})
     return out
 
