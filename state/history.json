@@ -17253,5 +17253,81 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-30_1200_apartment-shortcut-barrier-rule/video.mp4"
   },
   "seconds": 1338
+ },
+ {
+  "key": "2026-12-30-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-30T18:00:00+09:00",
+  "started": "2026-12-30T15:24:33.638223+09:00",
+  "sound_qa": {
+   "lufs": -14.5,
+   "true_peak": -1.4,
+   "lra": 1.8,
+   "cuts": 19,
+   "cut_hit_100ms": 0.895,
+   "cuts_without_sound": [
+    14.1
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 1.63,
+   "air_s": 0.29,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [],
+  "grok_scenes": [],
+  "contains_synthetic_media": false,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-77503/",
+   "https://pixabay.com/videos/id-117914/",
+   "https://pixabay.com/photos/hallway-hospital-clean-rooms-doors-5979689/",
+   "https://pixabay.com/videos/id-127276/"
+  ],
+  "cc_clips": [],
+  "duration": 24.89,
+  "matches": [
+   1.0,
+   1.0,
+   1.0,
+   0.98,
+   0.98,
+   0.95,
+   0.87,
+   0.99,
+   0.99,
+   0.99
+  ],
+  "sfx": 10,
+  "illustrations": 7,
+  "cuts": 10,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "회사 / 강아지에게 (55)"
+  ],
+  "title": "사장님이 회사 강아지에게 붙인 이름 #shorts",
+  "source_post": "https://www.dogdrip.net/dogdrip/742057992",
+  "facts_used": [
+   "원글(본문 사진, 사연+6개월 후기): 월 30만 원 현금·30분 일찍 출근·유기견·실외배변, 6개월 총 180만 원·아빠 병원비, 상품권 10만 원 2번, 이름 아치='양아치냐고 혼내시다가'·'밖에 나가서는 유럽식으로 지은 거라고': https://www.dogdrip.net/dogdrip/742057992 (같은 글 더쿠 HOT 댓글 528 https://theqoo.net/hot/4446610648)",
+   "원래 사연 보도(월 30만 원·3개월마다 백화점 상품권 10만 원·3년 차·유기견 산책 제안, 누리꾼 반응): 인사이트 2026-06-12 https://www.insight.co.kr/news/558381",
+   "누리꾼 '진짜 개꿀알바지': 개드립 댓글 https://www.dogdrip.net/dogdrip/742057992"
+  ],
+  "slug": "2026-12-30_1800_office-dog-walk-name",
+  "late": false,
+  "video_id": "8sa7sy0AtzA",
+  "url": "https://youtube.com/shorts/8sa7sy0AtzA",
+  "privacy": "private",
+  "scheduled_for": "2026-12-30T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b34a753929979eff7a42e50",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-30T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-30_1800_office-dog-walk-name/video.mp4"
+  },
+  "seconds": 947
  }
 ]
