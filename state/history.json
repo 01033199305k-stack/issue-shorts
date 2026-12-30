@@ -17329,5 +17329,91 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-30_1800_office-dog-walk-name/video.mp4"
   },
   "seconds": 947
+ },
+ {
+  "key": "2026-12-31-0700",
+  "slot": "0700",
+  "publish_at": "2026-12-31T07:00:00+09:00",
+  "started": "2026-12-31T04:23:30.945170+09:00",
+  "sound_qa": {
+   "lufs": -14.6,
+   "true_peak": -1.4,
+   "lra": 2.1,
+   "cuts": 22,
+   "cut_hit_100ms": 0.909,
+   "cuts_without_sound": [
+    17.467
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 3.83,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   1,
+   2,
+   3,
+   5,
+   11
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "",
+   "",
+   "",
+   "https://pixabay.com/videos/id-170117/",
+   "https://pixabay.com/videos/id-55094/",
+   "https://pixabay.com/videos/id-347826/",
+   ""
+  ],
+  "cc_clips": [],
+  "duration": 24.59,
+  "matches": [
+   0.94,
+   0.98,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.9,
+   1.0,
+   0.98,
+   0.98,
+   1.0,
+   0.93
+  ],
+  "sfx": 11,
+  "illustrations": 6,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "층간소음 걱정한 엄마가 아랫집에서 받은 편지 #shorts",
+  "source_post": "https://www.newsis.com/view/NISX20261227_0003924679",
+  "facts_used": [
+   "6살·20개월 두 자녀를 키우는 A씨, 지은 지 40년 가까이 된 아파트, 층간소음 방지 매트를 깔았지만 걱정, 저녁 준비 중 초인종 → 아랫집 할머니가 크리스마스 케이크와 편지 카드 전달, 일흔 노부부가 함께 쓴 편지 \"위에서 들리는 발걸음과 뛰는 소리, 울음과 웃음, 그리고 이야기 소리는 저희에게 결코 소음이 아니다\" \"한 생명이 자라나는 소리이고 한 가정이 단단해지는 화음이다\" \"아이들이 마음껏 뛰놀 수 있기를 바라며 잘 키워달라\", A씨 크게 울었다, SNS \"오늘 내 인생 제일 큰 크리스마스 선물을 받았다\": 뉴시스 2026-12-27 https://www.newsis.com/view/NISX20261227_0003924679",
+   "같은 사연: 12/24 크리스마스이브 저녁, 6살·생후 20개월, 40년가량 된 아파트, 매트, 아랫집 할머니가 케이크와 손편지 한 장, 편지 첫머리 '아이와 살아가는 위층 가족께', 일흔 살 노부부, \"한 생명이 자라나는 소리이고 한 가정이 단단해지는 화음\", \"아이들이 마음껏 뛰놀 수 있기를 바라며 잘 키워주세요\", 편지 읽고 눈물, 누리꾼 \"요즘 보기 드문 참 어른\": 아시아경제 2026-12-28 https://view.asiae.co.kr/article/2026122810554932882",
+   "같은 사연 보도: 중앙일보(네이트) 2026-12-28 https://news.nate.com/view/20261228n24081"
+  ],
+  "slug": "2026-12-31_0700_downstairs-couple-noise-letter",
+  "late": false,
+  "video_id": "__A6AXnZekc",
+  "url": "https://youtube.com/shorts/__A6AXnZekc",
+  "privacy": "private",
+  "scheduled_for": "2026-12-30T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b3560050ddb17bb3e0af917",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-30T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-31_0700_downstairs-couple-noise-letter/video.mp4"
+  },
+  "seconds": 1492
  }
 ]
