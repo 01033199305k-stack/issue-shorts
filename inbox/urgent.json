@@ -1,13 +1,32 @@
 {
- "detected_at": "2026-12-29T21:23+09:00",
+ "detected_at": "2026-12-30T10:36+09:00",
  "candidates": [
   {
+   "kind": "community",
+   "title": "2026 MBC 연예대상 대상 김연경",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059237",
+   "board": "보배드림 베스트",
+   "why": "커뮤니티 3곳 동시 화제",
+   "news": []
+  },
+  {
    "kind": "news",
-   "title": "[속보] 외국인 개인정보도 털려…법무부 출입국 관련 '해킹' 39만명 유출",
-   "url": "https://n.news.naver.com/article/031/0001088021",
-   "press": "아이뉴스24",
-   "why": "[속보] 기사",
-   "related": []
+   "title": "[속보] 김정은 \"美 적대정책 철회시 못지낼 이유 없어…韓, 배척 대상\"",
+   "url": "https://n.news.naver.com/article/422/0000941057",
+   "press": "연합뉴스TV",
+   "why": "[속보] 기사 + 언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "YTN",
+     "title": "[속보] 김정은 \"트럼프에 좋은감정...적대정책 철회시 못지낼 이유 없어\"",
+     "url": "https://n.news.naver.com/article/052/0002453776"
+    },
+    {
+     "press": "한겨레",
+     "title": "김정은 “트럼프에 여전히 좋은 감정…한국은 무조건 배척 대상”",
+     "url": "https://n.news.naver.com/article/028/0002839139"
+    }
+   ]
   }
  ]
 }
