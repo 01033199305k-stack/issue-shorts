@@ -299,11 +299,6 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
                 clips.append(clip)
                 continue
         picks = (vis or {}).get("pick")   # ids the writer chose by looking at the candidates (tools/footage.py)
-        # a free stock still of the real place/object (stillphoto.py) - the @짧은주녑 look without their copying
-        if picks is None and (pq := (vis or {}).get("pic")) and (clip := stillphoto.frames(pq, en - st + motion.LEAD + 0.2,
-                                                                         work_dir / f"still_{i:02d}", motion.FPS, used_clips)):
-            clips.append(clip)
-            continue
         # CC BY YouTube footage of the real place/thing (ccvideo.py), credited on screen; `video` is the fallback
         # nobody has seen what a cc search returns, so a scene with picks takes it only from the subject's own channel
         cq = ((vis or {}).get("cc") or []) if picks is None or (vis or {}).get("cc_from") else []
@@ -326,6 +321,10 @@ def render(script: dict, cfg: dict, repo: Path, work_dir: Path, out_path: Path) 
             if (clip := stock.clip_frames(q, en - st + motion.LEAD + 0.2, work_dir / f"clip_{i:02d}_{k}",
                                           motion.FPS, used_clips)):
                 break
+        # a free stock still of the real place/object (stillphoto.py), only when no clip was found
+        # (2026-12-30 사용자: "사진말고 영상넣으면 더 좋을거같아")
+        if not clip and (pq := (vis or {}).get("pic")):
+            clip = stillphoto.frames(pq, en - st + motion.LEAD + 0.2, work_dir / f"still_{i:02d}", motion.FPS, used_clips)
         clips.append(clip)
     print(f"  stock clips: {sum(1 for c in clips if c)}/{sum(1 for v in visuals if (v or {}).get('video') or (v or {}).get('pic'))}")
     # 2026-12-08 off: on 11/23-28 the odd episodes with footage behind the title stayed 47.4 % vs 52.4 %

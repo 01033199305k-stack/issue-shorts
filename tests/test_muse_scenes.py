@@ -1,4 +1,5 @@
 import base64
+import contextlib
 import os
 import urllib.error
 import shutil
@@ -69,11 +70,10 @@ class RulesTest(unittest.TestCase):
                 self.assertTrue(any("muse" in p for p in rules._check_visual(3, visual(muse))))
 
     def test_muse_and_generated_scene_limits(self):
-        problems = rules.lint(script_with(muse_indexes=(1, 2, 3, 4, 5)))
-        self.assertTrue(any("5 muse scenes - max 4" in p for p in problems))
-
-        problems = rules.lint(script_with(muse_indexes=(1, 2, 3), grok_indexes=(4, 5)))
-        self.assertTrue(any("5 generated scenes (grok + muse) - max 4" in p for p in problems))
+        over = lambda **k: [p for p in rules.lint(script_with(**k)) if "- max 6" in p]
+        self.assertFalse(over(muse_indexes=(1, 2, 3, 4, 5, 6)))
+        self.assertTrue(any("7 muse scenes" in p for p in over(muse_indexes=(1, 2, 3, 4, 5, 6, 7))))
+        self.assertTrue(any("7 generated scenes (grok + muse)" in p for p in over(muse_indexes=(1, 2, 3, 4, 5), grok_indexes=(6, 7))))
 
         problems = rules.lint(script_with(muse_indexes=(0,)))
         self.assertTrue(any("opening post card takes no muse scene" in p for p in problems))
@@ -97,6 +97,32 @@ class RulesTest(unittest.TestCase):
         s = script_with()
         s["brief"] = "화면점검: 모든 장면 스톡이 문장 그대로 (치과 → dental clinic)"
         self.assertFalse(has_check_problem(s))
+
+    def test_a_request_beside_visual_is_reported_and_still_used(self):
+        # 12/26 07시·12시, 12/30 18시: six scenes Muse had delivered never reached the screen
+        s = script_with(muse_indexes=(1, 2))
+        s["segments"][2]["muse"] = s["segments"][2]["visual"].pop("muse")
+        self.assertEqual([1, 2], musescenes.wanted(s))
+        self.assertEqual({1: "image", 2: "image"}, musescenes.kinds(s))
+        beside = [p for p in rules.lint(s) if "stands beside" in p]
+        self.assertEqual(1, len(beside))
+        self.assertIn("segment 2", beside[0])
+        self.assertFalse([p for p in rules.lint(script_with(muse_indexes=(1, 2))) if "stands beside" in p])
+
+    def test_the_three_scripts_that_lost_their_scenes(self):
+        import json
+        for key, scenes in (("2026-12-26-0700", [1, 8]), ("2026-12-26-1200", [1, 2, 8]), ("2026-12-30-1800", [1])):
+            s = json.loads((ROOT / "scripts" / f"{key}.json").read_text(encoding="utf-8"))
+            self.assertEqual(scenes, musescenes.wanted(s), key)
+            self.assertTrue(any("stands beside" in p for p in rules.lint(s)), key)
+
+    def test_a_muse_scene_brings_words_for_its_stand_in(self):
+        bare = lambda s: [p for p in rules.lint(s) if "muse without `video` words" in p]
+        s = script_with(muse_indexes=(1, 2))
+        self.assertIn("[1, 2]", bare(s)[0])
+        for i in (1, 2):
+            s["segments"][i]["visual"].update(video=["restaurant kitchen"], pick=[])
+        self.assertFalse(bare(s))
 
 
 PHOTOREAL = (
@@ -457,6 +483,55 @@ class RenderPriorityTest(unittest.TestCase):
             self.assertEqual("grok-scene_02", captured["clips"][2]["id"])
             self.assertEqual(["illust", "emoji", "doc"],
                              [it["type"] for it in captured["visuals"][2]["items"]])
+
+    def test_words_alone_try_a_clip_before_a_photo(self):
+        # 2026-12-30 사용자: "사진 말고 영상 넣으면 더 좋을 거 같아"; without a pick (outage) both are searched by words
+        from pipeline import render as render_mod
+        script = script_with(n=3)
+        for i in (1, 2):
+            script["segments"][i]["visual"].update(video=[f"clip {i}"], pic=[f"photo {i}"])
+        script["_key"] = "2026-12-30-1200"
+        cfg = {"engine": "test", "voice": "test", "instruct": "", "like_cta": {"enabled": False},
+               "sfx_dir": "no-sfx", "transition_sfx": "none"}
+        captured = {}
+        with tempfile.TemporaryDirectory() as td:
+            td = Path(td)
+
+            def synth(text, path, **kwargs):
+                Path(path).write_bytes(b"wav")
+                return SimpleNamespace(audio_path=Path(path), duration=1.0, words=[], match=1.0)
+
+            def build(segments, visuals, times, cues, title, credit, picker, font, clips, episode=None):
+                captured["clips"] = list(clips)
+                return "<html></html>", [1.0, 2.0]
+
+            def capture(page, out, total, qa):
+                Path(out).write_bytes(b"mp4")
+                return Path(out)
+
+            quiet = {render_mod.tts: ("release_models", "run"), render_mod: ("_pad",), render_mod.assemble: ("mux_final",)}
+            with contextlib.ExitStack() as st:
+                for mod, names in quiet.items():
+                    for name in names:
+                        st.enter_context(mock.patch.object(mod, name))
+                for mod, name, how in (
+                        (render_mod.tts, "synthesize", {"side_effect": synth}),
+                        (render_mod, "Picker", {"return_value": SimpleNamespace(used=set())}),
+                        (render_mod.musescenes, "fetch", {"return_value": {}}),
+                        (render_mod.grokclips, "fetch", {"return_value": {}}),
+                        (render_mod.stock, "clip_frames", {"side_effect": lambda q, *a: {"id": q, "n": 1, "url": ""} if q == "clip 1" else None}),
+                        (render_mod.stillphoto, "frames", {"side_effect": lambda q, *a: {"id": q[0], "n": 1, "url": ""}}),
+                        (render_mod.motion, "caption_cues", {"return_value": []}),
+                        (render_mod.motion, "build", {"side_effect": build}),
+                        (render_mod.motion, "capture", {"side_effect": capture}),
+                        (render_mod.motion, "qa_summary", {"return_value": []}),
+                        (render_mod.motion, "bad_breaks", {"return_value": []}),
+                        (render_mod.motion, "qa_sheet", {}),
+                        (render_mod.assemble, "concat_audio", {"return_value": td / "narration.wav"})):
+                    st.enter_context(mock.patch.object(mod, name, **how))
+                st.enter_context(mock.patch("pipeline.sound_qa.check", return_value={}))
+                render_mod.render(script, cfg, ROOT, td / "work", td / "out.mp4")
+        self.assertEqual(["clip 1", "photo 2"], [c["id"] for c in captured["clips"][1:]])
 
 
 if __name__ == "__main__":

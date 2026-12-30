@@ -81,6 +81,59 @@ class Candidates(unittest.TestCase):
         self.assertEqual(footage.PER_SCENE, len({c["id"] for c in got}))
         self.assertEqual({"apartment", "taxi"}, {c["words"] for c in got[:2]})
 
+    def kinds(self, want, clips, photos):
+        with mock.patch.object(stock, "_search_pixabay", return_value=[
+                {"id": f"pb{k}", "duration": 9, "tags": "taxi", "thumb": "t"} for k in range(clips)]), \
+                mock.patch.object(stillphoto, "_pixabay", return_value=[
+                    {"id": f"pbi{k}", "w": 1500, "h": 1000, "tags": "taxi", "desc": "taxi", "link": "u", "thumb": "t"} for k in range(photos)]):
+            return [c["kind"] for c in footage.candidates(want, "k")]
+
+    def test_clips_come_before_photos(self):
+        both = {"video": ["taxi"], "pic": ["taxi"]}
+        self.assertEqual(["video"] * 6 + ["pic"] * 2, self.kinds(both, 9, 9))
+        self.assertEqual(["video"] * 7 + ["pic"], self.kinds(both, 9, 1))
+        self.assertEqual(["video"] * 2 + ["pic"] * 6, self.kinds(both, 2, 9))
+        self.assertEqual(["pic"] * 8, self.kinds(both, 0, 9))
+        self.assertEqual(["video"] * 8, self.kinds({"video": ["taxi"]}, 9, 9))
+
+
+class MovingPictureFirst(unittest.TestCase):
+    """2026-12-30 사용자: "정 쓸 데가 없으면 픽사에서 가져와서 진행", "사진 말고 영상 넣으면 더 좋을 거 같아"."""
+    ILLUST = [{"type": "illust", "q": ["il00000001"], "pos": "center"}]
+
+    def script(self, *visuals, brief=""):
+        first = {"items": [{"type": "text", "style": "post", "text": "제목"}]}
+        return {"brief": brief, "title_lines": ["제목", "둘"], "segments": [
+            {"text": "문장", "say": "문장", "sfx": "none", "visual": v} for v in (first, *visuals)]}
+
+    def test_what_counts_as_a_drawing_alone(self):
+        alone = lambda **v: rules.drawing_only({"visual": {"items": self.ILLUST, **v}})
+        self.assertTrue(alone())
+        self.assertTrue(alone(video=["taxi"], pick=[]))
+        self.assertTrue(rules.drawing_only({"visual": {"items": [{"type": "emoji", "text": "💥"}]}}))
+        self.assertFalse(alone(video=["taxi"], pick=["pb1"]))
+        self.assertFalse(alone(video=["taxi"]))                      # the outage case: chosen by words
+        self.assertFalse(alone(muse={"prompt": "x"}))
+        self.assertFalse(alone(photo={"who": "강원소방본부"}))
+        self.assertFalse(rules.drawing_only({"visual": {"items": self.ILLUST + [{"type": "doc", "title": "안내문"}]}}))
+
+    def test_two_drawings_a_video_more_need_a_reason(self):
+        flagged = lambda n, brief="": [p for p in rules.lint(self.script(*[{"items": self.ILLUST}] * n, brief=brief)) if "a drawing alone" in p]
+        self.assertFalse(flagged(2))
+        self.assertIn("[1, 2, 3]", flagged(3)[0])
+        self.assertTrue(flagged(3, "그림유지: 없음"))
+        self.assertFalse(flagged(3, "- **그림유지:** 3번은 초등학생이 우는 장면이라 실사로 만들지 않고 맞는 영상도 없었음"))
+
+    def test_a_photo_scene_looks_for_a_clip_too(self):
+        still = lambda v: [p for p in rules.lint(self.script(v)) if "pic without `video` words" in p]
+        self.assertTrue(still({"items": self.ILLUST, "pic": ["electric fan"], "pick": ["pbi1"]}))
+        self.assertFalse(still({"items": self.ILLUST, "pic": ["electric fan"], "video": ["electric fan"], "pick": ["pbi1"]}))
+
+    def test_a_video_without_photos_is_fine(self):
+        clip = {"items": self.ILLUST, "video": ["taxi"], "pick": ["pb1"]}
+        self.assertFalse([p for p in rules.lint(self.script(*[clip] * 5)) if "photo" in p and "place photo" not in p])
+        self.assertTrue([p for p in rules.lint(self.script(*[clip] * 4)) if "stock video words" in p])
+
 
 if __name__ == "__main__":
     unittest.main()
