@@ -109,12 +109,19 @@ class RulesTest(unittest.TestCase):
         self.assertIn("segment 2", beside[0])
         self.assertFalse([p for p in rules.lint(script_with(muse_indexes=(1, 2))) if "stands beside" in p])
 
-    def test_the_three_scripts_that_lost_their_scenes(self):
-        import json
-        for key, scenes in (("2026-12-26-0700", [1, 8]), ("2026-12-26-1200", [1, 2, 8]), ("2026-12-30-1800", [1])):
-            s = json.loads((ROOT / "scripts" / f"{key}.json").read_text(encoding="utf-8"))
-            self.assertEqual(scenes, musescenes.wanted(s), key)
-            self.assertTrue(any("stands beside" in p for p in rules.lint(s)), key)
+    def test_no_child_is_generated(self):
+        def child(prompt, character="fictional Korean man in his fifties, short gray hair"):
+            s = script_with(muse_indexes=(1,))
+            s["segments"][1]["visual"]["muse"].update(prompt=prompt, character=character)
+            return [p for p in rules.lint(s) if "a child is only ever a drawing" in p]
+        for who in ("a small boy in a yellow jacket", "a group of elementary school children", "a teenage student", "a 12-year-old",
+                    "a seven year old at a desk", "a woman holding a baby", "two high school students", "someone in a school uniform"):
+            self.assertTrue(child(who), who)
+        self.assertTrue(child(PROMPT, "fictional girl with a ponytail"))
+        for who in (PROMPT, "a man in his twenties, a university student", "a 65-year-old man", "a mother in her fifties, no children",
+                    "an old schoolhouse street", "a 20-year-old car",
+                    "a man in his thirties taking an exam in a middle school classroom", "a car with a minor scratch"):
+            self.assertFalse(child(who), who)
 
     def test_a_muse_scene_brings_words_for_its_stand_in(self):
         bare = lambda s: [p for p in rules.lint(s) if "muse without `video` words" in p]

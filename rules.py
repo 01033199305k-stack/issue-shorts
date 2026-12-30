@@ -284,7 +284,7 @@ def validate(script: dict) -> list[str]:
                if it.get("type") in ("illust", "crowd") and it.get("q")}
     n_video = sum(1 for s in segs if (s.get("visual") or {}).get("video"))
     if n_video > 12:   # hard limit (render refuses); the house range of 5-10 is in lint()
-        p.append(f"{n_video} scenes with stock video (max 12)")
+        p.append(f"{n_video} scenes with stock video words (max 12) - drop them from a drawing scene")
     if len(queries) > 20:
         p.append(f"{len(queries)} different illustrations - いらすとや licence allows 20 per video")
     for i, s in enumerate(segs):
@@ -424,6 +424,22 @@ def _may_draw(v: dict) -> bool:
 VISUAL_KEYS = ("bg", "items", "cam", "tr", "video", "pic", "pick", "cc", "cc_from", "photo", "grok", "muse")
 MAX_DRAWN = 2          # scenes that go out as a drawing or an emoji alone
 KEEP_DRAWN_CHARS = 30
+KEEP_DRAWN = re.compile(r"그림유지[^:：\n]*[:：][ \t]*([^\n]+)")
+# children on screen are drawings only (ROUTINE 아이 레인 2026-10-30); prompts up to 12/15 still asked for them.
+# Words for people, not places: a grown man sat an exam in a middle school classroom (12/23 18시)
+MINOR = re.compile(r"(?i)\b(child(ren)?|kids?|toddlers?|bab(y|ies)|infants?|boys?|girls?|school(boy|girl)s?|teen(age)?(r|rs)?|"
+                   r"minors|pupils?|preschoolers?|kindergart(e)?ners?|(elementary|middle|high)[ -]school(ers?| students?)|school uniforms?)\b"
+                   r"|\b(\d|1[0-7]|(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(thir|four|fif|six|seven)teen))[ -]years?[ -]old\b")
+NO_MINOR = re.compile(r"(?i)\b(no|without)( any)? (child(ren)?|kids?|bab(y|ies)|minors?)\b")
+
+
+def asks_for_a_child(s: dict) -> str:
+    """The word in a Muse/Grok request that puts a child on screen, or ''."""
+    for ask in (musescenes.ask(s), (s.get("visual") or {}).get("grok") or {}):
+        text = " | ".join(str(ask.get(k) or "") for k in ("prompt", "character")) if isinstance(ask, dict) else ""
+        if (m := MINOR.search(NO_MINOR.sub("", text))):
+            return m[0]
+    return ""
 
 
 def drawing_only(s: dict) -> bool:
@@ -491,6 +507,9 @@ def lint(script: dict) -> list[str]:
     for i, s in enumerate(segs_):
         if (out := [k for k in VISUAL_KEYS if k in s]):
             p.append(f"segment {i}: {out} stands beside \"visual\" - move it inside, nothing reads it there")
+        if (word := asks_for_a_child(s)):
+            p.append(f"segment {i}: the generated scene asks for {word!r} - a child is only ever a drawing: show the grown-up, the "
+                     "place or the thing instead, or leave the scene its drawing (ROUTINE 2026-12-30 화면 순서)")
     muse_at = [i for i, s in enumerate(segs_) if musescenes.ask(s)]
     if len(muse_at) > 6:   # 2026-12-30 사용자 "muse 장면을 더 추가해야 좋을거같은데" (was 4)
         p.append(f"{len(muse_at)} muse scenes - max 6")
@@ -500,11 +519,11 @@ def lint(script: dict) -> list[str]:
         p.append(f"segments {bare_muse}: muse without `video` words - Muse may send nothing, then a Pixabay clip steps in: "
                  "give 2-3 English words and look at the candidates (\"pick\": [] when none fits)")
     drawn_only = [i for i, s in enumerate(segs_) if i and drawing_only(s)]
-    kept = re.search(r"(?m)^\W*그림유지\W*:[ \t]*(.+)", str(script.get("brief", "")))
+    kept = KEEP_DRAWN.search(str(script.get("brief", "")))
     if len(drawn_only) > MAX_DRAWN and not (kept and len(kept[1].strip()) >= KEEP_DRAWN_CHARS):
         p.append(f"segments {drawn_only}: a drawing alone - at most {MAX_DRAWN} a video. Ask Muse for the ones where someone does "
-                 "something or a Korean place is meant (a real person's story: the place, the thing, hands, a passer-by - never that "
-                 "person), a Pixabay clip for the others; or '그림유지: <scene numbers and why neither works>' on one line in "
+                 "something or a Korean place is meant (a real person's story: the place, the thing, a made-up passer-by - never that "
+                 "person; a child: never), a Pixabay clip for the others; or '그림유지: <scene numbers and why neither works>' on one line in "
                  f"brief, {KEEP_DRAWN_CHARS}+ characters (ROUTINE 2026-12-30 화면 순서)")
     if muse_at and muse_at[0] == 0:
         p.append("segment 0: the opening post card takes no muse scene - keep the measured title format unchanged")
