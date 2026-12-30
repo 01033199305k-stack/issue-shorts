@@ -1,48 +1,21 @@
 {
- "detected_at": "2026-12-30T15:13+09:00",
+ "detected_at": "2026-12-30T17:40+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] 박나래, ‘매니저 갑질·폭행’ 의혹 벗었다…공소청, ‘혐의 없음’ 처분",
-   "url": "https://n.news.naver.com/article/029/0003067038",
-   "press": "디지털타임스",
-   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "서울신문",
-     "title": "박나래, 매니저 갑질 의혹 벗었다…‘미등록 1인 기획사’는 기소유예",
-     "url": "https://n.news.naver.com/article/081/0003713491"
-    }
-   ]
+   "title": "[속보] '당원권 정지 2년' 최민희, 징계 무효 소송·효력정지 가처분",
+   "url": "https://n.news.naver.com/article/079/0004225374",
+   "press": "노컷뉴스",
+   "why": "[속보] 기사",
+   "related": []
   },
   {
    "kind": "news",
-   "title": "[속보]공소청, ‘군무이탈 및 방조’ 아들·추미애 모두 무혐의로",
-   "url": "https://n.news.naver.com/article/016/0002743378",
-   "press": "헤럴드경제",
-   "why": "[속보] 기사 + 언론사 7곳이 댓글 많은 기사 1위로",
-   "related": [
-    {
-     "press": "연합뉴스",
-     "title": "공소청, '군무이탈 및 방조' 아들·추미애 모두 무혐의",
-     "url": "https://n.news.naver.com/article/001/0016527751"
-    },
-    {
-     "press": "경향신문",
-     "title": "[속보]공소청, 추미애 아들 ‘군 복무 특혜 휴가 의혹’ 무혐의 처분",
-     "url": "https://n.news.naver.com/article/032/0003492132"
-    },
-    {
-     "press": "연합뉴스TV",
-     "title": "[속보] 공소청, '군무이탈 및 방조' 아들·추미애 모두 무혐의",
-     "url": "https://n.news.naver.com/article/422/0000941128"
-    },
-    {
-     "press": "중앙일보",
-     "title": "공소청, ‘군무이탈 및 방조’ 추미애·아들 모두 무혐의",
-     "url": "https://n.news.naver.com/article/025/0003576178"
-    }
-   ]
+   "title": "[속보] 삼성전자 DX노조, 美 CES까지 간다…현지서도 강경투쟁 예고",
+   "url": "https://n.news.naver.com/article/029/0003067097",
+   "press": "디지털타임스",
+   "why": "[속보] 기사",
+   "related": []
   }
  ]
 }
