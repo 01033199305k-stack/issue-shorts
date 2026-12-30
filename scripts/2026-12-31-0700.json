@@ -1,0 +1,460 @@
+{
+ "segments": [
+  {
+   "text": "층간소음 걱정한 엄마가 아랫집에서 받은 편지",
+   "say": "층간소음 걱정한 엄마가 아랫집에서 받은 편지",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "층간소음 걱정한 엄마가\n아랫집에서 받은 편지",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "exclaim",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "아랫집 할머니가 초인종을 눌렀음.",
+   "say": "아랫집 할머니가 초인종을 눌렀음.",
+   "visual": {
+    "bg": "apartment",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilfa5a845a",
+       "ilfb13ab39"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🔔",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "apartment door",
+     "front door"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close-up of the front door of a unit in an old Korean apartment building hallway in the evening, beige steel door with a small doorbell intercom panel beside it, the doorbell button light blinks once, warm fluorescent hallway light, no people, no text, no logo, no readable signs, slow camera push in toward the doorbell"
+    },
+    "cam": "push"
+   },
+   "sfx": "punch",
+   "tone": "무슨 일 났나 싶어 숨을 훅 들이켜며 긴장해서"
+  },
+  {
+   "text": "6살, 20개월 아이를 키우는 집이었는데,",
+   "say": "여섯 살, 이십 개월 아이를 키우는 집이었는데,",
+   "join": true,
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il0ded437b",
+       "il6872cfe3"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👣",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "kids shoes",
+     "toy blocks"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic shot of a Korean apartment entryway with grey tiles, a pair of very small sneakers and a pair of tiny soft shoes neatly lined up next to adult slippers, soft evening light from the living room, no people, no text, no logo, no readable signs, gentle slow pan from left to right"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "매트 깔고도 늘 소음 걱정이었다고.",
+   "say": "매트 깔고도 늘 소음 걱정이었다고.",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il0e23db46",
+       "ilec17693a"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💦",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "play mat",
+     "toys floor"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic wide shot of an older Korean apartment living room floor completely covered with thick colorful foam play mats, a few scattered toy blocks and a small toy car on the mats, warm lamp light in the evening, no people, no text, no logo, no readable signs, slow camera dolly across the floor at low height"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "근데 할머니가 내민 건 항의가 아니라",
+   "say": "근데 할머니가 내민 건 항의가 아니라",
+   "join": true,
+   "visual": {
+    "bg": "apartment",
+    "items": [
+     {
+      "type": "warn"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "ilfb13ab39",
+       "il60e5c0ab"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "question",
+   "tone": "반전을 꺼내듯 목소리를 낮췄다가 확 올려서"
+  },
+  {
+   "text": "케이크랑 손편지 한 장이었음.",
+   "say": "케이크랑 손편지 한 장이었음.",
+   "visual": {
+    "bg": "apartment",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilabdb9d46",
+       "il0e595fc7"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "✉️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "christmas cake",
+     "cake candles"
+    ],
+    "pick": [
+     "pb389576",
+     "pb389568"
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close-up of a round Christmas strawberry cream cake inside a clear plastic cake box with a red ribbon, a small white handwritten card envelope tucked under the ribbon, resting on a wooden shoe cabinet at a Korean apartment entrance, warm light, no people, no text, no logo, no readable signs, slow camera push in"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "일흔 살 노부부가 쓴 편지엔 아이들 소리가",
+   "say": "일흔 살 노부부가 쓴 편지엔 아이들 소리가",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il79c0af5f",
+       "ilb4605aaf"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "✍️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "writing letter",
+     "handwriting pen"
+    ],
+    "pick": [
+     "pb170117",
+     "pb107240"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "“저희에게 결코 소음이 아니다”",
+   "say": "저희에게 결코 소음이 아니다",
+   "cap": "quote",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "손편지",
+      "lines": [
+       "발걸음과 뛰는 소리",
+       "울음과 웃음",
+       "결코 소음이 아니다"
+      ],
+      "mark": 2
+     },
+     {
+      "type": "illust",
+      "q": [
+       "ilb4605aaf"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "cam": "push"
+   },
+   "sfx": "whoosh",
+   "tone": "할머니 편지를 대신 읽듯 다정하고 또박또박"
+  },
+  {
+   "text": "알고 보니 노부부한테 그 소리는",
+   "say": "알고 보니 노부부한테 그 소리는",
+   "join": true,
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il6872cfe3",
+       "ilbe6529d9"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎵",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "wooden toys",
+     "toy car"
+    ],
+    "pick": [
+     "pb55094"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "‘한 생명이 자라나는 소리’였던 거임.",
+   "say": "한 생명이 자라나는 소리였던 거임.",
+   "cap": "hit",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ile023b753",
+       "ilf1d929aa"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "✨",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "baby shoes",
+     "baby toys"
+    ],
+    "pick": [
+     "pb347826"
+    ],
+    "tr": "flash"
+   },
+   "sfx": "stamp",
+   "tone": "결정적 한 방을 터뜨리듯 크고 따뜻하게"
+  },
+  {
+   "text": "엄마는 편지 읽고 펑펑 울었다고.",
+   "say": "엄마는 편지 읽고 펑펑 울었다고.",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilc8e679e6",
+       "ilb7469537"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😭",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "tissue box"
+    ],
+    "pick": []
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "이게 진짜 어른임.",
+   "say": "이게 진짜 어른임.",
+   "cap": "react",
+   "visual": {
+    "bg": "apartment",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il79c0af5f",
+       "il74efe5d2"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "👍",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "apartment night",
+     "apartment building"
+    ],
+    "pick": [
+     "pb214755"
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic wide night shot of an old Korean apartment complex built in the 1980s, rows of balconies with warm yellow lit windows, one lower floor window glowing softly, light snow in the air, no people, no text, no logo, no readable signs, slow upward tilt"
+    }
+   },
+   "sfx": "none",
+   "tone": "감동해서 가슴이 뭉클한 듯 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 8.5,
+  "story": "6살, 20개월 아이를 키우며 층간소음을 걱정하던 엄마에게 아랫집 할머니가 찾아와 항의 대신 케이크와 손편지를 줬고, 일흔 살 노부부의 편지에는 아이들 소리가 소음이 아니라 '한 생명이 자라나는 소리'라고 적혀 있어 엄마가 펑펑 울었다는 이야기.",
+  "lost": [
+   {
+    "line": 6,
+    "why": "앞줄과 안 이어짐"
+   }
+  ],
+  "words": "7dc12fbb4f",
+  "scores": [
+   8.5
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "downstairs-couple-noise-letter",
+ "credit": "",
+ "title_lines": [
+  "층간소음 걱정한 엄마가",
+  "아랫집에서 받은 편지"
+ ],
+ "youtube": {
+  "title": "층간소음 걱정한 엄마가 아랫집에서 받은 편지 #shorts",
+  "description": "6살, 20개월 두 아이를 키우며 늘 층간소음을 걱정하던 엄마.\n크리스마스이브 저녁, 아랫집 할머니가 초인종을 누르고 케이크와 손편지를 건넸습니다.\n일흔 살 노부부의 편지에는 아이들 소리가 소음이 아니라 '한 생명이 자라나는 소리'라고 적혀 있었습니다.\n\n※ AI 음성으로 제작했습니다.\n#층간소음 #손편지 #이웃 #감동 #아파트",
+  "tags": [
+   "층간소음",
+   "손편지",
+   "아랫집 노부부",
+   "이웃",
+   "크리스마스 케이크",
+   "아파트",
+   "감동",
+   "썰"
+  ]
+ },
+ "source_post": "https://www.newsis.com/view/NISX20261227_0003924679",
+ "facts_used": [
+  "6살·20개월 두 자녀를 키우는 A씨, 지은 지 40년 가까이 된 아파트, 층간소음 방지 매트를 깔았지만 걱정, 저녁 준비 중 초인종 → 아랫집 할머니가 크리스마스 케이크와 편지 카드 전달, 일흔 노부부가 함께 쓴 편지 \"위에서 들리는 발걸음과 뛰는 소리, 울음과 웃음, 그리고 이야기 소리는 저희에게 결코 소음이 아니다\" \"한 생명이 자라나는 소리이고 한 가정이 단단해지는 화음이다\" \"아이들이 마음껏 뛰놀 수 있기를 바라며 잘 키워달라\", A씨 크게 울었다, SNS \"오늘 내 인생 제일 큰 크리스마스 선물을 받았다\": 뉴시스 2026-12-27 https://www.newsis.com/view/NISX20261227_0003924679",
+  "같은 사연: 12/24 크리스마스이브 저녁, 6살·생후 20개월, 40년가량 된 아파트, 매트, 아랫집 할머니가 케이크와 손편지 한 장, 편지 첫머리 '아이와 살아가는 위층 가족께', 일흔 살 노부부, \"한 생명이 자라나는 소리이고 한 가정이 단단해지는 화음\", \"아이들이 마음껏 뛰놀 수 있기를 바라며 잘 키워주세요\", 편지 읽고 눈물, 누리꾼 \"요즘 보기 드문 참 어른\": 아시아경제 2026-12-28 https://view.asiae.co.kr/article/2026122810554932882",
+  "같은 사연 보도: 중앙일보(네이트) 2026-12-28 https://news.nate.com/view/20261228n24081"
+ ],
+ "brief": "점수표(사건 30, 아이 후보끼리): 층간소음 걱정하던 엄마가 아랫집 노부부에게 받은 케이크와 손편지 23(이게됨 3·궁금증 4·감정 8·대상 5·판정 3, 아이 감정 6점 시작) / 아이 112 신고·초등생 기특 검색 — 12월 새 보도 없음(10월 짜장면 112는 이미 다룸) → 후보 없음\n아이: 예 (6살·20개월 두 아이가 뛰고 우는 소리를 아랫집 노부부가 '한 생명이 자라나는 소리'라며 편지로 응원함)\n화제: 없음 — 아이 회차 (층간소음 걱정하던 두 아이 엄마에게 아랫집 일흔 노부부가 케이크와 손편지, 12/27 뉴시스·12/28 아시아경제·중앙일보). 뜨거운 5개: 이삭토스트 이순채 유료광고 감사편지(더쿠·에펨 본문 403, 기사엔 편지 내용 없음, 이삭토스트는 12월 상품권 편으로 다룸) / 건보공단 인건비 5192억(공공기관 제도·규정 이야기라 앞 8편에 제도설명 있어 못 씀) / 경북대 총회 '상여자'(탄핵 집회 정치) / 몽쉘 논란(기사 없음) / 태국 사찰 마이바흐(해외, 아이 없음)\n유행: 없음 (구글 급상승 새해 전야·의료·사찰·올리브영·고독사, 커뮤니티 동시 단어 이순채·이삭토스트·12월 — 아이와 겹치는 단어 없음)\n레인: 사건(아이)\n소재형: 이야기 (답: 아랫집 노부부가 편지에 아이들 소리를 소음이 아니라 '한 생명이 자라나는 소리'라고 적음 — 사람이 한 행동과 말)\n제목끝: 물건 (편지)\n구조: 시작=아랫집 할머니가 윗집 초인종을 누름 / 커짐=6살·20개월 아이 집 → 매트 깔고도 소음 걱정 → 항의일 줄 알았는데 / 뒤집힘=케이크와 손편지 / 정체=일흔 노부부가 \"결코 소음이 아니다\" / 그 뒤=아이들 소리는 '한 생명이 자라나는 소리', 엄마는 펑펑 울음\n댓글: 0개 (기사 속 누리꾼 반응 4개는 확인했지만 인용 화면은 편지 문구 1개만 씀 — 아시아경제·뉴시스 본문)\n첫장면: 사람\n훅 3안: ① \"아랫집 할머니가 초인종을 눌렀음\"(고름 — 층간소음 제목 뒤라 '항의하러 왔나'가 바로 떠오름) ② \"6살, 20개월 아이를 키우는 집이 있음\"(배경이라 약함) ③ \"아랫집에서 케이크가 올라왔음\"(답을 먼저 말함). 글 카드는 '층간소음 걱정한 엄마가 / 아랫집에서 받은 편지'(물건 끝말). 어제 07시 '할머니가 건넨 쪽지'와 틀이 겹치지 않게 할머니를 제목에서 뺌\n이해검사: 6살·20개월 아이를 키우며 층간소음을 걱정하던 엄마에게 아랫집 할머니가 찾아와 항의 대신 케이크와 손편지를 줬는데, 일흔 노부부는 아이들 소리가 소음이 아니라 '한 생명이 자라나는 소리'라고 적었고 엄마는 읽고 펑펑 울었음\n낯선독자: 1회 8.5점 (모른 줄 6 '앞줄과 안 이어짐' — 편지 문장이 다음 인용 줄로 이어지는 자리라 그대로 둠)\n그림대조: 완료 — 1 걷는 할머니+🔔+아파트 현관문, 2 뛰노는 아이 그림+현관 아이 신발, 3 걱정하는 엄마+매트 깔린 거실, 4 경고+할머니, 5 크리스마스 케이크, 6 노부부 그림+편지 쓰는 손 영상, 7 손편지 소품(기사 문구만), 8 노는 아이들+장난감 자동차, 9 기어가는 아기+아기 신발, 10 우는 엄마(티슈), 11 노부부+밤 아파트\n화면후보: 2026-12-31-0700-041721 확인. 1 현관 영상은 외국 집·빨래방뿐이라 안 고름, 2 아이 장난감 영상은 아이 손이 나와 안 고름, 3 매트는 0개, 10 눈물 영상은 실제 엄마로 보일 얼굴이라 안 고름\n그림후보: 확인 — 2번 아기 그림(il607e7810)은 흰 네모 바탕이라 뺌, 1·4 할머니는 고양이 안은 그림 대신 서 있는 그림\n화면점검: 1·2·3·5·11 muse — 일본 그림과 외국 현관 영상으로는 40년 된 한국 아파트 현관·아이 신발·매트 깔린 거실·현관 위 케이크·밤 아파트가 안 보임(장소·나라 어긋남). 사람은 만들지 않고 장소·물건만 / 나머지는 편지 쓰는 손·손편지 소품·장난감·아기 신발처럼 문장 그대로 보이거나 아이·실제 엄마라 그림으로 둠\n주의: 아이 이름·나이 말고 신상 없음(보도에도 없음). 노부부·엄마는 실사로 만들지 않음. 아이는 그림만"
+}
