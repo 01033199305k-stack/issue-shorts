@@ -1,0 +1,393 @@
+{
+ "segments": [
+  {
+   "text": "알바생 영상에 이삭토스트가 낸 광고",
+   "say": "알바생 영상에 이삭토스트가 낸 광고",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "알바생 영상에\n이삭토스트가 낸 광고",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "exclaim",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "이삭토스트 알바생이 직접 찍은 영상이 2800만 뷰가 났는데,",
+   "say": "이삭토스트 알바생이 직접 찍은 영상이 이천팔백만 뷰가 났는데,",
+   "join": true,
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilf730becf",
+       "il61256f55"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🔥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "toast griddle",
+     "toast bread",
+     "sandwich grill"
+    ],
+    "pick": [
+     "pb176972"
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "깜짝 놀라 숨을 훅 들이켜며 목소리를 확 높여서"
+  },
+  {
+   "text": "그 알바생 채널에 본사가 유료 광고를 냈음.",
+   "say": "그 알바생 채널에 본사가 유료 광고를 냈음.",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il6c4e89d4",
+       "ila194f2c1"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📱",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone video",
+     "phone screen"
+    ],
+    "pick": [
+     "pb47743"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "근데 그 광고엔 토스트 자랑이 한 줄도 없음.",
+   "say": "근데 그 광고엔 토스트 자랑이 한 줄도 없음.",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il04baecf9"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "❓",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "cam": "punch"
+   },
+   "sfx": "question",
+   "tone": "소곤소곤 비밀 털어놓듯 낮게, 발음은 또박또박"
+  },
+  {
+   "text": "알고 보니 본사가 쓴 감사 편지였는데,",
+   "say": "알고 보니 본사가 쓴 감사 편지였는데,",
+   "join": true,
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "본사 편지",
+      "lines": [
+       "감사함을 전하고 싶은",
+       "많은 분들이 있다"
+      ],
+      "mark": 0
+     },
+     {
+      "type": "emoji",
+      "text": "✉️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.2,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "writing letter",
+     "handwriting pen"
+    ],
+    "pick": [
+     "pb170117",
+     "pb8256"
+    ],
+    "tr": "flash"
+   },
+   "sfx": "whoosh",
+   "tone": "긴장 풀린 듯 놀라워하며 부드럽게"
+  },
+  {
+   "text": "맨 먼저 부른 게 점주랑 알바생,",
+   "say": "맨 먼저 부른 게 점주랑 알바생,",
+   "join": true,
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il31a39afc"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍞",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "sandwich shop",
+     "fast food kitchen"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic medium shot inside a small Korean street toast shop at lunchtime, a Korean woman shop owner in her 50s with short permed hair and a green apron flipping egg and cabbage toasts on a hot steel griddle while a young male staff member in a matching apron wraps toasts in paper beside her, warm fluorescent light, face in the upper third of the frame, hands and the key prop at chest height, no text, no logo, no readable signs, slow camera push in"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "그다음이 물류 기사였음.",
+   "say": "그다음이 물류 기사였음.",
+   "cap": "hit",
+   "visual": {
+    "bg": "road",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ild8ca4176"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🚚",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "delivery truck",
+     "truck loading"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "character": "a Korean man in his 40s with short black hair, navy padded work jacket and grey knit cap",
+     "prompt": "photorealistic medium shot of a Korean man in his 40s with short black hair, navy padded work jacket and grey knit cap, carrying a stack of plain cardboard boxes of sliced bread from the back of a small white delivery truck toward a shop back door on a quiet Korean street at dawn, cold blue morning light, breath visible, face in the upper third of the frame, hands and the key prop at chest height, no text, no logo, no readable signs, slow lateral camera move"
+    }
+   },
+   "sfx": "punch",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "영상 뒤로 주문이 몰려 고생한 사람들한테",
+   "say": "영상 뒤로 주문이 몰려 고생한 사람들한테",
+   "join": true,
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il75ebbd0e",
+       "ilf9b6259d"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💦",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "busy kitchen",
+     "food order"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic medium shot of a crowded small Korean toast shop counter in winter, a line of adult customers in padded coats waiting while two staff in green aprons hurriedly wrap toasts and stack paper bags on the counter, steam rising from the griddle, warm indoor light, face in the upper third of the frame, hands and the key prop at chest height, no text, no logo, no readable signs, slow handheld push in"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "인사할 길이 없어 그 영상 끝에 편지를 붙였다고.",
+   "say": "인사할 길이 없어 그 영상 끝에 편지를 붙였다고.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "영상 끝 자막",
+      "lines": [
+       "이 편지는",
+       "이삭토스트의",
+       "유료광고입니다"
+      ],
+      "mark": 2
+     },
+     {
+      "type": "emoji",
+      "text": "📺",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.2,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "laptop video",
+     "video editing"
+    ],
+    "pick": []
+   },
+   "sfx": "stamp"
+  },
+  {
+   "text": "돈 내고 식구한테 쓴 광고임.",
+   "say": "돈 내고 식구한테 쓴 광고임.",
+   "cap": "react",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il546fe82c"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "💌",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "cam": "pull"
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 7.0,
+  "story": "이삭토스트 알바생이 찍은 영상이 2800만 뷰가 나자 본사가 그 알바생 채널에 유료 광고를 냈는데, 내용은 토스트 자랑이 아니라 주문이 몰려 고생한 점주·알바생·물류 기사에게 쓴 감사 편지였다. 영상이 무슨 내용이었는지는 안 나옴.",
+  "lost": [
+   {
+    "line": 1,
+    "why": "앞줄과 안 이어짐 (알바생 영상이 무슨 내용이라 2800만 뷰가 났는지 안 나와서 뒤의 \"주문이 몰려\"가 왜인지 바로 안 잡힘)"
+   },
+   {
+    "line": 8,
+    "why": "앞줄과 안 이어짐 (채널에 광고를 냈다더니 \"그 영상 끝에 편지를 붙였다\"로 바뀌어 광고가 어디 붙은 건지 헷갈림)"
+   },
+   {
+    "line": 9,
+    "why": "누구 말·누구 얘기인지 모름 (\"식구\"가 점주·알바생·기사를 가리키는 비유라는 걸 한 번 듣고 바로 연결해야 함)"
+   }
+  ],
+  "words": "5f098181f7",
+  "scores": [
+   7.0,
+   7.5,
+   7.0
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "isaac-toast-thank-you-ad",
+ "title_lines": [
+  "알바생 영상에",
+  "이삭토스트가 낸 광고"
+ ],
+ "credit": "",
+ "youtube": {
+  "title": "알바생 영상에 이삭토스트가 낸 광고 #shorts",
+  "description": "토스트 굽는 영상으로 2800만 뷰를 찍은 이삭토스트 알바생 채널에 본사가 유료 광고를 냈습니다.\n그런데 광고에는 토스트 자랑이 한 줄도 없었습니다.\n본사가 영상 끝에 붙인 건 점주, 알바생, 물류 기사에게 보내는 감사 편지였습니다.\n\n※ AI 음성으로 제작했습니다.\n#이삭토스트 #이순채 #유료광고 #감사편지 #쇼츠",
+  "tags": [
+   "이삭토스트",
+   "이순채",
+   "유료광고",
+   "알바생",
+   "감사편지",
+   "토스트",
+   "썰가챠"
+  ]
+ },
+ "source_post": "https://www.etoday.co.kr/news/view/2667193",
+ "facts_used": [
+  "12/30 이순채 채널 '햄스페셜 70개와 이삭에서 온 편지' 영상에 이삭토스트 본사 유료 광고(감사 편지) — 이투데이 https://www.etoday.co.kr/news/view/2667193",
+  "편지 대상: 가맹점주와 가족, 아르바이트생, 물류 기사·협력사, 면세점 직원, 사무실 관리 직원, 고객 — 아시아경제 https://view.asiae.co.kr/article/2026123108101283568",
+  "'1인칭 알바생 시점' 영상 2828만 회, 본사가 영상 끝자락을 빌렸다고 설명 — 국민일보 https://www.kmib.co.kr/article/20261231500721",
+  "제품 홍보·구매 권유 없음, '이 편지는 이삭토스트의 유료광고입니다' 문구 — 캠페인인사이트 https://www.campaigninsight.co.kr/news/articleView.html?idxno=8428"
+ ],
+ "brief": "점수표: ①이삭토스트 유료광고(이게됨4 궁금증4 감정8 대상5 판정3 +유행3=27) ②골프장 캐디피 카드결제(제도설명 — 앞 8편에 12/30 12시 제도설명이 있어 불가) ③동생 임신 조카 선물(더쿠 796, 20대 가족 잡담·확인 사실 없음 14) ④이혜영·이상민 신혼집 보증금(이혼한 상대에 대한 일방 주장, 사생활 12) ⑤제천 약혼남 살해(살해 사건이라 안 씀) → ①\n화제: 이순채 이삭토스트 유료 광고 (구글 급상승 '광고' 200+ 뉴스가 이 건 + 커뮤니티 동시 단어 '정체' 개드립·엠팍 '이순채 이삭토스트 유료광고의 정체')\n유행: 이순채·이삭토스트 (구글/커뮤니티)\n레인: 사건 (18시는 우리얘기 레인이지만 12시가 화제: 없음이라 이번엔 뜨거운 5개에서 써야 하고, 그중 본문을 읽고 쓸 수 있는 것이 이 회사 이야기뿐)\n소재형: 이야기 (답: 회사가 돈 내고 낸 광고가 상품 홍보가 아니라 점주·알바생·물류 기사에게 쓴 감사 편지였음)\n제목끝: 기타 (광고)\n아이: 아니오 (앞 5편에 12/30 07시·12/31 07시 아이 회차 있음)\n댓글: 0개 인용 (아시아경제·캠페인인사이트가 누리꾼 반응을 풀어 썼을 뿐 문장 그대로는 없음 — 화물 운송 종사자 반응은 요약이라 대본에서 뺌)\n구조: 시작=알바생 토스트 영상 2800만 뷰 / 커짐=본사 포상금 → 그 채널에 유료 광고 → 광고에 상품 자랑이 없음 / 뒤집힘=광고가 감사 편지 / 정체=편지가 먼저 부른 사람은 점주·알바생·물류 기사 / 그 뒤=주문 몰려 고생한 사람들에게 인사하려 영상 끝을 빌렸다는 본사 설명\n첫장면: 의외\n훅 3안: 0번 ①알바생 영상에 이삭토스트가 낸 광고 ②2800만 뷰 알바생 채널에 붙은 광고 ③본사가 알바생에게 준 광고 → ① 제목끝이 실제 물건(광고)이고 회사·알바생이 다 들어감 / 1번 ①2800만 뷰 → 본사 광고 ②광고비 받은 알바생 ③32분에 뜬 광고 → ① 숫자와 사람\n이해검사: 이삭토스트 알바생이 찍은 토스트 영상이 크게 뜨자 본사가 그 채널에 유료 광고를 냈는데, 광고는 상품 홍보가 아니라 주문이 몰려 고생한 점주·알바생·물류 기사에게 보낸 감사 편지였음.\n낯선독자: 7 → 7.5 → 7 (세 원고 모두 통과, 마지막 원고를 씀. 남은 모른 줄: 영상이 무슨 내용인지, '식구'가 누구인지)\n확인된 사실: 12/30 공개 영상 '햄스페셜 70개와 이삭에서 온 편지', 초반 자막 \"이삭에서 나 광고 줬어요!\", 32분 5초부터 본사 편지, 편지 대상 순서: 가맹점주와 가족·아르바이트생 → 물류 기사·협력사 → 면세점 이삭소스 판매 직원·사무실 관리 직원 → 고객 → 이순채, \"감사함을 전하고 싶은 많은 분들이 있다\", \"이 영상의 끝자락을 잠시 빌렸습니다\", 편지 뒤 \"이 편지는 이삭토스트의 유료광고입니다\". 1인칭 알바생 시점 영상 2826만~2828만 회(12/31), 편지 영상 140만~170만 회. 출처: 이투데이 2026-12-31 https://www.etoday.co.kr/news/view/2667193 · 아시아경제 2026-12-31 https://view.asiae.co.kr/article/2026123108101283568 · 국민일보 2026-12-31 https://www.kmib.co.kr/article/20261231500721 · 캠페인인사이트 https://www.campaigninsight.co.kr/news/articleView.html?idxno=8428\n주의: 이순채(가명 채널) 본인은 Muse·사진으로 만들지 않음. 손·뒷모습도 없음. Muse 는 지어낸 점주·직원·물류 기사·손님만.\n그림대조: 완료\n화면점검: muse 5(점주·알바생 — 그림은 일본 앞치마 점원 하나, 스톡은 외국 감자튀김 주방) · 6(물류 기사 — 스톡 트럭은 외국 상표·미국 도로) · 7(주문 몰린 한국 토스트 가게 — 맞는 스톡 없음) / 1·4는 토스트·펜 편지 영상이 문장 그대로, 2는 휴대폰 든 손, 8은 실제 자막 문구 종이, 3·9는 감정 장면이라 그림으로 둠\n화면후보: 봄 (footage 2026-12-31-1800-061803)\n그림후보: 봄"
+}
