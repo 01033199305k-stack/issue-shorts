@@ -1,0 +1,417 @@
+{
+ "segments": [
+  {
+   "text": "쓰레기장 된 무인 문구점 사장님이 받은 문자",
+   "say": "쓰레기장 된 무인 문구점 사장님이 받은 문자",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "쓰레기장 된 무인 문구점\n사장님이 받은 문자",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "dudung",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "엉망이 된 무인 문구점을",
+   "say": "엉망이 된 무인 문구점을",
+   "join": true,
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ile49e61ee",
+       "ileef0f5a4"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🗑️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "store shelves",
+     "shop interior",
+     "stationery"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic wide shot inside a small unmanned Korean stationery shop at evening, notebooks pens and toys knocked off the shelves onto the floor, candy wrappers and an empty drink cup scattered on the tiles, a few drink bottles left outside the glass fridge, bright fluorescent light, no people, no text, no logo, no readable signs, slow camera push in"
+    },
+    "cam": "push"
+   },
+   "sfx": "whoosh",
+   "tone": "기가 막힌 듯 숨을 훅 들이켜며"
+  },
+  {
+   "text": "초등학교 6학년 여자아이가 혼자 치웠음.",
+   "say": "초등학교 육학년 여자아이가 혼자 치웠음.",
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ile7c394eb"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🧹",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "broom sweeping floor",
+     "cleaning floor"
+    ],
+    "pick": [
+     "pb34821"
+    ]
+   },
+   "sfx": "punch"
+  },
+  {
+   "text": "가게에 적힌 번호로 사장님한테 문자를 보냈는데,",
+   "say": "가게에 적힌 번호로 사장님한테 문자를 보냈는데,",
+   "join": true,
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il09fb222a"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📱",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone typing",
+     "phone text message"
+    ],
+    "pick": [
+     "pb148493",
+     "pb3176"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "다른 애들이 어질러서 좀 치웠다는 내용이었음.",
+   "say": "다른 애들이 어질러서 좀 치웠다는 내용이었음.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "sms",
+      "from": "모르는 번호",
+      "lines": [
+       "학생들이 너무 심하게",
+       "해놓고 가서",
+       "제가 좀 치웠다"
+      ]
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "근데 사장님 마음을 울린 건 맨 끝 한 줄.",
+   "say": "근데 사장님 마음을 울린 건 맨 끝 한 줄.",
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il9087f058"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💌",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone screen",
+     "phone hand"
+    ],
+    "pick": [
+     "pb214736",
+     "pb168343"
+    ]
+   },
+   "sfx": "question",
+   "tone": "소곤소곤 비밀 털어놓듯 낮게, 발음은 또박또박"
+  },
+  {
+   "text": "“오늘도 행복한 하루 보내시길 바랍니다”",
+   "say": "오늘도 행복한 하루 보내시길 바랍니다",
+   "cap": "quote",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "sms",
+      "from": "모르는 번호",
+      "lines": [
+       "오늘도 행복한",
+       "하루 보내시길",
+       "바랍니다"
+      ]
+     },
+     {
+      "type": "illust",
+      "q": [
+       "ila194f2c1"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "cam": "push"
+   },
+   "sfx": "whoosh",
+   "tone": "문자를 대신 읽듯 다정하고 또박또박"
+  },
+  {
+   "text": "알고 보니 아이는 사장님이",
+   "say": "알고 보니 아이는 사장님이",
+   "join": true,
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il09fb222a"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💭",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "가게 문 닫을까 봐 걱정했던 거임.",
+   "say": "가게 문 닫을까 봐 걱정했던 거임.",
+   "cap": "hit",
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilf88666c7",
+       "ilf0d52854"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😢",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "shop shutter",
+     "closed shop"
+    ],
+    "pick": [
+     "pb394422"
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close shot of the glass front of a small Korean neighborhood stationery shop at night, a metal roller shutter slowly coming halfway down over the entrance, warm light from inside the empty shop, wet street reflections, face in the upper third of the frame not needed, no people, no text, no logo, no readable signs, static camera"
+    },
+    "tr": "flash"
+   },
+   "sfx": "stamp",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "사장님은 학교에 연락해 그 반 친구들한테 음료수를 돌렸다고.",
+   "say": "사장님은 학교에 연락해 그 반 친구들한테 음료수를 돌렸다고.",
+   "visual": {
+    "bg": "classroom",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilecb1faf0",
+       "il1932e4f6"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🧃",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "orange juice",
+     "drink bottles"
+    ],
+    "pick": [
+     "pb50383"
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic shot of an empty Korean elementary school classroom in daylight, rows of small wooden desks, on each desk sits one small bottle of fruit juice, sunlight through the windows, green chalkboard in the back, no people, no text, no logo, no readable signs, slow camera dolly along the row of desks"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "와, 이런 손님이 진짜 있음.",
+   "say": "와, 이런 손님이 진짜 있음.",
+   "cap": "react",
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ila97b5ad3",
+       "ile7c394eb"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "👍",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "pencils",
+     "school supplies"
+    ],
+    "pick": [
+     "pb266535"
+    ]
+   },
+   "sfx": "none",
+   "tone": "감탄이 절로 나오는 듯 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 8.0,
+  "story": "초등학교 6학년 여자아이가 남이 어질러 놓은 무인 문구점을 혼자 치우고, 가게 번호로 사장님에게 치웠다며 \"오늘도 행복한 하루 보내시길 바랍니다\"라는 문자를 보냈다. 아이는 가게가 문 닫을까 봐 걱정했던 것이고, 사장님은 학교에 연락해 그 반 친구들에게 음료수를 돌렸다(아이가 걱정한 걸 어떻게 알았는지, 학교를 어떻게 찾았는지는 안 나옴).",
+  "lost": [
+   {
+    "line": 7,
+    "why": "앞줄과 안 이어짐 (문자 내용에서 '알고 보니' 걱정했다는 것으로 바로 넘어가, 어떻게 알게 됐는지 안 나옴)"
+   },
+   {
+    "line": 9,
+    "why": "앞줄과 안 이어짐 (아이 학교와 반을 어떻게 알았는지 없이 '그 반'이 갑자기 나옴)"
+   }
+  ],
+  "words": "d0fd5163ca",
+  "scores": [
+   8.0,
+   8.0
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "girl-cleans-unmanned-stationery-store",
+ "credit": "",
+ "title_lines": [
+  "쓰레기장 된 무인 문구점",
+  "사장님이 받은 문자"
+ ],
+ "youtube": {
+  "title": "쓰레기장 된 무인 문구점 사장님이 받은 문자 #shorts",
+  "description": "다른 학생들이 어질러 놓고 간 무인 문구점.\n초등학교 6학년 여자아이가 혼자 매장을 치우고, 가게에 적힌 번호로 사장님에게 문자를 보냈습니다.\n문자 끝 한 줄과 아이가 치운 진짜 이유에 사장님은 그 반 친구들에게 음료수로 고마움을 전했습니다.\n\n※ AI 음성으로 제작했습니다.\n#무인문구점 #초등학생 #선행 #문자 #감동",
+  "tags": [
+   "무인문구점",
+   "초등학생",
+   "선행",
+   "문자",
+   "감동",
+   "무인점포",
+   "사장님",
+   "미담"
+  ]
+ },
+ "source_post": "https://www.khan.co.kr/article/202612291513001",
+ "facts_used": [
+  "2026-12-08 오후 6시께 초등학교 6학년 여학생(12)이 자주 가던 무인 문구점이 어질러진 것을 보고 혼자 정리 — 경향신문 2026-12-29 https://www.khan.co.kr/article/202612291513001 / 데일리안 https://www.dailian.co.kr/news/view/1733295/ / 울산매일 https://www.iusm.co.kr/news/articleView.html?idxno=1072128",
+  "흩어진 물건은 진열대에, 밖에 나와 있던 음료수는 냉장고에 넣고 바닥 쓰레기를 버림 — 경향신문·데일리안·울산매일",
+  "매장에 적힌 번호로 점주에게 '학생들이 너무 심하게 해놓고 가서 제가 좀 치웠다'는 문자를 보내고 끝에 '오늘도 행복한 하루 보내시길 바랍니다'라고 적음 — 경향신문",
+  "학생: 장난치고 쓰레기 안 치우는 모습 볼 때마다 사장님이 힘드실 것 같아 청소했고, 사장님이 웃으며 폐업하지 않고 계속 운영하길 바라는 마음이었다 — 울산매일·데일리안·웹이코노미 https://www.webeconomy.co.kr/news/articleView.html?idxno=2433474",
+  "낯선 번호의 문자에 감동한 점주가 학교에 연락해 알리고 같은 반 친구들에게 음료수를 선물 — 경향신문·울산매일·데일리안",
+  "2026-12-29 교육지원청이 선행 실천 유공자 표창 수여 — 경향신문·울산매일"
+ ],
+ "brief": "점수표: 무인 문구점 치운 초6 28(이게됨4·궁금증4·감정8·대상5·판정3+화제0, 아이 후보끼리) / 부산 생후5개월 아기 순찰차 이송 21(위급 장면으로 열어야 해서 감점, 숨긴 답 약함) / 9살 112 음식주문 신고 — 10월 사건·가정폭력이라 제외\n화제: 없음 — 아이 회차 (어질러진 무인 문구점을 혼자 치우고 사장님께 응원 문자를 보낸 초등 6학년)\n레인: 사건(아이)\n아이: 예 (초등 6학년 여자아이가 남이 어질러 놓은 무인 문구점을 혼자 치우고 사장님께 문자를 보냄)\n소재형: 이야기 (답: 아이가 사장님이 가게 문 닫을까 봐 걱정해서 치웠고 문자 끝에 '오늘도 행복한 하루 보내시길 바랍니다'를 적음)\n제목끝: 물건 (문자)\n유행: 없음 (새해 첫날·연예대상·가요대제전 — 아이 이야기와 엮이는 썰 없음)\n댓글: 0개 (경향신문·데일리안·울산매일 기사에 누리꾼 반응 없음; 인용은 학생 문자 문구 1개뿐)\n구조: 시작=엉망이 된 무인 문구점 / 커짐=6학년 아이가 혼자 치움→가게 번호로 문자→사장님 감동 / 뒤집힘=문자 끝 한 줄 '오늘도 행복한 하루' / 정체=가게 문 닫을까 봐 걱정해서 치움 / 그 뒤=사장님이 학교에 연락해 반 친구들에게 음료수\n이해검사: 초등 6학년 여자아이가 남이 어질러 놓은 무인 문구점을 혼자 치우고 사장님께 '오늘도 행복한 하루 보내시길' 문자를 보냈는데, 사장님이 가게 문 닫을까 봐 걱정해서였고, 감동한 사장님은 학교에 연락해 그 반 친구들에게 음료수를 돌림.\n첫장면: 의외\n훅 3안: ①엉망이 된 무인 문구점을 초6이 혼자 치웠음(채택 — 장면+사람) ②사장님 폰에 모르는 번호로 문자가 옴(누가 왜인지 늦게 나와 혼란) ③가게 문 닫을까 봐 걱정한 초6(답을 먼저 말해 버림)\n아이 보호: 이름·학교·동네(보도에 있음)를 쓰지 않음, 화면의 아이는 그림만, muse·스톡에 아이 없음\n증거: sms 소품 2개 — 보도된 문자 문구('학생들이 너무 심하게 해놓고 가서 제가 좀 치웠다'·'오늘도 행복한 하루 보내시길 바랍니다')만\n그림대조: 완료\n화면점검: 1번 muse(스톡에 어질러진 한국 무인 문구점 없음 — 카페·공항이 나옴) / 8번 muse(셔터 스톡이 외국 꽃가게) / 9번 muse(음료수를 돌린 교실이 스톡에 없음) / 2·3·5·10번은 빗자루·문자 쓰는 손·휴대폰·색연필 스톡이 문장 그대로, 4·6번은 문자 소품, 7번은 아이라 그림 유지\n주의: 사건반장 CCTV 화면·학생 사진은 쓰지 않음. 점주 직접 발언은 보도에 없어 쓰지 않음."
+}
