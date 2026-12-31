@@ -17584,5 +17584,90 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-31_1800_isaac-toast-thank-you-ad/video.mp4"
   },
   "seconds": 1330
+ },
+ {
+  "key": "2027-01-01-0700",
+  "slot": "0700",
+  "publish_at": "2027-01-01T07:00:00+09:00",
+  "started": "2027-01-01T04:23:10.666705+09:00",
+  "sound_qa": {
+   "lufs": -14.5,
+   "true_peak": -1.3,
+   "lra": 1.4,
+   "cuts": 18,
+   "cut_hit_100ms": 0.944,
+   "cuts_without_sound": [],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.1,
+   "air_s": 0.34,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   1,
+   8,
+   9
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "https://pixabay.com/videos/id-34821/",
+   "https://pixabay.com/videos/id-148493/",
+   "https://pixabay.com/videos/id-214736/",
+   "",
+   "",
+   "https://pixabay.com/videos/id-266535/"
+  ],
+  "cc_clips": [],
+  "duration": 25.1,
+  "matches": [
+   0.98,
+   1.0,
+   1.0,
+   0.98,
+   0.98,
+   1.0,
+   0.96,
+   1.0,
+   1.0,
+   1.0,
+   0.98
+  ],
+  "sfx": 10,
+  "illustrations": 5,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "문구점 / 사장님이 (55)"
+  ],
+  "title": "쓰레기장 된 무인 문구점 사장님이 받은 문자 #shorts",
+  "source_post": "https://www.khan.co.kr/article/202612291513001",
+  "facts_used": [
+   "2026-12-08 오후 6시께 초등학교 6학년 여학생(12)이 자주 가던 무인 문구점이 어질러진 것을 보고 혼자 정리 — 경향신문 2026-12-29 https://www.khan.co.kr/article/202612291513001 / 데일리안 https://www.dailian.co.kr/news/view/1733295/ / 울산매일 https://www.iusm.co.kr/news/articleView.html?idxno=1072128",
+   "흩어진 물건은 진열대에, 밖에 나와 있던 음료수는 냉장고에 넣고 바닥 쓰레기를 버림 — 경향신문·데일리안·울산매일",
+   "매장에 적힌 번호로 점주에게 '학생들이 너무 심하게 해놓고 가서 제가 좀 치웠다'는 문자를 보내고 끝에 '오늘도 행복한 하루 보내시길 바랍니다'라고 적음 — 경향신문",
+   "학생: 장난치고 쓰레기 안 치우는 모습 볼 때마다 사장님이 힘드실 것 같아 청소했고, 사장님이 웃으며 폐업하지 않고 계속 운영하길 바라는 마음이었다 — 울산매일·데일리안·웹이코노미 https://www.webeconomy.co.kr/news/articleView.html?idxno=2433474",
+   "낯선 번호의 문자에 감동한 점주가 학교에 연락해 알리고 같은 반 친구들에게 음료수를 선물 — 경향신문·울산매일·데일리안",
+   "2026-12-29 교육지원청이 선행 실천 유공자 표창 수여 — 경향신문·울산매일"
+  ],
+  "slug": "2027-01-01_0700_girl-cleans-unmanned-stationery-store",
+  "late": false,
+  "video_id": "XuN1hEZ12AQ",
+  "url": "https://youtube.com/shorts/XuN1hEZ12AQ",
+  "privacy": "private",
+  "scheduled_for": "2026-12-31T22:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b36b1bc2d966fc1e35e590f",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-31T22:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2027-01-01_0700_girl-cleans-unmanned-stationery-store/video.mp4"
+  },
+  "seconds": 1566
  }
 ]
