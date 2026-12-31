@@ -17415,5 +17415,90 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-31_0700_downstairs-couple-noise-letter/video.mp4"
   },
   "seconds": 1492
+ },
+ {
+  "key": "2026-12-31-1200",
+  "slot": "1200",
+  "publish_at": "2026-12-31T12:00:00+09:00",
+  "started": "2026-12-31T09:24:47.739522+09:00",
+  "sound_qa": {
+   "lufs": -14.5,
+   "true_peak": -1.3,
+   "lra": 2.9,
+   "cuts": 19,
+   "cut_hit_100ms": 0.842,
+   "cuts_without_sound": [
+    10.933
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 1.95,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [
+   2,
+   4,
+   6,
+   8,
+   9
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-258562/",
+   "",
+   "https://pixabay.com/videos/id-373691/",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "cc_clips": [],
+  "duration": 25.38,
+  "matches": [
+   0.97,
+   0.97,
+   1.0,
+   0.97,
+   0.97,
+   0.88,
+   1.0,
+   1.0,
+   0.97,
+   1.0
+  ],
+  "sfx": 9,
+  "illustrations": 3,
+  "cuts": 10,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "리얼 생크림이라던 몽쉘 상자의 성분표 #shorts",
+  "source_post": "https://www.dogdrip.net/dogdrip/742153038",
+  "facts_used": [
+   "몽쉘 생크림케이크 오리지널 포장 앞면: '국내산 리얼 생크림 함유', '부드럽게 녹는 프리미엄 초콜릿', 함량 표시 준초콜릿 22%·식물성크림 7%·유크림 0.2% — 개드립 '롯데 몽쉘 논란' 첨부 포장 사진 https://www.dogdrip.net/dogdrip/742153038",
+   "이포커스 보도(2026-12-30, 개드립 첨부 캡처): 유크림 0.2%, 식물성크림 7%(35배), 롯데 측 '유통 안정성과 부드러운 식감을 유지하기 위한 배합', 법적 문제는 없지만 소비자 비판",
+   "루리웹 '몽쉘 리얼 생크림 프리미엄 초콜릿 케이크.jpg' (2026-11-08) — 같은 0.2% 표시 https://bbs.ruliweb.com/community/board/300143/read/77319360",
+   "몽쉘 후기 블로그 — 식물성크림 7%, 유크림 0.2% https://content.v.kakao.com/v/6087d4de3c69bd3782374bd5",
+   "개드립 댓글: 그래도 몽쉘은 맛있다는 반응 (같은 글)"
+  ],
+  "slug": "2026-12-31_1200_mongshell-real-cream-label",
+  "late": false,
+  "video_id": "2HTwGOA6Des",
+  "url": "https://youtube.com/shorts/2HTwGOA6Des",
+  "privacy": "private",
+  "scheduled_for": "2026-12-31T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b35a6801ce30ac4b734c903",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-31T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-31_1200_mongshell-real-cream-label/video.mp4"
+  },
+  "seconds": 1458
  }
 ]
