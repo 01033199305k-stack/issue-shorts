@@ -1,0 +1,403 @@
+{
+ "segments": [
+  {
+   "text": "리얼 생크림이라던 몽쉘 상자의 성분표",
+   "say": "리얼 생크림이라던 몽쉘 상자의 성분표",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "리얼 생크림이라던\n몽쉘 상자의 성분표",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "punch",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "몽쉘 상자 앞면엔 '국내산 리얼 생크림'이 큼직하게 박혀 있음.",
+   "say": "몽쉘 상자 앞면엔 국내산 리얼 생크림이 큼직하게 박혀 있음.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "상자 앞면",
+      "lines": [
+       "국내산",
+       "리얼 생크림 함유"
+      ],
+      "mark": 1
+     },
+     {
+      "type": "illust",
+      "q": [
+       "ilac9a3fde"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "chocolate cake",
+     "cream cake"
+    ],
+    "pick": [
+     "pb258562",
+     "pb129576"
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "별일 아니라는 듯 시치미 떼고 능청스럽게"
+  },
+  {
+   "text": "근데 사람들이 꽂힌 건 그 아래 깨알 글씨였음.",
+   "say": "근데 사람들이 꽂힌 건 그 아래 깨알 글씨였음.",
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il631aacdc",
+       "ilf2175b04"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🔍",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "snack box",
+     "supermarket snack"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "character": "a Korean man in his late 30s with short black hair, navy padded jacket over a grey hoodie",
+     "prompt": "photorealistic medium shot of a Korean man in his late 30s with short black hair, navy padded jacket over a grey hoodie, standing in a Korean convenience store snack aisle, holding a plain brown snack box with no logo up close to his face and squinting at the tiny print on its side, bright fluorescent store light, face in the upper third of the frame, hands and the key prop at chest height, no text, no logo, no readable signs, slow camera push in"
+    }
+   },
+   "sfx": "question",
+   "tone": "소곤소곤 비밀 털어놓듯 낮게, 발음은 또박또박"
+  },
+  {
+   "text": "식물성 크림은 7% 들어갔는데,",
+   "say": "식물성 크림은 칠 퍼센트 들어갔는데,",
+   "join": true,
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "원재료 함량",
+      "lines": [
+       "식물성크림 7%",
+       "유크림 0.2%"
+      ],
+      "mark": 0
+     },
+     {
+      "type": "emoji",
+      "text": "🌴",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.2,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "vegetable oil",
+     "palm oil"
+    ],
+    "pick": [
+     "pb373691",
+     "pb170914"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "생크림인 유크림은 0.2%뿐이었음.",
+   "say": "생크림인 유크림은 영 점 이 퍼센트뿐이었음.",
+   "cap": "hit",
+   "visual": {
+    "bg": "kitchen",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilc3020911",
+       "il8e46d480"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🥛",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "milk cream",
+     "fresh cream"
+    ],
+    "pick": [
+     "pb81175",
+     "pb116618"
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close-up of a hand pouring a tiny thin trickle of fresh dairy cream from a small glass jug into a large white mixing bowl, in a bright Korean home kitchen, soft morning window light, the jug held at chest height, no people faces, no text, no logo, no readable signs, slow camera push in"
+    }
+   },
+   "sfx": "punch",
+   "tone": "기가 막혀 피식 헛웃음 섞인 어이없는 말투로"
+  },
+  {
+   "text": "와, 식물성 크림이 35배 많은 거임.",
+   "say": "와, 식물성 크림이 삼십오 배 많은 거임.",
+   "visual": {
+    "bg": "store",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il0754d13c",
+       "il5ada36d6"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😮",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "깜짝 놀라 목소리를 확 높여서"
+  },
+  {
+   "text": "롯데는 유통이랑 부드러운 식감 때문이라는데,",
+   "say": "롯데는 유통이랑 부드러운 식감 때문이라는데,",
+   "join": true,
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il46227a86",
+       "ilf5faff76"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🏭",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "bakery production",
+     "food factory"
+    ],
+    "pick": [
+     "pb205890",
+     "pb219804"
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic medium shot inside a clean Korean snack factory, rows of small round chocolate coated cream cakes moving slowly along a stainless steel conveyor belt, workers out of focus in white hygiene suits and caps in the background, bright even factory light, no text, no logo, no readable signs, slow lateral camera move following the belt"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "표시 자체는 법적 문제가 없다고.",
+   "say": "표시 자체는 법적 문제가 없다고.",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ild78c2967",
+       "il78177b29"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "⚖️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "그래도 몽쉘은 맛있다는 댓글도 꽤 있음.",
+   "say": "그래도 몽쉘은 맛있다는 댓글도 꽤 있음.",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilc77c4b2b",
+       "il7cf0c6ee"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😋",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "eating snack",
+     "chocolate snack"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "character": "a Korean man in his late 30s with short black hair, navy padded jacket over a grey hoodie",
+     "prompt": "photorealistic medium shot of a Korean man in his late 30s with short black hair, navy padded jacket over a grey hoodie, sitting on a sofa in a cozy Korean apartment living room at night, unwrapping a small round chocolate cake snack from a plain wrapper with no markings and taking a happy bite while scrolling his phone, warm lamp light, face in the upper third of the frame, hands and the key prop at chest height, no text, no logo, no readable signs, gentle slow push in"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "0.2%도 함유는 함유임.",
+   "say": "영 점 이 퍼센트도 함유는 함유임.",
+   "cap": "react",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilb6e9768a",
+       "ilac9a3fde"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "✨",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "cream filling",
+     "chocolate dessert"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "image",
+     "prompt": "photorealistic macro close-up of a small round chocolate coated sponge cake cut in half on a white plate, a thin layer of white cream filling visible inside, held up on a dessert fork at chest height, soft studio light, shallow depth of field, no text, no logo, no packaging"
+    },
+    "cam": "pull",
+    "tr": "flash"
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 7.5,
+  "story": "롯데 몽쉘 상자 앞면에 '국내산 리얼 생크림'이라고 크게 써 있는데, 성분표를 보니 식물성 크림은 7%, 생크림(유크림)은 0.2%뿐이라 사람들이 꽂혔음. 롯데는 유통과 식감 때문이라고 했고 표시는 법적으로 문제없다고 하며, 그래도 맛있다는 댓글도 있었음.",
+  "lost": [
+   {
+    "line": 6,
+    "why": "처음 듣는 업계 말 ('유통 때문'이 무슨 뜻인지, 유통기한 얘기인지 풀어 주지 않음)"
+   },
+   {
+    "line": 9,
+    "why": "누구 말인지 모름 (해설 비꼼인지 롯데 입장인지 댓글인지 안 나옴)"
+   }
+  ],
+  "words": "eed1559911",
+  "scores": [
+   7.5
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "mongshell-real-cream-label",
+ "credit": "",
+ "title_lines": [
+  "리얼 생크림이라던",
+  "몽쉘 상자의 성분표"
+ ],
+ "youtube": {
+  "title": "리얼 생크림이라던 몽쉘 상자의 성분표 #shorts",
+  "description": "몽쉘 상자 앞면에는 '국내산 리얼 생크림 함유'가 크게 적혀 있습니다.\n그런데 함량 표시를 보면 식물성크림 7%, 유크림 0.2%.\n롯데 측은 유통 안정성과 부드러운 식감을 위한 배합이라고 설명했습니다.\n\n※ AI 음성으로 제작했습니다.\n#몽쉘 #생크림 #과자 #성분표 #식물성크림",
+  "tags": [
+   "몽쉘",
+   "생크림",
+   "유크림",
+   "식물성크림",
+   "성분표",
+   "과자",
+   "롯데",
+   "썰"
+  ]
+ },
+ "source_post": "https://www.dogdrip.net/dogdrip/742153038",
+ "facts_used": [
+  "몽쉘 생크림케이크 오리지널 포장 앞면: '국내산 리얼 생크림 함유', '부드럽게 녹는 프리미엄 초콜릿', 함량 표시 준초콜릿 22%·식물성크림 7%·유크림 0.2% — 개드립 '롯데 몽쉘 논란' 첨부 포장 사진 https://www.dogdrip.net/dogdrip/742153038",
+  "이포커스 보도(2026-12-30, 개드립 첨부 캡처): 유크림 0.2%, 식물성크림 7%(35배), 롯데 측 '유통 안정성과 부드러운 식감을 유지하기 위한 배합', 법적 문제는 없지만 소비자 비판",
+  "루리웹 '몽쉘 리얼 생크림 프리미엄 초콜릿 케이크.jpg' (2026-11-08) — 같은 0.2% 표시 https://bbs.ruliweb.com/community/board/300143/read/77319360",
+  "몽쉘 후기 블로그 — 식물성크림 7%, 유크림 0.2% https://content.v.kakao.com/v/6087d4de3c69bd3782374bd5",
+  "개드립 댓글: 그래도 몽쉘은 맛있다는 반응 (같은 글)"
+ ],
+ "brief": "점수표(우리얘기 30점): 내 얘기 4×2=8 · 갈림 4 · 몰랐던 이유 5 · 한 장면 5 · 누구나 아는 대상 5 = 27 / 비교 후보: 뷔페 노트북 혼밥 15(사진 한 장, 확인할 사실 없음) · 건보공단 5192억 17(감사원·기재부·계산서식 겹쳐 25초에 못 풂) · 키즈카페 배너 14(스레드 글뿐, 거친 댓글) · 이삭토스트 알바생 광고 18(이미 3번 다룸)\n화제: 없음 — 뜨거운 5개(①MBC 연기대상 드라마상: 시상 결과뿐 숨긴 답 없음·20대 드라마 ②뷔페 노트북 혼밥: 커뮤니티 사진 한 장, 확인되는 사실·답 없음 ③신정 시댁 1박: 시댁·친정 대결로 번짐 ④건보공단 인건비 5192억: 감사원·기재부·5·6급을 4급으로 올린 계산서식이 겹쳐 한 번 듣고 이해 불가(12/20 절) ⑤12월 31일 직장인·유재석 키즈: 더쿠 403으로 본문 못 읽음) 대신 개드립 '롯데 몽쉘 논란'(댓글 118, inbox 30위) + 루리웹 베스트\n유행: 없음 (KBO·한화·새해인사·2027년 띠·대장홍대선 — 썰 거리 없음)\n레인: 우리얘기 (다들 먹어 본 과자 포장 문구 — 익숙한 물건의 진짜 속)\n아이: 아니오\n제목끝: 물건 (성분표)\n소재형: 이야기 (답: 회사가 '리얼 생크림'을 크게 써 놓은 몽쉘 속 유크림은 0.2%이고 식물성크림이 35배 — 함유는 함유)\n구조: 발단=몽쉘 상자 앞면 '국내산 리얼 생크림 함유' 사진이 커뮤니티에 퍼짐 / 반응=깨알 글씨 발견→식물성크림 7%→유크림 0.2% / 이유=함량 표시 숫자(7%·0.2%, 35배) + 롯데 설명(유통 안정성·부드러운 식감) / 갈림=그래도 맛있다는 댓글 / 한 방=0.2%도 함유는 함유\n댓글거리: 다른 과자도 그렇더라(빈츠 리얼초콜릿 58% 댓글), 그래도 맛있다, 쉘위가 낫다\n댓글: 0개 (개드립·루리웹 댓글은 WebFetch 요약으로만 읽혀 원문 문장 확인 불가 — 따옴표 인용 안 함, '맛있다는 댓글'은 갈림으로 풀어 씀)\n이해검사: 몽쉘 상자엔 '리얼 생크림'이 크게 적혀 있는데 성분표엔 식물성크림 7%·유크림 0.2%로 식물성이 35배였고, 롯데는 유통·식감 때문이라 했지만 0.2%도 함유는 함유라는 이야기.\n첫장면: 의외\n훅3안: ①'몽쉘 상자 앞면엔 국내산 리얼 생크림이 큼직하게'(선택: 화면 소품과 바로 맞물림) ②'몽쉘 생크림 0.2%였음'(답을 먼저 말해 버림) ③'과자 상자 사진 한 장에 댓글이 줄줄이'(빈 떡밥). 제목은 '~라던 + 물건' 틀\n확인된 사실: 포장 앞면 '국내산 리얼 생크림 함유'·'부드럽게 녹는 프리미엄 초콜릿', 함량 표시 준초콜릿 22%·식물성크림 7%·유크림 0.2% (개드립 첨부 포장 사진, 이포커스 보도 캡처 2026-12-30; 같은 7%·0.2% 수치가 루리웹 2026-11-08 글과 몽쉘 샤인머스캣 후기 블로그에도) / 롯데 측 '유통 안정성과 부드러운 식감을 유지하기 위한 배합', 보도는 '법적 문제는 없지만' 고급 이미지 강조에 비판 (이포커스) / 35배 = 7÷0.2\n주의: 방송·일간지 보도는 못 찾음 — 포장 표시 자체와 이포커스 보도만 근거. 그래서 롯데를 단정 비난하지 않고 표시 숫자와 롯데 설명만 전함. '법적 문제 없음'은 보도 표현으로 '표시 자체는 법적 문제가 없다고'로 씀. 준초콜릿은 곁가지라 뺌.\n화면점검: 2(깨알 글씨 보는 손님 — いらすとや 일본 장바구니 남자는 한국 편의점 장면이 아님) · 4(유크림 0.2% — 우유병 그림은 크림이 아님) · 6(공장 — 일러스트 공장은 과자 공장이 아님) · 8(맛있게 먹는 사람 — 일본 사무실 그림) · 9(답 장면 — 크림 든 초코 케이크 단면이 그림·스톡에 없음)을 muse 로 / 1·3은 doc 소품, 5·7은 리액션·법 그림이라 그대로\n그림대조: 완료\n그림유지: 5·7 — 5는 놀라는 리액션 문장, 7은 '법적 문제 없다'는 추상 문장이라 Muse·영상으로 보여 줄 장면이 없음\n낯선독자: stranger 7.5점 1차 통과 (모른 줄 6 '유통' 뜻, 9 누구 말인지 — 9는 내레이터 한 줄 리액션)"
+}
