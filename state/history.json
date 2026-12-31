@@ -17500,5 +17500,89 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-31_1200_mongshell-real-cream-label/video.mp4"
   },
   "seconds": 1458
+ },
+ {
+  "key": "2026-12-31-1800",
+  "slot": "1800",
+  "publish_at": "2026-12-31T18:00:00+09:00",
+  "started": "2026-12-31T15:23:59.620545+09:00",
+  "sound_qa": {
+   "lufs": -14.2,
+   "true_peak": -0.9,
+   "lra": 2.0,
+   "cuts": 21,
+   "cut_hit_100ms": 0.81,
+   "cuts_without_sound": [
+    12.7,
+    14.433
+   ],
+   "issues": [
+    "순간 최대 -0.9 dBTP (기준 -1 이하)"
+   ]
+  },
+  "voice": {
+   "after_s": 1.26,
+   "air_s": 0.2,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 0,
+  "muse_scenes": [
+   5,
+   6,
+   7
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-176972/",
+   "https://pixabay.com/videos/id-47743/",
+   "https://pixabay.com/videos/id-170117/",
+   "",
+   "",
+   ""
+  ],
+  "cc_clips": [],
+  "duration": 21.89,
+  "matches": [
+   0.94,
+   0.99,
+   0.99,
+   0.96,
+   0.99,
+   0.99,
+   0.99,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sfx": 9,
+  "illustrations": 4,
+  "cuts": 10,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "알바생 영상에 이삭토스트가 낸 광고 #shorts",
+  "source_post": "https://www.etoday.co.kr/news/view/2667193",
+  "facts_used": [
+   "12/30 이순채 채널 '햄스페셜 70개와 이삭에서 온 편지' 영상에 이삭토스트 본사 유료 광고(감사 편지) — 이투데이 https://www.etoday.co.kr/news/view/2667193",
+   "편지 대상: 가맹점주와 가족, 아르바이트생, 물류 기사·협력사, 면세점 직원, 사무실 관리 직원, 고객 — 아시아경제 https://view.asiae.co.kr/article/2026123108101283568",
+   "'1인칭 알바생 시점' 영상 2828만 회, 본사가 영상 끝자락을 빌렸다고 설명 — 국민일보 https://www.kmib.co.kr/article/20261231500721",
+   "제품 홍보·구매 권유 없음, '이 편지는 이삭토스트의 유료광고입니다' 문구 — 캠페인인사이트 https://www.campaigninsight.co.kr/news/articleView.html?idxno=8428"
+  ],
+  "slug": "2026-12-31_1800_isaac-toast-thank-you-ad",
+  "late": false,
+  "video_id": "VBmkn6wey7Q",
+  "url": "https://youtube.com/shorts/VBmkn6wey7Q",
+  "privacy": "private",
+  "scheduled_for": "2026-12-31T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b35fa2f6fcef7f14c635e3e",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2026-12-31T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2026-12-31_1800_isaac-toast-thank-you-ad/video.mp4"
+  },
+  "seconds": 1330
  }
 ]
