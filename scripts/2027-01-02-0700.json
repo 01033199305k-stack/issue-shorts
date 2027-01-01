@@ -1,0 +1,418 @@
+{
+ "segments": [
+  {
+   "text": "한겨울 반팔 딸이 할머니한테 받은 쪽지",
+   "say": "한겨울 반팔 딸이 할머니한테 받은 쪽지",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "한겨울 반팔 딸이\n할머니한테 받은 쪽지",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "punch",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "학교 앞 지킴이 할머니가 딸한테 쪽지를 줬는데,",
+   "say": "학교 앞 지킴이 할머니가 딸한테 쪽지를 줬는데,",
+   "join": true,
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilfa5a845a",
+       "il60e5c0ab"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📝",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "school gate",
+     "school entrance winter"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic wide shot of the front gate of a Korean elementary school on a cold winter morning, a painted crosswalk and yellow safety fence, frost on the sidewalk, soft low sunlight, no people, no text, no logo, no readable signs, slow camera push in"
+    },
+    "cam": "push"
+   },
+   "sfx": "whoosh",
+   "tone": "궁금한 얘기 꺼내듯 눈을 반짝이며"
+  },
+  {
+   "text": "“내복이라도 사 주고 싶어”라고 적혀 있었음.",
+   "say": "내복이라도 사 주고 싶어 라고 적혀 있었음.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "쪽지",
+      "lines": [
+       "할머니가 너하고",
+       "얘기하고 싶어",
+       "내복이라도",
+       "사주고 싶어"
+      ],
+      "mark": 3
+     },
+     {
+      "type": "illust",
+      "q": [
+       "il00da8dd4"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "쪽지를 대신 읽듯 다정하고 또박또박"
+  },
+  {
+   "text": "5학년 딸이 한겨울에 반팔만 입고 다녔거든.",
+   "say": "오학년 딸이 한겨울에 반팔만 입고 다녔거든.",
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il0c295d47",
+       "ilb12cd42b"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🥶",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "snow street",
+     "winter street"
+    ],
+    "pick": [
+     "pb102364"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "집에 무슨 사정 있는 애로 본 거임.",
+   "say": "집에 무슨 사정 있는 애로 본 거임.",
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il947c4c05"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💭",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "question",
+   "tone": "걱정스러운 듯 목소리를 살짝 낮춰서, 말끝은 분명하게"
+  },
+  {
+   "text": "근데 알고 보니 딸은 더위를 심하게 타는데,",
+   "say": "근데 알고 보니 딸은 더위를 심하게 타는데,",
+   "join": true,
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il6483b7ba",
+       "ilb12cd42b"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🔥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "thermometer",
+     "summer heat"
+    ],
+    "pick": [],
+    "tr": "flash"
+   },
+   "sfx": "stamp",
+   "tone": "반전을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "올해는 유독 열이 많아 잠바를 안 입었다고.",
+   "say": "올해는 유독 열이 많아 잠바를 안 입었다고.",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il9f1f1165",
+       "ile537bdf2"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🧥",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "winter jacket",
+     "coat hanger"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close shot of a thick padded winter jacket hanging untouched on a wall hook by the front door of a Korean apartment, shoes on the entryway tiles, warm indoor light, no people, no text, no logo, slow camera push in toward the jacket"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "엄마가 쪽지 번호로 괜찮다고 문자하자,",
+   "say": "엄마가 쪽지 번호로 괜찮다고 문자하자,",
+   "join": true,
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il2cb9fc2d",
+       "ilb14faa70"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📱",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone typing",
+     "phone texting"
+    ],
+    "pick": [
+     "pb148493",
+     "pb47743"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "할머니 답장이 바로 옴.",
+   "say": "할머니 답장이 바로 옴.",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il79f65c2f"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💬",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "phone notification",
+     "smartphone screen"
+    ],
+    "pick": [
+     "pb304045"
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close shot of a smartphone lying on a wooden kitchen table in a Korean home beside a folded handwritten paper note, the phone screen lights up with a new message, warm morning light, no people, no readable text on the screen or paper, no logo, static camera"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "“너무 걱정이 되었어요. 이제 안심입니다”",
+   "say": "너무 걱정이 되었어요. 이제 안심입니다",
+   "cap": "quote",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "sms",
+      "from": "지킴이 할머니",
+      "lines": [
+       "너무 걱정이",
+       "되었어요",
+       "이제 안심입니다"
+      ]
+     },
+     {
+      "type": "illust",
+      "q": [
+       "il79f65c2f"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "cam": "push"
+   },
+   "sfx": "whoosh",
+   "tone": "문자를 대신 읽듯 다정하고 또박또박"
+  },
+  {
+   "text": "와, 이게 진짜 동네 어른임.",
+   "say": "와, 이게 진짜 동네 어른임.",
+   "cap": "react",
+   "visual": {
+    "bg": "street",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il00da8dd4",
+       "ilfb13ab39"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "👍",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "winter sunrise",
+     "warm sunlight"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic wide shot of a Korean elementary school crosswalk on a winter morning, a stand of yellow safety flags beside the traffic light, warm golden sunlight breaking through, frost melting on the pavement, no people, no text, no logo, no readable signs, slow camera pull back"
+    }
+   },
+   "sfx": "none",
+   "tone": "감탄이 절로 나오는 듯 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 8.5,
+  "story": "한겨울에 반팔만 입고 다니는 5학년 딸을 보고 학교 앞 지킴이 할머니가 집안 사정이 어려운 줄 알고 \"내복이라도 사 주고 싶다\"는 쪽지를 줬는데, 사실 딸은 더위를 심하게 타서 잠바를 안 입은 것이었다. 엄마가 쪽지에 적힌 번호로 괜찮다고 문자하자 할머니가 걱정했는데 이제 안심이라고 바로 답장했다.",
+  "lost": [
+   {
+    "line": 7,
+    "why": "앞줄과 안 이어짐 (쪽지에 전화번호가 있었다는 말이 앞에 없어 '쪽지 번호'가 한 번에 안 들어옴)"
+   }
+  ],
+  "words": "aaef2fe79b",
+  "scores": [
+   8.0,
+   8.5
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "winter-short-sleeve-daughter-note",
+ "title_lines": [
+  "한겨울 반팔 딸이",
+  "할머니한테 받은 쪽지"
+ ],
+ "credit": "",
+ "youtube": {
+  "title": "한겨울 반팔 딸이 할머니한테 받은 쪽지 #shorts",
+  "description": "한겨울에 반팔만 입고 다니던 초등학교 5학년 딸.\n학교 앞 아동지킴이 할머니가 \"내복이라도 사 주고 싶다\"는 쪽지를 건넸는데,\n엄마가 보낸 문자에 돌아온 할머니의 답장은?\n\n※ AI 음성으로 제작했습니다.\n#아동지킴이 #쪽지 #초등학생 #훈훈 #썰 #shorts",
+  "tags": [
+   "아동지킴이",
+   "쪽지",
+   "반팔",
+   "초등학생",
+   "내복",
+   "훈훈한 사연",
+   "썰",
+   "쇼츠"
+  ]
+ },
+ "source_post": "https://www.mt.co.kr/society/2026/12/29/2026122917104665140",
+ "facts_used": [
+  "머니투데이 2026-12-29 '한겨울 반팔 입고 등교하는 초등생…아동지킴이 할머니가 건넨 쪽지' https://www.mt.co.kr/society/2026/12/29/2026122917104665140 — 쪽지 문구, 엄마 말(더위를 심하게 탐·올해 유독 열이 많음·감기 안 걸림), 할머니 답장 '너무 걱정이 되었어요. 이제 안심입니다'",
+  "인사이트 2026-12-30 https://www.insight.co.kr/news/587993 — 5학년 딸, 반팔 등교, 쪽지에 전화번호, 문자·답장 확인"
+ ],
+ "brief": "점수표(아이 후보끼리): 반팔 딸 쪽지 이게됨3+궁금증4+감정8+대상5+판정2=22 / 맞은편 후보 없음(아이 112·초등생 기특 검색 결과 12월 경찰 사연 없음, 무인 문구점 청소는 1/1 07시에 이미 씀) | 화제 소재 비교: 건보공단 5·6급 4급 입력(더쿠 414)은 좋은 소재지만 오늘 아이 회차 몫이라 12·18시로 넘김\n화제: 없음 — 아이 회차 (한겨울 반팔로 등교한 5학년 딸에게 아동지킴이 할머니가 내복 사 주고 싶다는 쪽지를 준 사연, 머니투데이 12/29·인사이트 12/30 보도)\n아이: 예 (한겨울 반팔로 다니던 5학년 딸이 아동지킴이 할머니에게 쪽지를 받음)\n레인: 사건(아이)\n소재형: 이야기 (답: 할머니가 사정 있는 애로 보고 걱정했는데, 딸은 더위를 심하게 타서였고 괜찮다는 문자에 할머니가 '이제 안심입니다'라고 답함)\n제목끝: 물건 (쪽지)\n유행: 없음 (박정희·새해·한식 설사·고아라·축구 경기 — 아이 회차라 유행 대신 아이 레인)\n댓글: 0개 (누리꾼 댓글은 기사에 있었지만 2개 한도 안에서 할머니 답장 인용 1개만 씀 — 머니투데이·인사이트)\n구조: 시작=지킴이 할머니가 쪽지를 줌 / 커짐=내복 사 주고 싶다→한겨울 반팔→사정 있는 애로 봄 / 뒤집힘=딸은 더위를 심하게 탐 / 정체=올해 유독 열이 많아 잠바를 안 입음 / 그 뒤=엄마 문자에 할머니 '이제 안심입니다' 답장\n이해검사: 한겨울 반팔로 다니는 5학년 딸을 보고 집에 사정이 있는 줄 안 학교 앞 아동지킴이 할머니가 내복 사 주고 싶다는 쪽지를 줬는데, 딸은 원래 더위를 타서였고 엄마가 괜찮다고 문자하자 할머니가 '이제 안심입니다'라고 답장했다.\n첫장면: 사람\n훅3안: ①지킴이 할머니가 딸한테 쪽지를 줬는데 '내복이라도 사 주고 싶어'(선택: 쪽지 문구가 가장 구체적) ②한겨울에 반팔만 입고 다닌 5학년 ③모르는 할머니가 전화번호를 적어 줌\n확인된 사실: 5학년 딸, 한겨울 반팔·바람막이 등교(머니투데이·인사이트) / 쪽지 '할머니가 너하고 얘기하고 싶어. 옷 입는 것이 너무 추워 보여서 내복이라도 사주고 싶어', '12월31일까지 일해. 전화해 줘'(머니투데이) / 엄마 '원래 더위를 심하게 타는데 올해는 유독 열이 많아서 두꺼운 잠바를 안 입으려고 한다', '감기 한 번 안 걸리고 잘 지내고 있다'(머니투데이) / 할머니 답장 '답장 주셔서 감사합니다. 너무 걱정이 되었어요. 이제 안심입니다'(머니투데이, 인사이트 요약도 같음) / 누리꾼이 집안 사정 있는 아이로 본 것 아니냐고 묻자 엄마 '우리 딸은 사연이 없지만'(머니투데이·검색요약)\n주의: 아이 이름·학교·동네 없음, 지킴이 할머니는 실존 인물이라 Muse 로 만들지 않고 학교 앞·외투·휴대폰만 생성. 인사이트의 '쪽지를 들고 기다리셨다'는 한 곳뿐이라 안 씀.\n그림대조: 완료\n화면점검: 1·10 학교 앞 횡단보도(원래 일본풍 할머니 그림·외국 스키장 영상뿐), 6 현관에 걸린 잠바(스키장 영상뿐), 8 식탁 위 휴대폰과 쪽지(영상이 외국 손) → Muse / 2·9 는 쪽지·문자 소품, 3·4·5 는 아이·할머니 장면이라 그림 유지, 7 은 휴대폰 치는 손 영상이 문장 그대로\n"
+}
