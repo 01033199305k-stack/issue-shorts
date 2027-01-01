@@ -17758,5 +17758,89 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2027-01-01_1200_korean-strawberry-seolhyang-japan/video.mp4"
   },
   "seconds": 1179
+ },
+ {
+  "key": "2027-01-01-1800",
+  "slot": "1800",
+  "publish_at": "2027-01-01T18:00:00+09:00",
+  "started": "2027-01-01T15:22:03.464139+09:00",
+  "sound_qa": {
+   "lufs": -14.1,
+   "true_peak": -1.4,
+   "lra": 1.9,
+   "cuts": 19,
+   "cut_hit_100ms": 1.0,
+   "cuts_without_sound": [],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.41,
+   "air_s": 0.25,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   1,
+   5,
+   6,
+   11
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "",
+   "",
+   "https://pixabay.com/videos/id-227108/",
+   "https://pixabay.com/videos/id-735/",
+   "https://pixabay.com/videos/id-11662/",
+   "",
+   "https://pixabay.com/videos/id-142493/"
+  ],
+  "cc_clips": [],
+  "duration": 25.77,
+  "matches": [
+   0.93,
+   0.98,
+   0.98,
+   0.97,
+   0.97,
+   0.96,
+   0.96,
+   0.97,
+   1.0,
+   1.0,
+   0.99,
+   0.99,
+   1.0
+  ],
+  "sfx": 12,
+  "illustrations": 8,
+  "cuts": 13,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "연금 30% 헌금하는 시골 교회의 고스톱판 #shorts",
+  "source_post": "https://www.dogdrip.net/dogdrip/742327686",
+  "facts_used": [
+   "원글(개드립 '시골 교회의 멤버십 비용', 2027-01-01, 댓글 108, 본문 사진 — tools/read_post.py 로 읽음): 시골 사는 할머니가 매달 연금+용돈+도지세 받는 것 중 3할을 교회에 헌금으로 냄 / 너무 많지 않냐고 해도 교회에 돈 내는 거 전혀 아깝지 않다는 반응 / 주일 예배 시간 빼면 교회를 동네 사랑방으로 오픈 / 고스톱 판 깔아줌 / 농사철에 막걸리에 소주 삼겹살 대접 / 다리 불편한 분들 읍내 왔다 갔다 하는 거 봉고차로 실어다 줌 / 영감 장례 많이 도와주고, 영감 먼저 가서 적적할까 봐 자주 연락해 줌 / 글쓴이: 그래도 30%는 많지 않나요",
+   "댓글 인용: '고급 데이케어센터' (같은 글 댓글, WebFetch 로 원문 확인)",
+   "커뮤니티 글이라 사실 확인 기사는 없음 — 대본에서 '~라는 글이 올라옴', '~했다고'로 전해 들은 이야기로만 전함"
+  ],
+  "slug": "2027-01-01_1800_rural-church-offering-gostop",
+  "late": false,
+  "video_id": "3CCpQ5MmkUI",
+  "url": "https://youtube.com/shorts/3CCpQ5MmkUI",
+  "privacy": "private",
+  "scheduled_for": "2027-01-01T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b374afa392b2fb2d38cfcc0",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2027-01-01T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2027-01-01_1800_rural-church-offering-gostop/video.mp4"
+  },
+  "seconds": 1264
  }
 ]
