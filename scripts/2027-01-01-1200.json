@@ -1,0 +1,462 @@
+{
+ "segments": [
+  {
+   "text": "일본 컬링팀이 먹고 놀란 한국 딸기",
+   "say": "일본 컬링팀이 먹고 놀란 한국 딸기",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "일본 컬링팀이 먹고 놀란\n한국 딸기",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "exclaim",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "일본 컬링 선수가 동메달 따고 한 말이",
+   "say": "일본 컬링 선수가 동메달 따고 한 말이",
+   "join": true,
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il2dbf7806"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🥉",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "curling stone ice",
+     "curling sport"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close shot of a white plate of fresh red strawberries set on a small table beside the ice of an indoor curling rink, a granite curling stone resting on the ice in the soft background, bright arena lighting, no people, no text, no logo, no readable signs, slow camera push in"
+    },
+    "cam": "push"
+   },
+   "sfx": "whoosh",
+   "tone": "신기한 얘기 꺼내듯 눈을 반짝이며"
+  },
+  {
+   "text": "“한국 딸기가 놀랄 정도로 맛있었다”",
+   "say": "한국 딸기가 놀랄 정도로 맛있었다",
+   "cap": "quote",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il2f135bf2"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😋",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "strawberries",
+     "strawberry fruit",
+     "fresh strawberry"
+    ],
+    "pick": [
+     "pb148288",
+     "pb90956"
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "맛있는 걸 먹은 듯 감탄하며 또박또박"
+  },
+  {
+   "text": "그러자 일본 장관이 한마디 얹음.",
+   "say": "그러자 일본 장관이 한마디 얹음.",
+   "visual": {
+    "bg": "meeting",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il4d53d2ce",
+       "il638708b8"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎤",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "tr": "whoosh"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "“일본에서 유출된 품종으로 교배된 것”",
+   "say": "일본에서 유출된 품종으로 교배된 것",
+   "cap": "quote",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "장관 발언",
+      "lines": [
+       "일본에서 유출된",
+       "품종으로",
+       "교배된 것"
+      ],
+      "mark": 0
+     },
+     {
+      "type": "illust",
+      "q": [
+       "ilcc8e857e"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "exclaim",
+   "tone": "어이없다는 듯 또박또박 힘주어"
+  },
+  {
+   "text": "근데 이 말, 반은 맞음.",
+   "say": "근데 이 말, 반은 맞음.",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il04baecf9"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🤔",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "cam": "punch"
+   },
+   "sfx": "question",
+   "tone": "소곤소곤 비밀 털어놓듯 낮게, 발음은 또박또박"
+  },
+  {
+   "text": "우리 딸기 열에 아홉인 설향이",
+   "say": "우리 딸기 열에 아홉인 설향이",
+   "join": true,
+   "visual": {
+    "bg": "field",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il2f135bf2"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍓",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "strawberry greenhouse",
+     "strawberry farm"
+    ],
+    "pick": [
+     "pb107510",
+     "pb107511"
+    ],
+    "tr": "whoosh"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "일본 딸기 두 가지를 섞어 만든 거임.",
+   "say": "일본 딸기 두 가지를 섞어 만든 거임.",
+   "visual": {
+    "bg": "field",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il27dcfe77"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "➕",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "strawberry flower",
+     "strawberry plant"
+    ],
+    "pick": [
+     "pb76989",
+     "pb76983"
+    ]
+   },
+   "sfx": "punch"
+  },
+  {
+   "text": "원래 딸기 86%가 일본 품종이라",
+   "say": "원래 딸기 팔십육 퍼센트가 일본 품종이라",
+   "join": true,
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "딸기 재배 면적",
+      "lines": [
+       "2005년",
+       "일본 품종 86%"
+      ],
+      "mark": 1
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "일본이 해마다 사용료 30억을 원했는데,",
+   "say": "일본이 해마다 사용료 삼십억을 원했는데,",
+   "join": true,
+   "visual": {
+    "bg": "field",
+    "items": [
+     {
+      "type": "price",
+      "label": "일본 요구 사용료",
+      "new": "연 30억+"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "ilcc86b6a2"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💸",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic medium shot of a Korean strawberry farmer in his fifties with short gray hair, navy work vest and cotton gloves, standing in a plastic greenhouse, frowning as he reads a sheet of paper held at chest height, rows of strawberry plants behind him, soft diffused daylight through the plastic, face in the upper third of the frame, hands and the key prop at chest height, no text, no logo, no readable writing on the paper, slow camera push in",
+     "character": "Korean strawberry farmer in his fifties, short gray hair, navy work vest, cotton gloves"
+    },
+    "video": [
+     "strawberry greenhouse",
+     "strawberry farm"
+    ],
+    "pick": [
+     "pb115292"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "설향이 퍼지자 일본 품종은 7%로 줄었다고.",
+   "say": "설향이 퍼지자 일본 품종은 칠 퍼센트로 줄었다고.",
+   "cap": "hit",
+   "visual": {
+    "bg": "field",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilcec86050"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "📉",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "strawberry harvest",
+     "strawberry picking"
+    ],
+    "pick": [
+     "pb107512",
+     "pb384607"
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic medium shot of a Korean strawberry farmer in his fifties with short gray hair, navy work vest and cotton gloves, smiling as he lifts a shallow tray full of ripe red strawberries to chest height inside a long plastic greenhouse with raised strawberry beds, warm winter sunlight through the plastic, face in the upper third of the frame, hands and the key prop at chest height, no text, no logo, slow camera pull back",
+     "character": "Korean strawberry farmer in his fifties, short gray hair, navy work vest, cotton gloves"
+    },
+    "tr": "flash"
+   },
+   "sfx": "stamp",
+   "tone": "결정적 한 방을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "일본 딸기로 일본을 이긴 거임.",
+   "say": "일본 딸기로 일본을 이긴 거임.",
+   "cap": "react",
+   "visual": {
+    "bg": "market",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il3c2ae8df"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "🍓",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "strawberry box",
+     "strawberries market"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close shot of a Korean traditional market fruit stall in winter, neat plastic boxes of glossy red strawberries stacked under warm hanging bulbs, a vendor's gloved hand placing one more box on top, steam of breath in cold air, no faces, no text, no logo, no readable signs or price tags, slow camera push in"
+    }
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 7.0,
+  "story": "일본 컬링 선수가 동메달을 딴 뒤 한국 딸기가 맛있었다고 하자 일본 장관이 일본에서 유출된 품종으로 교배된 것이라고 했는데, 우리 딸기 대부분인 설향이 일본 딸기 두 가지를 섞어 만든 건 맞지만, 설향이 퍼지면서 86%이던 일본 품종이 7%로 줄어 일본이 원하던 사용료 30억도 못 받게 됐다는 이야기. 사용료를 실제로 냈는지는 안 나옴.",
+  "lost": [
+   {
+    "line": 5,
+    "why": "앞줄과 안 이어짐 (반은 맞다는데 틀린 나머지 반이 무엇인지 끝까지 안 나옴)"
+   },
+   {
+    "line": 8,
+    "why": "무엇을 센 숫자인지 모름 (어디 딸기의 86%인지, 언제 얘기인지 말해 주지 않음)"
+   },
+   {
+    "line": 9,
+    "why": "처음 듣는 제도·업계 말 (품종 사용료를 누가 누구에게 내는 건지, 실제로 냈는지 안 나옴)"
+   }
+  ],
+  "words": "c782eaac89",
+  "scores": [
+   7.0
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "korean-strawberry-seolhyang-japan",
+ "credit": "",
+ "title_lines": [
+  "일본 컬링팀이 먹고",
+  "놀란 한국 딸기"
+ ],
+ "youtube": {
+  "title": "일본 컬링팀이 먹고 놀란 한국 딸기 #shorts",
+  "description": "평창올림픽 동메달을 딴 일본 여자 컬링 선수가 \"한국 딸기가 놀랄 정도로 맛있었다\"고 하자, 일본 농림상은 일본에서 유출된 품종으로 교배된 딸기라고 했습니다.\n실제로 우리 딸기 대부분인 '설향'은 일본 품종 두 가지를 교배해 만든 국산 품종입니다.\n그런데 설향이 퍼지면서 86%이던 일본 품종은 7%까지 줄었습니다.\n\n※ AI 음성으로 제작했습니다.\n#딸기 #설향 #컬링 #평창올림픽 #일본",
+  "tags": [
+   "딸기",
+   "설향",
+   "한국딸기",
+   "컬링",
+   "평창올림픽",
+   "일본딸기",
+   "품종",
+   "딸기철"
+  ]
+ },
+ "source_post": "https://mobile.newsis.com/view/NISX20180308_0000246871",
+ "facts_used": [
+  "2018-02-25 일본 여자 컬링 대표 스즈키 유미가 동메달 시상 후 기자회견에서 '간식타임에 먹은 한국 딸기가 놀랄 정도로 맛있었다'고 말함 — 뉴시스 2018-03-08 https://mobile.newsis.com/view/NISX20180308_0000246871 / The Hustle https://thehustle.co/japan-south-korea-strawberries",
+  "2018-03-02 사이토 겐 일본 농림수산상 '일본 대표팀 선수들이 먹은 딸기는 일본에서 유출된 품종을 바탕으로 한국에서 교배된 것' — 뉴시스 2018-03-08 / The Hustle",
+  "설향: 1998년 충남농업기술원 논산딸기시험장이 일본 품종 장희(아키히메)·레드펄(육보)을 교배, 2005년 등록 — 뉴시스 2018-03-08 / 농촌진흥청 웹진 2020-02 https://www.rda.go.kr/webzine/2020/02/sub1-4.html",
+  "설향이 국내 딸기 재배면적 약 88% (농촌진흥청 웹진 2020-02), 2015년 81.3% (뉴시스) — '열에 아홉'",
+  "2005년 국내 딸기 재배면적 중 일본 품종 86% — 뉴시스 2018-03-08",
+  "2006년 협상에서 일본이 300평당 연 5만 원 사용료 요구, 농가 예상 부담 연 30억 원 이상 — 뉴시스 2018-03-08 / 농촌진흥청 웹진(연간 30억 원 내외 품종사용료)",
+  "일본 품종 재배면적 2005년 86% → 2015년 7% — 뉴시스 2018-03-08"
+ ],
+ "brief": "점수표: 한국 딸기 설향 26(내 얘기4·4·갈림4·이유5·한장면4·대상5, 우리얘기 채점) / 병무청 기초수급 형제 — 본문이 사진뿐, 기사 못 찾음 / 동네 소아과 폐원 민원 — 2023년 사건·개인 신상 추측 댓글·성별 싸움 / 노현정 유튜브 복귀 — 예고뿐 숨긴 답 없음 / 라식 부작용 글 — 본문 사진뿐, 의료 조언\n화제: 없음 — 뜨거운 5개(①더쿠 새해 첫 곡 잡담: 숨긴 답 없음 ②개드립 라식 부작용: 본문 사진뿐·의료 ③보배 승무원 애프터: 본문 사진·결혼 조건 성별 싸움 ④구글 '공연' 비 미얀마 공연: 군부·정치 ⑤노현정 유튜버 복귀: 첫 영상 전, 예고 소식뿐). 대신 inbox 더쿠 HOT '한국 딸기 품종들'(댓글 509, 본문 403 못 읽음)과 같은 딸기 철 소재를 기사로 취재\n레인: 우리얘기 (겨울마다 다들 먹는 딸기의 정체)\n아이: 아니오\n소재형: 이야기 (답: 우리 딸기 열에 아홉인 설향이 일본 딸기 두 가지를 섞어 만든 것이고, 그 설향이 퍼져 86%이던 일본 품종이 7%로 줄어 사용료를 낼 일이 없어짐)\n제목끝: 물건 (딸기)\n유행: 없음 (골프·공연·노현정·가요대제전·연기대상 — 딸기와 엮이는 썰 없음)\n댓글: 0개 (뉴시스 기사에 누리꾼 반응 없음; 인용 2개는 스즈키 유미 선수 기자회견 발언·사이토 겐 농림상 발언)\n구조: 발단=일본 컬링 선수가 동메달 뒤 한국 딸기가 놀랄 만큼 맛있었다고 함 / 반응=일본 농림상 '일본에서 유출된 품종으로 교배된 것'→근데 반은 맞음 / 이유=설향은 1998년 논산딸기시험장이 장희·레드펄을 교배해 2005년 등록, 2005년 일본 품종 86%·사용료 연 30억 원 이상 예상 / 갈림=일본은 유출이라 하고, 신품종을 만들려는 교배는 한일 모두 법으로 허용 / 한 방=설향이 퍼지자 일본 품종은 7%만 남음 — 일본 딸기로 일본 딸기 이김\n댓글거리: 설향·금실·킹스베리 중 자기 최애 딸기, 딸기값\n이해검사: 일본 컬링 선수가 한국 딸기가 맛있었다고 하자 일본 장관이 일본 품종을 교배한 것이라고 했는데, 실제로 우리 딸기 대부분인 설향은 일본 딸기 둘을 섞어 만든 게 맞지만, 설향이 퍼지면서 86%이던 일본 품종이 7%로 줄어 일본이 달라던 해마다 30억 원대 사용료도 낼 일이 없어졌음.\n첫장면: 의외\n훅 3안: ①일본 컬링 선수가 동메달 따고 한 말(채택 — 사람+뜻밖의 칭찬) ②우리 딸기 열에 아홉은 일본 딸기 자식(답을 먼저 말함) ③일본이 해마다 30억을 달라던 딸기(돈 숫자로 열면 통계형)\n낯선독자: 1회 7점 통과 (모른 줄 5·8·9 — 틀린 나머지 반, 86%의 기준, 사용료 주체)\n증거: doc 소품 2개(장관 발언·2005년 일본 품종 86%) + price 소품(일본 요구 사용료 연 30억 원+, 2006년 협상 당시 농가 예상 부담)\n그림대조: 완료\n화면점검: 1번 muse(컬링 스톡이 스케이트장·불꽃놀이뿐, 실존 선수 대신 빙판 옆 딸기 접시) / 9번 muse(사용료 고지를 든 한국 딸기 농가가 스톡에 없음) / 10번 muse(한국 하우스에서 딸기 상자 든 농부 — 스톡은 외국 장갑 손) / 11번 muse(한국 시장 딸기 상자, 스톡 후보가 빙수·하트뿐) / 2·6·7번은 딸기·하우스 고설재배·딸기꽃 스톡이 문장 그대로, 4·8번은 문서 소품, 3·5번은 장관·의문 그림(실존 인물이라 생성 안 함)\n주의: 실존 선수·장관은 생성·사진으로 보여 주지 않고 그림·소품만. 30억은 2006년 협상 때 일본 요구(300평당 연 5만 원)를 적용한 농가 예상 부담액. 7%는 2015년 일본 품종 재배면적 비율."
+}
