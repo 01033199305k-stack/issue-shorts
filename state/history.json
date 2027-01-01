@@ -17669,5 +17669,94 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2027-01-01_0700_girl-cleans-unmanned-stationery-store/video.mp4"
   },
   "seconds": 1566
+ },
+ {
+  "key": "2027-01-01-1200",
+  "slot": "1200",
+  "publish_at": "2027-01-01T12:00:00+09:00",
+  "started": "2027-01-01T09:23:12.405394+09:00",
+  "sound_qa": {
+   "lufs": -14.1,
+   "true_peak": -1.2,
+   "lra": 2.9,
+   "cuts": 19,
+   "cut_hit_100ms": 0.789,
+   "cuts_without_sound": [
+    2.167,
+    8.833
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.0,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 2,
+  "muse_scenes": [
+   1,
+   9,
+   10,
+   11
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "https://pixabay.com/videos/id-148288/",
+   "https://pixabay.com/videos/id-107510/",
+   "https://pixabay.com/videos/id-76989/",
+   "",
+   "",
+   ""
+  ],
+  "cc_clips": [],
+  "duration": 26.88,
+  "matches": [
+   0.97,
+   0.97,
+   0.97,
+   0.92,
+   0.97,
+   0.95,
+   0.97,
+   0.97,
+   0.99,
+   0.99,
+   0.99,
+   1.0
+  ],
+  "sfx": 11,
+  "illustrations": 5,
+  "cuts": 12,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "일본 컬링팀이 먹고 놀란 한국 딸기 #shorts",
+  "source_post": "https://mobile.newsis.com/view/NISX20180308_0000246871",
+  "facts_used": [
+   "2018-02-25 일본 여자 컬링 대표 스즈키 유미가 동메달 시상 후 기자회견에서 '간식타임에 먹은 한국 딸기가 놀랄 정도로 맛있었다'고 말함 — 뉴시스 2018-03-08 https://mobile.newsis.com/view/NISX20180308_0000246871 / The Hustle https://thehustle.co/japan-south-korea-strawberries",
+   "2018-03-02 사이토 겐 일본 농림수산상 '일본 대표팀 선수들이 먹은 딸기는 일본에서 유출된 품종을 바탕으로 한국에서 교배된 것' — 뉴시스 2018-03-08 / The Hustle",
+   "설향: 1998년 충남농업기술원 논산딸기시험장이 일본 품종 장희(아키히메)·레드펄(육보)을 교배, 2005년 등록 — 뉴시스 2018-03-08 / 농촌진흥청 웹진 2020-02 https://www.rda.go.kr/webzine/2020/02/sub1-4.html",
+   "설향이 국내 딸기 재배면적 약 88% (농촌진흥청 웹진 2020-02), 2015년 81.3% (뉴시스) — '열에 아홉'",
+   "2005년 국내 딸기 재배면적 중 일본 품종 86% — 뉴시스 2018-03-08",
+   "2006년 협상에서 일본이 300평당 연 5만 원 사용료 요구, 농가 예상 부담 연 30억 원 이상 — 뉴시스 2018-03-08 / 농촌진흥청 웹진(연간 30억 원 내외 품종사용료)",
+   "일본 품종 재배면적 2005년 86% → 2015년 7% — 뉴시스 2018-03-08"
+  ],
+  "slug": "2027-01-01_1200_korean-strawberry-seolhyang-japan",
+  "late": false,
+  "video_id": "Enl4H5MGap0",
+  "url": "https://youtube.com/shorts/Enl4H5MGap0",
+  "privacy": "private",
+  "scheduled_for": "2027-01-01T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b36f6885871fb99d527b3fe",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2027-01-01T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2027-01-01_1200_korean-strawberry-seolhyang-japan/video.mp4"
+  },
+  "seconds": 1179
  }
 ]
