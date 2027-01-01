@@ -1,13 +1,19 @@
 {
- "detected_at": "2026-12-31T15:13+09:00",
+ "detected_at": "2027-01-01T18:41+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보]“美, 이란 공격 재개 검토”",
-   "url": "https://n.news.naver.com/article/024/0000110713",
-   "press": "매경이코노미",
-   "why": "[속보] 기사",
-   "related": []
+   "title": "[속보]“돈 준대도 싫어요?” K보너스 반대 66%",
+   "url": "https://n.news.naver.com/article/021/0002843919",
+   "press": "문화일보",
+   "why": "[속보] 기사 + 언론사 2곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "매경이코노미",
+     "title": "국민 66% ‘K보너스’ 반대…조희대 탄핵도 반대 58%",
+     "url": "https://n.news.naver.com/article/024/0000110749"
+    }
+   ]
   }
  ]
 }
