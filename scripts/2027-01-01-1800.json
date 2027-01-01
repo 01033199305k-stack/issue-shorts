@@ -1,0 +1,487 @@
+{
+ "segments": [
+  {
+   "text": "연금 30% 헌금하는 시골 교회의 고스톱판",
+   "say": "연금 삼십 퍼센트 헌금하는 시골 교회의 고스톱판",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "연금 30% 헌금하는\n시골 교회의 고스톱판",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "absurd",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "시골 할머니가 연금이랑 용돈의 30%를",
+   "say": "시골 할머니가 연금이랑 용돈의 삼십 퍼센트를",
+   "join": true,
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilfa5a845a"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💵",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "envelope money",
+     "cash counting"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close shot of a plain white paper envelope lying on a low wooden floor table in a warm Korean countryside house in winter, heated floor mat and folded blanket nearby, soft window daylight, a hand slowly slides the envelope forward across the table, face in the upper third of the frame, hands and the key prop at chest height, no people's faces, no text, no logo, slow camera push in",
+     "character": "fictional elderly Korean villager in a padded winter vest, hands only"
+    },
+    "cam": "push"
+   },
+   "sfx": "whoosh",
+   "tone": "믿기 어렵다는 듯 눈을 동그랗게 뜨고 힘주어"
+  },
+  {
+   "text": "교회 헌금으로 낸다는 글이 올라옴.",
+   "say": "교회 헌금으로 낸다는 글이 올라옴.",
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "올라온 글",
+      "lines": [
+       "연금+용돈+도지세",
+       "3할을 헌금으로"
+      ],
+      "mark": 1
+     },
+     {
+      "type": "illust",
+      "q": [
+       "il8bc0925e"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "church countryside",
+     "rural church"
+    ],
+    "pick": []
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "너무 많지 않냐고 해도,",
+   "say": "너무 많지 않냐고 해도,",
+   "join": true,
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il04baecf9",
+       "il0754d13c"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "❓",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "question"
+  },
+  {
+   "text": "할머니는 하나도 안 아깝다고 함.",
+   "say": "할머니는 하나도 안 아깝다고 함.",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il947c4c05",
+       "il00da8dd4"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😊",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "tr": "whoosh"
+   },
+   "sfx": "whoosh",
+   "tone": "별일 아니라는 듯 태연하게"
+  },
+  {
+   "text": "평일엔 교회를 동네 사랑방으로 열고",
+   "say": "평일엔 교회를 동네 사랑방으로 열고",
+   "join": true,
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il19e10426",
+       "il8bc0925e"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🏠",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "tea cups table",
+     "church interior"
+    ],
+    "pick": [
+     "pb98036"
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic medium shot inside a small plain rural Korean church fellowship room on a weekday, floor cushions on a heated wooden floor, several fictional elderly villagers in padded winter vests sit in a circle chatting and pouring barley tea into paper cups, warm afternoon light through simple windows, face in the upper third of the frame, hands and the key prop at chest height, no text, no logo, no religious symbols in focus, slow camera pan",
+     "character": "fictional elderly Korean villagers in padded winter vests"
+    }
+   },
+   "sfx": "whoosh",
+   "tone": "이제 진짜 얘기 시작하듯 신나서 목소리를 높여"
+  },
+  {
+   "text": "고스톱판까지 깔아 준다는 거임.",
+   "say": "고스톱판까지 깔아 준다는 거임.",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il1a3c58e4"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎴",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "playing cards table",
+     "cards game"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close shot of small red Korean hwatu flower cards spread on a thick red military-style blanket on a warm heated floor, a fictional elderly villager's hand in a knitted sleeve slaps one card down onto the pile, cozy room light, face in the upper third of the frame, hands and the key prop at chest height, no faces, no text, no logo, slight camera push in",
+     "character": "fictional elderly Korean villager in a padded winter vest, hands only"
+    },
+    "cam": "punch",
+    "tr": "whoosh"
+   },
+   "sfx": "exclaim",
+   "tone": "기가 막혀 피식 헛웃음 섞인 말투로"
+  },
+  {
+   "text": "농사철엔 막걸리에 삼겹살도 대접함.",
+   "say": "농사철엔 막걸리에 삼겹살도 대접함.",
+   "visual": {
+    "bg": "field",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il2b2cdb3b"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🍶",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "pork belly grill",
+     "korean barbecue"
+    ],
+    "pick": [
+     "pb227108",
+     "pb7702"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "댓글 반응은 이랬음.",
+   "say": "댓글 반응은 이랬음.",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ila194f2c1"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💬",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone scrolling",
+     "phone screen"
+    ],
+    "pick": [
+     "pb735",
+     "pb47743"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "“고급 데이케어센터”",
+   "say": "고급 데이케어센터",
+   "cap": "quote",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ild7312c9e"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "✨",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "punch",
+   "tone": "감탄하듯 또박또박 힘주어"
+  },
+  {
+   "text": "심지어 할아버지 장례도 도와줬는데,",
+   "say": "심지어 할아버지 장례도 도와줬는데,",
+   "join": true,
+   "visual": {
+    "bg": "night",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il4ad28721"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "white chrysanthemum",
+     "funeral flowers"
+    ],
+    "pick": [
+     "pb11662",
+     "pb147956"
+    ],
+    "tr": "whoosh"
+   },
+   "sfx": "whoosh",
+   "tone": "목소리를 낮추고 차분하게"
+  },
+  {
+   "text": "혼자 된 할머니한테 자주 연락해 준다고.",
+   "say": "혼자 된 할머니한테 자주 연락해 준다고.",
+   "cap": "hit",
+   "visual": {
+    "bg": "living",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il00da8dd4"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📞",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "old telephone",
+     "home telephone"
+    ],
+    "pick": [
+     "pb108946"
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close shot of an old cream-colored landline telephone ringing on a low wooden table in a quiet Korean countryside house in winter, a knitted cushion and a mug of tea beside it, soft warm lamp light, the receiver gently vibrates as it rings, face in the upper third of the frame, hands and the key prop at chest height, no people, no text, no logo, slow camera push in",
+     "character": "fictional elderly Korean villager in a padded winter vest, hands only"
+    }
+   },
+   "sfx": "stamp",
+   "tone": "마음이 찡한 듯 따뜻하게, 말끝은 분명하게"
+  },
+  {
+   "text": "이러니 30%가 안 아깝지.",
+   "say": "이러니 삼십 퍼센트가 안 아깝지.",
+   "cap": "react",
+   "visual": {
+    "bg": "field",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il786566af"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "👍",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "farm village",
+     "rural village"
+    ],
+    "pick": [
+     "pb142493"
+    ],
+    "cam": "pull"
+   },
+   "sfx": "none",
+   "tone": "고개를 끄덕이며 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 8.0,
+  "story": "시골 할머니가 연금과 용돈의 30%를 교회 헌금으로 낸다는 글이 올라왔는데, 할머니는 교회가 평일에 사랑방과 고스톱판을 열어 주고 농사철엔 막걸리·삼겹살을 대접하며 할아버지 장례를 돕고 혼자 된 자신에게 자주 연락해 줘서 하나도 안 아깝다고 한다. 할머니가 어느 교회에 다니는지, 헌금이 얼마인지는 안 나옴.",
+  "lost": [
+   {
+    "line": 10,
+    "why": "누구 얘기인지 모름 (장례를 도와준 게 교회라는 말이 빠져 있음)"
+   }
+  ],
+  "words": "a8e1eeef4f",
+  "scores": [
+   8.0
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "rural-church-offering-gostop",
+ "credit": "",
+ "title_lines": [
+  "연금 30% 헌금하는",
+  "시골 교회의 고스톱판"
+ ],
+ "youtube": {
+  "title": "연금 30% 헌금하는 시골 교회의 고스톱판 #shorts",
+  "description": "시골에 사는 할머니가 연금과 용돈의 30%를 교회 헌금으로 낸다는 글이 올라왔습니다.\n너무 많지 않냐는 말에도 할머니는 하나도 안 아깝다고 했다는데요.\n평일엔 동네 사랑방과 고스톱판, 농사철엔 막걸리와 삼겹살, 그리고 할아버지 장례 뒤에 이어진 연락까지.\n\n※ AI 음성으로 제작했습니다.\n#시골 #할머니 #교회 #고스톱 #사랑방",
+  "tags": [
+   "시골",
+   "할머니",
+   "시골교회",
+   "헌금",
+   "고스톱",
+   "사랑방",
+   "연금",
+   "커뮤니티"
+  ]
+ },
+ "source_post": "https://www.dogdrip.net/dogdrip/742327686",
+ "facts_used": [
+  "원글(개드립 '시골 교회의 멤버십 비용', 2027-01-01, 댓글 108, 본문 사진 — tools/read_post.py 로 읽음): 시골 사는 할머니가 매달 연금+용돈+도지세 받는 것 중 3할을 교회에 헌금으로 냄 / 너무 많지 않냐고 해도 교회에 돈 내는 거 전혀 아깝지 않다는 반응 / 주일 예배 시간 빼면 교회를 동네 사랑방으로 오픈 / 고스톱 판 깔아줌 / 농사철에 막걸리에 소주 삼겹살 대접 / 다리 불편한 분들 읍내 왔다 갔다 하는 거 봉고차로 실어다 줌 / 영감 장례 많이 도와주고, 영감 먼저 가서 적적할까 봐 자주 연락해 줌 / 글쓴이: 그래도 30%는 많지 않나요",
+  "댓글 인용: '고급 데이케어센터' (같은 글 댓글, WebFetch 로 원문 확인)",
+  "커뮤니티 글이라 사실 확인 기사는 없음 — 대본에서 '~라는 글이 올라옴', '~했다고'로 전해 들은 이야기로만 전함"
+ ],
+ "brief": "점수표(우리얘기 채점): 시골 교회 30% 헌금 25(내 얘기4·4·갈림5·이유3·한장면5·대상4) / KIA 181억 투자 17(우승 원하는 이유 기사뿐, 숨긴 답 없음) / 가요대제전 광고 리스트 윈터 — 기사 못 찾음, 10~20대 아이돌 / 양양군수 새해인사 영상 — 영상·기사 못 찾음, 선출직 정치인 / 새해 첫 곡·라식 부작용 — 숨긴 답 없음·의료\n화제: 시골 교회의 멤버십 비용 (커뮤니티 동시 단어 '시골' 개드립·보배드림 + 개드립 댓글 108, inbox 24위)\n레인: 우리얘기 (시골 부모님·할머니가 교회·마을에서 지내는 모습 — 30~50대가 자기 부모 일로 여김)\n아이: 아니오\n소재형: 이야기 (답: 교회가 사랑방·고스톱판·막걸리 삼겹살에 할아버지 장례를 돕고 혼자 된 할머니에게 자주 연락해 줌 — 교회가 한 행동)\n제목끝: 물건 (고스톱판)\n유행: 없음 (가요대제전·윈터·KIA·해병대·새해인사 — 이 썰과 엮이는 것 없음)\n댓글: 1개 (개드립 원글 댓글 '고급 데이케어센터'; 그 밖에 '자식보다 나은 듯', '약장수한테 갖다 바침' 등 확인했지만 2개 한도 안에서 1개만 씀)\n구조: 발단=할머니가 연금·용돈의 30%를 헌금한다는 글 / 반응=너무 많지 않냐→할머니는 하나도 안 아깝다→댓글 '고급 데이케어센터' / 이유=평일 사랑방·고스톱판, 농사철 막걸리·삼겹살 / 갈림=글쓴이는 30%가 많다, 할머니와 댓글은 안 아깝다 / 한 방=할아버지 장례를 돕고 혼자 된 할머니에게 자주 연락해 줌\n댓글거리: 우리 시골 부모님 동네 교회·마을회관·경로당은 어떤지, 헌금·회비 얼마 내는지\n이해검사: 시골 할머니가 연금·용돈의 30%를 교회에 헌금해서 많다는 말이 나왔는데, 교회가 평일엔 사랑방과 고스톱판을 열고 막걸리·삼겹살을 대접하며 할아버지 장례까지 돕고 혼자 된 할머니에게 자주 연락해 줘서 할머니는 하나도 안 아깝다고 함.\n첫장면: 의외\n훅 3안: ①연금 30% 헌금하는 시골 교회의 고스톱판(채택 — 교회와 고스톱판이 안 어울려서 궁금함) ②할머니가 30% 내는 시골 교회의 정체(끝말이 '정체'로 흐림) ③자식보다 낫다는 시골 교회(답을 먼저 말함)\n낯선독자: 1회 8점 통과 (모른 줄 10 — 장례를 도와준 게 교회라는 말이 빠짐, 점수 통과라 말은 그대로 둠)\n증거: doc 소품 1개 (원글의 '연금+용돈+도지세 / 3할을 헌금으로')\n그림대조: 완료\n화면점검: 1번 muse(달러 지폐 스톡뿐 — 한국 시골집 흰 봉투) / 5번 muse(성당·차 스톡이 외국 — 한국 시골 교회 사랑방, 지어낸 어르신들) / 6번 muse(서양 트럼프뿐 — 화투) / 11번 muse(한국 시골집 전화) / 7·8·10·12번은 삼겹살·휴대폰·흰 국화·시골 마을 스톡이 문장 그대로, 2번은 글 소품\n그림유지: 3·4·9번 — 글쓴이·할머니 본인의 반응과 댓글 한 줄이라 당사자를 생성하지 않고 맞는 스톡도 없어 그림으로 둠\n화면후보: 봄 (footage 2027-01-01-1800-061615) / 그림후보: 봄 (5·11번 낱말 0개라 다른 장면 그림 재사용)\n주의: 커뮤니티 글 하나뿐이라 단정하지 않고 '~라는 글', '~했다고'로 전함. 교회 이름·지역·작성자 없음. 종교를 칭찬·비난하는 말 없음. 할머니·글쓴이는 생성하지 않고 장소·물건·지어낸 어르신만."
+}
