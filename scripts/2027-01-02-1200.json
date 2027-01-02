@@ -1,0 +1,410 @@
+{
+ "segments": [
+  {
+   "text": "월급 5192억 더 준 건보공단의 엑셀 양식",
+   "say": "월급 오천백구십이억 더 준 건보공단의 엑셀 양식",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "월급 5192억 더 준\n건보공단의 엑셀 양식",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "exclaim",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "건보공단이 8년 동안 직원 월급을 5192억 더 줬음.",
+   "say": "건보공단이 팔 년 동안 직원 월급을 오천백구십이억 더 줬음.",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "price",
+      "label": "더 나간 인건비",
+      "new": "5192억 원"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "ila106750a",
+       "il9e4d5fef"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "office desk",
+     "office workers"
+    ],
+    "pick": [
+     "pb1046",
+     "pb2988"
+    ]
+   },
+   "sfx": "punch",
+   "tone": "기가 막힌다는 듯 숨을 훅 들이켜며 크게"
+  },
+  {
+   "text": "대부분 우리가 낸 건보료였는데,",
+   "say": "대부분 우리가 낸 건보료였는데,",
+   "join": true,
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il3c101f42"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💸",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "salary slip",
+     "paycheck"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "character": "a fictional Korean office worker in his early 40s, short black hair, navy cardigan over a white shirt",
+     "prompt": "photorealistic medium shot of a fictional Korean office worker in his early 40s, short black hair, navy cardigan over a white shirt, sitting at a desk in a Korean office, frowning slightly as he scrolls a monthly pay slip on his smartphone held at chest height, face in the upper third of the frame, hands and the key prop at chest height, soft daylight from the window, no text, no logo, no readable screen, slow camera push in"
+    }
+   },
+   "sfx": "whoosh",
+   "tone": "억울한 듯 한숨 섞어 힘주어"
+  },
+  {
+   "text": "시작은 인건비 엑셀 양식이었음.",
+   "say": "시작은 인건비 엑셀 양식이었음.",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "iladfbf2dd",
+       "il82e1ff79"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💻",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "spreadsheet screen",
+     "computer screen data"
+    ],
+    "pick": [
+     "pb148596"
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close-up over the shoulder of an anonymous office worker in a Korean public office, one hand on a mouse scrolling a large grid of spreadsheet cells on a monitor, the cells blurred and unreadable, face not visible, cool fluorescent light, no text, no logo, no readable numbers, slow camera push in"
+    },
+    "cam": "push"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "5·6급 직원을 월급 높은 4급으로 적어 놔서",
+   "say": "오륙 급 직원을 월급 높은 사 급으로 적어 놔서",
+   "join": true,
+   "visual": {
+    "bg": "desk",
+    "items": [
+     {
+      "type": "doc",
+      "title": "인건비 양식",
+      "lines": [
+       "5·6급 직원",
+       "→ 4급으로 입력"
+      ],
+      "mark": 1
+     },
+     {
+      "type": "illust",
+      "q": [
+       "il321e439e"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "typing keyboard",
+     "keyboard office"
+    ],
+    "pick": [
+     "pb43559",
+     "pb3188"
+    ]
+   },
+   "sfx": "whoosh",
+   "tone": "비밀 털어놓듯 또박또박"
+  },
+  {
+   "text": "정부가 허락한 월급 한도가 크게 잡혔음.",
+   "say": "정부가 허락한 월급 한도가 크게 잡혔음.",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il9e4d5fef"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📈",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "money counting",
+     "cash bills"
+    ],
+    "pick": []
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "근데 공단은 이 실수를 알고 있었다고.",
+   "say": "근데 공단은 이 실수를 알고 있었다고.",
+   "cap": "hit",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "warn"
+     },
+     {
+      "type": "illust",
+      "q": [
+       "il04baecf9"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "cam": "punch"
+   },
+   "sfx": "exclaim",
+   "tone": "어이없다는 듯 목소리를 확 높여서"
+  },
+  {
+   "text": "지적이 없자 그대로 월급을 올렸는데,",
+   "say": "지적이 없자 그대로 월급을 올렸는데,",
+   "join": true,
+   "visual": {
+    "bg": "meeting",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ile6464b41",
+       "il8f3646dd"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "meeting room",
+     "business meeting"
+    ],
+    "pick": [
+     "pb1191"
+    ],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic top-down shot of a conference table in a Korean office meeting room, several anonymous hands in suit sleeves sliding a stack of blank documents across the table and one hand stamping approval, faces not visible, warm overhead light, no text, no logo, no readable papers, slow camera pull back"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "공단 관계자가 감사원에 한 말이 이거임.",
+   "say": "공단 관계자가 감사원에 한 말이 이거임.",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il8018fa32"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🗣️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "government building",
+     "office building"
+    ],
+    "pick": []
+   },
+   "sfx": "whoosh",
+   "tone": "긴장감 있게 낮은 목소리로"
+  },
+  {
+   "text": "“보수를 올릴 수 있는 좋은 기회”",
+   "say": "보수를 올릴 수 있는 좋은 기회",
+   "cap": "quote",
+   "visual": {
+    "bg": "meeting",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il9e4d5fef"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💰",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "punch",
+   "tone": "어이없다는 듯 또박또박 힘주어"
+  },
+  {
+   "text": "엑셀은 틀렸고 사람은 알았음.",
+   "say": "엑셀은 틀렸고 사람은 알았음.",
+   "cap": "react",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "iladfbf2dd"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "🤦",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "spreadsheet laptop",
+     "laptop office"
+    ],
+    "pick": [
+     "pb293084"
+    ]
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 7.0,
+  "story": "건보공단이 인건비 엑셀 양식에 5·6급 직원을 월급 높은 4급으로 잘못 적어 정부가 허락한 월급 한도가 크게 잡혔고, 공단은 이 실수를 알고도 지적이 없자 그대로 월급을 올려 8년 동안 5192억을 더 줬다. 공단 관계자는 감사원에 \"보수를 올릴 수 있는 좋은 기회\"였다고 말했고, 그 뒤 돈을 돌려받는지나 처벌받는지는 안 나옴.",
+  "lost": [
+   {
+    "line": 5,
+    "why": "처음 듣는 제도·업계 말 (직급 적은 게 왜 \"정부가 허락한 월급 한도\"로 이어지는지 한 번 듣고는 잘 안 잡힘)"
+   },
+   {
+    "line": 4,
+    "why": "처음 듣는 제도·업계 말 (5·6급, 4급 같은 공공기관 직급이 얼마나 차이 나는지 모름)"
+   }
+  ],
+  "words": "1487a31eac",
+  "scores": [
+   7.0,
+   7.0
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "nhis-excel-salary-overpay",
+ "title_lines": [
+  "월급 5192억 더 준",
+  "건보공단의 엑셀 양식"
+ ],
+ "credit": "",
+ "youtube": {
+  "title": "월급 5192억 더 준 건보공단의 엑셀 양식 #shorts",
+  "description": "건보공단이 8년 동안 정부 한도보다 직원 월급을 5192억 원 더 줬다는 감사원 감사 결과.\n시작은 인건비 엑셀 양식에 5·6급 직원을 4급으로 적은 실수였는데, 공단은 이걸 알고 있었다고.\n\n※ AI 음성으로 제작했습니다.\n#건강보험공단 #건보료 #감사원 #월급 #엑셀 #shorts",
+  "tags": [
+   "건강보험공단",
+   "건보공단",
+   "인건비",
+   "감사원",
+   "건보료",
+   "엑셀",
+   "월급",
+   "직장인"
+  ]
+ },
+ "source_post": "https://theqoo.net/hot/4448215780",
+ "facts_used": [
+  "8년간 총인건비 5192억 과다 집행, 5·6급 현원을 4급으로 잘못 입력(엑셀 양식) — https://dailymedi.com/news/news_view.php?wr_id=944153",
+  "과다 집행액 82.7% 건강보험·장기요양보험 재정에서 충당 — https://biz.sbs.co.kr/amp/article/20000355836",
+  "2015년부터 인지, 경영평가 지적 없자 임금 인상 기회, 관계자 진술 '보수 수준을 올릴 수 있는 좋은 기회' — https://www.segye.com/newsView/20261229509507",
+  "감사원 발표 2026-12-29 — https://www.news1.kr/politics/pm-bai-comm/6402033"
+ ],
+ "brief": "점수표: ①건보공단 인건비 엑셀 양식 이게됨4+궁금증4+감정7+대상4+판정5+화제5=29 ②만나이 고집(더쿠 780) 이게됨2+궁금증2+감정4+대상5+판정3+5=21 — 답이 '만 나이 통일법 규정'이라 제도설명, 앞 8편에 없지만 숨긴 답 약함 ③광장시장 마늘 자루(구글 급상승 200+) — 검색으로 그 장면 보도를 못 찾아 본문 못 읽음 → 탈락 ④'부모님' 동시 단어(부모님이 좋아하는 배달 음식 더쿠 526) — 검증할 이유(날짜·숫자) 없음 21 ⑤안세영(구글 1000+) — 일본 선수 우승 소식뿐, 숨긴 답 없음 17\n화제: 건보공단 인건비 5192억 과다 집행 (더쿠 HOT 댓글 485, 12/29 감사원 발표 뒤 SBS Biz·세계일보·뉴스1·데일리메디 보도, 07시 회차가 아이 몫이라 12·18시로 넘긴 화제)\n레인: 사건 (12시는 우리얘기 레인이지만 11/21 절대로 뜨거운 것 5개 중 최고점을 씀 — 30~50대 직장인이 건보료·월급으로 자기 일로 여길 화제)\n아이: 아니오 (오늘 07시 반팔 딸 쪽지 편이 아이 회차)\n소재형: 이야기 (답: 공단이 양식 오류를 알고도 지적이 없자 '보수를 올릴 좋은 기회'로 보고 그대로 월급을 올림 — 회사의 결정)\n제목끝: 물건 (엑셀 양식)\n유행: 없음 (삼성 라이온즈·안세영·광장시장·해병대·sk하이닉스 — 화제 소재로 대신함)\n댓글: 0개 (누리꾼 댓글 대신 감사원에 한 공단 관계자 진술 1개만 인용 — 세계일보 12/29)\n구조: 시작=공단이 8년간 직원 월급을 5192억 더 줌 / 커짐=대부분 우리 건보료→원인은 엑셀 양식→5·6급을 4급으로 적어 한도가 크게 잡힘 / 뒤집힘=공단은 이 실수를 알고 있었음 / 정체=지적이 없자 그대로 올림, 관계자 '보수를 올릴 수 있는 좋은 기회' / 그 뒤=엑셀은 틀렸고 사람은 알았음\n이해검사: 건보공단이 인건비 엑셀 양식에 5·6급 직원을 4급으로 잘못 적어 월급 한도가 크게 잡혔는데, 이 실수를 알고도 지적이 없자 그대로 월급을 올려 8년간 5192억을 더 줬고 관계자는 감사원에 '보수를 올릴 좋은 기회'였다고 말했다.\n첫장면: 손해\n훅3안: ①건보공단이 8년 동안 직원 월급을 5192억 더 줬음(선택: 누가·얼마·무엇이 한 번에) ②우리가 낸 건보료 4292억이 직원 월급으로 나감(숫자가 제목과 둘이라 헷갈림) ③엑셀 칸 하나로 월급이 올랐음(빈 떡밥)\n확인된 사실: 2015~2023년 총인건비 계산 엑셀 양식에 5·6급 현원을 4급으로 잘못 입력해 한도 과다 산출, 2016~2023년 8년간 정부 인상률 초과로 5192억 과다 집행(데일리메디·세계일보·SBS Biz·뉴스1) / 과다 집행액 82.7%(4292억)를 건강보험·장기요양보험 재정에서 충당(SBS Biz·세계일보) / 2015년부터 오류 인지, 경영평가에서 지적 없자 임금 인상 기회로 여김(세계일보·데일리메디) / 관계자 진술 '이건 우리 공단의 보수 수준을 올릴 수 있는 좋은 기회라고 생각했다'(세계일보) / 감사원 발표 2026-12-29\n주의: 실존 기관이라 Muse 는 얼굴 없는 손·서류·회의 탁자와 건보료 내는 가상의 직장인만 생성, 공단 직원·임원 얼굴 없음. 국회의원 발언(징계 8명·임원 0명)은 정치인이라 안 씀. 권익위 5995억은 산정 기준이 달라 안 씀. 인용은 '보수 수준을'을 '보수를'로 줄인 것(뜻 같음).\n낯선독자: 1차 7점(누구 월급인지·5192억 본문에 없음·4급이 왜 한도를 키우는지) → 직원·5192억·'월급 높은 4급'·'정부가 허락한 한도'를 넣어 2차 7점 통과\n그림대조: 완료\n화면점검: 2 건보료 내는 직장인(원래 지친 일본풍 통근자 그림·영상 없음), 3 엑셀 칸 스크롤 손(영상이 외국 달러 표라 빼고 노트북 표만), 7 회의 탁자 서류(영상이 빈 회의실뿐) → Muse / 1·4 는 가격표·양식 소품, 5 는 달러 지폐 영상뿐이라 그림+📈, 8 은 유럽 관청 건물뿐이라 그림, 6·9 는 경고·인용 장면이라 그림, 10 은 노트북 옆 표 영상이 문장 그대로\n그림유지: 5·8·9 — 5 돈 영상은 전부 미국 달러, 8 관청 영상은 전부 유럽 건물, 9 는 인용 문장이라 Muse 로 얼굴 만들면 실제 관계자로 오해될 수 있음"
+}
