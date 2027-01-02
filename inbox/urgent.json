@@ -1,13 +1,24 @@
 {
- "detected_at": "2027-01-02T15:04+09:00",
+ "detected_at": "2027-01-02T22:33+09:00",
  "candidates": [
   {
    "kind": "news",
-   "title": "[속보] “감방이 무법천지”…같은 방 30대 재소자 밤마다 강제 추행",
-   "url": "https://n.news.naver.com/article/666/0000139116",
-   "press": "경기일보",
-   "why": "[속보] 기사",
-   "related": []
+   "title": "이스라엘군 “이란 나탄즈 핵시설에 대규모 공습 중”",
+   "url": "https://n.news.naver.com/article/366/0001215301",
+   "press": "조선비즈",
+   "why": "언론사 3곳이 댓글 많은 기사 1위로",
+   "related": [
+    {
+     "press": "노컷뉴스",
+     "title": "[속보] 미국·이스라엘, 이란 포르도·나탄즈 핵시설도 공습",
+     "url": "https://n.news.naver.com/article/079/0004226056"
+    },
+    {
+     "press": "아시아경제",
+     "title": "[속보] 이스라엘군 \"이란 나탄즈 핵시설에 대규모 공습 중\"",
+     "url": "https://n.news.naver.com/article/277/0005863509"
+    }
+   ]
   }
  ]
 }

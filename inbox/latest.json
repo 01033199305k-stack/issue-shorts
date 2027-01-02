@@ -1,17 +1,31 @@
 {
- "generated_at": "2027-01-02T15:12+09:00",
+ "generated_at": "2027-01-02T22:33+09:00",
  "warnings": [
   "디시 실베: HTTPError HTTP Error 403: Forbidden",
   "디시 HIT: HTTPError HTTP Error 403: Forbidden",
   "에펨 포텐: HTTPError HTTP Error 430: Unknown",
-  "루리웹 베스트: URLError <urlopen error timed out>"
+  "루리웹 베스트: URLError <urlopen error timed out>",
+  "엠팍 불펜: RemoteDisconnected Remote end closed connection without response"
  ],
  "posts": [
   {
-   "title": "[단독] \"진짜, 멍뭉커플이 탄생했다\"…박보영♥공명, 연상연하 데이트",
-   "url": "https://theqoo.net/hot/4448336422",
-   "views": 120664,
-   "comments": 904,
+   "title": "중국에서 임금체불하다가 대참사",
+   "url": "https://www.dogdrip.net/dogdrip/742528827",
+   "votes": 139,
+   "comments": 97,
+   "board": "개드립",
+   "heat": 0.8947368421052632,
+   "also_on": [
+    "보배드림"
+   ],
+   "score": 1.395,
+   "news": []
+  },
+  {
+   "title": "탈코르셋 운동 성공한거 맞음 그래서 이젠 화장 안해도 안색 지적하는 것도 매너 없단 인식으로 자리잡고 화장 안해도 예전처럼 뭐라고 안함",
+   "url": "https://theqoo.net/hot/4448520692",
+   "views": 72231,
+   "comments": 772,
    "board": "더쿠 HOT",
    "heat": 1.0,
    "also_on": [],
@@ -19,10 +33,10 @@
    "news": []
   },
   {
-   "title": "전국 떠발이들 불편해지는 영상.mp4",
-   "url": "https://www.dogdrip.net/dogdrip/742464686",
-   "votes": 145,
-   "comments": 227,
+   "title": "박사학위 여부로 차별받는 연구원들",
+   "url": "https://www.dogdrip.net/dogdrip/742508981",
+   "votes": 117,
+   "comments": 184,
    "board": "개드립",
    "heat": 1.0,
    "also_on": [],
@@ -30,10 +44,10 @@
    "news": []
   },
   {
-   "title": "남편 외도를 덮고 사는 중인데요..",
-   "url": "https://pann.nate.com/talk/375807211",
-   "views": 36453,
-   "comments": 76,
+   "title": "30대 중반인데 결혼 못한거면 하자있는건가요?",
+   "url": "https://pann.nate.com/talk/375807754",
+   "views": 13395,
+   "comments": 43,
    "board": "네이트판",
    "heat": 1.0,
    "also_on": [],
@@ -41,28 +55,24 @@
    "news": [],
    "best_comments": [
     {
-     "text": "상대방이 바람폈을때 착각하는게 있는데 용서하고 말고를택하는게 아닙니다 본인이 다시는 그 일을 떠올 리지 않을수 있는지 없는지를…",
-     "likes": 83
+     "text": "30대 중반인데 결혼 못한 사람이 하자있는게 아니고 저런 말 하는 사람이 하자있는거죠. 저도 나이많은 미혼인데 간혹 저런 취급…",
+     "likes": 33
     },
     {
-     "text": "그 상처는 평생가요.신뢰가 깨져서 이전 으로는 못돌아가요. 남편은 지금은 눈치보고 맞춰주는척 하는거임. 바람은 한번만 피는 사…",
-     "likes": 63
+     "text": "이런 비슷한 글은 꾸준히 올라오네. 이정도면 미혼들에게 뭐 데인거 있는거 아니냐. 왜케 들들 볶아.",
+     "likes": 16
     },
     {
-     "text": "싸울때마다 그 얘기 꺼내는 게 덮고 사는거냐? 걍 능력 안돼서 이혼 못하니까 억지로 흐린 눈 한거지. 아이가 아빠를 그 정도로…",
-     "likes": 49
-    },
-    {
-     "text": "아이 핑계 대지 마세요 본인의 능력이 안 될 뿐.",
-     "likes": 47
+     "text": "하자는 이숙캠나오는애들이 있는거아님? 너는 배우자가 없으니 남한테 피해도안주고 자식들 불행하게하지도않는데 왜 하자임?그냥 혼자…",
+     "likes": 15
     }
    ]
   },
   {
-   "title": "여자 승무원들이 퇴사하는 이유",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059849",
+   "title": "구미 저 동네는 이미 우리나라 아닙니다",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059921",
    "views": 0,
-   "comments": 50,
+   "comments": 136,
    "board": "보배드림 베스트",
    "heat": 1.0,
    "also_on": [],
@@ -70,27 +80,21 @@
    "news": []
   },
   {
-   "title": "좋아하는 사람 특징 써볼까?",
-   "url": "https://pann.nate.com/talk/375807141",
-   "views": 6160,
-   "comments": 38,
+   "title": "술집여자들이 진짜 돈을 많이벌어요?",
+   "url": "https://pann.nate.com/talk/375808581",
+   "views": 900,
+   "comments": 21,
    "board": "네이트판",
    "heat": 0.98,
    "also_on": [],
    "score": 0.98,
-   "news": [],
-   "best_comments": [
-    {
-     "text": "대놓고 막 예쁘진 않은데, 보다보면 동양적이고, 수수하게 예쁘다. 아이를 좋아하고, 진중한 성격이고, 본인의 불확실한 미래를…",
-     "likes": 20
-    }
-   ]
+   "news": []
   },
   {
-   "title": "타로 봐줄게!",
-   "url": "https://pann.nate.com/talk/375806653",
-   "views": 499,
-   "comments": 30,
+   "title": "장원영이 광고 업계에서 평판이 좋은 이유",
+   "url": "https://pann.nate.com/talk/375807768",
+   "views": 8419,
+   "comments": 13,
    "board": "네이트판",
    "heat": 0.96,
    "also_on": [],
@@ -98,10 +102,10 @@
    "news": []
   },
   {
-   "title": "w코리아 1월 별자리운세",
-   "url": "https://theqoo.net/hot/4448244554",
-   "views": 37796,
-   "comments": 823,
+   "title": "친엄마 발인날 헬스장 간 게 미친놈이야?",
+   "url": "https://theqoo.net/hot/4448454807",
+   "views": 89553,
+   "comments": 680,
    "board": "더쿠 HOT",
    "heat": 0.95,
    "also_on": [],
@@ -109,43 +113,49 @@
    "news": []
   },
   {
-   "title": "아내가 계속 야차 신청한다는 블라남",
-   "url": "https://www.dogdrip.net/dogdrip/742478865",
-   "votes": 151,
-   "comments": 142,
+   "title": "제미나이 개드립넷 평가..",
+   "url": "https://www.dogdrip.net/dogdrip/742515451",
+   "votes": 107,
+   "comments": 98,
    "board": "개드립",
-   "heat": 0.95,
+   "heat": 0.9473684210526315,
    "also_on": [],
-   "score": 0.95,
+   "score": 0.947,
    "news": []
   },
   {
-   "title": "아이팔을 부러뜨려온선생 그런데 엄마는 선생을 신고하지못했다",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059859",
-   "views": 4164,
+   "title": "문재인, 민주당에 쓴소리 수준 ㅋㅋㅋ 선동을 선동이라고 말을 못하네",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059918",
+   "views": 0,
    "comments": 47,
    "board": "보배드림 베스트",
-   "heat": 0.95,
+   "heat": 0.9473684210526315,
    "also_on": [],
-   "score": 0.95,
+   "score": 0.947,
    "news": []
   },
   {
-   "title": "이러면서 갈라치기를 멈추라???",
-   "url": "https://pann.nate.com/talk/375807349",
-   "views": 843,
-   "comments": 21,
+   "title": "그럼 그녀를",
+   "url": "https://pann.nate.com/talk/375809101",
+   "views": 317,
+   "comments": 11,
    "board": "네이트판",
    "heat": 0.94,
    "also_on": [],
    "score": 0.94,
-   "news": []
+   "news": [],
+   "best_comments": [
+    {
+     "text": "하남자들이나 그렇지ㅋㅋ",
+     "likes": 11
+    }
+   ]
   },
   {
-   "title": "그사람에게 하고싶은말 해봐",
-   "url": "https://pann.nate.com/talk/375807018",
-   "views": 2102,
-   "comments": 21,
+   "title": "경험없는척하는게 맞겠지?",
+   "url": "https://pann.nate.com/talk/375808558",
+   "views": 319,
+   "comments": 10,
    "board": "네이트판",
    "heat": 0.92,
    "also_on": [],
@@ -153,10 +163,10 @@
    "news": []
   },
   {
-   "title": "구미 밤하늘에 등장한 박정희 얼굴",
-   "url": "https://theqoo.net/hot/4448244997",
-   "views": 71654,
-   "comments": 684,
+   "title": "12살이 담배 물고 “씨XX”…800억원 투자한 논란의 넷플릭스 드라마",
+   "url": "https://theqoo.net/hot/4448474195",
+   "views": 80794,
+   "comments": 614,
    "board": "더쿠 HOT",
    "heat": 0.9,
    "also_on": [],
@@ -164,21 +174,10 @@
    "news": []
   },
   {
-   "title": "똥싸고 깔끔하게 닦는법",
-   "url": "https://www.dogdrip.net/dogdrip/742473384",
-   "votes": 116,
-   "comments": 122,
-   "board": "개드립",
-   "heat": 0.9,
-   "also_on": [],
-   "score": 0.9,
-   "news": []
-  },
-  {
-   "title": "30대 중반인데 결혼 못한거면 하자있는건가요?",
-   "url": "https://pann.nate.com/talk/375807754",
-   "views": 2624,
-   "comments": 17,
+   "title": "전문직 남편과 시댁",
+   "url": "https://pann.nate.com/talk/375807917",
+   "views": 5627,
+   "comments": 10,
    "board": "네이트판",
    "heat": 0.9,
    "also_on": [],
@@ -186,21 +185,21 @@
    "news": []
   },
   {
-   "title": "전쟁기념관에서의 중국인의 깨달음",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059804",
-   "views": 0,
-   "comments": 40,
+   "title": "문재인 전 대통령님. 자중바랍니다.",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059920",
+   "views": 4771,
+   "comments": 43,
    "board": "보배드림 베스트",
-   "heat": 0.9,
+   "heat": 0.8947368421052632,
    "also_on": [],
-   "score": 0.9,
+   "score": 0.895,
    "news": []
   },
   {
-   "title": "남친이 cctv있는데서 스킨십을해",
-   "url": "https://pann.nate.com/talk/375806997",
-   "views": 5327,
-   "comments": 16,
+   "title": "저희아빠같은 사람이 또있을까요",
+   "url": "https://pann.nate.com/talk/375807769",
+   "views": 3710,
+   "comments": 10,
    "board": "네이트판",
    "heat": 0.88,
    "also_on": [],
@@ -208,39 +207,21 @@
    "news": []
   },
   {
-   "title": "ㅁㅊ 민희진 실시간 뉴진스 샤라웃",
-   "url": "https://pann.nate.com/talk/375807239",
-   "views": 16325,
-   "comments": 16,
+   "title": "여자만 애낳는거 너무너무 싫음",
+   "url": "https://pann.nate.com/talk/375808442",
+   "views": 391,
+   "comments": 8,
    "board": "네이트판",
    "heat": 0.86,
    "also_on": [],
    "score": 0.86,
-   "news": [],
-   "best_comments": [
-    {
-     "text": "진짜 뻔뻔하네 ㅁㅎㅈ 어른들 추잡한 이권싸움에 뉴진스 끌어들여서 이미지 ㅈ창내고는 뭐라노",
-     "likes": 70
-    },
-    {
-     "text": "몰겠음,,... 본인과 방시혁 싸움에 다들 추측만 하던때 본인이 직접 아일릿 언급 함으로써 바로 뉴진스vs아일릿 구도 가져간거…",
-     "likes": 52
-    },
-    {
-     "text": "원인은 커진 회사를 몰래 꿀꺽할려다가 시행도 전에 발각된거지",
-     "likes": 44
-    },
-    {
-     "text": "민희진은 뉴진스 나락 보낼려고 계속 뉴진스 얘기하네",
-     "likes": 35
-    }
-   ]
+   "news": []
   },
   {
-   "title": "일본 여배우 아야세 하루카, SixTONES 제시 결혼",
-   "url": "https://theqoo.net/hot/4448401745",
-   "views": 47207,
-   "comments": 477,
+   "title": "뷔페 줄 중간에 들어가서 음식 하나만 가져가는 거 민폐다 VS 아니다",
+   "url": "https://theqoo.net/hot/4448510386",
+   "views": 51263,
+   "comments": 602,
    "board": "더쿠 HOT",
    "heat": 0.85,
    "also_on": [],
@@ -248,377 +229,321 @@
    "news": []
   },
   {
-   "title": "러우전쟁(우러전) 근황.jpg",
-   "url": "https://www.dogdrip.net/dogdrip/742471019",
-   "votes": 152,
-   "comments": 119,
+   "title": "세종시를 한국형 계획도시로 만들자",
+   "url": "https://www.dogdrip.net/dogdrip/742497876",
+   "votes": 137,
+   "comments": 80,
    "board": "개드립",
-   "heat": 0.85,
+   "heat": 0.8421052631578947,
    "also_on": [],
-   "score": 0.85,
+   "score": 0.842,
    "news": []
   },
   {
-   "title": "어처구니가없는 23년도 판결사례",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059854",
+   "title": "결혼하게 되면 전화하는 여자들.",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059903",
    "views": 0,
-   "comments": 34,
+   "comments": 39,
    "board": "보배드림 베스트",
-   "heat": 0.85,
+   "heat": 0.8421052631578947,
    "also_on": [],
-   "score": 0.85,
+   "score": 0.842,
    "news": []
   },
   {
-   "title": "어제 예쁘다고 반응 좋았던 연예대상 임지연",
-   "url": "https://pann.nate.com/talk/375806759",
-   "views": 36105,
-   "comments": 14,
+   "title": "페미아닌여자는 거의없긔",
+   "url": "https://pann.nate.com/talk/375807813",
+   "views": 376,
+   "comments": 8,
    "board": "네이트판",
    "heat": 0.84,
    "also_on": [],
-   "score": 0.84,
-   "best_comments": [
-    {
-     "text": "저 드레스반짝이재질이 자칫하면 되게 촌스럽고 트로트가수느낌나는데 임지연이 잘 살리긴 한듯 단정하면서 세련되어보임 겨쿨이라 잘…",
-     "likes": 14
-    }
-   ]
+   "score": 0.84
   },
   {
-   "title": "엄마가 내 사생활에 너무 간섭해",
-   "url": "https://pann.nate.com/talk/375807276",
-   "views": 2860,
-   "comments": 13,
+   "title": "둘만 잘 살자던 말 믿고 결혼한 지 15년 됐어요",
+   "url": "https://pann.nate.com/talk/375808137",
+   "views": 3138,
+   "comments": 8,
    "board": "네이트판",
    "heat": 0.82,
    "also_on": [],
    "score": 0.82
   },
   {
-   "title": "한식이 설사를 유발하는 음식인것 같다는 외국인들",
-   "url": "https://theqoo.net/hot/4448256014",
-   "views": 95588,
-   "comments": 476,
+   "title": "한국 친구집에 초대 받은 중국인의 의문",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059934",
+   "views": 2370,
+   "comments": 8,
+   "board": "보배드림 베스트",
+   "heat": 0.3157894736842105,
+   "also_on": [
+    "개드립"
+   ],
+   "score": 0.816
+  },
+  {
+   "title": "서울 유명 소금빵 맛집 투탑.jpg",
+   "url": "https://theqoo.net/hot/4448486013",
+   "views": 57580,
+   "comments": 559,
    "board": "더쿠 HOT",
    "heat": 0.8,
    "also_on": [],
    "score": 0.8
   },
   {
-   "title": "중국 윈난성 정부가 임금 체불에 대한 긴급 문자를 돌린 이유",
-   "url": "https://www.dogdrip.net/dogdrip/742473329",
-   "votes": 240,
-   "comments": 116,
-   "board": "개드립",
-   "heat": 0.8,
-   "also_on": [],
-   "score": 0.8
-  },
-  {
-   "title": "넌 속앓이한 내 마음도 모르고",
-   "url": "https://pann.nate.com/talk/375807112",
-   "views": 765,
-   "comments": 10,
+   "title": "박주미가 아니라",
+   "url": "https://pann.nate.com/talk/375808683",
+   "views": 333,
+   "comments": 7,
    "board": "네이트판",
    "heat": 0.8,
    "also_on": [],
-   "score": 0.8,
-   "best_comments": [
-    {
-     "text": "그럼 남한테 상처주면서 넌 웃을것 같았니?",
-     "likes": 10
-    }
-   ]
-  },
-  {
-   "title": "현재 강남 부동산이 거대한 폰지 사기판인 이유",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059869",
-   "views": 0,
-   "comments": 32,
-   "board": "보배드림 베스트",
-   "heat": 0.8,
-   "also_on": [],
    "score": 0.8
   },
   {
-   "title": "이혼하고 소개팅 다시 나가보니 여자들 반응이 이런데...",
-   "url": "https://pann.nate.com/talk/375806593",
-   "views": 1365,
-   "comments": 10,
+   "title": "요즘 영국 청년들 취업 상황",
+   "url": "https://www.dogdrip.net/dogdrip/742544118",
+   "votes": 91,
+   "comments": 72,
+   "board": "개드립",
+   "heat": 0.7894736842105263,
+   "also_on": [],
+   "score": 0.789
+  },
+  {
+   "title": "오늘 아침9시30분에 2호탄생이요",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059887",
+   "views": 0,
+   "comments": 26,
+   "board": "보배드림 베스트",
+   "heat": 0.7894736842105263,
+   "also_on": [],
+   "score": 0.789
+  },
+  {
+   "title": "보고싶어요 공주님",
+   "url": "https://pann.nate.com/talk/375808858",
+   "views": 373,
+   "comments": 7,
    "board": "네이트판",
    "heat": 0.78,
    "also_on": [],
    "score": 0.78
   },
   {
-   "title": "아이를 낳은 이유가 뭔가요??",
-   "url": "https://pann.nate.com/talk/375807319",
-   "views": 1060,
-   "comments": 10,
+   "title": "한국친구집에 초대 받은 중국인의 의문",
+   "url": "https://www.dogdrip.net/dogdrip/742536137",
+   "votes": 131,
+   "comments": 49,
+   "board": "개드립",
+   "heat": 0.2631578947368421,
+   "also_on": [
+    "보배드림"
+   ],
+   "score": 0.763
+  },
+  {
+   "title": "좋아해요",
+   "url": "https://pann.nate.com/talk/375809043",
+   "views": 309,
+   "comments": 6,
    "board": "네이트판",
    "heat": 0.76,
    "also_on": [],
    "score": 0.76
   },
   {
-   "title": "배달거지들 저격한 쿠팡 핀코드 업데이트",
-   "url": "https://theqoo.net/hot/4448337488",
-   "views": 76952,
-   "comments": 462,
+   "title": "친구들이랑 랜덤배달했다가 욕 오지게 먹음",
+   "url": "https://theqoo.net/hot/4448564890",
+   "views": 51318,
+   "comments": 550,
    "board": "더쿠 HOT",
    "heat": 0.75,
    "also_on": [],
    "score": 0.75
   },
   {
-   "title": "왜 한국인 과반수가 전과범인지 알수있는이유",
-   "url": "https://www.dogdrip.net/dogdrip/742459164",
-   "votes": 142,
-   "comments": 112,
-   "board": "개드립",
-   "heat": 0.75,
-   "also_on": [],
-   "score": 0.75
-  },
-  {
-   "title": "범죄자가 된 범죄심리학 교수.",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059868",
-   "views": 0,
-   "comments": 29,
-   "board": "보배드림 베스트",
-   "heat": 0.75,
-   "also_on": [],
-   "score": 0.75
-  },
-  {
-   "title": "에스파 윈터 생일 맞아 2억원 기부",
-   "url": "https://pann.nate.com/talk/375806714",
-   "views": 11401,
-   "comments": 10,
+   "title": "ㅎㅎ 결국 닿지않았어",
+   "url": "https://pann.nate.com/talk/375807631",
+   "views": 703,
+   "comments": 6,
    "board": "네이트판",
    "heat": 0.74,
    "also_on": [],
    "score": 0.74
   },
   {
-   "title": "저희아빠같은 사람이 또있을까요",
-   "url": "https://pann.nate.com/talk/375807769",
-   "views": 1714,
-   "comments": 8,
+   "title": "속보)뚱퍽여대 공학 확정..jpg",
+   "url": "https://www.dogdrip.net/dogdrip/742538478",
+   "votes": 98,
+   "comments": 70,
+   "board": "개드립",
+   "heat": 0.7368421052631579,
+   "also_on": [],
+   "score": 0.737
+  },
+  {
+   "title": "부동산갤, 이재명 존나 짜증난다!!",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059928",
+   "views": 4817,
+   "comments": 23,
+   "board": "보배드림 베스트",
+   "heat": 0.7368421052631579,
+   "also_on": [],
+   "score": 0.737
+  },
+  {
+   "title": "앞단지 행복주택에서 딸배하는 아저씨",
+   "url": "https://pann.nate.com/talk/375807556",
+   "views": 3658,
+   "comments": 6,
    "board": "네이트판",
    "heat": 0.72,
    "also_on": [],
    "score": 0.72
   },
   {
-   "title": "성당 교회 절 다 다녀본 후기",
-   "url": "https://theqoo.net/hot/4448257981",
-   "views": 79464,
-   "comments": 457,
+   "title": "어제 친구가 산에서 장난으로 밀어서 몇십미터 굴러떨어짐",
+   "url": "https://theqoo.net/hot/4448433709",
+   "views": 86258,
+   "comments": 527,
    "board": "더쿠 HOT",
    "heat": 0.7,
    "also_on": [],
    "score": 0.7
   },
   {
-   "title": "성관계 사진 유포 사건 레전드",
-   "url": "https://www.dogdrip.net/dogdrip/742457286",
-   "votes": 138,
-   "comments": 103,
-   "board": "개드립",
-   "heat": 0.7,
-   "also_on": [],
-   "score": 0.7
-  },
-  {
-   "title": "2027년 새해 맞이 떡상(?) 했다는 여돌 노래",
-   "url": "https://pann.nate.com/talk/375806749",
-   "views": 5326,
-   "comments": 8,
+   "title": "네이버페이 쓰는사람들 꼭봐",
+   "url": "https://pann.nate.com/talk/375808182",
+   "views": 5693,
+   "comments": 6,
    "board": "네이트판",
    "heat": 0.7,
    "also_on": [],
    "score": 0.7
   },
   {
-   "title": "신차 사고수리가 필요합니다. 절실하네요 .. 어디에 맡기는게 맞을까요 ?",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059837",
-   "views": 0,
-   "comments": 24,
-   "board": "보배드림 베스트",
-   "heat": 0.7,
+   "title": "앱등이 레전드...jpg",
+   "url": "https://www.dogdrip.net/dogdrip/742525233",
+   "votes": 109,
+   "comments": 69,
+   "board": "개드립",
+   "heat": 0.6842105263157895,
    "also_on": [],
-   "score": 0.7
+   "score": 0.684
   },
   {
-   "title": "씁쓸해하고 있을",
-   "url": "https://pann.nate.com/talk/375807342",
-   "views": 1497,
-   "comments": 7,
+   "title": "블라인드에서 터진 의료 카르텔",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059889",
+   "views": 0,
+   "comments": 22,
+   "board": "보배드림 베스트",
+   "heat": 0.6842105263157895,
+   "also_on": [],
+   "score": 0.684
+  },
+  {
+   "title": "결혼 1년 차, 제가 이렇게 서운해하는 게 잘못된 걸까요?",
+   "url": "https://pann.nate.com/talk/375808090",
+   "views": 431,
+   "comments": 5,
    "board": "네이트판",
    "heat": 0.68,
    "also_on": [],
    "score": 0.68
-  },
-  {
-   "title": "너네 김현주라는 여배우분 앎?",
-   "url": "https://pann.nate.com/talk/375807004",
-   "views": 15820,
-   "comments": 7,
-   "board": "네이트판",
-   "heat": 0.66,
-   "also_on": [],
-   "score": 0.66
-  },
-  {
-   "title": "우리나라에서 만나이 정착이 어려운 이유",
-   "url": "https://theqoo.net/hot/4448336261",
-   "views": 35036,
-   "comments": 375,
-   "board": "더쿠 HOT",
-   "heat": 0.65,
-   "also_on": [],
-   "score": 0.65
   }
  ],
  "news_hot": [
   {
-   "title": "\"후진국인 줄\" 인천공항 도착하자마자 경악…잇따라 포착된 장면",
-   "url": "https://n.news.naver.com/article/277/0005863289",
-   "press": "아시아경제",
+   "title": "트럼프 장남 옆에 선 정용진 회장, 턱시도 펼쳤더니…'깜짝'",
+   "url": "https://n.news.naver.com/article/015/0005372424",
+   "press": "한국경제",
    "rank": 1
   },
   {
-   "title": "\"9분 만에 삭제한 글 하나로 내 인생 박탈\"...해임 통보받은 이수정, 결국 칼 빼들었다",
-   "url": "https://n.news.naver.com/article/014/0005627598",
-   "press": "파이낸셜뉴스",
-   "rank": 1
-  },
-  {
-   "title": "트럼프 “이란 최고지도자·혁수대 수장 겨냥…사망 가능성 50~70%”",
-   "url": "https://n.news.naver.com/article/028/0002839627",
-   "press": "한겨레",
-   "rank": 1
-  },
-  {
-   "title": "국힘 \"김민석 K보너스, '정권의 위기 탈출용 민심 구매권'\"",
-   "url": "https://n.news.naver.com/article/018/0006433790",
-   "press": "이데일리",
-   "rank": 1
-  },
-  {
-   "title": "장동혁 \"李, 대통령 자리 맡겼더니 지금 하는 일이 딱 패륜\"",
-   "url": "https://n.news.naver.com/article/003/0014420139",
-   "press": "뉴시스",
-   "rank": 1
-  },
-  {
-   "title": "김어준, 총궐기 예고 학생들에 “이야~무서운데? 잘하는 줄 아는 모양”",
-   "url": "https://n.news.naver.com/article/025/0003576745",
-   "press": "중앙일보",
-   "rank": 1
-  },
-  {
-   "title": "서울역 선로 뛰어든 20대 남성…기차교통방해 혐의 적용 검토",
-   "url": "https://n.news.naver.com/article/215/0001278232",
-   "press": "한국경제TV",
-   "rank": 1
-  },
-  {
-   "title": "[단독] “성폭행 범죄 저질렀어도 퇴학은 못시킨다” 이례적 판결…전문가들 비판 “피해자 보호 불가” [세상&]",
-   "url": "https://n.news.naver.com/article/016/0002744293",
+   "title": "‘이재명 가상 탄핵소추안’에 민주당 “강력히 경고”",
+   "url": "https://n.news.naver.com/article/016/0002744386",
    "press": "헤럴드경제",
    "rank": 1
   },
   {
-   "title": "특수강간 고교생, 퇴학 처분에 “취소” 소송 승소…법원 “학폭법 적용 배제”",
-   "url": "https://n.news.naver.com/article/081/0003714257",
-   "press": "서울신문",
+   "title": "‘李 가상 탄핵안’에 與 발칵…“최후 수단인데 대통령을 희화화”",
+   "url": "https://n.news.naver.com/article/020/0003774123",
+   "press": "동아일보",
    "rank": 1
   },
   {
-   "title": "국힘 \"이 대통령 5천자 신년사에 대법원장 탄핵소추 침묵\"",
-   "url": "https://n.news.naver.com/article/214/0001545868",
-   "press": "MBC",
-   "rank": 1
-  },
-  {
-   "title": "북한, \"한국 배척\"...정부, 인도적 교류로 활로 모색",
-   "url": "https://n.news.naver.com/article/052/0002455063",
-   "press": "YTN",
-   "rank": 1
-  },
-  {
-   "title": "문재인, 김민석에 \"대학생 선동됐다 규정하면 안돼\"",
-   "url": "https://n.news.naver.com/article/422/0000941995",
-   "press": "연합뉴스TV",
-   "rank": 1
-  },
-  {
-   "title": "12살이 담배 물고 “씨XX”…800억원 투자한 논란의 넷플릭스 드라마",
-   "url": "https://n.news.naver.com/article/009/0005785889",
+   "title": "“마지막 공연이 될 수도”…아이유, 활동 미뤘던 이유",
+   "url": "https://n.news.naver.com/article/009/0005785962",
    "press": "매일경제",
    "rank": 1
   },
   {
-   "title": "조희대 탄핵심판에 '격려금·업추비' 수사기록도 증거로 쓰일까",
-   "url": "https://n.news.naver.com/article/001/0016531938",
-   "press": "연합뉴스",
+   "title": "박지원 “내란 세력에 밀리면 5·18 뚫려… 조희대 탄핵 인용 매진해야”",
+   "url": "https://n.news.naver.com/article/023/0004018893",
+   "press": "조선일보",
    "rank": 1
   },
   {
-   "title": "트럼프, 결국 대규모 공습…이란 최고지도자 생사 불명",
-   "url": "https://n.news.naver.com/article/437/0000528480",
-   "press": "JTBC",
+   "title": "특수강간 혐의로 퇴학→법원이 처분 취소 판결..이유는?",
+   "url": "https://n.news.naver.com/article/018/0006433857",
+   "press": "이데일리",
    "rank": 1
   },
   {
-   "title": "[속보] 이란, 안보리 긴급회의 소집 요청…동시에 보복 돌입",
-   "url": "https://n.news.naver.com/article/005/0001894837",
-   "press": "국민일보",
+   "title": "장동혁, 탄핵규탄 장외 여론전 집중...국힘 '새해 내전' 본격화",
+   "url": "https://n.news.naver.com/article/052/0002455255",
+   "press": "YTN",
    "rank": 1
   },
   {
-   "title": "정용진 참석한 트럼프 신년파티…입장료만 330만원, “돈 있어도 못 가”",
-   "url": "https://n.news.naver.com/article/011/0004698817",
-   "press": "서울경제",
-   "rank": 1
-  },
-  {
-   "title": "탄핵소추단, 조희대 가처분 신청 움직임에 \"파면 가능성만 높일 것\"",
-   "url": "https://n.news.naver.com/article/421/0009377314",
-   "press": "뉴스1",
-   "rank": 1
-  },
-  {
-   "title": "[속보] 장동혁 \"이 대통령, 지금 하는 일이 딱 패륜…정권 끝내야\"",
-   "url": "https://n.news.naver.com/article/654/0000220164",
-   "press": "강원도민일보",
-   "rank": 1
-  },
-  {
-   "title": "美 ‘모든 폭탄의 어머니’ 투하… 트럼프 “이란 공격 끝나려면 멀었다”",
-   "url": "https://n.news.naver.com/article/366/0001215293",
+   "title": "이스라엘군 “이란 나탄즈 핵시설에 대규모 공습 중”",
+   "url": "https://n.news.naver.com/article/366/0001215301",
    "press": "조선비즈",
    "rank": 1
   },
   {
-   "title": "이란에 9.8톤 '괴물 폭탄' 떨군 트럼프…진짜 노림수는?",
-   "url": "https://n.news.naver.com/article/586/0000145503",
-   "press": "시사저널",
+   "title": "'모든 폭탄의 어머니' 쐈다...미국, 이란에 초대형 비핵폭탄 투하",
+   "url": "https://n.news.naver.com/article/008/0005462936",
+   "press": "머니투데이",
    "rank": 1
   },
   {
-   "title": "차기 대선주자 적합도 오세훈 23%, 한동훈 10%, 장동혁 7%… 국민의힘 지지층선 吳 43%",
-   "url": "https://n.news.naver.com/article/448/0000661094",
-   "press": "TV조선",
+   "title": "김어준 “청년층 보수화 10년 기획” 주장에 與도 당혹… 국힘 “지긋지긋한 음모론”",
+   "url": "https://n.news.naver.com/article/005/0001894769",
+   "press": "국민일보",
    "rank": 1
   },
   {
-   "title": "국민의힘 “이 대통령 신년사, 5000자 넘는 분량에도 대법원장 탄핵엔 침묵”",
-   "url": "https://n.news.naver.com/article/032/0003492723",
-   "press": "경향신문",
+   "title": "공습에 1세 아기도 숨져…보복 나선 이란, 중동 곳곳에 미사일 공격",
+   "url": "https://n.news.naver.com/article/469/0000975068",
+   "press": "한국일보",
+   "rank": 1
+  },
+  {
+   "title": "[속보] 미국·이스라엘, 이란 포르도·나탄즈 핵시설도 공습",
+   "url": "https://n.news.naver.com/article/079/0004226056",
+   "press": "노컷뉴스",
+   "rank": 1
+  },
+  {
+   "title": "[속보] 이스라엘군 \"이란 나탄즈 핵시설에 대규모 공습 중\"",
+   "url": "https://n.news.naver.com/article/277/0005863509",
+   "press": "아시아경제",
+   "rank": 1
+  },
+  {
+   "title": "美 \"이란발 탄저균 텔아비브 공격시 2만명 사망\" 시나리오 공개",
+   "url": "https://n.news.naver.com/article/001/0016532321",
+   "press": "연합뉴스",
+   "rank": 1
+  },
+  {
+   "title": "\"'피 묻은 돈' 받은 셈\"…가수 비 새해맞이 공연 '후폭풍'",
+   "url": "https://n.news.naver.com/article/055/0001414812",
+   "press": "SBS",
    "rank": 1
   },
   {
@@ -628,396 +553,414 @@
    "rank": 1
   },
   {
-   "title": "“남들보다 피부 빨리 늙는다”… 식탁서 치워야 할 ‘흔한 음식’",
-   "url": "https://n.news.naver.com/article/346/0000121194",
-   "press": "헬스조선",
+   "title": "與, ‘가상 대통령 탄핵안’에 “엄중 경고…탄핵은 희화화 대상 아냐”",
+   "url": "https://n.news.naver.com/article/081/0003714268",
+   "press": "서울신문",
    "rank": 1
   },
   {
-   "title": "장동혁 \"지금 하는 일이 딱 패륜\"… 새해부터 이 대통령 직격",
-   "url": "https://n.news.naver.com/article/469/0000975056",
-   "press": "한국일보",
+   "title": "서울구치소 윤석열 독방 향해 '집단 세배'‥도심 흔든 \"윤어게인\"",
+   "url": "https://n.news.naver.com/article/214/0001545908",
+   "press": "MBC",
    "rank": 1
   },
   {
-   "title": "트럼프 \"이란 최고지도자·총사령관 사망 확률 70대 30…곧 알게 될 것\"",
-   "url": "https://n.news.naver.com/article/008/0005462909",
-   "press": "머니투데이",
+   "title": "\"조희대를 파면하라\" \"대법원장 탄핵 반대\"…한파 속 새해 첫 주말 도심 집회 [초유의 대법원장 탄핵]",
+   "url": "https://n.news.naver.com/article/014/0005627695",
+   "press": "파이낸셜뉴스",
    "rank": 1
   },
   {
-   "title": "[단독] 무안 참사 추모식 불참한 전남광주 의원들… 해외서 “누구나 받는 교육”",
-   "url": "https://n.news.naver.com/article/023/0004018895",
-   "press": "조선일보",
+   "title": "문희상, 李에 직언…“국민이 싫다하면 소신과 달라도 그 뜻 따라야”",
+   "url": "https://n.news.naver.com/article/025/0003576769",
+   "press": "중앙일보",
    "rank": 1
   },
   {
-   "title": "文 “대학생 선동됐다고 규정하면 안 돼”… 김민석에 ‘당내 화합’도 주문",
-   "url": "https://n.news.naver.com/article/082/0001414537",
-   "press": "부산일보",
-   "rank": 1
-  },
-  {
-   "title": "[속보] “감방이 무법천지”…같은 방 30대 재소자 밤마다 강제 추행",
-   "url": "https://n.news.naver.com/article/666/0000139116",
-   "press": "경기일보",
-   "rank": 1
-  },
-  {
-   "title": "또 학력에서 터졌다?…한준호 영문 프로필에 ‘서울대 철학과’ 뜬 기막힌 우연",
-   "url": "https://n.news.naver.com/article/029/0003067273",
+   "title": "제3지대서 유튜브 키운 이낙연, 시사 대담 진행자로…4일 저녁 법률방송 첫 방영",
+   "url": "https://n.news.naver.com/article/029/0003067315",
    "press": "디지털타임스",
    "rank": 1
   },
   {
-   "title": "‘특수강간’ 고교생 퇴학시켰더니…법원이 ‘퇴학 취소’ 판결",
-   "url": "https://n.news.naver.com/article/020/0003774105",
-   "press": "동아일보",
+   "title": "이재명 대통령 떡국 영상 ‘20대 ‘85.4%’ 부정평가’ 자막 삭제 후 재게시 빈축",
+   "url": "https://n.news.naver.com/article/021/0002844017",
+   "press": "문화일보",
    "rank": 1
   },
   {
-   "title": "칼국수마저 1만원 넘었다…서울서 만원으로 먹을 수 있는 메뉴 ‘딱 3개’",
-   "url": "https://n.news.naver.com/article/022/0004187600",
+   "title": "김어준 \"이야~ 무서운데\" 대학생들 조롱…국힘 \"무자격자의 비루한 지적질\"",
+   "url": "https://n.news.naver.com/article/088/0001049065",
+   "press": "매일신문",
+   "rank": 1
+  },
+  {
+   "title": "“수익률 20%” 2025년 국민연금 성적표, 2026년은 없었다 [시그널]",
+   "url": "https://n.news.naver.com/article/011/0004698844",
+   "press": "서울경제",
+   "rank": 1
+  },
+  {
+   "title": "빈살만, 공습 1시간 전 트럼프 만류…미·이스라엘, 이란 공격 강행 [미, 이란 공습 재개]",
+   "url": "https://n.news.naver.com/article/032/0003492730",
+   "press": "경향신문",
+   "rank": 1
+  },
+  {
+   "title": "한준호, '기름 유출 피해' 제주행…현장 점검",
+   "url": "https://n.news.naver.com/article/422/0000942161",
+   "press": "연합뉴스TV",
+   "rank": 1
+  },
+  {
+   "title": "이란, 즉각 반격 나서... 중동 국가들에 보복 공격",
+   "url": "https://n.news.naver.com/article/047/0002541428",
+   "press": "오마이뉴스",
+   "rank": 1
+  },
+  {
+   "title": "또 전쟁, 청와대 \"국민·기업 보호 조치 지속\"",
+   "url": "https://n.news.naver.com/article/006/0000139567",
+   "press": "미디어오늘",
+   "rank": 1
+  },
+  {
+   "title": "다시 터진 중동전쟁…새해 증시 더 불안한 이유",
+   "url": "https://n.news.naver.com/article/215/0001278246",
+   "press": "한국경제TV",
+   "rank": 1
+  },
+  {
+   "title": "만취 상태로 렌터카 몰다 친구 숨지게 한 20대…\"특가법 위험운전치사 혐의 조사\"",
+   "url": "https://n.news.naver.com/article/660/0000124995",
+   "press": "kbc광주방송",
+   "rank": 1
+  },
+  {
+   "title": "미군, 이란에 '모든 폭탄의 어머니' 초대형 비핵폭탄 투하",
+   "url": "https://n.news.naver.com/article/374/0000552511",
+   "press": "SBS Biz",
+   "rank": 1
+  },
+  {
+   "title": "[속보] 장동혁 \"이 대통령, 지금 하는 일이 딱 패륜…정권 끝내야\"",
+   "url": "https://n.news.naver.com/article/654/0000220164",
+   "press": "강원도민일보",
+   "rank": 1
+  },
+  {
+   "title": "\"아이폰20 프로, 베젤 없앤다\"…화면 가장자리 빛 굴절 기술 주목",
+   "url": "https://n.news.naver.com/article/092/0002451602",
+   "press": "지디넷코리아",
+   "rank": 1
+  },
+  {
+   "title": "한준호 장관, 제주 기름 유출 현장 찾아 “정부 지원 아끼지 않겠다”",
+   "url": "https://n.news.naver.com/article/028/0002839645",
+   "press": "한겨레",
+   "rank": 1
+  },
+  {
+   "title": "실손보험료 평균 9.2% 오른다…보험료 아끼는 방법은",
+   "url": "https://n.news.naver.com/article/662/0000111862",
+   "press": "농민신문",
+   "rank": 1
+  },
+  {
+   "title": "음주운전 3회차, 법원 2번이나 선처한 이유…\"회계사 취소되면 생계 어려워\"",
+   "url": "https://n.news.naver.com/article/437/0000528402",
+   "press": "JTBC",
+   "rank": 1
+  },
+  {
+   "title": "“아이 발 묶으란 거냐” vs “제발 잠 좀 자자”…층간소음 10년간 35만건 ‘끝나지 않는 전쟁’",
+   "url": "https://n.news.naver.com/article/022/0004187560",
    "press": "세계일보",
    "rank": 1
   },
   {
-   "title": "한준호 학력이 서울대 철학과?…행안부 해명은 [자막뉴스]",
-   "url": "https://n.news.naver.com/article/449/0000372645",
-   "press": "채널A",
-   "rank": 1
-  },
-  {
-   "title": "[속보] 트럼프 \"이란 최고지도자·총사령관 사망 가능성 50~70%\"",
-   "url": "https://n.news.naver.com/article/015/0005372402",
-   "press": "한국경제",
-   "rank": 1
-  },
-  {
-   "title": "장동혁 “이재명 대통령 하는 일이 딱 패륜...정권 끝내야”",
-   "url": "https://n.news.naver.com/article/655/0000034173",
-   "press": "CJB청주방송",
-   "rank": 1
-  },
-  {
-   "title": "[주간政談] 李, 또다시 폭풍 SNS…이쯤 되면 '소통' 중독?",
-   "url": "https://n.news.naver.com/article/629/0000567291",
+   "title": "한준호 장관, '기름유출 피해' 제주 방문…새해 첫 현장 행보",
+   "url": "https://n.news.naver.com/article/629/0000567322",
    "press": "더팩트",
    "rank": 1
   },
   {
-   "title": "북한 매체 \"미 불량배 행태에 국제질서 붕괴…힘 떠나 평화 없어\"",
-   "url": "https://n.news.naver.com/article/055/0001414782",
-   "press": "SBS",
+   "title": "제주 폐유 현장 찾은 한준호 장관 “모든 지원 아끼지 않을 것”",
+   "url": "https://n.news.naver.com/article/449/0000372663",
+   "press": "채널A",
    "rank": 1
   },
   {
-   "title": "김포·봉담·의정부, 새 철도 뚫리면 집값 움직일까…따져야 할 조건은?",
-   "url": "https://n.news.naver.com/article/648/0000053948",
-   "press": "비즈워치",
-   "rank": 1
-  },
-  {
-   "title": "[속보] 새해 첫날 친구들과 해맞이 산행 나선 고교생, 50ｍ 아래로 추락해 숨져",
-   "url": "https://n.news.naver.com/article/087/0001241971",
-   "press": "강원일보",
+   "title": "\"조희대를 파면하라\"…촛불행동은 탄핵 촉구 집회",
+   "url": "https://n.news.naver.com/article/057/0001985225",
+   "press": "MBN",
    "rank": 1
   }
  ],
  "trends": {
   "google": [
    {
-    "keyword": "대구 한국가스공사 대 수원 kt",
-    "traffic": "1000+",
-    "news": []
-   },
-   {
-    "keyword": "고양 소노 대 부산 kcc",
-    "traffic": "1000+",
+    "keyword": "맨유 브라이튼",
+    "traffic": "500+",
     "news": [
      {
-      "title": "[BK 프리뷰] ‘가드진 부상’ 소노와 ’허훈 없는’ KCC, 새해 첫 승의 주인공은?",
-      "url": "https://www.basketkorea.com/news/newsview.php?ncode=1065540455406396"
+      "title": "[오피셜]맨체스터 유나이티드 또또 최악의 '공식발표' 나왔다! 줄줄이 부상 OUT→안드레이 산투스 경고 누적 이탈 '한숨'",
+      "url": "https://www.sportschosun.com/football/2027-01-01/202701010100005130000223"
      },
      {
-      "title": "[AI프리뷰] 2일 KBL 고양 소노-부산 KCC전...소노, KCC 상대 홈 4연승 도전",
-      "url": "https://www.newspim.com/news/view/20270101000163"
+      "title": "`두 얼굴의` 맨유, 아직 안심하긴 이르다! EPL 원정 첫 승 도전…`3위` 브라이턴 넘을까",
+      "url": "https://mydaily.co.kr/page/view/2027010115230753118"
      }
     ]
    },
    {
-    "keyword": "한화솔루션",
-    "traffic": "200+",
-    "news": []
-   },
-   {
-    "keyword": "청년",
-    "traffic": "200+",
-    "news": [
-     {
-      "title": "진주시, 청년특화주택 공모 선정…청년 공공임대주택 124호 건립",
-      "url": "https://www.yna.co.kr/view/AKR20261231103900052"
-     },
-     {
-      "title": "여주시-LH, 2028년 착공…고령자 100호·청년 200호 특화주택 조성",
-      "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340587"
-     }
-    ]
-   },
-   {
-    "keyword": "최정훈",
-    "traffic": "10000+",
-    "news": [
-     {
-      "title": "사고 낸 이서진, 한지민 앞 무릎 꿇고 ‘사죄’..뒷목까지 잡혔다 “경고음 무시” (‘그사친’)",
-      "url": "https://www.koreadaily.com/article/20270101160724047"
-     },
-     {
-      "title": "'10세 연하' 최정훈♥ 한지민, 감탄한 결혼식 \"우와 로맨틱해\"",
-      "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010207102727780"
-     }
-    ]
-   },
-   {
-    "keyword": "정전",
+    "keyword": "박하선",
     "traffic": "100+",
     "news": [
      {
-      "title": "인천 논현동 일대 정전…5천여세대 한때 불편",
-      "url": "https://www.yna.co.kr/view/AKR20270102041000065"
+      "title": "박하선, 스태프에 '샤넬' 뿌렸다..\"샤넬은 나눠야지\" 통큰 선물 플렉스",
+      "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GMZDQNRSMU4TEZLEGUYDMYZRHE/"
      },
      {
-      "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
-      "url": "https://news.kbs.co.kr/news/view.do?ncd=8754447"
+      "title": "‘명품 사랑’ 박하선, 스태프에 통 큰 샤넬 선물…얼마인지 보니?",
+      "url": "https://www.sportsseoul.com/news/read/1660112"
      }
     ]
    },
    {
-    "keyword": "moab",
+    "keyword": "쿠팡 플레이",
+    "traffic": "100+",
+    "news": [
+     {
+      "title": "책장 넘기듯 원작 따라간 TV판 '해리포터'…흑인 스네이프엔 갑론을박",
+      "url": "https://www.yna.co.kr/view/AKR20270102019500005"
+     },
+     {
+      "title": "마법보다 놀라운 해리포터의 7가지 기록",
+      "url": "http://topclass.chosun.com/news/articleView.html?idxno=37277"
+     }
+    ]
+   },
+   {
+    "keyword": "이낙연",
+    "traffic": "100+",
+    "news": [
+     {
+      "title": "이낙연 \"한준호 임명·박상용 면직은 李 공소취소 빌드업\"",
+      "url": "https://www.chosun.com/politics/assembly/2027/01/02/KWM5LQTCIFFERN4MKQKIYQGM7Y/"
+     },
+     {
+      "title": "제3지대서 유튜브 키운 이낙연, 시사 대담 진행자로…4일 저녁 법률방송 첫 방영",
+      "url": "https://www.dt.co.kr/article/12103470"
+     }
+    ]
+   },
+   {
+    "keyword": "라요 대 아틀레티코",
+    "traffic": "10000+",
+    "news": [
+     {
+      "title": "'이강인 새해 첫 골 미뤄질까?' 아틀레티코, 이강인 선발 제외...바예카노전 벤치서 대기한다 [공식발표]",
+      "url": "https://biz.chosun.com/sports/football/2027/01/02/HFQTQMDBGAZGCNRXMIZDIMJUMY/"
+     },
+     {
+      "title": "이강인부터 손흥민까지…정미년 주목할 스타는[2027 한국축구②]",
+      "url": "https://www.newsis.com/view/NISX20261231_0003931221"
+     }
+    ]
+   },
+   {
+    "keyword": "로또1257",
     "traffic": "1000+",
     "news": [
      {
-      "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes"
+      "title": "[속보] 올해 첫 로또 1등 31억7천원씩…대박 명당 10곳 공개",
+      "url": "https://www.kyeonggi.com/article/20270102580119"
      },
      {
-      "title": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
-      "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes?post-id=cmydrulh4007v3b6tvu4x2sh7&t=1798855974537"
+      "title": "1257회 로또 1등 10명…당첨금 각 31억7천만원(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20270102069800002"
      }
     ]
    },
    {
-    "keyword": "국채",
-    "traffic": "200+",
+    "keyword": "brighton đấu với man utd",
+    "traffic": "500+",
     "news": [
      {
-      "title": "이란 공격설·관세에 미국 국채금리 급등‥27년 만에 연말 최고치 전망",
-      "url": "https://imnews.imbc.com/news/2027/world/article/10004588_36925.html"
+      "title": "Ngoại hạng Anh: Bruno Fernandes có 6 bàn và 4 kiến tạo trong 16 trận gặp Brighton",
+      "url": "https://m.dongqiudi.com/vi/article/100115857"
      },
      {
-      "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미",
-      "url": "https://www.etnews.com/20270101000061"
+      "title": "Brighton 1-0 Man United: De Cuyper gieo sầu cho Quỷ đỏ",
+      "url": "https://yeuthethao.net.vn/brighton-1-0-man-united-de-cuyper-gieo-sau-cho-quy-do-d908570.html"
      }
     ]
    },
    {
-    "keyword": "불",
+    "keyword": "brighton vs man utd",
     "traffic": "2000+",
     "news": [
      {
-      "title": "도박으로 1000만원 탕진 50대, 피시방 건물에 불내려다가 체포",
-      "url": "https://www.donga.com/news/Society/article/all/20270102/135305151/1"
+      "title": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t"
      },
      {
-      "title": "도박으로 1천만원 탕진…PC방 불지르려 한 50대 검거",
-      "url": "https://www.yonhapnewstv.co.kr/news/AKR20270102131252g5i"
+      "title": "Preview: Brighton & Hove Albion vs Manchester United - prediction, team news, lineups",
+      "url": "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html"
      }
     ]
    },
    {
-    "keyword": "자산",
-    "traffic": "5000+",
+    "keyword": "ไบรตัน พบ แมนยู",
+    "traffic": "1000+",
     "news": [
      {
-      "title": "[2027 증시 전망] ④ 토큰증권 시행·코스닥 체질개선…뭐가 바뀌나(끝)",
-      "url": "https://www.yna.co.kr/view/AKR20261229182500008"
+      "title": "กำลังถ่ายทอดสด:ระหว่าง${teamA}และ${teamB}",
+      "url": "https://www.allfootballapp.com/th/articles/6411688-teama-teamb"
      },
      {
-      "title": "본궤도 오르는 토큰증권 사업… 1호 증권사 경쟁 가열",
-      "url": "https://news.mtn.co.kr/video/2026123015482468291"
+      "title": "พรีเมียร์ลีก: กุนซือไบรท์ตันชี้แมนฯ ยูไนเต็ดไม่ควรอยู่อันดับ 15 ผลงานและข้อมูลดีกว่านั้น",
+      "url": "https://m.dongqiudi.com/th/article/100114318"
+     }
+    ]
+   },
+   {
+    "keyword": "더 시즌즈",
+    "traffic": "200+",
+    "news": [
+     {
+      "title": "이효리·박보검도 못했던 일, 임영웅 사고 쳤다..1월 1일부터 '최고' 시청률 [Oh!쎈 이슈]",
+      "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/GU3DOOLDGJSGIZBUGQZTAMRQG4/"
+     },
+     {
+      "title": "선글라스 벗은 임영웅, 24인 무대 뒤집었다…성시경과 ‘슬픈 인연’ 듀엣에 현봉식 립싱크 반전까지",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=856807"
      }
     ]
    }
   ],
   "buzz": [
    {
-    "word": "새해",
-    "boards": [
-     "네이트판",
-     "더쿠",
-     "보배드림"
-    ],
-    "titles": [
-     "새해 첫날 푸바오가 반짝 등장",
-     "2027년 새해 맞이 떡상(?) 했다는 여돌 노래",
-     "새해 첫날 제대로 보여주는 군무"
-    ]
-   },
-   {
-    "word": "결혼",
-    "boards": [
-     "네이트판",
-     "더쿠",
-     "보배드림"
-    ],
-    "titles": [
-     "일본 여배우 아야세 하루카, SixTONES 제시 결혼",
-     "30대 중반인데 결혼 못한거면 하자있는건가요?",
-     "결혼 잘못하면 이혼하고 재혼은 쉽나요?"
-    ]
-   },
-   {
-    "word": "공명",
-    "boards": [
-     "더쿠",
-     "엠팍"
-    ],
-    "titles": [
-     "[속보]박보영♥공명 열애 인정..\"선후배서 서로 호감\" 2027년 첫 커플 탄생 [전문]",
-     "[단독] \"진짜, 멍뭉커플이 탄생했다\"…박보영♥공명, 연상연하 데이트",
-     "공명 결혼준비중인거 웨딩업계 관계자들은 다 알고 있었네요"
-    ]
-   },
-   {
-    "word": "첫날",
-    "boards": [
-     "더쿠",
-     "보배드림"
-    ],
-    "titles": [
-     "새해 첫날 푸바오가 반짝 등장",
-     "새해 첫날 제대로 보여주는 군무"
-    ]
-   },
-   {
-    "word": "여배우",
-    "boards": [
-     "네이트판",
-     "더쿠"
-    ],
-    "titles": [
-     "일본 여배우 아야세 하루카, SixTONES 제시 결혼",
-     "한국내에서 극히 드물다는 겨쿨 퍼컬을 가진 여배우"
-    ]
-   },
-   {
-    "word": "2027년",
-    "boards": [
-     "네이트판",
-     "더쿠"
-    ],
-    "titles": [
-     "[속보]박보영♥공명 열애 인정..\"선후배서 서로 호감\" 2027년 첫 커플 탄생 [전문]",
-     "2027년 새해 맞이 떡상(?) 했다는 여돌 노래"
-    ]
-   },
-   {
-    "word": "특징",
-    "boards": [
-     "네이트판",
-     "더쿠"
-    ],
-    "titles": [
-     "인생을 남몰래 두배로 즐기고 있다는 ‘행복 저역치 인간’ 특징",
-     "좋아하는 사람 특징 써볼까?"
-    ]
-   },
-   {
-    "word": "현재",
-    "boards": [
-     "더쿠",
-     "보배드림"
-    ],
-    "titles": [
-     "현재 중국 내에서 기괴하고 역겹다고 욕 존나 쳐먹고 있는 사건",
-     "현재 강남 부동산이 거대한 폰지 사기판인 이유"
-    ]
-   },
-   {
-    "word": "우리나라",
-    "boards": [
-     "더쿠",
-     "엠팍"
-    ],
-    "titles": [
-     "우리나라에서 만나이 정착이 어려운 이유",
-     "우리나라 유선 인터넷은 이제 베트남에 완전히 밀리네요"
-    ]
-   },
-   {
-    "word": "비율",
-    "boards": [
-     "더쿠",
-     "보배드림"
-    ],
-    "titles": [
-     "50대 이상부터 미혼여성은 행복지수 폭증하는데 정작 한남은 그때부터 고독사 비율 폭발적으로 증가함",
-     "과실 비율 7대3 받아들이는게 좋을까요?"
-    ]
-   },
-   {
-    "word": "노래",
-    "boards": [
-     "네이트판",
-     "더쿠"
-    ],
-    "titles": [
-     "노래를 너무 잘해서 반응 좋은 '성시경의 고막남친' 임영웅 미니콘서트 무대모음",
-     "2027년 새해 맞이 떡상(?) 했다는 여돌 노래"
-    ]
-   },
-   {
-    "word": "아내",
+    "word": "존나",
     "boards": [
      "개드립",
      "보배드림"
     ],
     "titles": [
-     "아내가 계속 야차 신청한다는 블라남",
-     "예전 울 아내 동료도 장애아 팔을 부러뜨린 적이 있죠."
+     "특슬람들이 존나 긁혔다는 글.jpg",
+     "독립운동가 공부를 존나 쉽게 할 수 있는 이유",
+     "부동산갤, 이재명 존나 짜증난다!!"
     ]
    },
    {
-    "word": "가진",
+    "word": "어느",
     "boards": [
-     "네이트판",
-     "엠팍"
+     "더쿠",
+     "보배드림"
     ],
     "titles": [
-     "한국내에서 극히 드물다는 겨쿨 퍼컬을 가진 여배우",
-     "착한 마음을 가진 여자친구의 언니.mp4"
+     "어느 유튜버가 악독한 악플러를 찾았는데 알고보니 친구였다고함",
+     "제주도 어느 오일장 엿장수 아재 클라스"
     ]
    },
    {
-    "word": "완전히",
+    "word": "현금",
     "boards": [
-     "네이트판",
-     "엠팍"
+     "더쿠",
+     "보배드림"
     ],
     "titles": [
-     "헐 채령 키 몸무게, BMI 완전히 공개했네",
-     "우리나라 유선 인터넷은 이제 베트남에 완전히 밀리네요"
+     "민주당 K-보너스에 부정 여론 63%…“포퓰리즘성 현금 살포” [자막뉴스]",
+     "현금 안 받는다는 요즘 시내버스 최신 근황"
     ]
    },
    {
-    "word": "메이",
+    "word": "민주당",
     "boards": [
-     "네이트판",
-     "엠팍"
+     "더쿠",
+     "보배드림"
     ],
     "titles": [
-     "음?? 요즘 리센느 메이 왜이래?",
-     "댈러스는 유지리 단장하고 메이 감독이 팀을 잘 만들었나보네요"
+     "민주당 K-보너스에 부정 여론 63%…“포퓰리즘성 현금 살포” [자막뉴스]",
+     "문재인, 민주당에 쓴소리 수준 ㅋㅋㅋ 선동을 선동이라고 말을 못하네"
+    ]
+   },
+   {
+    "word": "하나",
+    "boards": [
+     "네이트판",
+     "더쿠"
+    ],
+    "titles": [
+     "뷔페 줄 중간에 들어가서 음식 하나만 가져가는 거 민폐다 VS 아니다",
+     "할머니 돌아가시고 반지 하나로 집안이 뒤집힘"
+    ]
+   },
+   {
+    "word": "수준",
+    "boards": [
+     "더쿠",
+     "보배드림"
+    ],
+    "titles": [
+     "의외로 ㅈㄴ 약하다는 한국음식 맵기 수준",
+     "문재인, 민주당에 쓴소리 수준 ㅋㅋㅋ 선동을 선동이라고 말을 못하네"
+    ]
+   },
+   {
+    "word": "초대",
+    "boards": [
+     "개드립",
+     "보배드림"
+    ],
+    "titles": [
+     "한국친구집에 초대 받은 중국인의 의문",
+     "한국 친구집에 초대 받은 중국인의 의문"
+    ]
+   },
+   {
+    "word": "의문",
+    "boards": [
+     "개드립",
+     "보배드림"
+    ],
+    "titles": [
+     "한국친구집에 초대 받은 중국인의 의문",
+     "한국 친구집에 초대 받은 중국인의 의문"
+    ]
+   },
+   {
+    "word": "받은",
+    "boards": [
+     "개드립",
+     "보배드림"
+    ],
+    "titles": [
+     "한국친구집에 초대 받은 중국인의 의문",
+     "한국 친구집에 초대 받은 중국인의 의문"
+    ]
+   },
+   {
+    "word": "위해",
+    "boards": [
+     "개드립",
+     "네이트판"
+    ],
+    "titles": [
+     "어항에 번진 녹조를 해결하기 위해 조개를 투입하게 되는데...Manhwa",
+     "듄3에서 나이든 티모시를 만들기 위해 벌어진일"
+    ]
+   },
+   {
+    "word": "대참사",
+    "boards": [
+     "개드립",
+     "보배드림"
+    ],
+    "titles": [
+     "중국에서 임금체불하다가 대참사",
+     "중국에서 임금체불로 벌어진 대참사"
     ]
    }
   ]
