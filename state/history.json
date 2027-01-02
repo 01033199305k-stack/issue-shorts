@@ -17925,5 +17925,89 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2027-01-02_0700_winter-short-sleeve-daughter-note/video.mp4"
   },
   "seconds": 1494
+ },
+ {
+  "key": "2027-01-02-1200",
+  "slot": "1200",
+  "publish_at": "2027-01-02T12:00:00+09:00",
+  "started": "2027-01-02T09:23:46.294658+09:00",
+  "sound_qa": {
+   "lufs": -14.5,
+   "true_peak": -1.3,
+   "lra": 2.3,
+   "cuts": 19,
+   "cut_hit_100ms": 0.789,
+   "cuts_without_sound": [
+    17.133
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.15,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   2,
+   3,
+   7
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "https://pixabay.com/videos/id-1046/",
+   "",
+   "",
+   "https://pixabay.com/videos/id-43559/",
+   "",
+   "https://pixabay.com/videos/id-293084/"
+  ],
+  "cc_clips": [],
+  "duration": 26.07,
+  "matches": [
+   0.95,
+   1.0,
+   0.93,
+   0.93,
+   0.94,
+   0.94,
+   1.0,
+   1.0,
+   1.0,
+   0.92,
+   1.0
+  ],
+  "sfx": 10,
+  "illustrations": 6,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [
+   "인건비 / 엑셀 (55)"
+  ],
+  "title": "월급 5192억 더 준 건보공단의 엑셀 양식 #shorts",
+  "source_post": "https://theqoo.net/hot/4448215780",
+  "facts_used": [
+   "8년간 총인건비 5192억 과다 집행, 5·6급 현원을 4급으로 잘못 입력(엑셀 양식) — https://dailymedi.com/news/news_view.php?wr_id=944153",
+   "과다 집행액 82.7% 건강보험·장기요양보험 재정에서 충당 — https://biz.sbs.co.kr/amp/article/20000355836",
+   "2015년부터 인지, 경영평가 지적 없자 임금 인상 기회, 관계자 진술 '보수 수준을 올릴 수 있는 좋은 기회' — https://www.segye.com/newsView/20261229509507",
+   "감사원 발표 2026-12-29 — https://www.news1.kr/politics/pm-bai-comm/6402033"
+  ],
+  "slug": "2027-01-02_1200_nhis-excel-salary-overpay",
+  "late": false,
+  "video_id": "R4RcxomBO48",
+  "url": "https://youtube.com/shorts/R4RcxomBO48",
+  "privacy": "private",
+  "scheduled_for": "2027-01-02T03:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b3848464ded4d9c913e0346",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2027-01-02T03:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2027-01-02_1200_nhis-excel-salary-overpay/video.mp4"
+  },
+  "seconds": 1206
  }
 ]
