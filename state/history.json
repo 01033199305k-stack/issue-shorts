@@ -18009,5 +18009,91 @@
    "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2027-01-02_1200_nhis-excel-salary-overpay/video.mp4"
   },
   "seconds": 1206
+ },
+ {
+  "key": "2027-01-02-1800",
+  "slot": "1800",
+  "publish_at": "2027-01-02T18:00:00+09:00",
+  "started": "2027-01-02T15:23:35.988193+09:00",
+  "sound_qa": {
+   "lufs": -14.5,
+   "true_peak": -1.4,
+   "lra": 1.9,
+   "cuts": 21,
+   "cut_hit_100ms": 0.762,
+   "cuts_without_sound": [
+    4.867,
+    19.6
+   ],
+   "issues": []
+  },
+  "voice": {
+   "after_s": 2.88,
+   "air_s": 0.0,
+   "flaws": []
+  },
+  "open_bg": false,
+  "quote_voices": 1,
+  "muse_scenes": [
+   1,
+   3,
+   4,
+   6,
+   7
+  ],
+  "grok_scenes": [],
+  "contains_synthetic_media": true,
+  "stock_clips": [
+   "",
+   "https://pixabay.com/videos/id-47743/",
+   "",
+   "",
+   "https://pixabay.com/videos/id-11288/",
+   "",
+   "",
+   "https://pixabay.com/videos/id-214736/"
+  ],
+  "cc_clips": [],
+  "duration": 23.81,
+  "matches": [
+   1.0,
+   0.95,
+   0.98,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.94,
+   1.0,
+   0.97,
+   1.0
+  ],
+  "sfx": 10,
+  "illustrations": 5,
+  "cuts": 11,
+  "layout_issues": [],
+  "layout_notes": [],
+  "caption_breaks": [],
+  "title": "문앞에 두라던 손님 폰에 뜬 핀코드 #shorts",
+  "source_post": "https://theqoo.net/hot/4448337488",
+  "facts_used": [
+   "배달 기사 글(2026-12-27): 요청사항에 핀코드 적고 문앞에 두라 함, 대면 수령 거절, 고객센터에 묻겠다니 나와서 받음, 고객센터 '저희가 직접 개개인에게 설정하고 있습니다' — https://www.dogdrip.net/742448636 (디시 캡처 모음, read_post.py 로 읽음)",
+   "앱 화면 'PIN 코드를 입력해야 배달이 완료되는 주문입니다' / '대면으로 수령합니다(배달원에게 PIN 코드 제시)' — 같은 글 캡처(12/27·12/29)",
+   "화제 근거: 더쿠 HOT '배달거지들 저격한 쿠팡 핀코드 업데이트' 댓글 462 — https://theqoo.net/hot/4448337488, 루리웹 '배달거지 카운터 치는 쿠팡이츠 근황' — https://bbs.ruliweb.com/family/4526/board/300143/read/77939096"
+  ],
+  "slug": "2027-01-02_1800_coupang-delivery-pin-code",
+  "late": false,
+  "video_id": "kfw-fudfsI4",
+  "url": "https://youtube.com/shorts/kfw-fudfsI4",
+  "privacy": "private",
+  "scheduled_for": "2027-01-02T09:00:00Z",
+  "tiktok": {
+   "buffer_id": "6b389de557624d7ef72dc5b5",
+   "status": "scheduled",
+   "mode": "customScheduled",
+   "due": "2027-01-02T09:00:00.000Z",
+   "video_url": "https://github.com/01033199305k-stack/issue-shorts/releases/download/tt-2027-01-02_1800_coupang-delivery-pin-code/video.mp4"
+  },
+  "seconds": 1536
  }
 ]
