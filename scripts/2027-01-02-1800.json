@@ -1,0 +1,445 @@
+{
+ "segments": [
+  {
+   "text": "문앞에 두라던 손님 폰에 뜬 핀코드",
+   "say": "문앞에 두라던 손님 폰에 뜬 핀코드",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "text",
+      "style": "post",
+      "text": "문앞에 두라던\n손님 폰에 뜬 핀코드",
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   "sfx": "absurd",
+   "tone": "흥미진진하게 빠르고 경쾌하게, 끝은 궁금하게 살짝 올려서"
+  },
+  {
+   "text": "핀코드를 받아야 배달이 끝나는 쿠팡 주문이 떴음.",
+   "say": "핀코드를 받아야 배달이 끝나는 쿠팡 주문이 떴음.",
+   "visual": {
+    "bg": "road",
+    "items": [
+     {
+      "type": "doc",
+      "title": "주문 안내",
+      "lines": [
+       "PIN 코드를 입력해야",
+       "배달이 완료되는 주문"
+      ],
+      "mark": 0
+     },
+     {
+      "type": "illust",
+      "q": [
+       "il67e0a7c2"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "delivery motorbike",
+     "scooter delivery",
+     "motorbike street"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "character": "a fictional Korean delivery rider in his mid 30s, short black hair, black padded jacket with a reflective stripe, black gloves",
+     "prompt": "photorealistic medium shot of a fictional Korean delivery rider in his mid 30s, short black hair, black padded jacket with a reflective stripe, black gloves, sitting on a parked delivery scooter at the entrance of a Korean apartment complex, looking down at a smartphone mounted on the handlebar with a puzzled frown, face in the upper third of the frame, hands and the key prop at chest height, no text, no logo, no readable screen, overcast winter daylight, slow camera push in"
+    }
+   },
+   "sfx": "whoosh",
+   "tone": "처음 보는 걸 발견한 듯 눈을 크게 뜨고 힘 있게"
+  },
+  {
+   "text": "근데 손님은 요청사항에 핀코드 적고 문앞에 두라 함.",
+   "say": "근데 손님은 요청사항에 핀코드 적고 문앞에 두라 함.",
+   "visual": {
+    "bg": "apartment",
+    "items": [
+     {
+      "type": "doc",
+      "title": "요청사항",
+      "lines": [
+       "핀코드 번호",
+       "문앞에 두고 문자 주세요"
+      ],
+      "mark": 1
+     },
+     {
+      "type": "illust",
+      "q": [
+       "ilb2d62bdc"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone message",
+     "phone screen"
+    ],
+    "pick": [
+     "pb47743",
+     "pb3172"
+    ]
+   },
+   "sfx": "question",
+   "tone": "기가 막힌다는 듯 헛웃음 섞어서"
+  },
+  {
+   "text": "문앞에 뒀다 안 왔다 하면 기사 책임이라",
+   "say": "문앞에 뒀다 안 왔다 하면 기사 책임이라",
+   "join": true,
+   "visual": {
+    "bg": "apartment",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilf7d96c59"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "😰",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "food delivery bag",
+     "delivery bag door",
+     "apartment door"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "character": "a fictional Korean delivery rider in his mid 30s, short black hair, black padded jacket with a reflective stripe, black gloves",
+     "prompt": "photorealistic close shot in a Korean apartment hallway, a fictional Korean delivery rider in his mid 30s, short black hair, black padded jacket with a reflective stripe, black gloves, holding an insulated food delivery bag at chest height in front of a closed grey metal apartment door with a keypad lock, hesitating and not putting it down, face in the upper third of the frame, hands and the key prop at chest height, no text, no logo, no readable screen, cool fluorescent hallway light, slow camera push in"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "직접 받으라니까 불편하다고 거절함.",
+   "say": "직접 받으라니까 불편하다고 거절함.",
+   "visual": {
+    "bg": "apartment",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilf77b2917"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📞",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "phone call",
+     "talking phone"
+    ],
+    "pick": [
+     "pb36705"
+    ],
+    "muse": {
+     "kind": "video",
+     "character": "a fictional Korean delivery rider in his mid 30s, short black hair, black padded jacket with a reflective stripe, black gloves",
+     "prompt": "photorealistic medium shot of a fictional Korean delivery rider in his mid 30s, short black hair, black padded jacket with a reflective stripe, black gloves, standing in a Korean apartment hallway holding a food delivery bag in one hand and a smartphone to his ear with the other, explaining politely then sighing, face in the upper third of the frame, hands and the key prop at chest height, no text, no logo, no readable screen, cool fluorescent hallway light, gentle handheld camera"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "고객센터에 물어본다고 하자",
+   "say": "고객센터에 물어본다고 하자",
+   "join": true,
+   "visual": {
+    "bg": "apartment",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ild23cb678"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "☎️",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone dialing",
+     "phone keypad"
+    ],
+    "pick": [
+     "pb11288"
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "손님이 바로 문 열고 나왔다고.",
+   "say": "손님이 바로 문 열고 나왔다고.",
+   "cap": "hit",
+   "visual": {
+    "bg": "apartment",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ild99eb696"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "💨",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "door opening",
+     "front door"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "prompt": "photorealistic close shot of a grey metal Korean apartment door with a keypad lock suddenly opening, an anonymous hand in a grey sweater sleeve reaching out to take an insulated food delivery bag from a delivery rider's black gloved hand, the person inside not visible, hands and the key prop at chest height, no text, no logo, cool fluorescent hallway light, quick camera push in"
+    },
+    "cam": "punch"
+   },
+   "sfx": "punch",
+   "tone": "결정적 장면을 터뜨리듯 크고 단호하게"
+  },
+  {
+   "text": "기사가 진짜 물어봄. 핀코드 누가 켜냐고.",
+   "say": "기사가 진짜 물어봄. 핀코드 누가 켜냐고.",
+   "visual": {
+    "bg": "road",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilc751a225"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "❓",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone call",
+     "phone ear"
+    ],
+    "pick": [],
+    "muse": {
+     "kind": "video",
+     "character": "a fictional Korean delivery rider in his mid 30s, short black hair, black padded jacket with a reflective stripe, black gloves",
+     "prompt": "photorealistic medium shot of a fictional Korean delivery rider in his mid 30s, short black hair, black padded jacket with a reflective stripe, black gloves, standing next to his parked delivery scooter outside a Korean apartment building, smartphone held to his ear, asking a question with a curious raised eyebrow, face in the upper third of the frame, hands and the key prop at chest height, no text, no logo, no readable screen, winter afternoon light, slow camera push in"
+    }
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "“저희가 직접 개개인에게 설정하고 있습니다”",
+   "say": "저희가 직접 개개인에게 설정하고 있습니다",
+   "cap": "quote",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il85b2657e",
+       "ilb705ca20"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "🎧",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "call center",
+     "customer service"
+    ],
+    "pick": []
+   },
+   "sfx": "exclaim",
+   "tone": "상담원처럼 차분하고 또박또박"
+  },
+  {
+   "text": "알고 보니 전에 문제 있던 손님한테 붙이는 거였음.",
+   "say": "알고 보니 전에 문제 있던 손님한테 붙이는 거였음.",
+   "visual": {
+    "bg": "office",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "ilb705ca20"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "type": "emoji",
+      "text": "📋",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.3,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone screen",
+     "phone app"
+    ],
+    "pick": [
+     "pb214736",
+     "pb148493"
+    ]
+   },
+   "sfx": "stamp",
+   "tone": "비밀 털어놓듯 낮게, 발음은 또박또박"
+  },
+  {
+   "text": "번호는 폰에, 기록은 쿠팡에.",
+   "say": "번호는 폰에, 기록은 쿠팡에.",
+   "cap": "react",
+   "visual": {
+    "bg": "white",
+    "items": [
+     {
+      "type": "illust",
+      "q": [
+       "il9f5b7651"
+      ],
+      "pos": "center",
+      "at": 0.0,
+      "fx": "sparkle"
+     },
+     {
+      "type": "emoji",
+      "text": "🔐",
+      "pos": "top-right",
+      "size": "s",
+      "at": 0.5,
+      "fx": "pop"
+     }
+    ],
+    "video": [
+     "smartphone code",
+     "phone unlock"
+    ],
+    "pick": []
+   },
+   "sfx": "none",
+   "tone": "어이없어 웃음 터지기 직전처럼 짧고 힘 있게"
+  }
+ ],
+ "reader": {
+  "score": 7.0,
+  "story": "쿠팡 배달기사에게 핀코드를 받아야 배달이 끝나는 주문이 왔는데, 손님이 요청사항에 핀코드를 적고 문앞에 두라고 해서 기사가 직접 받으라고 했고, 고객센터에 묻겠다고 하자 손님이 나왔다. 기사가 핀코드를 누가 켜는지 물었더니 쿠팡 쪽(으로 보이는 목소리)이 개인별로 직접 설정한다고 했고, 전에 문제가 있던 손님에게 붙이는 것이었다. 문제가 무엇이었는지는 안 나옴.",
+  "lost": [
+   {
+    "line": 8,
+    "why": "누구 말인지 모름 (쿠팡인지 고객센터인지 말해 주지 않음)"
+   },
+   {
+    "line": 10,
+    "why": "앞줄과 안 이어짐 (번호·기록이 무슨 뜻인지 한 번 듣고 안 풀림)"
+   },
+   {
+    "line": 1,
+    "why": "처음 듣는 제도·업계 말 (핀코드 배달이 무엇인지, 말하는 사람이 기사라는 게 3번에야 나옴)"
+   }
+  ],
+  "words": "1c23dbd7cb",
+  "scores": [
+   7.0
+  ]
+ },
+ "skip": false,
+ "skip_reason": "",
+ "slug": "coupang-delivery-pin-code",
+ "title_lines": [
+  "문앞에 두라던",
+  "손님 폰에 뜬 핀코드"
+ ],
+ "credit": "",
+ "youtube": {
+  "title": "문앞에 두라던 손님 폰에 뜬 핀코드 #shorts",
+  "description": "핀코드를 받아야 배달이 끝나는 주문인데, 손님은 핀코드를 적어 두고 문앞에 두라 했다는 배달 기사의 글.\n고객센터에 물어보니 핀코드는 손님이 켜는 게 아니었다고.\n\n※ AI 음성으로 제작했습니다.\n#쿠팡 #배달 #핀코드 #배달기사 #문앞배달 #shorts",
+  "tags": [
+   "쿠팡",
+   "쿠팡이츠",
+   "배달",
+   "핀코드",
+   "배달기사",
+   "문앞배달",
+   "대면수령",
+   "배달앱"
+  ]
+ },
+ "source_post": "https://theqoo.net/hot/4448337488",
+ "facts_used": [
+  "배달 기사 글(2026-12-27): 요청사항에 핀코드 적고 문앞에 두라 함, 대면 수령 거절, 고객센터에 묻겠다니 나와서 받음, 고객센터 '저희가 직접 개개인에게 설정하고 있습니다' — https://www.dogdrip.net/742448636 (디시 캡처 모음, read_post.py 로 읽음)",
+  "앱 화면 'PIN 코드를 입력해야 배달이 완료되는 주문입니다' / '대면으로 수령합니다(배달원에게 PIN 코드 제시)' — 같은 글 캡처(12/27·12/29)",
+  "화제 근거: 더쿠 HOT '배달거지들 저격한 쿠팡 핀코드 업데이트' 댓글 462 — https://theqoo.net/hot/4448337488, 루리웹 '배달거지 카운터 치는 쿠팡이츠 근황' — https://bbs.ruliweb.com/family/4526/board/300143/read/77939096"
+ ],
+ "brief": "점수표: ①쿠팡 핀코드(더쿠 HOT 댓글 462·개드립 134·루리웹 동시, 원글 캡처 7장 읽음) 이게됨4+궁금증4+감정7+대상5+판정5+화제5=30 ②박보영♥공명 열애(더쿠 904) 숨긴 답 없음·사생활 16 ③떠발이 타일 영상(개드립 227) 본문이 영상뿐·글·기사 없음 → 본문 못 읽음 탈락 ④w코리아 별자리(더쿠 823) 숨긴 답 없음 12 ⑤구미 밤하늘 박정희 얼굴(더쿠 684) 정치인 → 안 씀 / 참고: 한식 설사 외국인(더쿠 476) 더쿠 403으로 본문 못 읽음\n화제: 쿠팡 배달 핀코드 (더쿠 HOT 29위 댓글 462, 개드립 '현재 배달거지들 ~ 쿠팡 핀코드 업데이트' 댓글 134, 루리웹 유머 동시 — 여러 사이트 동시 화제)\n레인: 사건 (18시는 우리얘기 레인이지만 11/21 절대로 뜨거운 것 5개 중 최고점을 씀 — 배달 시켜 먹는 30~50대, 배달 기사·자영업자가 자기 일로 여길 화제)\n아이: 아니오 (오늘 07시 반팔 딸 쪽지 편이 아이 회차)\n소재형: 이야기 (답: 핀코드는 손님이 켜는 게 아니라 쿠팡이 전에 문제 있던 손님에게 하나하나 붙이는 것 — 회사의 결정)\n제목끝: 물건 (핀코드)\n유행: 없음 (박보영·공명·새해·결혼·최정훈·moab — 연예 열애·해외 전쟁이라 썰 각도 없음, 화제 소재로 대신함)\n댓글: 1개 (배달 기사 글 속 고객센터 답변 한 줄만 인용. 개드립 댓글은 욕설·성별 비하가 많아 안 씀) — 커뮤니티 갑론을박: 언론 보도 없음, 배달 기사들이 올린 글(12/23·12/24·12/27·12/29) 캡처를 read_post.py 로 읽음. 사실 단정 없이 '기사가 올린 글' 범위로만 씀\n구조: 시작=핀코드를 받아야 끝나는 쿠팡 주문이 뜸 / 커짐=손님은 요청사항에 핀코드를 적고 문앞에 두라 함→기사는 문앞에 뒀다 안 왔다 하면 기사 책임이라 직접 받으라 함→손님은 불편하다며 거절 / 뒤집힘=고객센터에 묻겠다니 손님이 바로 문 열고 나옴 / 정체=고객센터 '저희가 직접 개개인에게 설정하고 있습니다' — 전에 문제 있던 손님에게 쿠팡이 붙이는 것 / 그 뒤=번호는 폰에, 기록은 쿠팡에\n이해검사: 쿠팡 배달 기사가 핀코드를 받아야 끝나는 주문을 받았는데 손님은 핀코드를 적어 두고 문앞에 두라며 직접 받기를 거절했고, 고객센터에 묻겠다고 하자 바로 나와 받았으며, 고객센터 말로는 핀코드는 손님이 켜는 게 아니라 쿠팡이 전에 문제 있던 손님에게 하나하나 설정하는 것이었다.\n첫장면: 의외\n훅3안: ①핀코드를 받아야 배달이 끝나는 쿠팡 주문이 떴음(선택: 새 장치를 바로 보여 줌) ②배달 기사가 손님한테 비밀번호를 받아야 하는 주문이 생김(쿠팡이 늦게 나옴) ③손님이 핀코드를 요청사항에 적어 둠(제목과 겹쳐 답을 일찍 줌)\n확인된 사실: (배달 기사 글, 2026-12-27 디시 캡처) 핀코드 배달 처음, 대면해서 핀코드 받고 주라 써 있음 / 요청사항에 핀코드 번호가 써 있고 문앞에 두고 문자 달라 써 있음 / 고객에게 전화해 대면 수령해야 한다니 불편하다며 문앞에 둬 달라 함 / 고객센터에 전화하겠다고 하고 끊자 전화 거는 도중 문 열고 나와서 받음 / 고객센터: 문제가 생겼을 때 라이더에게 귀책 사유가 생기지 않게 만든 것, '네 저희가 직접 개개인에게 설정하고 있습니다'(예전에 문제가 몇 번 있었거나 문제가 생길 법한 고객에게 쿠팡이 설정하냐는 물음에), 문앞에 뒀다 물건 없다 하면 책임 문제 → 그런 상황이 안 생기게 핀번호 설정, 무조건 대면 수령 / 앱 화면(12/27 다른 글): 'PIN 코드를 입력해야 배달이 완료되는 주문입니다', 주문자 화면(12/29): '대면으로 수령합니다(배달원에게 PIN 코드 제시)'\n주의: 언론 보도 없는 커뮤니티 글이라 '배달거지'라는 말과 손님이 허위 신고를 했다는 단정은 쓰지 않음 (고객센터도 배달거지 때문이냐는 물음엔 직접 답을 피함, 기사 글에는 집을 헷갈린 경우도 있다고 적힘). 실존 회사라 Muse 는 가상의 배달 기사·얼굴 없는 손님 손·아파트 복도만, 쿠팡 로고·유니폼 없음. 기사·손님 닉네임·사이트 이름 안 씀.\n낯선독자: 1차 7점 통과 (모른 줄: 8 누구 말인지, 10 번호·기록 뜻, 1 기사라는 게 늦게 나옴 — 줄거리는 이해검사와 맞음)\n그림대조: 완료\n화면점검: 1 기사가 스쿠터에서 주문 확인(후보 영상이 전부 베트남 거리·그림은 일본 배달부), 3 문앞에서 가방 든 채 망설임(영상 후보 없음), 4 복도에서 손님과 통화(전화기 영상뿐), 6 아파트 문이 열리고 손이 나옴(영상이 외국 현관·세탁기), 7 기사가 고객센터에 물어봄(영상 0개) → Muse / 2 는 요청사항 소품+폰 든 손 영상, 5 는 폰 번호 누르는 손 영상, 9 는 폰 화면 누르는 손 영상이 문장 그대로\n그림유지: 8·10 — 8 은 고객센터 상담원 인용이라 얼굴 만들면 실제 직원으로 오해, 고객센터 영상은 별점·글자뿐 / 10 은 마무리 한 줄이라 자물쇠 그림이 더 분명함\n화면후보: 봄 (footage 2027-01-02-1800-061655)\n그림후보: 봄"
+}
